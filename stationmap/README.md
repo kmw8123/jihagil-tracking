@@ -46,7 +46,7 @@ def score_references(station, local_zip, point_to_node):
 
 - 원본 앱의 `src/domain/georeference.ts`와 `src/domain/stationGeo.ts`에서 역별 배치 인자를 읽습니다. EPSG:5186 투영식과 역별 축 변환을 적용합니다. 동대문역사문화공원역은 기존 세 노선의 회전이 이미 반영돼 있습니다. `stationGeo.test.ts`에 보존된 원본 proj4 기준점 검사가 실패하면 변환을 중단합니다. 검증 가능한 자료가 없는 역도 같은 방식으로 중단합니다.
 - 강남역의 `public/position-lab-map.json`에서 등록된 전체 노드와 보행 선분, 층간 시설을 사용합니다. 실제 운용 앱의 `gangnam-isometric-catalog.json` 개찰구 통로 및 동일 원본의 `gangnam-facility-access.json`, `stationSlopeStairs.json` 형상을 더합니다. 원본 출처 해시와 카탈로그 일치 여부를 확인합니다. 일방통행이나 실제 가동 상태를 추론하지 않습니다.
-- 나머지 두 역은 `src/data/ddp.json`, `src/data/wangsimni.json`의 전체 보행 그래프에서 `interchange.ts`의 출발 층·경유점·도착 층 규칙을 적용합니다. 기존 앱이 단순화해 둔 구간은 이 어댑터도 동일한 한계를 가집니다. 
+- 나머지 두 역은 `src/data/ddp.json`, `src/data/wangsimni.json`의 전체 보행 그래프에서 `interchange.ts`의 출발 층·경유점·도착 층 규칙을 적용합니다. 기존 앱이 단순화해 둔 구간은 이 어댑터도 동일한 한계를 가집니다.
 - 세 역 모두 사전에 고정된 전체 그래프가 입력입니다. 시험 이동자의 목적지, 선택 경로, 층 정답 및 실측 궤적을 지도 생성에 사용하지 않습니다.
 
 ## 로컬 검증
