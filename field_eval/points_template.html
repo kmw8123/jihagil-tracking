@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>@TITLE@ · 지하길 기준점</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#192d44;background:#edf2f6;font:15px/1.42 "Malgun Gothic","Apple SD Gothic Neo",sans-serif}
+nav{position:sticky;top:0;z-index:1;background:#133953;color:white;padding:12px}
+nav>div{display:flex;align-items:center;flex-wrap:wrap;gap:8px;max-width:890px;margin:auto}
+#selection{font-size:14px;flex:1;min-width:130px}
+#list{flex-basis:100%;max-height:112px;overflow:auto;color:#d3edf1;font-size:13px;overflow-wrap:anywhere}
+body[data-ordered=yes] .picker,#list:empty{display:none}
+button{border:none;border-radius:7px;background:#e7f2f7;color:#143851;cursor:pointer;font:inherit;font-weight:700;padding:8px 11px}
+button:hover{background:#d3e4f0}button:focus-visible{outline:3px solid #f7ad33}
+button:disabled{opacity:.5;cursor:default}
+#save{background:#85ead4}#print{background:white}
+main{padding:24px 12px;overflow:auto}
+.page{min-width:680px;max-width:890px;margin:0 auto 24px;background:white;padding:30px 36px;box-shadow:0 3px 16px #24415d15}
+header{display:flex;align-items:end;justify-content:space-between}
+header small{font-size:15px;letter-spacing:.01em;color:#00685c;font-weight:700}
+h1{margin:4px 0 0;font-size:27px;letter-spacing:-.05em}
+aside{font-size:14px;color:#496076;font-weight:700;letter-spacing:.08em}
+p{margin:13px 0 16px;background:#eff7f6;border-left:3px solid #097e72;color:#23485c;padding:10px 12px;font-size:14px}
+table{border-collapse:collapse;width:100%;table-layout:fixed;text-align:center}
+th{padding:9px 0;border-top:2px solid #133953;border-bottom:1px solid #92a6b2;color:#3a4f61;font-size:13px}
+td{height:58px;padding:6px 3px;font-size:14px;overflow-wrap:anywhere;border-bottom:1px solid #cdd9e1}
+.seq{border-right:1px solid #cdd9e1;font-weight:700}
+.num{font-weight:700;color:#00685c;font-variant-numeric:tabular-nums;font-size:17px}
+.desc{text-align:left;padding-left:9px}
+.desc b{display:block;font-size:15px;word-break:keep-all;letter-spacing:-.035em}
+.desc small{display:block;font:12px/1.35 Consolas,monospace;color:#536476}
+.add{padding:6px 9px;font-size:13px;color:#006a5b;background:#e5f5ef}
+.check{display:inline-block;border:1px solid #62768a;height:15px;width:15px;vertical-align:middle}
+.check:has(+button){display:none}
+footer{border-top:1px solid #aabac6;font-size:13px;color:#3c5569;padding-top:14px}
+@page{size:A4 portrait;margin:12mm}
+@media print{
+ body,main,.page{padding:0;margin:0;background:white;max-width:none;min-width:0;overflow:visible;box-shadow:none}
+ nav,button{display:none!important}
+ .check,.check:has(+button){display:inline-block}
+ .page{break-after:page;break-inside:avoid}
+ .page:last-child{break-after:auto}
+ tr,td,header{break-inside:avoid}
+ td{height:16mm;padding-top:1.2mm;padding-bottom:1.2mm}
+ .desc b{font-size:10.5pt}.desc small{font-size:8.5pt}
+ h1{font-size:19pt}p{font-size:10pt}
+}
+</style>
+<body data-ordered="@ORDERED@">
+<nav><div>
+  <span class="picker" id="selection" aria-live="polite">답사 후 방문 순서대로 선택하세요</span>
+  <button class="picker" id="undo" disabled>마지막 취소</button>
+  <button class="picker" id="save" disabled>방문 순번 CSV 저장</button>
+  <button id="print">인쇄</button>
+  <span class="picker" id="list"></span>
+</div></nav>
+<main>@PAGES@</main>
+<script>
+const $=id=>document.getElementById(id);
+const chosen=[];
+function update(){
+  $('undo').disabled=!chosen.length;
+  $('save').disabled=chosen.length<2;
+  $('selection').textContent=chosen.length ? chosen.length+'회 선택 · 저장 후 순번표를 다시 만드세요' : '답사 후 방문 순서대로 선택하세요';
+  $('list').textContent=chosen.map((node,i)=>(i+1)+'. '+node).join('　');
+  $('list').scrollTop=$('list').scrollHeight;
+  for(const btn of document.querySelectorAll('.add')){
+    const row=btn.closest('tr');
+    const order=chosen.flatMap((id,i)=>id===btn.dataset.id?[i+1]:[]);
+    row.querySelector('.seq').textContent=order.join(', ');
+    btn.textContent=order.length?'또 선택':'선택';
+  }
+}
+document.querySelectorAll('.add').forEach(btn=>btn.onclick=()=>{chosen.push(btn.dataset.id);update()});
+$('undo').onclick=()=>{chosen.pop();update()};
+$('print').onclick=()=>window.print();
+$('save').onclick=()=>{
+  if(chosen.length<2)return;
+  const lines=['station,visit,node_id',...chosen.map((id,i)=>'@STATION@,'+(i+1)+','+id)];
+  const file=new Blob(['\ufeff'+lines.join('\r\n')+'\r\n'],{type:'text/csv;charset=utf-8'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(file);
+  a.download='@STATION@-order.csv';a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+};
+</script>
+</body></html>

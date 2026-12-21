@@ -65,10 +65,10 @@ def check(app_root):
     read_labels=score.reference_only
     history=[]
     called=[]
-    def observe(signals,start,geo,model):
+    def observe(signals,start,geo,model,tracker):
         assert set(signals)=={"ACCE","GYRO","PRES","GNSS"}
         assert start.shape==(4,) and start[0]==1
-        t,p=predict(signals,start,geo,model)
+        t,p=predict(signals,start,geo,model,tracker)
         history.append((t.copy(),p.copy()))
         called.append("predict")
         return t,p
@@ -121,6 +121,11 @@ def check(app_root):
         with contextlib.redirect_stdout(out):
             assert main(args)==0
         assert json.loads(out.getvalue())==one
+        extra=io.StringIO()
+        with contextlib.redirect_stdout(extra):
+            assert main([*args,"--tracker","hybrid"])==0
+        alt=json.loads(extra.getvalue())
+        assert alt["tracker"]=="hybrid" and alt["tracking"]["references"]==5 and alt["tracking"]["no_fix"]==3
         assert not any(s in out.getvalue() for s in ("exit-1","latitude","longitude",str(recording)))
         table.write_text('{"station":"gangnam","points":{"1":"exit-1","1":"exit-2"}}',encoding="utf8")
         reject(lambda:score.read_table(table,"gangnam"))

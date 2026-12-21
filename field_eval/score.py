@@ -12,7 +12,8 @@ from recorder.bridge import load_signals
 from recorder.recording import _metadata, _rows, reference_only
 from stationmap import load_station
 from tracking.evaluate import evaluate, metrics
-from tracking.filter import filter_path
+from recovery.service import infer
+from recovery.refresh import deduplicate, refreshed
 from tracking.motion import DT, encode
 from tracking.train import xy
 
@@ -86,7 +87,7 @@ def _reference(station, table, survey, t, point):
     return np.array([t,lat,lon,level],dtype=float)
 
 
-def _predict(signals, start, geo, model):
+def _predict(signals, start, geo, model, tracker='main'):
     # Inference sees only the four sensor streams, one initial fix, a static
     # full-station map and the frozen model. No route, mode, label or session ID.
     t0 = start[0]
@@ -98,7 +99,13 @@ def _predict(signals, start, geo, model):
         # every scored checkpoint rather than drop the session.
         return np.array([t0]), np.full((1,3),np.nan)
     obs = encode(signals,t0)
-    path,_ = filter_path(signals,obs,start,geo,model,enhanced=True,attitude=True,sigma=3.0)
+    if tracker=='hybrid':
+        path=refreshed(signals,obs,start,geo,model)[0]['hybrid']
+    elif tracker=='main':
+        gps=deduplicate(signals['GNSS'],obs['t'],start[0])
+        path=infer({**signals,'GNSS':gps},obs,start,geo,model)
+    else:
+        raise InputError("알 수 없는 추적 방식입니다.")
     # The speed net falls back to zero on invalid IMU intervals. A carried
     # state during a signal outage must never be counted as a successful fix.
     path[~obs["valid"]] = np.nan
@@ -129,7 +136,7 @@ def _score(recording, station, table, survey, start, t, path):
     return errors,baseline,groups
 
 
-def aggregate(recordings, station, table, *, survey, model):
+def aggregate(recordings, station, table, *, survey, model, tracker='main'):
     """Evaluate compatible local sessions in one station, weighting each mark once."""
     errors,baseline = [],[]
     modes = defaultdict(list)
@@ -141,7 +148,7 @@ def aggregate(recordings, station, table, *, survey, model):
         seen.add(session)
         start = _reference(station,table,survey,t0,first)
         signals = load_signals(recording)
-        t,path = _predict(signals,start,station.geo,model)
+        t,path = _predict(signals,start,station.geo,model,tracker)
         e,b,groups = _score(recording,station,table,survey,start,t,path)
         errors.append(e)
         baseline.append(b)
@@ -150,6 +157,7 @@ def aggregate(recordings, station, table, *, survey, model):
     if not errors:
         raise InputError("평가할 기록이 없습니다.")
     return {
+        "tracker":tracker,
         "reference_type":"survey_wgs84" if survey else "map_node",
         "sessions":len(errors),
         "tracking":metrics(np.vstack(errors)),
@@ -158,9 +166,9 @@ def aggregate(recordings, station, table, *, survey, model):
     }
 
 
-def run(app_root, station_id, recordings, *, node_map=None, survey=None):
+def run(app_root, station_id, recordings, *, node_map=None, survey=None, tracker='main'):
     if (node_map is None) == (survey is None):
         raise InputError("노드 대응표와 측량 표 중 한 가지만 사용하세요.")
     table = read_table(node_map if survey is None else survey, station_id)
     station = load_station(app_root, station_id)
-    return aggregate(recordings,station,table,survey=survey is not None,model=load_model())
+    return aggregate(recordings,station,table,survey=survey is not None,model=load_model(),tracker=tracker)

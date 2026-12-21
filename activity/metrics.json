@@ -1,0 +1,452 @@
+{
+  "dataset_revision": "348768b8034ccd7d01d696cd62cc1d673a34a186",
+  "dataset_sha256": "23a22d5afe1ca00c012f9725f924d88292aec6f64936fd5255ae2e0930937716",
+  "seed": 3851,
+  "labels": [
+    "standing",
+    "walking",
+    "running"
+  ],
+  "positions": [
+    "hand",
+    "pants_pocket"
+  ],
+  "window_ms": 3000,
+  "train": {
+    "sessions": 84,
+    "participants": 22,
+    "windows": 441,
+    "unavailable": 0,
+    "counts": [
+      178,
+      153,
+      110
+    ]
+  },
+  "validation": {
+    "logistic": {
+      "participants": 7,
+      "sessions": 28,
+      "unavailable": 0,
+      "overall": {
+        "n": 150,
+        "correct": 137,
+        "accuracy": 0.9133333333333333,
+        "macro_f1": 0.9091335706997273,
+        "confusion": [
+          [
+            58,
+            2,
+            0,
+            0
+          ],
+          [
+            3,
+            44,
+            7,
+            0
+          ],
+          [
+            0,
+            1,
+            35,
+            0
+          ]
+        ]
+      },
+      "participant_mean_accuracy": 0.8794642857142857,
+      "hand": {
+        "n": 48,
+        "correct": 46,
+        "accuracy": 0.9583333333333334,
+        "macro_f1": 0.9628482972136223,
+        "confusion": [
+          [
+            18,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            16,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            12,
+            0
+          ]
+        ]
+      },
+      "pants_pocket": {
+        "n": 102,
+        "correct": 91,
+        "accuracy": 0.8921568627450981,
+        "macro_f1": 0.883842723020329,
+        "confusion": [
+          [
+            40,
+            2,
+            0,
+            0
+          ],
+          [
+            1,
+            28,
+            7,
+            0
+          ],
+          [
+            0,
+            1,
+            23,
+            0
+          ]
+        ]
+      }
+    },
+    "extra_trees": {
+      "participants": 7,
+      "sessions": 28,
+      "unavailable": 0,
+      "overall": {
+        "n": 150,
+        "correct": 139,
+        "accuracy": 0.9266666666666666,
+        "macro_f1": 0.9255523131722406,
+        "confusion": [
+          [
+            55,
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            49,
+            5,
+            0
+          ],
+          [
+            0,
+            1,
+            35,
+            0
+          ]
+        ]
+      },
+      "participant_mean_accuracy": 0.8809523809523808,
+      "hand": {
+        "n": 48,
+        "correct": 48,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "confusion": [
+          [
+            18,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            18,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            12,
+            0
+          ]
+        ]
+      },
+      "pants_pocket": {
+        "n": 102,
+        "correct": 91,
+        "accuracy": 0.8921568627450981,
+        "macro_f1": 0.8902131046226763,
+        "confusion": [
+          [
+            37,
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            31,
+            5,
+            0
+          ],
+          [
+            0,
+            1,
+            23,
+            0
+          ]
+        ]
+      }
+    },
+    "mlp": {
+      "participants": 7,
+      "sessions": 28,
+      "unavailable": 0,
+      "overall": {
+        "n": 150,
+        "correct": 139,
+        "accuracy": 0.9266666666666666,
+        "macro_f1": 0.9218098989658099,
+        "confusion": [
+          [
+            58,
+            2,
+            0,
+            0
+          ],
+          [
+            1,
+            46,
+            7,
+            0
+          ],
+          [
+            0,
+            1,
+            35,
+            0
+          ]
+        ]
+      },
+      "participant_mean_accuracy": 0.8854166666666666,
+      "hand": {
+        "n": 48,
+        "correct": 47,
+        "accuracy": 0.9791666666666666,
+        "macro_f1": 0.9814671814671815,
+        "confusion": [
+          [
+            18,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            17,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            12,
+            0
+          ]
+        ]
+      },
+      "pants_pocket": {
+        "n": 102,
+        "correct": 92,
+        "accuracy": 0.9019607843137255,
+        "macro_f1": 0.8934675948066669,
+        "confusion": [
+          [
+            40,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            29,
+            7,
+            0
+          ],
+          [
+            0,
+            1,
+            23,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "selected": "extra_trees",
+  "majority_class": 0,
+  "script_sha256": "543d90384cb1f4dfea1cde3188d5b99cf3d20b74a888bbfb389e677711d32963",
+  "weights_sha256": "d38bc4ef587b7ffd69175dac1e2785fdd6539bf3c781468cbe7e3d36a4d41d1d",
+  "test": {
+    "participants": 7,
+    "sessions": 31,
+    "unavailable": 0,
+    "overall": {
+      "n": 163,
+      "correct": 119,
+      "accuracy": 0.7300613496932515,
+      "macro_f1": 0.7106287772113538,
+      "confusion": [
+        [
+          60,
+          6,
+          0,
+          0
+        ],
+        [
+          13,
+          36,
+          12,
+          0
+        ],
+        [
+          0,
+          13,
+          23,
+          0
+        ]
+      ]
+    },
+    "participant_mean_accuracy": 0.7284902597402597,
+    "hand": {
+      "n": 60,
+      "correct": 44,
+      "accuracy": 0.7333333333333333,
+      "macro_f1": 0.7644546147978643,
+      "confusion": [
+        [
+          21,
+          3,
+          0,
+          0
+        ],
+        [
+          12,
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          11,
+          0
+        ]
+      ]
+    },
+    "pants_pocket": {
+      "n": 103,
+      "correct": 75,
+      "accuracy": 0.7281553398058253,
+      "macro_f1": 0.6942661531878477,
+      "confusion": [
+        [
+          39,
+          3,
+          0,
+          0
+        ],
+        [
+          1,
+          24,
+          12,
+          0
+        ],
+        [
+          0,
+          12,
+          12,
+          0
+        ]
+      ]
+    }
+  },
+  "baseline": {
+    "participants": 7,
+    "sessions": 31,
+    "unavailable": 0,
+    "overall": {
+      "n": 163,
+      "correct": 66,
+      "accuracy": 0.4049079754601227,
+      "macro_f1": 0.19213973799126638,
+      "confusion": [
+        [
+          66,
+          0,
+          0,
+          0
+        ],
+        [
+          61,
+          0,
+          0,
+          0
+        ],
+        [
+          36,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "participant_mean_accuracy": 0.4172077922077922,
+    "hand": {
+      "n": 60,
+      "correct": 24,
+      "accuracy": 0.4,
+      "macro_f1": 0.19047619047619047,
+      "confusion": [
+        [
+          24,
+          0,
+          0,
+          0
+        ],
+        [
+          24,
+          0,
+          0,
+          0
+        ],
+        [
+          12,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "pants_pocket": {
+      "n": 103,
+      "correct": 42,
+      "accuracy": 0.4077669902912621,
+      "macro_f1": 0.1931034482758621,
+      "confusion": [
+        [
+          42,
+          0,
+          0,
+          0
+        ],
+        [
+          37,
+          0,
+          0,
+          0
+        ],
+        [
+          24,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  }
+}
