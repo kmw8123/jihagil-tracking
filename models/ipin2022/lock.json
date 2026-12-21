@@ -1,0 +1,36 @@
+{
+  "year": "2022",
+  "selection": {
+    "config": {
+      "sigma": 3.0,
+      "enhanced": true,
+      "attitude": true,
+      "fallback": "2022"
+    },
+    "primary": "linear",
+    "auxiliary": "linear_rf0.08"
+  },
+  "prior_exposure": "held-out",
+  "code_weights_protocol": {
+    "tracking/attitude.py": "03f1b19958a54d49655f61ea032259f10e44ccad44645ccf6547971d78766ed1",
+    "tracking/evaluate.py": "0e4d599bcac5b8396f377098c5946921a82ced1992c0300feb52f66f4fa132b0",
+    "tracking/filter.py": "6a119ea48ec5f3979ea011bcd6cc4c785adbc17c82dafef8bf48093ee09e9bca",
+    "tracking/fusion.py": "ddf9d6e730b57e7a8d327f48a40bc01fa75599dc39b060d79504fd5bfd44f889",
+    "tracking/motion.py": "214e2933225dd4000bcd910ebb5092fc58520e4ffb584163b2edb3f434c25afe",
+    "tracking/score.py": "bf48562ca499a5768dd68f7ca8f9b3bd4029226d278a3bbcfeb9625d77ab17e2",
+    "tracking/signals.py": "b68b237853401a6a905983e8a6fbc31bce62466129a239e88201b0a606e82ac8",
+    "tracking/source.py": "7379e76b8be7f7696161202e951bb2c5beabdae623d8a69355e5bbe24928ff70",
+    "tracking/train.py": "0cdef8d77cd4b0b02454a6a922f5adc7303e572fb14978473e60f7108797b8da",
+    "tracking/validate.py": "aa4f03d341628dd5fffb149f656dd54ff955a283373adccab85c9a86220ea1c6",
+    "PROTOCOL.md": "fd7c609817950f25b1667e76c410d41fd874c703028ec2382145566a93ae7341",
+    "floors/model.py": "a7a312630c88842677b8679a7712319b15e44286bccb1de526f9b4720a0383e6",
+    "floors/weights_2022.json": "f5fc582af99cc7902b6ecc6c0a6e1edeea0c58ba4f4f5b60fd7b814fbabf0c24",
+    "floors/linear_2022.json": "8ae8537b8dd684ff4bdc0ba33ff69527d4b1dbb59d97e23088b2c10dc08c4ed1",
+    "models/ipin2022/fit.json": "a1157372491fe4e78bf1537bd7a519a5db2976493144531ae63a83a889244b44",
+    "models/ipin2022/speed.npz": "d9e421a97f5d6c703806f8b4bed8d1c3860119afc0fc93df2a2b7540839e4875",
+    "models/ipin2022/validation.json": "406dbd16167401fa68165face2ed9f246e3edf42dc5332d059cc0c0a16c299ba",
+    "models/ipin2022/fusion_validation.json": "494f466ad9bf71508334491a775e20b2952a96281765b542713782688cb7121f",
+    "models/ipin2022/splits.json": "24212c9dd36ec2f81c434e5d988d6a875c95dee9fedaa07d3d0fa541a5b5a41e"
+  },
+  "map": "b4927b3e1ac8019a1148872b7ea65ac542f6490b6333e32b3bda527c8a139db0"
+}

@@ -1,0 +1,180 @@
+{
+  "candidates": {
+    "initial": {
+      "sigma": 6.0
+    },
+    "corners": {
+      "sigma": 3.0,
+      "enhanced": true,
+      "attitude": true,
+      "fallback": "2025"
+    },
+    "broad": {
+      "sigma": 5.0,
+      "enhanced": true,
+      "attitude": true,
+      "fallback": "2025"
+    }
+  },
+  "sessions": {
+    "validation-000": {
+      "samples": {
+        "ACCE": 55413,
+        "GYRO": 110825,
+        "PRES": 6158,
+        "GNSS": 0
+      },
+      "metrics": {
+        "start": {
+          "references": 22,
+          "joint": 0,
+          "joint_pct": 0.0,
+          "joint_3m_pct": 0.0,
+          "floor_pct": 9.09,
+          "horizontal_5m_pct": 0.0,
+          "no_fix": 0,
+          "level_changes": 3,
+          "changes_joint": 0,
+          "median_m": 89.156,
+          "p90_m": 122.767
+        },
+        "gnss_5s": {
+          "references": 22,
+          "joint": 0,
+          "joint_pct": 0.0,
+          "joint_3m_pct": 0.0,
+          "floor_pct": 0.0,
+          "horizontal_5m_pct": 0.0,
+          "no_fix": 22,
+          "level_changes": 3,
+          "changes_joint": 0,
+          "median_m": null,
+          "p90_m": null
+        },
+        "initial": {
+          "references": 22,
+          "joint": 14,
+          "joint_pct": 63.64,
+          "joint_3m_pct": 40.91,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 63.64,
+          "no_fix": 0,
+          "level_changes": 3,
+          "changes_joint": 3,
+          "median_m": 3.753,
+          "p90_m": 13.109
+        },
+        "corners": {
+          "references": 22,
+          "joint": 17,
+          "joint_pct": 77.27,
+          "joint_3m_pct": 54.55,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 77.27,
+          "no_fix": 0,
+          "level_changes": 3,
+          "changes_joint": 3,
+          "median_m": 2.776,
+          "p90_m": 8.99
+        },
+        "broad": {
+          "references": 22,
+          "joint": 17,
+          "joint_pct": 77.27,
+          "joint_3m_pct": 54.55,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 77.27,
+          "no_fix": 0,
+          "level_changes": 3,
+          "changes_joint": 3,
+          "median_m": 2.827,
+          "p90_m": 8.858
+        }
+      }
+    },
+    "validation-001": {
+      "samples": {
+        "ACCE": 52465,
+        "GYRO": 52466,
+        "PRES": 27780,
+        "GNSS": 507
+      },
+      "metrics": {
+        "start": {
+          "references": 22,
+          "joint": 0,
+          "joint_pct": 0.0,
+          "joint_3m_pct": 0.0,
+          "floor_pct": 9.09,
+          "horizontal_5m_pct": 0.0,
+          "no_fix": 0,
+          "level_changes": 3,
+          "changes_joint": 0,
+          "median_m": 89.156,
+          "p90_m": 122.767
+        },
+        "gnss_5s": {
+          "references": 22,
+          "joint": 0,
+          "joint_pct": 0.0,
+          "joint_3m_pct": 0.0,
+          "floor_pct": 4.55,
+          "horizontal_5m_pct": 4.55,
+          "no_fix": 18,
+          "level_changes": 3,
+          "changes_joint": 0,
+          "median_m": 8.326,
+          "p90_m": 14.116
+        },
+        "initial": {
+          "references": 22,
+          "joint": 10,
+          "joint_pct": 45.45,
+          "joint_3m_pct": 36.36,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 45.45,
+          "no_fix": 0,
+          "level_changes": 3,
+          "changes_joint": 2,
+          "median_m": 5.522,
+          "p90_m": 58.624
+        },
+        "corners": {
+          "references": 22,
+          "joint": 14,
+          "joint_pct": 63.64,
+          "joint_3m_pct": 54.55,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 63.64,
+          "no_fix": 0,
+          "level_changes": 3,
+          "changes_joint": 3,
+          "median_m": 2.936,
+          "p90_m": 13.604
+        },
+        "broad": {
+          "references": 22,
+          "joint": 16,
+          "joint_pct": 72.73,
+          "joint_3m_pct": 54.55,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 72.73,
+          "no_fix": 0,
+          "level_changes": 3,
+          "changes_joint": 3,
+          "median_m": 2.886,
+          "p90_m": 13.81
+        }
+      }
+    }
+  },
+  "correct": {
+    "start": 0,
+    "gnss_5s": 0,
+    "initial": 24,
+    "corners": 31,
+    "broad": 33
+  },
+  "total": 44,
+  "selected": "broad"
+}

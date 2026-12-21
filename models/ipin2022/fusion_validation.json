@@ -1,0 +1,103 @@
+{
+  "summary": {
+    "chosen": {
+      "references": 288,
+      "joint": 106,
+      "joint_pct": 36.81,
+      "joint_3m_pct": 25.35,
+      "floor_pct": 77.43,
+      "horizontal_5m_pct": 42.01,
+      "no_fix": 0,
+      "level_changes": 64,
+      "changes_joint": 25,
+      "median_m": 7.722,
+      "p90_m": 52.856
+    },
+    "linear": {
+      "references": 288,
+      "joint": 128,
+      "joint_pct": 44.44,
+      "joint_3m_pct": 31.25,
+      "floor_pct": 88.19,
+      "horizontal_5m_pct": 46.53,
+      "no_fix": 0,
+      "level_changes": 64,
+      "changes_joint": 27,
+      "median_m": 5.993,
+      "p90_m": 48.87
+    },
+    "radio": {
+      "references": 288,
+      "joint": 168,
+      "joint_pct": 58.33,
+      "joint_3m_pct": 51.39,
+      "floor_pct": 89.93,
+      "horizontal_5m_pct": 63.54,
+      "no_fix": 0,
+      "level_changes": 64,
+      "changes_joint": 46,
+      "median_m": 2.341,
+      "p90_m": 14.014
+    },
+    "chosen_rf0.08": {
+      "references": 288,
+      "joint": 153,
+      "joint_pct": 53.12,
+      "joint_3m_pct": 42.36,
+      "floor_pct": 93.75,
+      "horizontal_5m_pct": 56.94,
+      "no_fix": 0,
+      "level_changes": 64,
+      "changes_joint": 49,
+      "median_m": 3.676,
+      "p90_m": 15.605
+    },
+    "chosen_rf0.24": {
+      "references": 288,
+      "joint": 110,
+      "joint_pct": 38.19,
+      "joint_3m_pct": 29.51,
+      "floor_pct": 87.15,
+      "horizontal_5m_pct": 40.28,
+      "no_fix": 0,
+      "level_changes": 64,
+      "changes_joint": 35,
+      "median_m": 6.79,
+      "p90_m": 24.603
+    },
+    "linear_rf0.08": {
+      "references": 288,
+      "joint": 154,
+      "joint_pct": 53.47,
+      "joint_3m_pct": 44.44,
+      "floor_pct": 93.75,
+      "horizontal_5m_pct": 57.29,
+      "no_fix": 0,
+      "level_changes": 64,
+      "changes_joint": 49,
+      "median_m": 3.596,
+      "p90_m": 15.605
+    },
+    "linear_rf0.24": {
+      "references": 288,
+      "joint": 115,
+      "joint_pct": 39.93,
+      "joint_3m_pct": 30.21,
+      "floor_pct": 94.44,
+      "horizontal_5m_pct": 41.32,
+      "no_fix": 0,
+      "level_changes": 64,
+      "changes_joint": 36,
+      "median_m": 6.305,
+      "p90_m": 23.987
+    }
+  },
+  "primary": "linear",
+  "auxiliary": "linear_rf0.08",
+  "config": {
+    "sigma": 3.0,
+    "enhanced": true,
+    "attitude": true,
+    "fallback": "2022"
+  }
+}

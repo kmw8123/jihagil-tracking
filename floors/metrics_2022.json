@@ -1,0 +1,61 @@
+{
+  "year": "2022",
+  "train_rows": 41926,
+  "validation_recordings": 24,
+  "missing_pressure_recordings": 12,
+  "levels": [
+    0.0,
+    1.0,
+    2.0
+  ],
+  "always_start": {
+    "all": {
+      "n": 288,
+      "correct": 130,
+      "pct": 45.14
+    },
+    "changes": {
+      "n": 64,
+      "correct": 8,
+      "pct": 12.5
+    },
+    "no_pressure": {
+      "n": 144,
+      "correct": 65,
+      "pct": 45.14
+    },
+    "changes_no_pressure": {
+      "n": 32,
+      "correct": 4,
+      "pct": 12.5
+    }
+  },
+  "validation": {
+    "all": {
+      "n": 288,
+      "correct": 178,
+      "pct": 61.81
+    },
+    "changes": {
+      "n": 64,
+      "correct": 41,
+      "pct": 64.06
+    },
+    "no_pressure": {
+      "n": 144,
+      "correct": 82,
+      "pct": 56.94
+    },
+    "changes_no_pressure": {
+      "n": 32,
+      "correct": 20,
+      "pct": 62.5
+    }
+  },
+  "decision": {
+    "threshold": 0.4,
+    "duration": 26,
+    "gap": 2
+  },
+  "validation_candidates": 24
+}
