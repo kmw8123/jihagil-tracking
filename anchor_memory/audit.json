@@ -1,0 +1,704 @@
+{
+  "source": {
+    "base": "aa21c27d80fd63ef41c1a4ca898034c8cfd1a2fa4d838cf6dbe92214ffa18227",
+    "audit": "316c3f19b36851773d2e9fe2f0f93a51ed8d295c16907b4ea92c322a9c61e475",
+    "alignment": {
+      "model": {
+        "retrieval": {
+          "input": {
+            "control": {
+              "control": "6a6f3b27e2163b9abb6bc7deab2ea74405d90d58ecc72cebb90222614a26b1a8",
+              "previous": {
+                "storage": "41b0c3d0a8ae4dbb618382599f3d214d68a15969bb2985f698c66ac056f6e4e2",
+                "imu": "cb3d3ac5c1537d24e9891fb130579f85d25798897583a614cd980eda76d2cdb1",
+                "outline": "0ca109a6e2d5ae01b0cf4c8510b91bc331f90ee2c5e527344d36ccc62f1fb037",
+                "exterior": "34b4518f69635f1f678b5927690311f7571d8ad4ab351fdc28c211e7f21fcf4c",
+                "guard": "996e5fea0395b2f4aa0a9c439f46ea03b0a6959d23ef9a09c4d5399b35a39a2f",
+                "map_eval": "d989bb994c23338b53587a99f20c70c40440beff7635cf024e91acca36b213a1",
+                "score": {
+                  "storage": "41b0c3d0a8ae4dbb618382599f3d214d68a15969bb2985f698c66ac056f6e4e2",
+                  "imu": "cb3d3ac5c1537d24e9891fb130579f85d25798897583a614cd980eda76d2cdb1",
+                  "evaluate": "e18ff4cbdfb0cf3f2c8faadc4efcf289d505c8b7231d541ee2a1a302e7efce03",
+                  "replay": {
+                    "storage": "41b0c3d0a8ae4dbb618382599f3d214d68a15969bb2985f698c66ac056f6e4e2",
+                    "imu": "cb3d3ac5c1537d24e9891fb130579f85d25798897583a614cd980eda76d2cdb1",
+                    "geometry": "e104393d782395a8e18d519c6390898feed22347890b5e564c8066c1c97f6691",
+                    "replay": "f549b7832b42d8dce1084c4ee0abe68a8d48cb0be2c66ae0ce6dd776b7e0715c",
+                    "wind": {
+                      "storage": "41b0c3d0a8ae4dbb618382599f3d214d68a15969bb2985f698c66ac056f6e4e2",
+                      "imu": "cb3d3ac5c1537d24e9891fb130579f85d25798897583a614cd980eda76d2cdb1",
+                      "train": "db16aa4d3919c0f3e2a917179c4f2b0a7e6b10ed8e98937b08423f954716e821",
+                      "winding": "2fb21f8342e8368ea3e0a37ff918707faf2788a510d783a260e3a1649e16d0d3"
+                    },
+                    "direct": {
+                      "storage": "41b0c3d0a8ae4dbb618382599f3d214d68a15969bb2985f698c66ac056f6e4e2",
+                      "imu": "cb3d3ac5c1537d24e9891fb130579f85d25798897583a614cd980eda76d2cdb1",
+                      "train": "db16aa4d3919c0f3e2a917179c4f2b0a7e6b10ed8e98937b08423f954716e821",
+                      "predict": "b360133f653a6dff1de936719a9b86f179b47ba95b939156b13191fb577113d5"
+                    },
+                    "control": {
+                      "storage": "3c41a869019754aa05315b790e394d0cbe39be168661af905e71cb4063960e51",
+                      "adaptive": "49deb7fd350c68a656c89fd535c3f465d45f938752f0124eab8a40286839364a",
+                      "sources": {
+                        "storage": "3c41a869019754aa05315b790e394d0cbe39be168661af905e71cb4063960e51",
+                        "sources": "829aedb75abe664fe4962b0b6e4065a09441ced0e549e37a1e942d2c45973f31",
+                        "evaluation": {
+                          "storage": "3c41a869019754aa05315b790e394d0cbe39be168661af905e71cb4063960e51",
+                          "controller": "f8eea7fb05b1972aff050fe85c5fb730d6fcb7e6e279ffe1ea6f16d33b4835fa",
+                          "evaluate": "852d7c92cc0599a798adb9f71c3014e330a9ded4da9b387f46da74ae40dd45f2",
+                          "predict": {
+                            "storage": "3c41a869019754aa05315b790e394d0cbe39be168661af905e71cb4063960e51",
+                            "predict": "198adc88b4a63576031359097ec380d26cacf3c6104f2fb9c5acff857601fec7",
+                            "train": {
+                              "storage": "3c41a869019754aa05315b790e394d0cbe39be168661af905e71cb4063960e51",
+                              "features": "6abc52144f6b5e06128f98664aee5d9728dca8dc121b5bf035fffb9105f280d9",
+                              "train": "967bb886b6c378eef3972950ea31556487916387d7c51e425043f60f8f2bf4bc",
+                              "prior": {
+                                "train": "c5429458e5bc555a61082810db18a16a2233aff24087bfe9c099d9c881fd0438",
+                                "records": "37d0707683bac485399e461f034196a405612b0e337b2afa8b05ce56b4594665",
+                                "signature": "83dd7665fa5153b8dd248c8a6d84398b3b029d7bc6ba14ef5656dbd0ee38affa",
+                                "crossfit": "1dfaec21f7cd1c6ff5fe8241d44d5bac7326b16334a2929a31d93e31f8e75842",
+                                "relative": {
+                                  "train": "c5429458e5bc555a61082810db18a16a2233aff24087bfe9c099d9c881fd0438",
+                                  "records": "37d0707683bac485399e461f034196a405612b0e337b2afa8b05ce56b4594665",
+                                  "signature": "83dd7665fa5153b8dd248c8a6d84398b3b029d7bc6ba14ef5656dbd0ee38affa",
+                                  "fit": "029b8839ab1801d25e66da85ea91a91def9fb194d29128e75e018d476aeb0694",
+                                  "shape": "fcb82ee40bc6dd8ddb45136d20f570d70f5e87f43398ea440e178070d0eae8bd"
+                                },
+                                "pool": "c645eb7dfa709ed64e37d65bcbcfec50b18cfa65380cc656b159ba6a683203b3"
+                              },
+                              "pool": "d70554a01b21d389760f4063e27291bd665e4744849126cc2d0e6517bbc2987f",
+                              "proxy": "d9008e9d940abcdd83d7ec8d99ec2653ece866286caaaaed8d96c5a9b604263a",
+                              "wifi": "c9166f7b9e34294dbc0300530d6368102451e18e80945351bd49e4459255ce0b"
+                            },
+                            "controls": {
+                              "controls": {
+                                "audit": "91d4f4e2c835ef87c22ff20ff51093ad0c1aec1514de88ccc1062b23b162bf9f",
+                                "prior": {
+                                  "scores": "86aecc119f0541b425fd0963d98a12d4ecb5e5b2553af5175037a1e4e00bb0e9",
+                                  "training": {
+                                    "crossfit": {
+                                      "train": "c5429458e5bc555a61082810db18a16a2233aff24087bfe9c099d9c881fd0438",
+                                      "records": "37d0707683bac485399e461f034196a405612b0e337b2afa8b05ce56b4594665",
+                                      "signature": "83dd7665fa5153b8dd248c8a6d84398b3b029d7bc6ba14ef5656dbd0ee38affa",
+                                      "crossfit": "1dfaec21f7cd1c6ff5fe8241d44d5bac7326b16334a2929a31d93e31f8e75842",
+                                      "relative": {
+                                        "train": "c5429458e5bc555a61082810db18a16a2233aff24087bfe9c099d9c881fd0438",
+                                        "records": "37d0707683bac485399e461f034196a405612b0e337b2afa8b05ce56b4594665",
+                                        "signature": "83dd7665fa5153b8dd248c8a6d84398b3b029d7bc6ba14ef5656dbd0ee38affa",
+                                        "fit": "029b8839ab1801d25e66da85ea91a91def9fb194d29128e75e018d476aeb0694",
+                                        "shape": "fcb82ee40bc6dd8ddb45136d20f570d70f5e87f43398ea440e178070d0eae8bd"
+                                      },
+                                      "pool": "c645eb7dfa709ed64e37d65bcbcfec50b18cfa65380cc656b159ba6a683203b3"
+                                    },
+                                    "pool": "d70554a01b21d389760f4063e27291bd665e4744849126cc2d0e6517bbc2987f",
+                                    "train": "73fe4c3ff6badbe8740e7f750717a2a111f83c7472c27a7408b71b586470daae"
+                                  }
+                                },
+                                "control": "df9ea0af5da40bd621e9b0371745c4fadbee4d09ab655446176d2ed3cf9862cc"
+                              },
+                              "matches": {
+                                "train": {
+                                  "fields": {
+                                    "inertial": "7f31fd5fbfad169e6ce8b6e61fc719e16586ab40259218ac8cb0222a6efd4e6c",
+                                    "collect": "779b32f4a76cfe560a8798c490440b4e0602fbc534125d617bebf8d3004d8335"
+                                  },
+                                  "base": {
+                                    "train": "c5429458e5bc555a61082810db18a16a2233aff24087bfe9c099d9c881fd0438",
+                                    "records": "37d0707683bac485399e461f034196a405612b0e337b2afa8b05ce56b4594665",
+                                    "signature": "83dd7665fa5153b8dd248c8a6d84398b3b029d7bc6ba14ef5656dbd0ee38affa"
+                                  },
+                                  "pattern": "7b01aa3e0be3b9d0dda3c22851203e5ff164ac3f39a4be96db9ccdac2badf52b",
+                                  "train": "065ac7769f2acc80e1144f5f5b0ce1433cb7f3cf1ebacfc2a1cdd0320795b702"
+                                },
+                                "predict": "f724b696f2d289d85e256c8f8133a0575e3e6bb67579ea6d7e366f990be43ba5"
+                              },
+                              "evaluate": "49d9a539e7c3c3296c66a0119e8e2268c348f45feeff85e293369df3173c1688",
+                              "follow": "f25f1448079e51bc5d98984cdf0c4d53a5730b33e534adf44d2fdc340a9e4f0d"
+                            }
+                          },
+                          "previous": "ec9e621f9185fe7817d54281a84b0cc8fcb78b508b9015b034aefaa238657b63"
+                        }
+                      },
+                      "prior": {
+                        "eval": {
+                          "controls": {
+                            "audit": "91d4f4e2c835ef87c22ff20ff51093ad0c1aec1514de88ccc1062b23b162bf9f",
+                            "prior": {
+                              "scores": "86aecc119f0541b425fd0963d98a12d4ecb5e5b2553af5175037a1e4e00bb0e9",
+                              "training": {
+                                "crossfit": {
+                                  "train": "c5429458e5bc555a61082810db18a16a2233aff24087bfe9c099d9c881fd0438",
+                                  "records": "37d0707683bac485399e461f034196a405612b0e337b2afa8b05ce56b4594665",
+                                  "signature": "83dd7665fa5153b8dd248c8a6d84398b3b029d7bc6ba14ef5656dbd0ee38affa",
+                                  "crossfit": "1dfaec21f7cd1c6ff5fe8241d44d5bac7326b16334a2929a31d93e31f8e75842",
+                                  "relative": {
+                                    "train": "c5429458e5bc555a61082810db18a16a2233aff24087bfe9c099d9c881fd0438",
+                                    "records": "37d0707683bac485399e461f034196a405612b0e337b2afa8b05ce56b4594665",
+                                    "signature": "83dd7665fa5153b8dd248c8a6d84398b3b029d7bc6ba14ef5656dbd0ee38affa",
+                                    "fit": "029b8839ab1801d25e66da85ea91a91def9fb194d29128e75e018d476aeb0694",
+                                    "shape": "fcb82ee40bc6dd8ddb45136d20f570d70f5e87f43398ea440e178070d0eae8bd"
+                                  },
+                                  "pool": "c645eb7dfa709ed64e37d65bcbcfec50b18cfa65380cc656b159ba6a683203b3"
+                                },
+                                "pool": "d70554a01b21d389760f4063e27291bd665e4744849126cc2d0e6517bbc2987f",
+                                "train": "73fe4c3ff6badbe8740e7f750717a2a111f83c7472c27a7408b71b586470daae"
+                              }
+                            },
+                            "control": "df9ea0af5da40bd621e9b0371745c4fadbee4d09ab655446176d2ed3cf9862cc"
+                          },
+                          "matches": {
+                            "train": {
+                              "fields": {
+                                "inertial": "7f31fd5fbfad169e6ce8b6e61fc719e16586ab40259218ac8cb0222a6efd4e6c",
+                                "collect": "779b32f4a76cfe560a8798c490440b4e0602fbc534125d617bebf8d3004d8335"
+                              },
+                              "base": {
+                                "train": "c5429458e5bc555a61082810db18a16a2233aff24087bfe9c099d9c881fd0438",
+                                "records": "37d0707683bac485399e461f034196a405612b0e337b2afa8b05ce56b4594665",
+                                "signature": "83dd7665fa5153b8dd248c8a6d84398b3b029d7bc6ba14ef5656dbd0ee38affa"
+                              },
+                              "pattern": "7b01aa3e0be3b9d0dda3c22851203e5ff164ac3f39a4be96db9ccdac2badf52b",
+                              "train": "065ac7769f2acc80e1144f5f5b0ce1433cb7f3cf1ebacfc2a1cdd0320795b702"
+                            },
+                            "predict": "f724b696f2d289d85e256c8f8133a0575e3e6bb67579ea6d7e366f990be43ba5"
+                          },
+                          "evaluate": "49d9a539e7c3c3296c66a0119e8e2268c348f45feeff85e293369df3173c1688",
+                          "follow": "f25f1448079e51bc5d98984cdf0c4d53a5730b33e534adf44d2fdc340a9e4f0d"
+                        },
+                        "switch": "80e35de165a79556208842328288944485f2f8cb018d618af6eb60bfa1111ac9"
+                      }
+                    },
+                    "prior": "3da6d3e99b0e4d0f7fbeb66964c3b443eb90a804832fa1e79874ceef6a237bde"
+                  }
+                }
+              },
+              "results": "6193e86f9127b8cd93a2cb6edfde5128753e3a3f3bc864984e87d0bf981a2c7e",
+              "proxy": "d9008e9d940abcdd83d7ec8d99ec2653ece866286caaaaed8d96c5a9b604263a",
+              "radio": "c9166f7b9e34294dbc0300530d6368102451e18e80945351bd49e4459255ce0b"
+            },
+            "prepare": "db6d567e3a57c270d36675032a6a31d9c8d198e0dec9f08d353fb37751c4506f",
+            "packets": "cfb71dce35334118ec37f7c4143ca8ca46aa1932c0a587afef60782eac42e05f",
+            "observations": "950d00565a3236c997313b2d37cbb02b4e0c7d8e4d09effbedea33c35b0e44dd"
+          },
+          "samples": "fdc3de4b703950e3a3a6ae656d21438c13e64a193afd6daa045d127f8d582cc1",
+          "align": "e5bcc977bfe56e3ab7568ac8d8a3588f220ce30a9fd6c2d2e7bb1ae15d4e8e54",
+          "collect": "7e29b533f98f8ad830fd057d3a5af69a3ab45aaebb9ebd5cbd1e4f1bc1d450f9",
+          "history": "0f9409b88bf91e9511aba9bf56b6e567853b1f9ed7b8df194f11b4cb0e149124",
+          "splits": "e9a0e54daa7f1be01e02f8589a90702446da7c2da3c74c3e272a4b5bb21f5aac"
+        },
+        "learn": "60dec132bd853e235412220a55575393dcdd0467d04c23c83f0a606e5f437970",
+        "features": "637c41f78b9604ce0a9d573ac53057464c2a0229fad444a0a6160a737b90f057"
+      },
+      "base": {
+        "prediction": {
+          "training": {
+            "train": "e9a0e54daa7f1be01e02f8589a90702446da7c2da3c74c3e272a4b5bb21f5aac",
+            "history": "0f9409b88bf91e9511aba9bf56b6e567853b1f9ed7b8df194f11b4cb0e149124",
+            "pair": "fa3e70b33dd50a4932638d1d34abeccfc5b42454586df4ca87e3699f6ded29ef",
+            "input": {
+              "control": {
+                "control": "6a6f3b27e2163b9abb6bc7deab2ea74405d90d58ecc72cebb90222614a26b1a8",
+                "previous": {
+                  "storage": "41b0c3d0a8ae4dbb618382599f3d214d68a15969bb2985f698c66ac056f6e4e2",
+                  "imu": "cb3d3ac5c1537d24e9891fb130579f85d25798897583a614cd980eda76d2cdb1",
+                  "outline": "0ca109a6e2d5ae01b0cf4c8510b91bc331f90ee2c5e527344d36ccc62f1fb037",
+                  "exterior": "34b4518f69635f1f678b5927690311f7571d8ad4ab351fdc28c211e7f21fcf4c",
+                  "guard": "996e5fea0395b2f4aa0a9c439f46ea03b0a6959d23ef9a09c4d5399b35a39a2f",
+                  "map_eval": "d989bb994c23338b53587a99f20c70c40440beff7635cf024e91acca36b213a1",
+                  "score": {
+                    "storage": "41b0c3d0a8ae4dbb618382599f3d214d68a15969bb2985f698c66ac056f6e4e2",
+                    "imu": "cb3d3ac5c1537d24e9891fb130579f85d25798897583a614cd980eda76d2cdb1",
+                    "evaluate": "e18ff4cbdfb0cf3f2c8faadc4efcf289d505c8b7231d541ee2a1a302e7efce03",
+                    "replay": {
+                      "storage": "41b0c3d0a8ae4dbb618382599f3d214d68a15969bb2985f698c66ac056f6e4e2",
+                      "imu": "cb3d3ac5c1537d24e9891fb130579f85d25798897583a614cd980eda76d2cdb1",
+                      "geometry": "e104393d782395a8e18d519c6390898feed22347890b5e564c8066c1c97f6691",
+                      "replay": "f549b7832b42d8dce1084c4ee0abe68a8d48cb0be2c66ae0ce6dd776b7e0715c",
+                      "wind": {
+                        "storage": "41b0c3d0a8ae4dbb618382599f3d214d68a15969bb2985f698c66ac056f6e4e2",
+                        "imu": "cb3d3ac5c1537d24e9891fb130579f85d25798897583a614cd980eda76d2cdb1",
+                        "train": "db16aa4d3919c0f3e2a917179c4f2b0a7e6b10ed8e98937b08423f954716e821",
+                        "winding": "2fb21f8342e8368ea3e0a37ff918707faf2788a510d783a260e3a1649e16d0d3"
+                      },
+                      "direct": {
+                        "storage": "41b0c3d0a8ae4dbb618382599f3d214d68a15969bb2985f698c66ac056f6e4e2",
+                        "imu": "cb3d3ac5c1537d24e9891fb130579f85d25798897583a614cd980eda76d2cdb1",
+                        "train": "db16aa4d3919c0f3e2a917179c4f2b0a7e6b10ed8e98937b08423f954716e821",
+                        "predict": "b360133f653a6dff1de936719a9b86f179b47ba95b939156b13191fb577113d5"
+                      },
+                      "control": {
+                        "storage": "3c41a869019754aa05315b790e394d0cbe39be168661af905e71cb4063960e51",
+                        "adaptive": "49deb7fd350c68a656c89fd535c3f465d45f938752f0124eab8a40286839364a",
+                        "sources": {
+                          "storage": "3c41a869019754aa05315b790e394d0cbe39be168661af905e71cb4063960e51",
+                          "sources": "829aedb75abe664fe4962b0b6e4065a09441ced0e549e37a1e942d2c45973f31",
+                          "evaluation": {
+                            "storage": "3c41a869019754aa05315b790e394d0cbe39be168661af905e71cb4063960e51",
+                            "controller": "f8eea7fb05b1972aff050fe85c5fb730d6fcb7e6e279ffe1ea6f16d33b4835fa",
+                            "evaluate": "852d7c92cc0599a798adb9f71c3014e330a9ded4da9b387f46da74ae40dd45f2",
+                            "predict": {
+                              "storage": "3c41a869019754aa05315b790e394d0cbe39be168661af905e71cb4063960e51",
+                              "predict": "198adc88b4a63576031359097ec380d26cacf3c6104f2fb9c5acff857601fec7",
+                              "train": {
+                                "storage": "3c41a869019754aa05315b790e394d0cbe39be168661af905e71cb4063960e51",
+                                "features": "6abc52144f6b5e06128f98664aee5d9728dca8dc121b5bf035fffb9105f280d9",
+                                "train": "967bb886b6c378eef3972950ea31556487916387d7c51e425043f60f8f2bf4bc",
+                                "prior": {
+                                  "train": "c5429458e5bc555a61082810db18a16a2233aff24087bfe9c099d9c881fd0438",
+                                  "records": "37d0707683bac485399e461f034196a405612b0e337b2afa8b05ce56b4594665",
+                                  "signature": "83dd7665fa5153b8dd248c8a6d84398b3b029d7bc6ba14ef5656dbd0ee38affa",
+                                  "crossfit": "1dfaec21f7cd1c6ff5fe8241d44d5bac7326b16334a2929a31d93e31f8e75842",
+                                  "relative": {
+                                    "train": "c5429458e5bc555a61082810db18a16a2233aff24087bfe9c099d9c881fd0438",
+                                    "records": "37d0707683bac485399e461f034196a405612b0e337b2afa8b05ce56b4594665",
+                                    "signature": "83dd7665fa5153b8dd248c8a6d84398b3b029d7bc6ba14ef5656dbd0ee38affa",
+                                    "fit": "029b8839ab1801d25e66da85ea91a91def9fb194d29128e75e018d476aeb0694",
+                                    "shape": "fcb82ee40bc6dd8ddb45136d20f570d70f5e87f43398ea440e178070d0eae8bd"
+                                  },
+                                  "pool": "c645eb7dfa709ed64e37d65bcbcfec50b18cfa65380cc656b159ba6a683203b3"
+                                },
+                                "pool": "d70554a01b21d389760f4063e27291bd665e4744849126cc2d0e6517bbc2987f",
+                                "proxy": "d9008e9d940abcdd83d7ec8d99ec2653ece866286caaaaed8d96c5a9b604263a",
+                                "wifi": "c9166f7b9e34294dbc0300530d6368102451e18e80945351bd49e4459255ce0b"
+                              },
+                              "controls": {
+                                "controls": {
+                                  "audit": "91d4f4e2c835ef87c22ff20ff51093ad0c1aec1514de88ccc1062b23b162bf9f",
+                                  "prior": {
+                                    "scores": "86aecc119f0541b425fd0963d98a12d4ecb5e5b2553af5175037a1e4e00bb0e9",
+                                    "training": {
+                                      "crossfit": {
+                                        "train": "c5429458e5bc555a61082810db18a16a2233aff24087bfe9c099d9c881fd0438",
+                                        "records": "37d0707683bac485399e461f034196a405612b0e337b2afa8b05ce56b4594665",
+                                        "signature": "83dd7665fa5153b8dd248c8a6d84398b3b029d7bc6ba14ef5656dbd0ee38affa",
+                                        "crossfit": "1dfaec21f7cd1c6ff5fe8241d44d5bac7326b16334a2929a31d93e31f8e75842",
+                                        "relative": {
+                                          "train": "c5429458e5bc555a61082810db18a16a2233aff24087bfe9c099d9c881fd0438",
+                                          "records": "37d0707683bac485399e461f034196a405612b0e337b2afa8b05ce56b4594665",
+                                          "signature": "83dd7665fa5153b8dd248c8a6d84398b3b029d7bc6ba14ef5656dbd0ee38affa",
+                                          "fit": "029b8839ab1801d25e66da85ea91a91def9fb194d29128e75e018d476aeb0694",
+                                          "shape": "fcb82ee40bc6dd8ddb45136d20f570d70f5e87f43398ea440e178070d0eae8bd"
+                                        },
+                                        "pool": "c645eb7dfa709ed64e37d65bcbcfec50b18cfa65380cc656b159ba6a683203b3"
+                                      },
+                                      "pool": "d70554a01b21d389760f4063e27291bd665e4744849126cc2d0e6517bbc2987f",
+                                      "train": "73fe4c3ff6badbe8740e7f750717a2a111f83c7472c27a7408b71b586470daae"
+                                    }
+                                  },
+                                  "control": "df9ea0af5da40bd621e9b0371745c4fadbee4d09ab655446176d2ed3cf9862cc"
+                                },
+                                "matches": {
+                                  "train": {
+                                    "fields": {
+                                      "inertial": "7f31fd5fbfad169e6ce8b6e61fc719e16586ab40259218ac8cb0222a6efd4e6c",
+                                      "collect": "779b32f4a76cfe560a8798c490440b4e0602fbc534125d617bebf8d3004d8335"
+                                    },
+                                    "base": {
+                                      "train": "c5429458e5bc555a61082810db18a16a2233aff24087bfe9c099d9c881fd0438",
+                                      "records": "37d0707683bac485399e461f034196a405612b0e337b2afa8b05ce56b4594665",
+                                      "signature": "83dd7665fa5153b8dd248c8a6d84398b3b029d7bc6ba14ef5656dbd0ee38affa"
+                                    },
+                                    "pattern": "7b01aa3e0be3b9d0dda3c22851203e5ff164ac3f39a4be96db9ccdac2badf52b",
+                                    "train": "065ac7769f2acc80e1144f5f5b0ce1433cb7f3cf1ebacfc2a1cdd0320795b702"
+                                  },
+                                  "predict": "f724b696f2d289d85e256c8f8133a0575e3e6bb67579ea6d7e366f990be43ba5"
+                                },
+                                "evaluate": "49d9a539e7c3c3296c66a0119e8e2268c348f45feeff85e293369df3173c1688",
+                                "follow": "f25f1448079e51bc5d98984cdf0c4d53a5730b33e534adf44d2fdc340a9e4f0d"
+                              }
+                            },
+                            "previous": "ec9e621f9185fe7817d54281a84b0cc8fcb78b508b9015b034aefaa238657b63"
+                          }
+                        },
+                        "prior": {
+                          "eval": {
+                            "controls": {
+                              "audit": "91d4f4e2c835ef87c22ff20ff51093ad0c1aec1514de88ccc1062b23b162bf9f",
+                              "prior": {
+                                "scores": "86aecc119f0541b425fd0963d98a12d4ecb5e5b2553af5175037a1e4e00bb0e9",
+                                "training": {
+                                  "crossfit": {
+                                    "train": "c5429458e5bc555a61082810db18a16a2233aff24087bfe9c099d9c881fd0438",
+                                    "records": "37d0707683bac485399e461f034196a405612b0e337b2afa8b05ce56b4594665",
+                                    "signature": "83dd7665fa5153b8dd248c8a6d84398b3b029d7bc6ba14ef5656dbd0ee38affa",
+                                    "crossfit": "1dfaec21f7cd1c6ff5fe8241d44d5bac7326b16334a2929a31d93e31f8e75842",
+                                    "relative": {
+                                      "train": "c5429458e5bc555a61082810db18a16a2233aff24087bfe9c099d9c881fd0438",
+                                      "records": "37d0707683bac485399e461f034196a405612b0e337b2afa8b05ce56b4594665",
+                                      "signature": "83dd7665fa5153b8dd248c8a6d84398b3b029d7bc6ba14ef5656dbd0ee38affa",
+                                      "fit": "029b8839ab1801d25e66da85ea91a91def9fb194d29128e75e018d476aeb0694",
+                                      "shape": "fcb82ee40bc6dd8ddb45136d20f570d70f5e87f43398ea440e178070d0eae8bd"
+                                    },
+                                    "pool": "c645eb7dfa709ed64e37d65bcbcfec50b18cfa65380cc656b159ba6a683203b3"
+                                  },
+                                  "pool": "d70554a01b21d389760f4063e27291bd665e4744849126cc2d0e6517bbc2987f",
+                                  "train": "73fe4c3ff6badbe8740e7f750717a2a111f83c7472c27a7408b71b586470daae"
+                                }
+                              },
+                              "control": "df9ea0af5da40bd621e9b0371745c4fadbee4d09ab655446176d2ed3cf9862cc"
+                            },
+                            "matches": {
+                              "train": {
+                                "fields": {
+                                  "inertial": "7f31fd5fbfad169e6ce8b6e61fc719e16586ab40259218ac8cb0222a6efd4e6c",
+                                  "collect": "779b32f4a76cfe560a8798c490440b4e0602fbc534125d617bebf8d3004d8335"
+                                },
+                                "base": {
+                                  "train": "c5429458e5bc555a61082810db18a16a2233aff24087bfe9c099d9c881fd0438",
+                                  "records": "37d0707683bac485399e461f034196a405612b0e337b2afa8b05ce56b4594665",
+                                  "signature": "83dd7665fa5153b8dd248c8a6d84398b3b029d7bc6ba14ef5656dbd0ee38affa"
+                                },
+                                "pattern": "7b01aa3e0be3b9d0dda3c22851203e5ff164ac3f39a4be96db9ccdac2badf52b",
+                                "train": "065ac7769f2acc80e1144f5f5b0ce1433cb7f3cf1ebacfc2a1cdd0320795b702"
+                              },
+                              "predict": "f724b696f2d289d85e256c8f8133a0575e3e6bb67579ea6d7e366f990be43ba5"
+                            },
+                            "evaluate": "49d9a539e7c3c3296c66a0119e8e2268c348f45feeff85e293369df3173c1688",
+                            "follow": "f25f1448079e51bc5d98984cdf0c4d53a5730b33e534adf44d2fdc340a9e4f0d"
+                          },
+                          "switch": "80e35de165a79556208842328288944485f2f8cb018d618af6eb60bfa1111ac9"
+                        }
+                      },
+                      "prior": "3da6d3e99b0e4d0f7fbeb66964c3b443eb90a804832fa1e79874ceef6a237bde"
+                    }
+                  }
+                },
+                "results": "6193e86f9127b8cd93a2cb6edfde5128753e3a3f3bc864984e87d0bf981a2c7e",
+                "proxy": "d9008e9d940abcdd83d7ec8d99ec2653ece866286caaaaed8d96c5a9b604263a",
+                "radio": "c9166f7b9e34294dbc0300530d6368102451e18e80945351bd49e4459255ce0b"
+              },
+              "prepare": "db6d567e3a57c270d36675032a6a31d9c8d198e0dec9f08d353fb37751c4506f",
+              "packets": "cfb71dce35334118ec37f7c4143ca8ca46aa1932c0a587afef60782eac42e05f",
+              "observations": "950d00565a3236c997313b2d37cbb02b4e0c7d8e4d09effbedea33c35b0e44dd"
+            }
+          },
+          "predict": "cec05c760ddd3bd9f318e6b71601322f86eaca9fd95c290a5300cda97c3767e5"
+        },
+        "control": "3e24541996ece2a7bf1e9e451811669cfb23ca358a1c57457b907d1501a89eb4",
+        "evaluate": "ceb99e8e98ed83f01265b3b4dd4ae7f213bb934f0fc31e376866e0f59478923e"
+      },
+      "policy": "7b8967e684bdd0b08a65db6e2cfdf0c43ece7dc39ff7c0c5c8b8c2496c4468be",
+      "evaluate": "8232ba321466db2e5cb3fdac16dafa798e24a0d1a29de36ec3e26b3eb904bf75"
+    },
+    "diagnose": "8e3af5c0ec61d51128dc817fb193b1a7f5276523d7ea0d998320493af50148cc",
+    "previous": "676121ee809c29ec18997e58e1b433a982f296fedc476bc06320742330745f02"
+  },
+  "groups": {
+    "hit": {
+      "count": {
+        "marks": 650,
+        "transition": 92,
+        "known_place": 648,
+        "known_edge": 263,
+        "previous_close": 620,
+        "previous_estimate_plus_motion": 332,
+        "previous_estimate_motion_unbroken": 290,
+        "previous_truth_plus_motion": 373,
+        "previous_truth_plus_display": 615,
+        "prior_miss": 0,
+        "display_minus_motion_gt5": 287,
+        "short_before": 1,
+        "short_after": 48,
+        "complete": 601,
+        "both_displacements_small": 4,
+        "too_far_for_clock": 0,
+        "screen_direction": 282,
+        "inertial_length": 221,
+        "lag_4": 597,
+        "best_4": 650,
+        "lag_10": 515,
+        "best_10": 650,
+        "lag_20": 407,
+        "best_20": 650,
+        "lag_40": 287,
+        "best_40": 650,
+        "lag_60": 248,
+        "best_60": 650,
+        "screen_length": 328,
+        "inertial_direction": 389,
+        "screen_return": 40,
+        "inertial_return": 40
+      },
+      "years": {
+        "2018": 166,
+        "2019": 81,
+        "2020": 94,
+        "2022": 266,
+        "2025": 43
+      },
+      "episodes": 63,
+      "groups": 25,
+      "places": 161,
+      "median": {
+        "error": 1.0421,
+        "old_error": 1.0421,
+        "previous_error": 0.9796,
+        "display_deviation": 1.4882,
+        "imu_deviation": 4.1961,
+        "correction": 4.368,
+        "clock_seconds": 0.239
+      }
+    },
+    "neither": {
+      "count": {
+        "marks": 21,
+        "transition": 1,
+        "known_place": 18,
+        "known_edge": 1,
+        "previous_close": 19,
+        "previous_estimate_plus_motion": 13,
+        "previous_estimate_motion_unbroken": 13,
+        "previous_truth_plus_motion": 13,
+        "previous_truth_plus_display": 1,
+        "prior_miss": 1,
+        "display_minus_motion_gt5": 18,
+        "short_before": 0,
+        "short_after": 4,
+        "complete": 17,
+        "both_displacements_small": 0,
+        "too_far_for_clock": 20,
+        "updated_neither": 20,
+        "screen_return": 3,
+        "inertial_return": 3,
+        "lag_4": 3,
+        "best_4": 3,
+        "lag_10": 7,
+        "best_10": 7,
+        "lag_20": 6,
+        "best_20": 10,
+        "lag_40": 8,
+        "best_40": 14,
+        "lag_60": 7,
+        "best_60": 16,
+        "screen_direction": 11,
+        "inertial_length": 6,
+        "inertial_direction": 12,
+        "updated_earlier": 1,
+        "screen_length": 7
+      },
+      "years": {
+        "2018": 8,
+        "2019": 2,
+        "2020": 1,
+        "2022": 9,
+        "2025": 1
+      },
+      "episodes": 17,
+      "groups": 11,
+      "places": 17,
+      "median": {
+        "error": 9.5588,
+        "old_error": 10.6784,
+        "previous_error": 1.0045,
+        "display_deviation": 10.3936,
+        "imu_deviation": 4.4706,
+        "correction": 9.6381,
+        "clock_seconds": 0.213
+      }
+    },
+    "later": {
+      "count": {
+        "marks": 9,
+        "transition": 1,
+        "known_place": 9,
+        "known_edge": 5,
+        "previous_close": 6,
+        "previous_estimate_plus_motion": 4,
+        "previous_estimate_motion_unbroken": 2,
+        "previous_truth_plus_motion": 6,
+        "previous_truth_plus_display": 2,
+        "prior_miss": 2,
+        "display_minus_motion_gt5": 4,
+        "short_before": 0,
+        "short_after": 1,
+        "complete": 8,
+        "both_displacements_small": 0,
+        "too_far_for_clock": 7,
+        "updated_later": 9,
+        "screen_length": 4,
+        "inertial_length": 5,
+        "lag_4": 1,
+        "best_4": 1,
+        "lag_10": 3,
+        "best_10": 3,
+        "lag_20": 2,
+        "best_20": 3,
+        "lag_40": 3,
+        "best_40": 5,
+        "lag_60": 3,
+        "best_60": 5,
+        "screen_direction": 5,
+        "inertial_direction": 4
+      },
+      "years": {
+        "2018": 2,
+        "2020": 3,
+        "2022": 4
+      },
+      "episodes": 8,
+      "groups": 7,
+      "places": 9,
+      "median": {
+        "error": 8.2464,
+        "old_error": 8.2464,
+        "previous_error": 2.3552,
+        "display_deviation": 6.4707,
+        "imu_deviation": 3.4035,
+        "correction": 4.0427,
+        "clock_seconds": 0.2188
+      }
+    },
+    "earlier": {
+      "count": {
+        "marks": 2,
+        "transition": 0,
+        "known_place": 1,
+        "known_edge": 0,
+        "previous_close": 2,
+        "previous_estimate_plus_motion": 0,
+        "previous_estimate_motion_unbroken": 0,
+        "previous_truth_plus_motion": 0,
+        "previous_truth_plus_display": 1,
+        "prior_miss": 1,
+        "display_minus_motion_gt5": 1,
+        "short_before": 0,
+        "short_after": 0,
+        "complete": 2,
+        "both_displacements_small": 0,
+        "too_far_for_clock": 2,
+        "updated_earlier": 2,
+        "screen_direction": 1,
+        "inertial_direction": 2,
+        "lag_4": 0,
+        "best_4": 0,
+        "lag_10": 0,
+        "best_10": 0,
+        "lag_20": 0,
+        "best_20": 0,
+        "lag_40": 0,
+        "best_40": 0,
+        "lag_60": 0,
+        "best_60": 0,
+        "screen_length": 1
+      },
+      "years": {
+        "2018": 1,
+        "2022": 1
+      },
+      "episodes": 2,
+      "groups": 2,
+      "places": 2,
+      "median": {
+        "error": 8.5861,
+        "old_error": 8.5861,
+        "previous_error": 1.0142,
+        "display_deviation": 7.7883,
+        "imu_deviation": 15.6511,
+        "correction": 9.5832,
+        "clock_seconds": 0.394
+      }
+    },
+    "floor": {
+      "count": {
+        "marks": 7,
+        "transition": 4,
+        "known_place": 7,
+        "known_edge": 3,
+        "previous_close": 7,
+        "previous_estimate_plus_motion": 3,
+        "previous_estimate_motion_unbroken": 1,
+        "previous_truth_plus_motion": 2,
+        "previous_truth_plus_display": 2,
+        "prior_miss": 0,
+        "display_minus_motion_gt5": 5,
+        "short_before": 0,
+        "short_after": 0,
+        "complete": 7,
+        "both_displacements_small": 0,
+        "too_far_for_clock": 5,
+        "screen_direction": 3,
+        "inertial_direction": 3,
+        "lag_4": 0,
+        "best_4": 0,
+        "lag_10": 0,
+        "best_10": 0,
+        "lag_20": 0,
+        "best_20": 0,
+        "lag_40": 0,
+        "best_40": 0,
+        "lag_60": 0,
+        "best_60": 0,
+        "screen_return": 1,
+        "inertial_return": 1,
+        "screen_length": 3,
+        "inertial_length": 3
+      },
+      "years": {
+        "2020": 1,
+        "2022": 6
+      },
+      "episodes": 6,
+      "groups": 4,
+      "places": 7,
+      "median": {
+        "error": 12.4871,
+        "old_error": 12.4871,
+        "previous_error": 1.0379,
+        "display_deviation": 12.4165,
+        "imu_deviation": 5.362,
+        "correction": 17.1784,
+        "clock_seconds": 0.1225
+      }
+    },
+    "both": {
+      "count": {
+        "marks": 2,
+        "transition": 0,
+        "known_place": 2,
+        "known_edge": 0,
+        "previous_close": 2,
+        "previous_estimate_plus_motion": 1,
+        "previous_estimate_motion_unbroken": 1,
+        "previous_truth_plus_motion": 1,
+        "previous_truth_plus_display": 0,
+        "prior_miss": 0,
+        "display_minus_motion_gt5": 2,
+        "short_before": 0,
+        "short_after": 0,
+        "complete": 2,
+        "both_displacements_small": 0,
+        "too_far_for_clock": 2,
+        "updated_both": 2,
+        "screen_length": 1,
+        "inertial_length": 2,
+        "lag_4": 1,
+        "best_4": 1,
+        "lag_10": 1,
+        "best_10": 1,
+        "lag_20": 1,
+        "best_20": 1,
+        "lag_40": 1,
+        "best_40": 1,
+        "lag_60": 0,
+        "best_60": 1,
+        "screen_direction": 1
+      },
+      "years": {
+        "2022": 2
+      },
+      "episodes": 2,
+      "groups": 1,
+      "places": 2,
+      "median": {
+        "error": 9.678,
+        "old_error": 9.678,
+        "previous_error": 1.2677,
+        "display_deviation": 8.9707,
+        "imu_deviation": 6.454,
+        "correction": 7.1273,
+        "clock_seconds": 0.4095
+      }
+    }
+  }
+}
