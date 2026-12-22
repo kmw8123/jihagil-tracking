@@ -1,0 +1,966 @@
+{
+  "title": "AI Hub 71420, NIA, Eulji light sample only",
+  "note": "Development replay. No station walking or floor metric.",
+  "schema": {
+    "site": "eulji_sample",
+    "regions": 1,
+    "points": 16,
+    "distinct_xy": 16,
+    "files_by_size": {
+      "200": 16
+    },
+    "point_fields": [
+      "DATA",
+      "DATA_CNT",
+      "FP_CD",
+      "PNT_CD",
+      "PNT_COORD",
+      "PNT_MAPG_NO",
+      "USC_CD"
+    ],
+    "extra_sensor_fields": [],
+    "scans": 3200,
+    "devices": 3,
+    "days": 13,
+    "repeated_rows": 0,
+    "no_rss": 2,
+    "with_rtt": 899,
+    "three_rtt": 231
+  },
+  "versions": {
+    "numpy": "2.5.1",
+    "sklearn": "1.8.0"
+  },
+  "runs": {
+    "day": {
+      "split": {
+        "protocol": "day",
+        "excluded_duplicate_train": 0,
+        "excluded_duplicate_val": 0,
+        "train": {
+          "scans": 2139,
+          "days": 9,
+          "points": 16,
+          "device_labels": 3
+        },
+        "val": {
+          "scans": 406,
+          "days": 1,
+          "points": 16,
+          "device_labels": 1
+        },
+        "test": {
+          "scans": 655,
+          "days": 3,
+          "points": 16,
+          "device_labels": 3
+        },
+        "test_unseen_point_scans": 0
+      },
+      "validation": {
+        "n": 406,
+        "days": 1,
+        "baseline": "frozen",
+        "models": {
+          "frozen": {
+            "unresolved": 0,
+            "zone": {
+              "n": 406,
+              "hits": 406,
+              "pct": 100.0,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "3m": {
+              "n": 406,
+              "hits": 311,
+              "pct": 76.60098522167488,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "5m": {
+              "n": 406,
+              "hits": 394,
+              "pct": 97.04433497536945,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "cosine": {
+            "unresolved": 0,
+            "zone": {
+              "n": 406,
+              "hits": 406,
+              "pct": 100.0,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "3m": {
+              "n": 406,
+              "hits": 317,
+              "pct": 78.07881773399015,
+              "delta_pp": 1.477832512315271,
+              "gained": 6,
+              "lost": 0
+            },
+            "5m": {
+              "n": 406,
+              "hits": 394,
+              "pct": 97.04433497536945,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "local": {
+            "unresolved": 0,
+            "zone": {
+              "n": 406,
+              "hits": 406,
+              "pct": 100.0,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "3m": {
+              "n": 406,
+              "hits": 392,
+              "pct": 96.55172413793103,
+              "delta_pp": 19.950738916256157,
+              "gained": 89,
+              "lost": 8
+            },
+            "5m": {
+              "n": 406,
+              "hits": 406,
+              "pct": 100.0,
+              "delta_pp": 2.955665024630542,
+              "gained": 12,
+              "lost": 0
+            }
+          },
+          "sharp": {
+            "unresolved": 0,
+            "zone": {
+              "n": 406,
+              "hits": 406,
+              "pct": 100.0,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "3m": {
+              "n": 406,
+              "hits": 380,
+              "pct": 93.5960591133005,
+              "delta_pp": 16.995073891625616,
+              "gained": 86,
+              "lost": 17
+            },
+            "5m": {
+              "n": 406,
+              "hits": 406,
+              "pct": 100.0,
+              "delta_pp": 2.955665024630542,
+              "gained": 12,
+              "lost": 0
+            }
+          },
+          "fusion": {
+            "unresolved": 0,
+            "zone": {
+              "n": 406,
+              "hits": 406,
+              "pct": 100.0,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "3m": {
+              "n": 406,
+              "hits": 391,
+              "pct": 96.30541871921183,
+              "delta_pp": 19.704433497536947,
+              "gained": 83,
+              "lost": 3
+            },
+            "5m": {
+              "n": 406,
+              "hits": 406,
+              "pct": 100.0,
+              "delta_pp": 2.955665024630542,
+              "gained": 12,
+              "lost": 0
+            }
+          }
+        }
+      },
+      "selected": "local",
+      "test": {
+        "n": 655,
+        "days": 3,
+        "baseline": "frozen",
+        "models": {
+          "frozen": {
+            "unresolved": 0,
+            "zone": {
+              "n": 655,
+              "hits": 655,
+              "pct": 100.0,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "3m": {
+              "n": 655,
+              "hits": 496,
+              "pct": 75.72519083969466,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "5m": {
+              "n": 655,
+              "hits": 627,
+              "pct": 95.72519083969466,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "cosine": {
+            "unresolved": 0,
+            "zone": {
+              "n": 655,
+              "hits": 655,
+              "pct": 100.0,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "3m": {
+              "n": 655,
+              "hits": 528,
+              "pct": 80.61068702290076,
+              "delta_pp": 4.885496183206107,
+              "gained": 32,
+              "lost": 0
+            },
+            "5m": {
+              "n": 655,
+              "hits": 633,
+              "pct": 96.6412213740458,
+              "delta_pp": 0.916030534351145,
+              "gained": 6,
+              "lost": 0
+            }
+          },
+          "adapted": {
+            "unresolved": 0,
+            "zone": {
+              "n": 655,
+              "hits": 655,
+              "pct": 100.0,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "3m": {
+              "n": 655,
+              "hits": 599,
+              "pct": 91.45038167938931,
+              "delta_pp": 15.725190839694656,
+              "gained": 136,
+              "lost": 33
+            },
+            "5m": {
+              "n": 655,
+              "hits": 655,
+              "pct": 100.0,
+              "delta_pp": 4.2748091603053435,
+              "gained": 28,
+              "lost": 0
+            }
+          },
+          "no_signal_center": {
+            "unresolved": 0,
+            "zone": {
+              "n": 655,
+              "hits": 655,
+              "pct": 100.0,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "3m": {
+              "n": 655,
+              "hits": 579,
+              "pct": 88.3969465648855,
+              "delta_pp": 12.67175572519084,
+              "gained": 140,
+              "lost": 57
+            },
+            "5m": {
+              "n": 655,
+              "hits": 655,
+              "pct": 100.0,
+              "delta_pp": 4.2748091603053435,
+              "gained": 28,
+              "lost": 0
+            }
+          }
+        }
+      },
+      "diagnostic": {
+        "cosine": {
+          "within_1m_pct": 26.717557251908396,
+          "within_zone_median_m": 2.0,
+          "within_zone_n": 655
+        },
+        "frozen": {
+          "within_1m_pct": 21.984732824427482,
+          "within_zone_median_m": 1.9986196967884937,
+          "within_zone_n": 655
+        },
+        "adapted": {
+          "within_1m_pct": 19.083969465648856,
+          "within_zone_median_m": 1.9741366183917872,
+          "within_zone_n": 655
+        },
+        "no_signal_center": {
+          "within_1m_pct": 24.885496183206108,
+          "within_zone_median_m": 2.137828922060884,
+          "within_zone_n": 655
+        }
+      },
+      "grid": "NIA 71420 nominal 1m; same zone mandatory",
+      "floor": null,
+      "walking": null,
+      "weights_sha256": "fdd56c8cd0cb34febd0a9d39606481bd209a9eba9a86c1094c5e12e65942ba6b"
+    },
+    "space": {
+      "split": {
+        "protocol": "space",
+        "excluded_duplicate_train": 0,
+        "excluded_duplicate_val": 0,
+        "train": {
+          "scans": 1316,
+          "days": 8,
+          "points": 10,
+          "device_labels": 2
+        },
+        "val": {
+          "scans": 66,
+          "days": 1,
+          "points": 3,
+          "device_labels": 1
+        },
+        "test": {
+          "scans": 111,
+          "days": 2,
+          "points": 3,
+          "device_labels": 2
+        },
+        "test_unseen_point_scans": 111
+      },
+      "validation": {
+        "n": 66,
+        "days": 1,
+        "baseline": "frozen",
+        "models": {
+          "frozen": {
+            "unresolved": 0,
+            "zone": {
+              "n": 66,
+              "hits": 66,
+              "pct": 100.0,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "3m": {
+              "n": 66,
+              "hits": 56,
+              "pct": 84.84848484848484,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "5m": {
+              "n": 66,
+              "hits": 66,
+              "pct": 100.0,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "cosine": {
+            "unresolved": 0,
+            "zone": {
+              "n": 66,
+              "hits": 66,
+              "pct": 100.0,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "3m": {
+              "n": 66,
+              "hits": 56,
+              "pct": 84.84848484848484,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "5m": {
+              "n": 66,
+              "hits": 66,
+              "pct": 100.0,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "local": {
+            "unresolved": 0,
+            "zone": {
+              "n": 66,
+              "hits": 66,
+              "pct": 100.0,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "3m": {
+              "n": 66,
+              "hits": 66,
+              "pct": 100.0,
+              "delta_pp": 15.151515151515152,
+              "gained": 10,
+              "lost": 0
+            },
+            "5m": {
+              "n": 66,
+              "hits": 66,
+              "pct": 100.0,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "sharp": {
+            "unresolved": 0,
+            "zone": {
+              "n": 66,
+              "hits": 66,
+              "pct": 100.0,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "3m": {
+              "n": 66,
+              "hits": 65,
+              "pct": 98.48484848484848,
+              "delta_pp": 13.636363636363637,
+              "gained": 9,
+              "lost": 0
+            },
+            "5m": {
+              "n": 66,
+              "hits": 66,
+              "pct": 100.0,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "fusion": {
+            "unresolved": 0,
+            "zone": {
+              "n": 66,
+              "hits": 66,
+              "pct": 100.0,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "3m": {
+              "n": 66,
+              "hits": 66,
+              "pct": 100.0,
+              "delta_pp": 15.151515151515152,
+              "gained": 10,
+              "lost": 0
+            },
+            "5m": {
+              "n": 66,
+              "hits": 66,
+              "pct": 100.0,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            }
+          }
+        }
+      },
+      "selected": "local",
+      "test": {
+        "n": 111,
+        "days": 2,
+        "baseline": "frozen",
+        "models": {
+          "frozen": {
+            "unresolved": 0,
+            "zone": {
+              "n": 111,
+              "hits": 111,
+              "pct": 100.0,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "3m": {
+              "n": 111,
+              "hits": 87,
+              "pct": 78.37837837837837,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "5m": {
+              "n": 111,
+              "hits": 110,
+              "pct": 99.09909909909909,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "cosine": {
+            "unresolved": 0,
+            "zone": {
+              "n": 111,
+              "hits": 111,
+              "pct": 100.0,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "3m": {
+              "n": 111,
+              "hits": 91,
+              "pct": 81.98198198198199,
+              "delta_pp": 3.6036036036036037,
+              "gained": 4,
+              "lost": 0
+            },
+            "5m": {
+              "n": 111,
+              "hits": 110,
+              "pct": 99.09909909909909,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "adapted": {
+            "unresolved": 0,
+            "zone": {
+              "n": 111,
+              "hits": 111,
+              "pct": 100.0,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "3m": {
+              "n": 111,
+              "hits": 76,
+              "pct": 68.46846846846847,
+              "delta_pp": -9.90990990990991,
+              "gained": 12,
+              "lost": 23
+            },
+            "5m": {
+              "n": 111,
+              "hits": 111,
+              "pct": 100.0,
+              "delta_pp": 0.9009009009009009,
+              "gained": 1,
+              "lost": 0
+            }
+          },
+          "no_signal_center": {
+            "unresolved": 0,
+            "zone": {
+              "n": 111,
+              "hits": 111,
+              "pct": 100.0,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "3m": {
+              "n": 111,
+              "hits": 72,
+              "pct": 64.86486486486487,
+              "delta_pp": -13.513513513513514,
+              "gained": 12,
+              "lost": 27
+            },
+            "5m": {
+              "n": 111,
+              "hits": 111,
+              "pct": 100.0,
+              "delta_pp": 0.9009009009009009,
+              "gained": 1,
+              "lost": 0
+            }
+          }
+        }
+      },
+      "diagnostic": {
+        "cosine": {
+          "within_1m_pct": 32.432432432432435,
+          "within_zone_median_m": 2.23606797749979,
+          "within_zone_n": 111
+        },
+        "frozen": {
+          "within_1m_pct": 14.414414414414415,
+          "within_zone_median_m": 2.231309999631964,
+          "within_zone_n": 111
+        },
+        "adapted": {
+          "within_1m_pct": 0.0,
+          "within_zone_median_m": 1.8247727991087936,
+          "within_zone_n": 111
+        },
+        "no_signal_center": {
+          "within_1m_pct": 0.0,
+          "within_zone_median_m": 1.6278820596099701,
+          "within_zone_n": 111
+        }
+      },
+      "grid": "NIA 71420 nominal 1m; same zone mandatory",
+      "floor": null,
+      "walking": null,
+      "weights_sha256": "e9ea7e6f8ca100e6d23a132dcc5180fa605e85c7fd58e8e2cabcea55042c04e8"
+    },
+    "device": {
+      "split": {
+        "protocol": "device",
+        "excluded_duplicate_train": 0,
+        "excluded_duplicate_val": 0,
+        "train": {
+          "scans": 2061,
+          "days": 8,
+          "points": 16,
+          "device_labels": 1
+        },
+        "val": {
+          "scans": 247,
+          "days": 2,
+          "points": 7,
+          "device_labels": 1
+        },
+        "test": {
+          "scans": 892,
+          "days": 3,
+          "points": 16,
+          "device_labels": 1
+        },
+        "test_unseen_point_scans": 0
+      },
+      "validation": {
+        "n": 247,
+        "days": 2,
+        "baseline": "frozen",
+        "models": {
+          "frozen": {
+            "unresolved": 2,
+            "zone": {
+              "n": 247,
+              "hits": 245,
+              "pct": 99.19028340080972,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "3m": {
+              "n": 247,
+              "hits": 181,
+              "pct": 73.27935222672065,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "5m": {
+              "n": 247,
+              "hits": 245,
+              "pct": 99.19028340080972,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "cosine": {
+            "unresolved": 2,
+            "zone": {
+              "n": 247,
+              "hits": 245,
+              "pct": 99.19028340080972,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "3m": {
+              "n": 247,
+              "hits": 198,
+              "pct": 80.16194331983806,
+              "delta_pp": 6.882591093117409,
+              "gained": 17,
+              "lost": 0
+            },
+            "5m": {
+              "n": 247,
+              "hits": 245,
+              "pct": 99.19028340080972,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "local": {
+            "unresolved": 2,
+            "zone": {
+              "n": 247,
+              "hits": 245,
+              "pct": 99.19028340080972,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "3m": {
+              "n": 247,
+              "hits": 245,
+              "pct": 99.19028340080972,
+              "delta_pp": 25.910931174089068,
+              "gained": 64,
+              "lost": 0
+            },
+            "5m": {
+              "n": 247,
+              "hits": 245,
+              "pct": 99.19028340080972,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "sharp": {
+            "unresolved": 2,
+            "zone": {
+              "n": 247,
+              "hits": 245,
+              "pct": 99.19028340080972,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "3m": {
+              "n": 247,
+              "hits": 243,
+              "pct": 98.38056680161944,
+              "delta_pp": 25.101214574898787,
+              "gained": 62,
+              "lost": 0
+            },
+            "5m": {
+              "n": 247,
+              "hits": 245,
+              "pct": 99.19028340080972,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "fusion": {
+            "unresolved": 2,
+            "zone": {
+              "n": 247,
+              "hits": 245,
+              "pct": 99.19028340080972,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "3m": {
+              "n": 247,
+              "hits": 245,
+              "pct": 99.19028340080972,
+              "delta_pp": 25.910931174089068,
+              "gained": 64,
+              "lost": 0
+            },
+            "5m": {
+              "n": 247,
+              "hits": 245,
+              "pct": 99.19028340080972,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            }
+          }
+        }
+      },
+      "selected": "local",
+      "test": {
+        "n": 892,
+        "days": 3,
+        "baseline": "frozen",
+        "models": {
+          "frozen": {
+            "unresolved": 2,
+            "zone": {
+              "n": 892,
+              "hits": 890,
+              "pct": 99.77578475336323,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "3m": {
+              "n": 892,
+              "hits": 706,
+              "pct": 79.14798206278027,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "5m": {
+              "n": 892,
+              "hits": 858,
+              "pct": 96.18834080717488,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "cosine": {
+            "unresolved": 2,
+            "zone": {
+              "n": 892,
+              "hits": 890,
+              "pct": 99.77578475336323,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "3m": {
+              "n": 892,
+              "hits": 733,
+              "pct": 82.17488789237669,
+              "delta_pp": 3.0269058295964126,
+              "gained": 27,
+              "lost": 0
+            },
+            "5m": {
+              "n": 892,
+              "hits": 858,
+              "pct": 96.18834080717488,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "adapted": {
+            "unresolved": 2,
+            "zone": {
+              "n": 892,
+              "hits": 890,
+              "pct": 99.77578475336323,
+              "delta_pp": 0.0,
+              "gained": 0,
+              "lost": 0
+            },
+            "3m": {
+              "n": 892,
+              "hits": 788,
+              "pct": 88.34080717488789,
+              "delta_pp": 9.192825112107624,
+              "gained": 125,
+              "lost": 43
+            },
+            "5m": {
+              "n": 892,
+              "hits": 890,
+              "pct": 99.77578475336323,
+              "delta_pp": 3.587443946188341,
+              "gained": 32,
+              "lost": 0
+            }
+          },
+          "no_signal_center": {
+            "unresolved": 0,
+            "zone": {
+              "n": 892,
+              "hits": 892,
+              "pct": 100.0,
+              "delta_pp": 0.2242152466367713,
+              "gained": 2,
+              "lost": 0
+            },
+            "3m": {
+              "n": 892,
+              "hits": 822,
+              "pct": 92.152466367713,
+              "delta_pp": 13.004484304932735,
+              "gained": 158,
+              "lost": 42
+            },
+            "5m": {
+              "n": 892,
+              "hits": 892,
+              "pct": 100.0,
+              "delta_pp": 3.811659192825112,
+              "gained": 34,
+              "lost": 0
+            }
+          }
+        }
+      },
+      "diagnostic": {
+        "cosine": {
+          "within_1m_pct": 34.865470852017935,
+          "within_zone_median_m": 2.0,
+          "within_zone_n": 890
+        },
+        "frozen": {
+          "within_1m_pct": 27.3542600896861,
+          "within_zone_median_m": 1.9986989904779144,
+          "within_zone_n": 890
+        },
+        "adapted": {
+          "within_1m_pct": 21.18834080717489,
+          "within_zone_median_m": 1.765640221473613,
+          "within_zone_n": 890
+        },
+        "no_signal_center": {
+          "within_1m_pct": 25.7847533632287,
+          "within_zone_median_m": 1.8221724671391564,
+          "within_zone_n": 892
+        }
+      },
+      "grid": "NIA 71420 nominal 1m; same zone mandatory",
+      "floor": null,
+      "walking": null,
+      "weights_sha256": "fa0c58486cc5fb7917388474397fa8e306cbbbf8bdcd298b5c0f1a20f06164e9"
+    }
+  }
+}
