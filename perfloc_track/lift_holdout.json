@@ -1,0 +1,566 @@
+{
+  "lock": {
+    "source": {
+      "vertical_modes/prepare.py": "95c9e648708d29a0f2936b514a680fb41ccf44b27d7bca1fa883642cdd20f731",
+      "perfloc_track/lift.py": "11b4faf519dbe3ebe22d32c9248b08dbf146abee2419d30f18f0dbc82245595f",
+      "perfloc_track/lift_eval.py": "447e2dc4797ef86a3973b3bc7db5eb79187aeee4b5a79848b3efddd6f19e2729",
+      "archive": "ace7708f0805638735162ad5b0471d5c3018f2468db79f7995618907510517f3",
+      "validation": "0c28f38db37a1df41d04b45b604cfb5c45dae38841b56f370c248c0fdc25367a",
+      "split_manifest": "e67174cf0891990408743f46a883b2380545fb6fd8659741c416aa92c96425e7",
+      "perfloc_track/HOLDOUT.md": "5136b923c3eb85f694cd70159776a6e16d4867262b4de066a8f53887f35d58de",
+      "perfloc_track/lift_holdout.py": "01e6c0fd15641aa207b1dca767c36bdc284f9a1fdea42493a6c5d636c90658bd",
+      "perfloc_track/coast.py": "0fbd95b5be4af16c01496863450c25f974da4c40fbeae9bcf5d37598a215c563",
+      "perfloc_track/coast_eval.py": "e41f47cc018feb262e15ee501612a3a51054da8012022a34e642d4dd09506295",
+      "perfloc_track/coast.json": "f29acac28f53bce30e85dff923d2291e47a73270961eee5146aeab67597931ac",
+      "perfloc_track/lift_validation.json": "f5c357edf3411b32b258fc8f023d0e366adc3ab4241031a17a468b99dc1cf5b6",
+      "perfloc_track/lift_replay.json": "482467d679c1584d2db2ef244399f2b19175c3f10d9ab8182235fd32b230231c"
+    },
+    "regression": "df0e7ae721c2d584dfd9e0dacb7f47dc03a52dfe6a592d5abd0a2637e9ac1915"
+  },
+  "groups": {
+    "Downstairs": {
+      "first": {
+        "records": 279,
+        "no_event": 279,
+        "single_up": 0,
+        "single_down": 0,
+        "duplicate_up": 0,
+        "duplicate_down": 0,
+        "mixed": 0,
+        "with_event": 0,
+        "reports": 0,
+        "up_reports": 0,
+        "down_reports": 0,
+        "extra_reports": 0,
+        "false_alarm_records": 0,
+        "false_reports": 0
+      },
+      "coast": {
+        "records": 279,
+        "no_event": 279,
+        "single_up": 0,
+        "single_down": 0,
+        "duplicate_up": 0,
+        "duplicate_down": 0,
+        "mixed": 0,
+        "with_event": 0,
+        "reports": 0,
+        "up_reports": 0,
+        "down_reports": 0,
+        "extra_reports": 0,
+        "false_alarm_records": 0,
+        "false_reports": 0
+      },
+      "paired": {
+        "new": 0,
+        "removed": 0,
+        "disjoint": 0,
+        "gyro": 270
+      }
+    },
+    "other": {
+      "first": {
+        "records": 1061,
+        "no_event": 1061,
+        "single_up": 0,
+        "single_down": 0,
+        "duplicate_up": 0,
+        "duplicate_down": 0,
+        "mixed": 0,
+        "with_event": 0,
+        "reports": 0,
+        "up_reports": 0,
+        "down_reports": 0,
+        "extra_reports": 0,
+        "false_alarm_records": 0,
+        "false_reports": 0
+      },
+      "coast": {
+        "records": 1061,
+        "no_event": 1061,
+        "single_up": 0,
+        "single_down": 0,
+        "duplicate_up": 0,
+        "duplicate_down": 0,
+        "mixed": 0,
+        "with_event": 0,
+        "reports": 0,
+        "up_reports": 0,
+        "down_reports": 0,
+        "extra_reports": 0,
+        "false_alarm_records": 0,
+        "false_reports": 0
+      },
+      "paired": {
+        "new": 0,
+        "removed": 0,
+        "disjoint": 0,
+        "gyro": 1021
+      }
+    },
+    "Running": {
+      "first": {
+        "records": 36,
+        "no_event": 36,
+        "single_up": 0,
+        "single_down": 0,
+        "duplicate_up": 0,
+        "duplicate_down": 0,
+        "mixed": 0,
+        "with_event": 0,
+        "reports": 0,
+        "up_reports": 0,
+        "down_reports": 0,
+        "extra_reports": 0,
+        "false_alarm_records": 0,
+        "false_reports": 0
+      },
+      "coast": {
+        "records": 36,
+        "no_event": 36,
+        "single_up": 0,
+        "single_down": 0,
+        "duplicate_up": 0,
+        "duplicate_down": 0,
+        "mixed": 0,
+        "with_event": 0,
+        "reports": 0,
+        "up_reports": 0,
+        "down_reports": 0,
+        "extra_reports": 0,
+        "false_alarm_records": 0,
+        "false_reports": 0
+      },
+      "paired": {
+        "new": 0,
+        "removed": 0,
+        "disjoint": 0,
+        "gyro": 32
+      }
+    },
+    "Upstairs": {
+      "first": {
+        "records": 305,
+        "no_event": 305,
+        "single_up": 0,
+        "single_down": 0,
+        "duplicate_up": 0,
+        "duplicate_down": 0,
+        "mixed": 0,
+        "with_event": 0,
+        "reports": 0,
+        "up_reports": 0,
+        "down_reports": 0,
+        "extra_reports": 0,
+        "false_alarm_records": 0,
+        "false_reports": 0
+      },
+      "coast": {
+        "records": 305,
+        "no_event": 305,
+        "single_up": 0,
+        "single_down": 0,
+        "duplicate_up": 0,
+        "duplicate_down": 0,
+        "mixed": 0,
+        "with_event": 0,
+        "reports": 0,
+        "up_reports": 0,
+        "down_reports": 0,
+        "extra_reports": 0,
+        "false_alarm_records": 0,
+        "false_reports": 0
+      },
+      "paired": {
+        "new": 0,
+        "removed": 0,
+        "disjoint": 0,
+        "gyro": 297
+      }
+    },
+    "Walking": {
+      "first": {
+        "records": 167,
+        "no_event": 167,
+        "single_up": 0,
+        "single_down": 0,
+        "duplicate_up": 0,
+        "duplicate_down": 0,
+        "mixed": 0,
+        "with_event": 0,
+        "reports": 0,
+        "up_reports": 0,
+        "down_reports": 0,
+        "extra_reports": 0,
+        "false_alarm_records": 0,
+        "false_reports": 0
+      },
+      "coast": {
+        "records": 167,
+        "no_event": 167,
+        "single_up": 0,
+        "single_down": 0,
+        "duplicate_up": 0,
+        "duplicate_down": 0,
+        "mixed": 0,
+        "with_event": 0,
+        "reports": 0,
+        "up_reports": 0,
+        "down_reports": 0,
+        "extra_reports": 0,
+        "false_alarm_records": 0,
+        "false_reports": 0
+      },
+      "paired": {
+        "new": 0,
+        "removed": 0,
+        "disjoint": 0,
+        "gyro": 152
+      }
+    },
+    "Sitting": {
+      "first": {
+        "records": 32,
+        "no_event": 32,
+        "single_up": 0,
+        "single_down": 0,
+        "duplicate_up": 0,
+        "duplicate_down": 0,
+        "mixed": 0,
+        "with_event": 0,
+        "reports": 0,
+        "up_reports": 0,
+        "down_reports": 0,
+        "extra_reports": 0,
+        "false_alarm_records": 0,
+        "false_reports": 0
+      },
+      "coast": {
+        "records": 32,
+        "no_event": 32,
+        "single_up": 0,
+        "single_down": 0,
+        "duplicate_up": 0,
+        "duplicate_down": 0,
+        "mixed": 0,
+        "with_event": 0,
+        "reports": 0,
+        "up_reports": 0,
+        "down_reports": 0,
+        "extra_reports": 0,
+        "false_alarm_records": 0,
+        "false_reports": 0
+      },
+      "paired": {
+        "new": 0,
+        "removed": 0,
+        "disjoint": 0,
+        "gyro": 30
+      }
+    },
+    "Standing": {
+      "first": {
+        "records": 36,
+        "no_event": 36,
+        "single_up": 0,
+        "single_down": 0,
+        "duplicate_up": 0,
+        "duplicate_down": 0,
+        "mixed": 0,
+        "with_event": 0,
+        "reports": 0,
+        "up_reports": 0,
+        "down_reports": 0,
+        "extra_reports": 0,
+        "false_alarm_records": 0,
+        "false_reports": 0
+      },
+      "coast": {
+        "records": 36,
+        "no_event": 36,
+        "single_up": 0,
+        "single_down": 0,
+        "duplicate_up": 0,
+        "duplicate_down": 0,
+        "mixed": 0,
+        "with_event": 0,
+        "reports": 0,
+        "up_reports": 0,
+        "down_reports": 0,
+        "extra_reports": 0,
+        "false_alarm_records": 0,
+        "false_reports": 0
+      },
+      "paired": {
+        "new": 0,
+        "removed": 0,
+        "disjoint": 0,
+        "gyro": 34
+      }
+    },
+    "ElevatorDown": {
+      "first": {
+        "records": 74,
+        "no_event": 48,
+        "single_up": 1,
+        "single_down": 6,
+        "duplicate_up": 3,
+        "duplicate_down": 15,
+        "mixed": 1,
+        "with_event": 26,
+        "reports": 58,
+        "up_reports": 8,
+        "down_reports": 50,
+        "extra_reports": 32,
+        "exact": 6,
+        "opposite_single": 1,
+        "any_correct": 22,
+        "only_correct": 21,
+        "correct_reports": 50,
+        "opposite_reports": 8
+      },
+      "coast": {
+        "records": 74,
+        "no_event": 32,
+        "single_up": 0,
+        "single_down": 21,
+        "duplicate_up": 2,
+        "duplicate_down": 5,
+        "mixed": 14,
+        "with_event": 42,
+        "reports": 85,
+        "up_reports": 22,
+        "down_reports": 63,
+        "extra_reports": 43,
+        "exact": 21,
+        "opposite_single": 0,
+        "any_correct": 40,
+        "only_correct": 26,
+        "correct_reports": 63,
+        "opposite_reports": 22
+      },
+      "paired": {
+        "new": 15,
+        "removed": 10,
+        "disjoint": 0,
+        "gyro": 74
+      }
+    },
+    "elevator": {
+      "first": {
+        "records": 147,
+        "no_event": 93,
+        "single_up": 9,
+        "single_down": 7,
+        "duplicate_up": 20,
+        "duplicate_down": 15,
+        "mixed": 3,
+        "with_event": 54,
+        "reports": 116,
+        "up_reports": 63,
+        "down_reports": 53,
+        "extra_reports": 62,
+        "exact": 14,
+        "opposite_single": 2,
+        "any_correct": 49,
+        "only_correct": 46,
+        "correct_reports": 105,
+        "opposite_reports": 11
+      },
+      "coast": {
+        "records": 147,
+        "no_event": 54,
+        "single_up": 28,
+        "single_down": 22,
+        "duplicate_up": 12,
+        "duplicate_down": 5,
+        "mixed": 26,
+        "with_event": 93,
+        "reports": 180,
+        "up_reports": 99,
+        "down_reports": 81,
+        "extra_reports": 87,
+        "exact": 49,
+        "opposite_single": 1,
+        "any_correct": 90,
+        "only_correct": 64,
+        "correct_reports": 140,
+        "opposite_reports": 40
+      },
+      "paired": {
+        "new": 38,
+        "removed": 20,
+        "disjoint": 0,
+        "gyro": 147
+      }
+    },
+    "ElevatorUp": {
+      "first": {
+        "records": 73,
+        "no_event": 45,
+        "single_up": 8,
+        "single_down": 1,
+        "duplicate_up": 17,
+        "duplicate_down": 0,
+        "mixed": 2,
+        "with_event": 28,
+        "reports": 58,
+        "up_reports": 55,
+        "down_reports": 3,
+        "extra_reports": 30,
+        "exact": 8,
+        "opposite_single": 1,
+        "any_correct": 27,
+        "only_correct": 25,
+        "correct_reports": 55,
+        "opposite_reports": 3
+      },
+      "coast": {
+        "records": 73,
+        "no_event": 22,
+        "single_up": 28,
+        "single_down": 1,
+        "duplicate_up": 10,
+        "duplicate_down": 0,
+        "mixed": 12,
+        "with_event": 51,
+        "reports": 95,
+        "up_reports": 77,
+        "down_reports": 18,
+        "extra_reports": 44,
+        "exact": 28,
+        "opposite_single": 1,
+        "any_correct": 50,
+        "only_correct": 38,
+        "correct_reports": 77,
+        "opposite_reports": 18
+      },
+      "paired": {
+        "new": 23,
+        "removed": 10,
+        "disjoint": 0,
+        "gyro": 73
+      }
+    },
+    "RampDown": {
+      "first": {
+        "records": 90,
+        "no_event": 90,
+        "single_up": 0,
+        "single_down": 0,
+        "duplicate_up": 0,
+        "duplicate_down": 0,
+        "mixed": 0,
+        "with_event": 0,
+        "reports": 0,
+        "up_reports": 0,
+        "down_reports": 0,
+        "extra_reports": 0,
+        "false_alarm_records": 0,
+        "false_reports": 0
+      },
+      "coast": {
+        "records": 90,
+        "no_event": 90,
+        "single_up": 0,
+        "single_down": 0,
+        "duplicate_up": 0,
+        "duplicate_down": 0,
+        "mixed": 0,
+        "with_event": 0,
+        "reports": 0,
+        "up_reports": 0,
+        "down_reports": 0,
+        "extra_reports": 0,
+        "false_alarm_records": 0,
+        "false_reports": 0
+      },
+      "paired": {
+        "new": 0,
+        "removed": 0,
+        "disjoint": 0,
+        "gyro": 90
+      }
+    },
+    "RampUp": {
+      "first": {
+        "records": 106,
+        "no_event": 106,
+        "single_up": 0,
+        "single_down": 0,
+        "duplicate_up": 0,
+        "duplicate_down": 0,
+        "mixed": 0,
+        "with_event": 0,
+        "reports": 0,
+        "up_reports": 0,
+        "down_reports": 0,
+        "extra_reports": 0,
+        "false_alarm_records": 0,
+        "false_reports": 0
+      },
+      "coast": {
+        "records": 106,
+        "no_event": 106,
+        "single_up": 0,
+        "single_down": 0,
+        "duplicate_up": 0,
+        "duplicate_down": 0,
+        "mixed": 0,
+        "with_event": 0,
+        "reports": 0,
+        "up_reports": 0,
+        "down_reports": 0,
+        "extra_reports": 0,
+        "false_alarm_records": 0,
+        "false_reports": 0
+      },
+      "paired": {
+        "new": 0,
+        "removed": 0,
+        "disjoint": 0,
+        "gyro": 106
+      }
+    },
+    "LyingDown": {
+      "first": {
+        "records": 10,
+        "no_event": 10,
+        "single_up": 0,
+        "single_down": 0,
+        "duplicate_up": 0,
+        "duplicate_down": 0,
+        "mixed": 0,
+        "with_event": 0,
+        "reports": 0,
+        "up_reports": 0,
+        "down_reports": 0,
+        "extra_reports": 0,
+        "false_alarm_records": 0,
+        "false_reports": 0
+      },
+      "coast": {
+        "records": 10,
+        "no_event": 10,
+        "single_up": 0,
+        "single_down": 0,
+        "duplicate_up": 0,
+        "duplicate_down": 0,
+        "mixed": 0,
+        "with_event": 0,
+        "reports": 0,
+        "up_reports": 0,
+        "down_reports": 0,
+        "extra_reports": 0,
+        "false_alarm_records": 0,
+        "false_reports": 0
+      },
+      "paired": {
+        "new": 0,
+        "removed": 0,
+        "disjoint": 0,
+        "gyro": 10
+      }
+    }
+  }
+}

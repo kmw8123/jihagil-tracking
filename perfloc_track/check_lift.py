@@ -104,8 +104,48 @@ def coast():
         v.equal(v.summed(rows, rows[0].keys()), val[group], 'Coast coverage')
 
 
+def holdout():
+    data = v.read('perfloc_track/lift_holdout.json')
+    lock = v.read('perfloc_track/lift_lock.json')
+    v.equal(data['lock'], lock, 'Holdout receipt')
+    frozen = v.read('perfloc_track/lift_validation.json')['source']
+    files = {'perfloc_track/'+k for k in ('HOLDOUT.md', 'lift_holdout.py', 'coast.py',
+             'coast_eval.py','coast.json','lift_validation.json','lift_replay.json')}
+    v.equal(frozen | {k: digest(k) for k in files}, lock['source'], 'Frozen inputs changed')
+    v.check(lock['regression'] == 'df0e7ae721c2d584dfd9e0dacb7f47dc03a52dfe6a592d5abd0a2637e9ac1915',
+            'Frozen participants changed')
+    groups = data['groups']
+    for name, d in groups.items():
+        field = 'only_correct' if name.startswith('Elevator') or name == 'elevator' else 'false_alarm_records'
+        v.keys(d, ('first','coast','paired'))
+        for method in ('first','coast'):
+            row = d[method]
+            v.counts(row, row.keys())
+            v.check(row['reports'] == row['up_reports']+row['down_reports'] ==
+                    row['with_event']+row['extra_reports'] and
+                    row['records'] == row['with_event']+row['no_event'] and
+                    row['with_event'] == sum(row[k] for k in ('single_up','single_down',
+                    'duplicate_up','duplicate_down','mixed')), 'Holdout counts')
+            if name.startswith('Elevator'):
+                side = 'up' if name == 'ElevatorUp' else 'down'
+                v.check(row['only_correct'] == row['single_'+side]+row['duplicate_'+side] and
+                        row['exact'] == row['single_'+side], 'Wrong holdout direction')
+            elif name != 'elevator':
+                v.check(row['with_event'] == row[field], 'False report mismatch')
+        v.check(d['first']['records'] == d['coast']['records'] and
+                d['first'][field] + d['paired']['new'] - d['paired']['removed'] == d['coast'][field],
+                'Holdout paired changes')
+    for name, n in [('elevator', 147), ('other', 1061)]:
+        v.check(groups[name]['first']['records'] == n, 'Holdout size mismatch')
+        for key in ('first', 'coast', 'paired'):
+            cases = [d[key] for k, d in groups.items() if k not in ('other', 'elevator')
+                     and k.startswith('Elevator') == (name == 'elevator')]
+            v.equal(v.summed(cases, cases[0].keys()), groups[name][key], 'Holdout group counts')
+
+
 if __name__ == '__main__':
     nist()
     external()
     coast()
-    print('Verified both detectors on six simultaneous-device rides and 943 AICOS-HAR validation records.')
+    holdout()
+    print('Verified both detectors on six rides and 943 validation + 1208 regression records.')
