@@ -1,0 +1,87 @@
+{
+  "sources": {
+    "waypoints.zip": [
+      "robikscube/indoor-location-train-waypoints",
+      "d74e7459b539a8acfe3b3cd01c954f9e7769eb55b7b3581d39df0cc31468fecb"
+    ],
+    "indoor-tabular.zip": [
+      "aatiffraz/indoor-location-navigation-tabular-data",
+      "ec6b66db99cf6018cf1c5a1f9196c7bb55b3f082fee4932d2a389b769cdfe4b4"
+    ]
+  },
+  "partitions": {
+    "train": {
+      "buildings": 16,
+      "files": 7255,
+      "levels": 92,
+      "basement_files": 1266,
+      "hours": 92.21144805555555,
+      "matching_waypoints": 7249,
+      "nonempty_both": 6850,
+      "samples": {
+        "acc": 16232901,
+        "gyro": 16232901,
+        "marks": 45107
+      },
+      "site_hashes": [
+        "087e32840ad15c08822b1ef1a1bec1d5c1ed6e38210b6f674b0a27691102c633",
+        "0c5fd7b3151cc72d7f18a11629eb6741a528934f2694abde52c483506d68aa1e",
+        "175c9b08345384892e9a594a816ce0fbbc4d78b7ff8ccb0174fd6bed7e5bb3a6",
+        "180b64e731dccea3a763c2e48a2c30d7cbb78407627d16d4f1aa0b0530e70bd8",
+        "1cacd94651ea0be2999a7bfc937dc9e9ebd91347b75963be6ed838e921293130",
+        "1ebcea2286a4875c09995bf677705af8a6fd68b92402bb10ce33d5870e038fea",
+        "2164dd2c6fab684e9af068007b269d9b850fe31427d32e39a3613829c8553019",
+        "313ec04d159705c4e38b612a62921e3ff333da45845b724eea5655af92b4bc91",
+        "316f0c691f539b2cc47b60d354ecdafe9c8f7c48c7c1b2ee4504612311ec71a5",
+        "38efd000c409fad718ab9e180dac9423a7790429211dc71a143c44ab88a5a6af",
+        "3c5cb833929b350c9959630554e3b68882578de13b719d6ff104cedca4605c57",
+        "424ee857181516a3a680dde00caac110ad42503259c5d6734fff4e9bf573d36c",
+        "586eb6cb66cc2cb1227b784fc4289a23002601b10de4b799093abdf4bce56d96",
+        "58e7403121fd8276d549383ebbd8026c477a52b6e923adfd1b5f1b9f99f6fcec",
+        "69116879dd56c00738fa5e9de0befef7e1255d69a759542db2a243a34e690896",
+        "8e861b314db5b3ce37bbdd5ab87f47c8817d6b19abf8b51af1b9771bf283a6b6"
+      ]
+    },
+    "validation": {
+      "buildings": 4,
+      "files": 1164,
+      "levels": 19,
+      "basement_files": 76,
+      "hours": 22.990096944444446,
+      "matching_waypoints": 1164,
+      "nonempty_both": 1164,
+      "samples": {
+        "acc": 4315127,
+        "gyro": 4315127,
+        "marks": 9613
+      },
+      "site_hashes": [
+        "a5828b3a7923f55e06978bd35c32756191853e987b0efb3bae15e4e784254fac",
+        "b8ae67cd77cffd7fb6cd2ac38dfbe80cb05adf23a92336fc4c5e6e86c8eadd0e",
+        "ba05d6cfd8677626854837dac9bf21abbaf5030a46278f54f2a758ff647f564b",
+        "bc987d5de9a5bbfd6df968cecccc3e0227afd8d23941da7dcc045731cadefc9f"
+      ]
+    },
+    "test": {
+      "buildings": 4,
+      "files": 2458,
+      "levels": 28,
+      "basement_files": 488,
+      "hours": 30.259393888888887,
+      "matching_waypoints": 2458,
+      "nonempty_both": 2458,
+      "samples": {
+        "acc": 5611255,
+        "gyro": 5611255,
+        "marks": 20564
+      },
+      "site_hashes": [
+        "c088a77940fe15411117deafcd14615edef39cb70379470d1a980fb68db95bdd",
+        "e2e8743b51c2149e63db8484feb5987a4a075845c385e2336ae4593f88fb1519",
+        "e7c5687b4f0358904c3fa20e4c78459c54d4440d7adefbb4f8dc5ce8f25f2223",
+        "fba86005e1b0032fda592e5beda0897f815d712a97d34d15588102b43fba26f9"
+      ]
+    }
+  },
+  "unique_files": 10877
+}
