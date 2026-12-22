@@ -1,0 +1,1081 @@
+{
+  "source": {
+    "archive": "782afd223d53e6e27002f24ac4c6f6c4bf442333b27632d642b1b35010f7c240",
+    "perfloc_track/raw.py": "2e46556e2b23c506651fc8aa88fcff67f2282897d6b39ba4f489fefc5ddb6eb3",
+    "perfloc_source/reference.py": "de4cecb5bab0368a7e70e77544faba0e4e3b266c8f9bb8a4c65a2cd69326d11d",
+    "perfloc_source/stage.py": "6acd48a4d9e50b3005853fc18aaa4bfcd09cc31afa2ef4a889d8b7d478d7a068",
+    "perfloc_source/sensors.py": "9a958562f4d3696dcb8910e38eccd2f5fd9b20baa92ee70524c1762c2c4e23ce",
+    "perfloc_source/inspect_development.py": "9f34760c210285e4e99a30fb0ddd1b5db1d4de699b047b85e39f345b75ed88d7",
+    "perfloc_source/channels.json": "7f489161cd36aa24d85834c591a617f98b7dcbb89cb41914bfd207a406b548d3",
+    "perfloc_track/horizontal.py": "a56e44d2d58622f89528ae44a73f6ba02f397ce1eed4a2e12fe9373f33101eae",
+    "perfloc_track/marks.py": "b0d842a25ae208e728ac6482288ccc3b1fed57dfa0910f7fa393ba6fbbd8eec2",
+    "tracking/motion.py": "214e2933225dd4000bcd910ebb5092fc58520e4ffb584163b2edb3f434c25afe",
+    "models/ipin2025/speed.npz": "0202bd198a067bcbfb4b2892140f92a136e3c1c67b717b6a491052aaeb3ec3fc"
+  },
+  "walks": 6,
+  "prefix_checks": 24,
+  "tasks": {
+    "AS1": {
+      "devices": {
+        "LG": {
+          "all": {
+            "zero": {
+              "references": 293,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 293,
+              "pass3": 1,
+              "pass5": 1,
+              "missing": 0
+            }
+          },
+          "normal": {
+            "zero": {
+              "references": 40,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 40,
+              "pass3": 1,
+              "pass5": 1,
+              "missing": 0
+            }
+          }
+        },
+        "Samsung": {
+          "all": {
+            "zero": {
+              "references": 293,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 293,
+              "pass3": 1,
+              "pass5": 3,
+              "missing": 0
+            }
+          },
+          "normal": {
+            "zero": {
+              "references": 40,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 40,
+              "pass3": 1,
+              "pass5": 3,
+              "missing": 0
+            }
+          }
+        },
+        "Nexus": {
+          "all": {
+            "zero": {
+              "references": 293,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 293,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            }
+          },
+          "normal": {
+            "zero": {
+              "references": 40,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 40,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            }
+          }
+        },
+        "OnePlus": {
+          "all": {
+            "zero": {
+              "references": 293,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 293,
+              "pass3": 1,
+              "pass5": 1,
+              "missing": 0
+            }
+          },
+          "normal": {
+            "zero": {
+              "references": 40,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 40,
+              "pass3": 1,
+              "pass5": 1,
+              "missing": 0
+            }
+          }
+        }
+      },
+      "all": {
+        "zero": {
+          "references": 1172,
+          "pass3": 4,
+          "pass5": 8,
+          "missing": 0
+        },
+        "ipin": {
+          "references": 1172,
+          "pass3": 4,
+          "pass5": 7,
+          "missing": 0
+        }
+      },
+      "normal": {
+        "zero": {
+          "references": 160,
+          "pass3": 4,
+          "pass5": 8,
+          "missing": 0
+        },
+        "ipin": {
+          "references": 160,
+          "pass3": 4,
+          "pass5": 7,
+          "missing": 0
+        }
+      }
+    },
+    "AS2": {
+      "devices": {
+        "LG": {
+          "all": {
+            "zero": {
+              "references": 293,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 293,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            }
+          },
+          "normal": {
+            "zero": {
+              "references": 40,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 40,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            }
+          }
+        },
+        "Samsung": {
+          "all": {
+            "zero": {
+              "references": 293,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 293,
+              "pass3": 1,
+              "pass5": 3,
+              "missing": 1
+            }
+          },
+          "normal": {
+            "zero": {
+              "references": 40,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 40,
+              "pass3": 1,
+              "pass5": 3,
+              "missing": 0
+            }
+          }
+        },
+        "Nexus": {
+          "all": {
+            "zero": {
+              "references": 293,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 293,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 2
+            }
+          },
+          "normal": {
+            "zero": {
+              "references": 40,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 40,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            }
+          }
+        },
+        "OnePlus": {
+          "all": {
+            "zero": {
+              "references": 293,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 293,
+              "pass3": 1,
+              "pass5": 1,
+              "missing": 0
+            }
+          },
+          "normal": {
+            "zero": {
+              "references": 40,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 40,
+              "pass3": 1,
+              "pass5": 1,
+              "missing": 0
+            }
+          }
+        }
+      },
+      "all": {
+        "zero": {
+          "references": 1172,
+          "pass3": 4,
+          "pass5": 8,
+          "missing": 0
+        },
+        "ipin": {
+          "references": 1172,
+          "pass3": 4,
+          "pass5": 8,
+          "missing": 3
+        }
+      },
+      "normal": {
+        "zero": {
+          "references": 160,
+          "pass3": 4,
+          "pass5": 8,
+          "missing": 0
+        },
+        "ipin": {
+          "references": 160,
+          "pass3": 4,
+          "pass5": 8,
+          "missing": 0
+        }
+      }
+    },
+    "AS3": {
+      "devices": {
+        "LG": {
+          "all": {
+            "zero": {
+              "references": 86,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 86,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            }
+          },
+          "normal": {
+            "zero": {
+              "references": 51,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 51,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            }
+          }
+        },
+        "Samsung": {
+          "all": {
+            "zero": {
+              "references": 86,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 86,
+              "pass3": 2,
+              "pass5": 3,
+              "missing": 0
+            }
+          },
+          "normal": {
+            "zero": {
+              "references": 51,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 51,
+              "pass3": 2,
+              "pass5": 3,
+              "missing": 0
+            }
+          }
+        },
+        "Nexus": {
+          "all": {
+            "zero": {
+              "references": 86,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 86,
+              "pass3": 3,
+              "pass5": 6,
+              "missing": 0
+            }
+          },
+          "normal": {
+            "zero": {
+              "references": 51,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 51,
+              "pass3": 3,
+              "pass5": 6,
+              "missing": 0
+            }
+          }
+        },
+        "OnePlus": {
+          "all": {
+            "zero": {
+              "references": 86,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 86,
+              "pass3": 1,
+              "pass5": 1,
+              "missing": 0
+            }
+          },
+          "normal": {
+            "zero": {
+              "references": 51,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 51,
+              "pass3": 1,
+              "pass5": 1,
+              "missing": 0
+            }
+          }
+        }
+      },
+      "all": {
+        "zero": {
+          "references": 344,
+          "pass3": 4,
+          "pass5": 8,
+          "missing": 0
+        },
+        "ipin": {
+          "references": 344,
+          "pass3": 7,
+          "pass5": 12,
+          "missing": 0
+        }
+      },
+      "normal": {
+        "zero": {
+          "references": 204,
+          "pass3": 4,
+          "pass5": 8,
+          "missing": 0
+        },
+        "ipin": {
+          "references": 204,
+          "pass3": 7,
+          "pass5": 12,
+          "missing": 0
+        }
+      }
+    },
+    "AS4": {
+      "devices": {
+        "LG": {
+          "all": {
+            "zero": {
+              "references": 182,
+              "pass3": 138,
+              "pass5": 182,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 182,
+              "pass3": 18,
+              "pass5": 31,
+              "missing": 0
+            }
+          },
+          "normal": {
+            "zero": {
+              "references": 0,
+              "pass3": 0,
+              "pass5": 0,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 0,
+              "pass3": 0,
+              "pass5": 0,
+              "missing": 0
+            }
+          }
+        },
+        "Samsung": {
+          "all": {
+            "zero": {
+              "references": 182,
+              "pass3": 138,
+              "pass5": 182,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 182,
+              "pass3": 5,
+              "pass5": 9,
+              "missing": 0
+            }
+          },
+          "normal": {
+            "zero": {
+              "references": 0,
+              "pass3": 0,
+              "pass5": 0,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 0,
+              "pass3": 0,
+              "pass5": 0,
+              "missing": 0
+            }
+          }
+        },
+        "Nexus": {
+          "all": {
+            "zero": {
+              "references": 182,
+              "pass3": 138,
+              "pass5": 182,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 182,
+              "pass3": 7,
+              "pass5": 16,
+              "missing": 0
+            }
+          },
+          "normal": {
+            "zero": {
+              "references": 0,
+              "pass3": 0,
+              "pass5": 0,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 0,
+              "pass3": 0,
+              "pass5": 0,
+              "missing": 0
+            }
+          }
+        },
+        "OnePlus": {
+          "all": {
+            "zero": {
+              "references": 182,
+              "pass3": 138,
+              "pass5": 182,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 182,
+              "pass3": 0,
+              "pass5": 1,
+              "missing": 0
+            }
+          },
+          "normal": {
+            "zero": {
+              "references": 0,
+              "pass3": 0,
+              "pass5": 0,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 0,
+              "pass3": 0,
+              "pass5": 0,
+              "missing": 0
+            }
+          }
+        }
+      },
+      "all": {
+        "zero": {
+          "references": 728,
+          "pass3": 552,
+          "pass5": 728,
+          "missing": 0
+        },
+        "ipin": {
+          "references": 728,
+          "pass3": 30,
+          "pass5": 57,
+          "missing": 0
+        }
+      },
+      "normal": {
+        "zero": {
+          "references": 0,
+          "pass3": 0,
+          "pass5": 0,
+          "missing": 0
+        },
+        "ipin": {
+          "references": 0,
+          "pass3": 0,
+          "pass5": 0,
+          "missing": 0
+        }
+      }
+    },
+    "AS5": {
+      "devices": {
+        "LG": {
+          "all": {
+            "zero": {
+              "references": 18,
+              "pass3": 18,
+              "pass5": 18,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 18,
+              "pass3": 0,
+              "pass5": 0,
+              "missing": 0
+            }
+          },
+          "normal": {
+            "zero": {
+              "references": 0,
+              "pass3": 0,
+              "pass5": 0,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 0,
+              "pass3": 0,
+              "pass5": 0,
+              "missing": 0
+            }
+          }
+        },
+        "Samsung": {
+          "all": {
+            "zero": {
+              "references": 18,
+              "pass3": 18,
+              "pass5": 18,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 18,
+              "pass3": 7,
+              "pass5": 12,
+              "missing": 0
+            }
+          },
+          "normal": {
+            "zero": {
+              "references": 0,
+              "pass3": 0,
+              "pass5": 0,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 0,
+              "pass3": 0,
+              "pass5": 0,
+              "missing": 0
+            }
+          }
+        },
+        "Nexus": {
+          "all": {
+            "zero": {
+              "references": 18,
+              "pass3": 18,
+              "pass5": 18,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 18,
+              "pass3": 1,
+              "pass5": 4,
+              "missing": 0
+            }
+          },
+          "normal": {
+            "zero": {
+              "references": 0,
+              "pass3": 0,
+              "pass5": 0,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 0,
+              "pass3": 0,
+              "pass5": 0,
+              "missing": 0
+            }
+          }
+        },
+        "OnePlus": {
+          "all": {
+            "zero": {
+              "references": 18,
+              "pass3": 18,
+              "pass5": 18,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 18,
+              "pass3": 0,
+              "pass5": 0,
+              "missing": 0
+            }
+          },
+          "normal": {
+            "zero": {
+              "references": 0,
+              "pass3": 0,
+              "pass5": 0,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 0,
+              "pass3": 0,
+              "pass5": 0,
+              "missing": 0
+            }
+          }
+        }
+      },
+      "all": {
+        "zero": {
+          "references": 72,
+          "pass3": 72,
+          "pass5": 72,
+          "missing": 0
+        },
+        "ipin": {
+          "references": 72,
+          "pass3": 8,
+          "pass5": 16,
+          "missing": 0
+        }
+      },
+      "normal": {
+        "zero": {
+          "references": 0,
+          "pass3": 0,
+          "pass5": 0,
+          "missing": 0
+        },
+        "ipin": {
+          "references": 0,
+          "pass3": 0,
+          "pass5": 0,
+          "missing": 0
+        }
+      }
+    },
+    "AS6": {
+      "devices": {
+        "LG": {
+          "all": {
+            "zero": {
+              "references": 165,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 165,
+              "pass3": 8,
+              "pass5": 16,
+              "missing": 0
+            }
+          },
+          "normal": {
+            "zero": {
+              "references": 0,
+              "pass3": 0,
+              "pass5": 0,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 0,
+              "pass3": 0,
+              "pass5": 0,
+              "missing": 0
+            }
+          }
+        },
+        "Samsung": {
+          "all": {
+            "zero": {
+              "references": 165,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 165,
+              "pass3": 3,
+              "pass5": 8,
+              "missing": 0
+            }
+          },
+          "normal": {
+            "zero": {
+              "references": 0,
+              "pass3": 0,
+              "pass5": 0,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 0,
+              "pass3": 0,
+              "pass5": 0,
+              "missing": 0
+            }
+          }
+        },
+        "Nexus": {
+          "all": {
+            "zero": {
+              "references": 165,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 165,
+              "pass3": 3,
+              "pass5": 5,
+              "missing": 0
+            }
+          },
+          "normal": {
+            "zero": {
+              "references": 0,
+              "pass3": 0,
+              "pass5": 0,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 0,
+              "pass3": 0,
+              "pass5": 0,
+              "missing": 0
+            }
+          }
+        },
+        "OnePlus": {
+          "all": {
+            "zero": {
+              "references": 165,
+              "pass3": 1,
+              "pass5": 2,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 165,
+              "pass3": 2,
+              "pass5": 4,
+              "missing": 0
+            }
+          },
+          "normal": {
+            "zero": {
+              "references": 0,
+              "pass3": 0,
+              "pass5": 0,
+              "missing": 0
+            },
+            "ipin": {
+              "references": 0,
+              "pass3": 0,
+              "pass5": 0,
+              "missing": 0
+            }
+          }
+        }
+      },
+      "all": {
+        "zero": {
+          "references": 660,
+          "pass3": 4,
+          "pass5": 8,
+          "missing": 0
+        },
+        "ipin": {
+          "references": 660,
+          "pass3": 16,
+          "pass5": 33,
+          "missing": 0
+        }
+      },
+      "normal": {
+        "zero": {
+          "references": 0,
+          "pass3": 0,
+          "pass5": 0,
+          "missing": 0
+        },
+        "ipin": {
+          "references": 0,
+          "pass3": 0,
+          "pass5": 0,
+          "missing": 0
+        }
+      }
+    }
+  },
+  "devices": {
+    "LG": {
+      "all": {
+        "zero": {
+          "references": 1037,
+          "pass3": 160,
+          "pass5": 208,
+          "missing": 0
+        },
+        "ipin": {
+          "references": 1037,
+          "pass3": 29,
+          "pass5": 52,
+          "missing": 0
+        }
+      },
+      "normal": {
+        "zero": {
+          "references": 131,
+          "pass3": 3,
+          "pass5": 6,
+          "missing": 0
+        },
+        "ipin": {
+          "references": 131,
+          "pass3": 3,
+          "pass5": 5,
+          "missing": 0
+        }
+      }
+    },
+    "Samsung": {
+      "all": {
+        "zero": {
+          "references": 1037,
+          "pass3": 160,
+          "pass5": 208,
+          "missing": 0
+        },
+        "ipin": {
+          "references": 1037,
+          "pass3": 19,
+          "pass5": 38,
+          "missing": 1
+        }
+      },
+      "normal": {
+        "zero": {
+          "references": 131,
+          "pass3": 3,
+          "pass5": 6,
+          "missing": 0
+        },
+        "ipin": {
+          "references": 131,
+          "pass3": 4,
+          "pass5": 9,
+          "missing": 0
+        }
+      }
+    },
+    "Nexus": {
+      "all": {
+        "zero": {
+          "references": 1037,
+          "pass3": 160,
+          "pass5": 208,
+          "missing": 0
+        },
+        "ipin": {
+          "references": 1037,
+          "pass3": 16,
+          "pass5": 35,
+          "missing": 2
+        }
+      },
+      "normal": {
+        "zero": {
+          "references": 131,
+          "pass3": 3,
+          "pass5": 6,
+          "missing": 0
+        },
+        "ipin": {
+          "references": 131,
+          "pass3": 5,
+          "pass5": 10,
+          "missing": 0
+        }
+      }
+    },
+    "OnePlus": {
+      "all": {
+        "zero": {
+          "references": 1037,
+          "pass3": 160,
+          "pass5": 208,
+          "missing": 0
+        },
+        "ipin": {
+          "references": 1037,
+          "pass3": 5,
+          "pass5": 8,
+          "missing": 0
+        }
+      },
+      "normal": {
+        "zero": {
+          "references": 131,
+          "pass3": 3,
+          "pass5": 6,
+          "missing": 0
+        },
+        "ipin": {
+          "references": 131,
+          "pass3": 3,
+          "pass5": 3,
+          "missing": 0
+        }
+      }
+    }
+  },
+  "all": {
+    "zero": {
+      "references": 4148,
+      "pass3": 640,
+      "pass5": 832,
+      "missing": 0
+    },
+    "ipin": {
+      "references": 4148,
+      "pass3": 69,
+      "pass5": 133,
+      "missing": 3
+    }
+  },
+  "normal": {
+    "zero": {
+      "references": 524,
+      "pass3": 12,
+      "pass5": 24,
+      "missing": 0
+    },
+    "ipin": {
+      "references": 524,
+      "pass3": 15,
+      "pass5": 27,
+      "missing": 0
+    }
+  }
+}

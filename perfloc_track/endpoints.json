@@ -1,0 +1,2160 @@
+{
+  "source": {
+    "archive": "782afd223d53e6e27002f24ac4c6f6c4bf442333b27632d642b1b35010f7c240",
+    "perfloc_track/raw.py": "2e46556e2b23c506651fc8aa88fcff67f2282897d6b39ba4f489fefc5ddb6eb3",
+    "perfloc_source/reference.py": "de4cecb5bab0368a7e70e77544faba0e4e3b266c8f9bb8a4c65a2cd69326d11d",
+    "perfloc_source/stage.py": "6acd48a4d9e50b3005853fc18aaa4bfcd09cc31afa2ef4a889d8b7d478d7a068",
+    "perfloc_source/sensors.py": "9a958562f4d3696dcb8910e38eccd2f5fd9b20baa92ee70524c1762c2c4e23ce",
+    "perfloc_source/inspect_development.py": "9f34760c210285e4e99a30fb0ddd1b5db1d4de699b047b85e39f345b75ed88d7",
+    "perfloc_source/channels.json": "7f489161cd36aa24d85834c591a617f98b7dcbb89cb41914bfd207a406b548d3",
+    "perfloc_track/turns.py": "d5a49db5312840c357536ea49bf4ed7b8289b4c66c97f85ae660586b1cb78781",
+    "perfloc_track/score.py": "c352f42b1a431adf8e834794d250f7e6a7d01dbc6cc696274647ef2e28f15d34",
+    "perfloc_track/marks.py": "b0d842a25ae208e728ac6482288ccc3b1fed57dfa0910f7fa393ba6fbbd8eec2",
+    "perfloc_track/PLAN.md": "c0f2fa10a383f37489807984638a1685de94ad32348c8ac4cd3c42a5716fb53b",
+    "tracking/motion.py": "214e2933225dd4000bcd910ebb5092fc58520e4ffb584163b2edb3f434c25afe",
+    "perfloc_source/height.py": "4e836f660c3f00b0e6c17d349a9c6f28c08ba69195a595e7cf14fcba25ea9f2c",
+    "perfloc_source/height.json": "d721814104d505c24c47a7f6de9a344310fdf7352cad66424ac07672130ee0ff",
+    "perfloc_track/ARRIVAL.md": "70675224ffc7e839ffe938c4dbddec53391e700dd0f849b9e69ff1da4fa04258",
+    "perfloc_track/arrival.py": "2597fcd3658a0387f5c066d4e8cd1133bb2eeaa46fc83e9a894ae36a9bfbd216",
+    "perfloc_track/learn.py": "d8ee08a72a18f776b44a5ca263efb08dde6e1b18f4165de364cd4d6a17528ed3",
+    "floorflow/train.py": "e7abd4ecf865c481c9128aee5aa0403a3bc4a68aced6f10a4a7d753e1b547ff3",
+    "floorflow/model.py": "00c5c180ce0e65ee8d951deff65a7260c11a0a74a4e5ab5dcd6369543fd0f46b",
+    "perfloc_track/endpoints.py": "2c180b4d3b37c767c159adc7f80d077490680ead8cc184f07cb5390f28cc9112",
+    "perfloc_track/evidence.py": "8e528ff688dde870e01298b6686beab254d564e415a2b9ac94293186b8ac3ae9",
+    "perfloc_track/training.json": "b7636ed0e79b9c2c05b72b63b52a2b93c4815aa49ed494fa9e91f86cd86dfc36",
+    "perfloc_track/direction_trees.json": "7d13f5856b38b2e2a16e64e412957c50afcb6630dea68563cf3abf04143e47c3",
+    "perfloc_track/imu.py": "cb074969373c24a4f73ac073dc38c604f0c1a5d0d3767d9e25e2308a032fff63",
+    "floor_integral/model.py": "27b187c24cddafee0d5e09426e1cc52034582a17d288977ffbddf25f2408b528",
+    "floor_integral/weights.npz": "0af5de9ca211eaa8843556646024fa2227c25c21824ae3b9f721228bac607f9e"
+  },
+  "groups": {
+    "ipin": {
+      "base": {
+        "n": 514,
+        "correct": 346,
+        "missing": 144,
+        "changes": 90,
+        "detected": 44,
+        "unavailable_changes": 32,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            16,
+            5,
+            0,
+            10
+          ],
+          [
+            5,
+            302,
+            5,
+            112
+          ],
+          [
+            0,
+            9,
+            28,
+            22
+          ]
+        ]
+      },
+      "learned": {
+        "n": 514,
+        "correct": 350,
+        "missing": 144,
+        "changes": 90,
+        "detected": 46,
+        "unavailable_changes": 32,
+        "gain": 5,
+        "loss": 1,
+        "confusion": [
+          [
+            16,
+            5,
+            0,
+            10
+          ],
+          [
+            5,
+            304,
+            3,
+            112
+          ],
+          [
+            0,
+            7,
+            30,
+            22
+          ]
+        ]
+      },
+      "hybrid": {
+        "n": 514,
+        "correct": 354,
+        "missing": 144,
+        "changes": 90,
+        "detected": 53,
+        "unavailable_changes": 32,
+        "gain": 11,
+        "loss": 3,
+        "confusion": [
+          [
+            20,
+            1,
+            0,
+            10
+          ],
+          [
+            7,
+            301,
+            4,
+            112
+          ],
+          [
+            0,
+            4,
+            33,
+            22
+          ]
+        ]
+      },
+      "rule": {
+        "n": 514,
+        "correct": 353,
+        "missing": 144,
+        "changes": 90,
+        "detected": 53,
+        "unavailable_changes": 32,
+        "gain": 9,
+        "loss": 2,
+        "confusion": [
+          [
+            20,
+            1,
+            0,
+            10
+          ],
+          [
+            6,
+            300,
+            6,
+            112
+          ],
+          [
+            0,
+            4,
+            33,
+            22
+          ]
+        ]
+      },
+      "fallback": {
+        "n": 514,
+        "correct": 463,
+        "missing": 0,
+        "changes": 90,
+        "detected": 74,
+        "unavailable_changes": 0,
+        "gain": 120,
+        "loss": 3,
+        "confusion": [
+          [
+            26,
+            5,
+            0,
+            0
+          ],
+          [
+            16,
+            389,
+            19,
+            0
+          ],
+          [
+            0,
+            11,
+            48,
+            0
+          ]
+        ]
+      }
+    },
+    "2019": {
+      "base": {
+        "n": 83,
+        "correct": 82,
+        "missing": 0,
+        "changes": 8,
+        "detected": 7,
+        "unavailable_changes": 0,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            75,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            0
+          ]
+        ]
+      },
+      "learned": {
+        "n": 83,
+        "correct": 82,
+        "missing": 0,
+        "changes": 8,
+        "detected": 7,
+        "unavailable_changes": 0,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            75,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            0
+          ]
+        ]
+      },
+      "hybrid": {
+        "n": 83,
+        "correct": 82,
+        "missing": 0,
+        "changes": 8,
+        "detected": 8,
+        "unavailable_changes": 0,
+        "gain": 1,
+        "loss": 1,
+        "confusion": [
+          [
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            74,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            0
+          ]
+        ]
+      },
+      "rule": {
+        "n": 83,
+        "correct": 82,
+        "missing": 0,
+        "changes": 8,
+        "detected": 8,
+        "unavailable_changes": 0,
+        "gain": 1,
+        "loss": 1,
+        "confusion": [
+          [
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            74,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            0
+          ]
+        ]
+      },
+      "fallback": {
+        "n": 83,
+        "correct": 82,
+        "missing": 0,
+        "changes": 8,
+        "detected": 8,
+        "unavailable_changes": 0,
+        "gain": 1,
+        "loss": 1,
+        "confusion": [
+          [
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            74,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            0
+          ]
+        ]
+      }
+    },
+    "2020": {
+      "base": {
+        "n": 99,
+        "correct": 94,
+        "missing": 0,
+        "changes": 12,
+        "detected": 12,
+        "unavailable_changes": 0,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            7,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            82,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            5,
+            0
+          ]
+        ]
+      },
+      "learned": {
+        "n": 99,
+        "correct": 95,
+        "missing": 0,
+        "changes": 12,
+        "detected": 12,
+        "unavailable_changes": 0,
+        "gain": 1,
+        "loss": 0,
+        "confusion": [
+          [
+            7,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            83,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            5,
+            0
+          ]
+        ]
+      },
+      "hybrid": {
+        "n": 99,
+        "correct": 93,
+        "missing": 0,
+        "changes": 12,
+        "detected": 12,
+        "unavailable_changes": 0,
+        "gain": 0,
+        "loss": 1,
+        "confusion": [
+          [
+            7,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            81,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            5,
+            0
+          ]
+        ]
+      },
+      "rule": {
+        "n": 99,
+        "correct": 93,
+        "missing": 0,
+        "changes": 12,
+        "detected": 12,
+        "unavailable_changes": 0,
+        "gain": 0,
+        "loss": 1,
+        "confusion": [
+          [
+            7,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            81,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            5,
+            0
+          ]
+        ]
+      },
+      "fallback": {
+        "n": 99,
+        "correct": 93,
+        "missing": 0,
+        "changes": 12,
+        "detected": 12,
+        "unavailable_changes": 0,
+        "gain": 0,
+        "loss": 1,
+        "confusion": [
+          [
+            7,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            81,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            5,
+            0
+          ]
+        ]
+      }
+    },
+    "2022": {
+      "base": {
+        "n": 288,
+        "correct": 126,
+        "missing": 144,
+        "changes": 64,
+        "detected": 19,
+        "unavailable_changes": 32,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            6,
+            4,
+            0,
+            10
+          ],
+          [
+            2,
+            107,
+            3,
+            112
+          ],
+          [
+            0,
+            9,
+            13,
+            22
+          ]
+        ]
+      },
+      "learned": {
+        "n": 288,
+        "correct": 130,
+        "missing": 144,
+        "changes": 64,
+        "detected": 21,
+        "unavailable_changes": 32,
+        "gain": 4,
+        "loss": 0,
+        "confusion": [
+          [
+            6,
+            4,
+            0,
+            10
+          ],
+          [
+            2,
+            109,
+            1,
+            112
+          ],
+          [
+            0,
+            7,
+            15,
+            22
+          ]
+        ]
+      },
+      "hybrid": {
+        "n": 288,
+        "correct": 136,
+        "missing": 144,
+        "changes": 64,
+        "detected": 27,
+        "unavailable_changes": 32,
+        "gain": 10,
+        "loss": 0,
+        "confusion": [
+          [
+            9,
+            1,
+            0,
+            10
+          ],
+          [
+            2,
+            109,
+            1,
+            112
+          ],
+          [
+            0,
+            4,
+            18,
+            22
+          ]
+        ]
+      },
+      "rule": {
+        "n": 288,
+        "correct": 134,
+        "missing": 144,
+        "changes": 64,
+        "detected": 27,
+        "unavailable_changes": 32,
+        "gain": 8,
+        "loss": 0,
+        "confusion": [
+          [
+            9,
+            1,
+            0,
+            10
+          ],
+          [
+            2,
+            107,
+            3,
+            112
+          ],
+          [
+            0,
+            4,
+            18,
+            22
+          ]
+        ]
+      },
+      "fallback": {
+        "n": 288,
+        "correct": 245,
+        "missing": 0,
+        "changes": 64,
+        "detected": 48,
+        "unavailable_changes": 0,
+        "gain": 119,
+        "loss": 0,
+        "confusion": [
+          [
+            15,
+            5,
+            0,
+            0
+          ],
+          [
+            11,
+            197,
+            16,
+            0
+          ],
+          [
+            0,
+            11,
+            33,
+            0
+          ]
+        ]
+      }
+    },
+    "2025": {
+      "base": {
+        "n": 44,
+        "correct": 44,
+        "missing": 0,
+        "changes": 6,
+        "detected": 6,
+        "unavailable_changes": 0,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            38,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            6,
+            0
+          ]
+        ]
+      },
+      "learned": {
+        "n": 44,
+        "correct": 43,
+        "missing": 0,
+        "changes": 6,
+        "detected": 6,
+        "unavailable_changes": 0,
+        "gain": 0,
+        "loss": 1,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            37,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            6,
+            0
+          ]
+        ]
+      },
+      "hybrid": {
+        "n": 44,
+        "correct": 43,
+        "missing": 0,
+        "changes": 6,
+        "detected": 6,
+        "unavailable_changes": 0,
+        "gain": 0,
+        "loss": 1,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            37,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            6,
+            0
+          ]
+        ]
+      },
+      "rule": {
+        "n": 44,
+        "correct": 44,
+        "missing": 0,
+        "changes": 6,
+        "detected": 6,
+        "unavailable_changes": 0,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            38,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            6,
+            0
+          ]
+        ]
+      },
+      "fallback": {
+        "n": 44,
+        "correct": 43,
+        "missing": 0,
+        "changes": 6,
+        "detected": 6,
+        "unavailable_changes": 0,
+        "gain": 0,
+        "loss": 1,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            37,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            6,
+            0
+          ]
+        ]
+      }
+    },
+    "level": {
+      "base": {
+        "n": 3348,
+        "correct": 2502,
+        "missing": 837,
+        "changes": 0,
+        "detected": 0,
+        "unavailable_changes": 0,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            2502,
+            5,
+            837
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "learned": {
+        "n": 3348,
+        "correct": 2509,
+        "missing": 837,
+        "changes": 0,
+        "detected": 0,
+        "unavailable_changes": 0,
+        "gain": 7,
+        "loss": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            2509,
+            0,
+            837
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "hybrid": {
+        "n": 3348,
+        "correct": 2509,
+        "missing": 837,
+        "changes": 0,
+        "detected": 0,
+        "unavailable_changes": 0,
+        "gain": 7,
+        "loss": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            2509,
+            0,
+            837
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "rule": {
+        "n": 3348,
+        "correct": 2502,
+        "missing": 837,
+        "changes": 0,
+        "detected": 0,
+        "unavailable_changes": 0,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            2502,
+            5,
+            837
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "fallback": {
+        "n": 3348,
+        "correct": 3272,
+        "missing": 0,
+        "changes": 0,
+        "detected": 0,
+        "unavailable_changes": 0,
+        "gain": 770,
+        "loss": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            51,
+            3272,
+            25,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "AS1": {
+      "base": {
+        "n": 1172,
+        "correct": 879,
+        "missing": 293,
+        "changes": 0,
+        "detected": 0,
+        "unavailable_changes": 0,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            879,
+            0,
+            293
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "learned": {
+        "n": 1172,
+        "correct": 879,
+        "missing": 293,
+        "changes": 0,
+        "detected": 0,
+        "unavailable_changes": 0,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            879,
+            0,
+            293
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "hybrid": {
+        "n": 1172,
+        "correct": 879,
+        "missing": 293,
+        "changes": 0,
+        "detected": 0,
+        "unavailable_changes": 0,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            879,
+            0,
+            293
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "rule": {
+        "n": 1172,
+        "correct": 879,
+        "missing": 293,
+        "changes": 0,
+        "detected": 0,
+        "unavailable_changes": 0,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            879,
+            0,
+            293
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "fallback": {
+        "n": 1172,
+        "correct": 1113,
+        "missing": 0,
+        "changes": 0,
+        "detected": 0,
+        "unavailable_changes": 0,
+        "gain": 234,
+        "loss": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            34,
+            1113,
+            25,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "AS2": {
+      "base": {
+        "n": 1172,
+        "correct": 878,
+        "missing": 293,
+        "changes": 0,
+        "detected": 0,
+        "unavailable_changes": 0,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            878,
+            1,
+            293
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "learned": {
+        "n": 1172,
+        "correct": 879,
+        "missing": 293,
+        "changes": 0,
+        "detected": 0,
+        "unavailable_changes": 0,
+        "gain": 1,
+        "loss": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            879,
+            0,
+            293
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "hybrid": {
+        "n": 1172,
+        "correct": 879,
+        "missing": 293,
+        "changes": 0,
+        "detected": 0,
+        "unavailable_changes": 0,
+        "gain": 1,
+        "loss": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            879,
+            0,
+            293
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "rule": {
+        "n": 1172,
+        "correct": 878,
+        "missing": 293,
+        "changes": 0,
+        "detected": 0,
+        "unavailable_changes": 0,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            878,
+            1,
+            293
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "fallback": {
+        "n": 1172,
+        "correct": 1165,
+        "missing": 0,
+        "changes": 0,
+        "detected": 0,
+        "unavailable_changes": 0,
+        "gain": 287,
+        "loss": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            7,
+            1165,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "AS3": {
+      "base": {
+        "n": 344,
+        "correct": 250,
+        "missing": 86,
+        "changes": 0,
+        "detected": 0,
+        "unavailable_changes": 0,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            250,
+            4,
+            86
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "learned": {
+        "n": 344,
+        "correct": 256,
+        "missing": 86,
+        "changes": 0,
+        "detected": 0,
+        "unavailable_changes": 0,
+        "gain": 6,
+        "loss": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            256,
+            0,
+            86
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "hybrid": {
+        "n": 344,
+        "correct": 256,
+        "missing": 86,
+        "changes": 0,
+        "detected": 0,
+        "unavailable_changes": 0,
+        "gain": 6,
+        "loss": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            256,
+            0,
+            86
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "rule": {
+        "n": 344,
+        "correct": 250,
+        "missing": 86,
+        "changes": 0,
+        "detected": 0,
+        "unavailable_changes": 0,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            250,
+            4,
+            86
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "fallback": {
+        "n": 344,
+        "correct": 334,
+        "missing": 0,
+        "changes": 0,
+        "detected": 0,
+        "unavailable_changes": 0,
+        "gain": 84,
+        "loss": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            334,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "stairs": {
+      "base": {
+        "n": 72,
+        "correct": 28,
+        "missing": 18,
+        "changes": 72,
+        "detected": 28,
+        "unavailable_changes": 18,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            14,
+            13,
+            0,
+            9
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            13,
+            14,
+            9
+          ]
+        ]
+      },
+      "learned": {
+        "n": 72,
+        "correct": 31,
+        "missing": 18,
+        "changes": 72,
+        "detected": 31,
+        "unavailable_changes": 18,
+        "gain": 9,
+        "loss": 6,
+        "confusion": [
+          [
+            18,
+            9,
+            0,
+            9
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            14,
+            13,
+            9
+          ]
+        ]
+      },
+      "hybrid": {
+        "n": 72,
+        "correct": 50,
+        "missing": 18,
+        "changes": 72,
+        "detected": 50,
+        "unavailable_changes": 18,
+        "gain": 23,
+        "loss": 1,
+        "confusion": [
+          [
+            26,
+            1,
+            0,
+            9
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            24,
+            9
+          ]
+        ]
+      },
+      "rule": {
+        "n": 72,
+        "correct": 51,
+        "missing": 18,
+        "changes": 72,
+        "detected": 51,
+        "unavailable_changes": 18,
+        "gain": 23,
+        "loss": 0,
+        "confusion": [
+          [
+            26,
+            1,
+            0,
+            9
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            25,
+            9
+          ]
+        ]
+      },
+      "fallback": {
+        "n": 72,
+        "correct": 56,
+        "missing": 0,
+        "changes": 72,
+        "detected": 56,
+        "unavailable_changes": 0,
+        "gain": 29,
+        "loss": 1,
+        "confusion": [
+          [
+            26,
+            5,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            30,
+            0
+          ]
+        ]
+      }
+    },
+    "AS4": {
+      "base": {
+        "n": 72,
+        "correct": 28,
+        "missing": 18,
+        "changes": 72,
+        "detected": 28,
+        "unavailable_changes": 18,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            14,
+            13,
+            0,
+            9
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            13,
+            14,
+            9
+          ]
+        ]
+      },
+      "learned": {
+        "n": 72,
+        "correct": 31,
+        "missing": 18,
+        "changes": 72,
+        "detected": 31,
+        "unavailable_changes": 18,
+        "gain": 9,
+        "loss": 6,
+        "confusion": [
+          [
+            18,
+            9,
+            0,
+            9
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            14,
+            13,
+            9
+          ]
+        ]
+      },
+      "hybrid": {
+        "n": 72,
+        "correct": 50,
+        "missing": 18,
+        "changes": 72,
+        "detected": 50,
+        "unavailable_changes": 18,
+        "gain": 23,
+        "loss": 1,
+        "confusion": [
+          [
+            26,
+            1,
+            0,
+            9
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            24,
+            9
+          ]
+        ]
+      },
+      "rule": {
+        "n": 72,
+        "correct": 51,
+        "missing": 18,
+        "changes": 72,
+        "detected": 51,
+        "unavailable_changes": 18,
+        "gain": 23,
+        "loss": 0,
+        "confusion": [
+          [
+            26,
+            1,
+            0,
+            9
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            25,
+            9
+          ]
+        ]
+      },
+      "fallback": {
+        "n": 72,
+        "correct": 56,
+        "missing": 0,
+        "changes": 72,
+        "detected": 56,
+        "unavailable_changes": 0,
+        "gain": 29,
+        "loss": 1,
+        "confusion": [
+          [
+            26,
+            5,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            30,
+            0
+          ]
+        ]
+      }
+    },
+    "lift": {
+      "base": {
+        "n": 24,
+        "correct": 18,
+        "missing": 6,
+        "changes": 24,
+        "detected": 18,
+        "unavailable_changes": 6,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            9,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            9,
+            3
+          ]
+        ]
+      },
+      "learned": {
+        "n": 24,
+        "correct": 11,
+        "missing": 6,
+        "changes": 24,
+        "detected": 11,
+        "unavailable_changes": 6,
+        "gain": 0,
+        "loss": 7,
+        "confusion": [
+          [
+            4,
+            5,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            7,
+            3
+          ]
+        ]
+      },
+      "hybrid": {
+        "n": 24,
+        "correct": 18,
+        "missing": 6,
+        "changes": 24,
+        "detected": 18,
+        "unavailable_changes": 6,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            9,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            9,
+            3
+          ]
+        ]
+      },
+      "rule": {
+        "n": 24,
+        "correct": 18,
+        "missing": 6,
+        "changes": 24,
+        "detected": 18,
+        "unavailable_changes": 6,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            9,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            9,
+            3
+          ]
+        ]
+      },
+      "fallback": {
+        "n": 24,
+        "correct": 18,
+        "missing": 0,
+        "changes": 24,
+        "detected": 18,
+        "unavailable_changes": 0,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            9,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            9,
+            0
+          ]
+        ]
+      }
+    },
+    "AS5": {
+      "base": {
+        "n": 24,
+        "correct": 18,
+        "missing": 6,
+        "changes": 24,
+        "detected": 18,
+        "unavailable_changes": 6,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            9,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            9,
+            3
+          ]
+        ]
+      },
+      "learned": {
+        "n": 24,
+        "correct": 11,
+        "missing": 6,
+        "changes": 24,
+        "detected": 11,
+        "unavailable_changes": 6,
+        "gain": 0,
+        "loss": 7,
+        "confusion": [
+          [
+            4,
+            5,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            7,
+            3
+          ]
+        ]
+      },
+      "hybrid": {
+        "n": 24,
+        "correct": 18,
+        "missing": 6,
+        "changes": 24,
+        "detected": 18,
+        "unavailable_changes": 6,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            9,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            9,
+            3
+          ]
+        ]
+      },
+      "rule": {
+        "n": 24,
+        "correct": 18,
+        "missing": 6,
+        "changes": 24,
+        "detected": 18,
+        "unavailable_changes": 6,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            9,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            9,
+            3
+          ]
+        ]
+      },
+      "fallback": {
+        "n": 24,
+        "correct": 18,
+        "missing": 0,
+        "changes": 24,
+        "detected": 18,
+        "unavailable_changes": 0,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            9,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            9,
+            0
+          ]
+        ]
+      }
+    },
+    "AS6": {
+      "base": {
+        "n": 660,
+        "correct": 495,
+        "missing": 165,
+        "changes": 0,
+        "detected": 0,
+        "unavailable_changes": 0,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            495,
+            0,
+            165
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "learned": {
+        "n": 660,
+        "correct": 495,
+        "missing": 165,
+        "changes": 0,
+        "detected": 0,
+        "unavailable_changes": 0,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            495,
+            0,
+            165
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "hybrid": {
+        "n": 660,
+        "correct": 495,
+        "missing": 165,
+        "changes": 0,
+        "detected": 0,
+        "unavailable_changes": 0,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            495,
+            0,
+            165
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "rule": {
+        "n": 660,
+        "correct": 495,
+        "missing": 165,
+        "changes": 0,
+        "detected": 0,
+        "unavailable_changes": 0,
+        "gain": 0,
+        "loss": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            495,
+            0,
+            165
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "fallback": {
+        "n": 660,
+        "correct": 660,
+        "missing": 0,
+        "changes": 0,
+        "detected": 0,
+        "unavailable_changes": 0,
+        "gain": 165,
+        "loss": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            660,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    }
+  }
+}
