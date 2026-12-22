@@ -132,9 +132,11 @@ def main():
         print(k,a['pass3'],a['pass5'],a['floor_count'],a['changes_joint'],a['median_m'],a['p90_m'])
     path=HERE/'metrics.json'
     if path.is_file():
-        if json.loads(path.read_text('utf8'))!=report:
+        prior=json.loads(path.read_text('utf8'))
+        # A new source version must reproduce every existing measurement and comparison.
+        if set(prior)!=set(report) or any(prior[k]!=report[k] for k in prior if k not in ('code','score')):
             raise ValueError('Previous aggregate drift')
-    else:
+    if not path.is_file() or prior!=report:
         path.write_text(json.dumps(report,indent=2,allow_nan=False)+'\n','utf8',newline='\n')
 
 

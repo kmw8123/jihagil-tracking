@@ -46,7 +46,7 @@
 
 ## 재현
 
-저장소 루트에서 JIHAGIL_DATA를 동기화하지 않는 외부 비공개 폴더로 지정한다. 기존 IPIN 훈련·개발 검증 전처리, 회전벡터, 훈련 지도와 모델 파일이 필요하다. 독립 시험 자료는 필요하지 않다. 환경은 한 스레드로 제한했다.
+저장소 루트에서 JIHAGIL_DATA를 동기화하지 않는 외부 비공개 폴더로 지정한다. 기존 IPIN 훈련·개발 검증 전처리, 회전벡터, 훈련 지도와 모델 파일이 필요하다. 독립 시험 자료는 필요하지 않다. 재생은 작업자 세 개를 쓰고 작업자마다 수치 연산은 한 스레드로 제한했다. 개별 추정은 Windows에서는 LOCALAPPDATA 아래 Jihagil/recorder-channels02에 남긴다. 텍스트 의존 파일은 줄바꿈을 LF로 통일해 해시를 계산하고 가중치와 예측 파일은 원본 바이트를 그대로 검사한다.
 
 ```sh
 python -B -W error::RuntimeWarning -m unittest tests.test_recorder_channels

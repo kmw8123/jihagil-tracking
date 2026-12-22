@@ -10,7 +10,10 @@ VISIT=ROOT/'visit_signal'
 
 
 def digest(path):
-    return hashlib.sha256(path.read_bytes()).hexdigest()
+    data=path.read_bytes()
+    if path.suffix in ('.py','.md','.json'):
+        data=data.replace(b'\r\n',b'\n')
+    return hashlib.sha256(data).hexdigest()
 
 
 def load(path):
@@ -122,7 +125,22 @@ def main():
             else:
                 ref=stable['modes'][m]['scores']['brake'] if m in stable['modes'] else prev['guard']
                 check(all(d['scores']['corrected'][k]==ref[k] for k in ('pass3','pass5','floor_count','changes_joint')),'Motion input')
-    print('Verified 311 training walks, pooled and single visit scores, sensor and display comparisons.')
+    bins=load(HERE/'strata.json')
+    for k,v in [('code','strata.py'),('plan','STRATA.md'),('motion','motion.json')]:
+        check(bins['source'][k]==digest(HERE/v),'Group version '+k)
+    check(bins['source']['source']==smooth['source'],'Group scoring input')
+    groups=bins['groups']
+    for k,n in [('all',691),('hand_protocol',260),('no_pressure',144),('below_zero',20),('new_place',6),('transition',98)]:
+        check(groups[k]['total']==n,'Cohort '+k)
+    check(groups['gap30']['total']<=groups['gap5']['total'],'Reception intervals')
+    check(groups['below_gap30']['total']<=min(groups['gap30']['total'],20),'Low levels')
+    for name,m,kind in [('both','both','baseline'),('rotation','rotation','baseline'),
+            ('both_mag','both','corrected'),('rotation_mag','rotation','corrected'),('radio','full','corrected')]:
+        check(groups['all']['scores'][name]==smooth['modes'][m]['scores'][kind],'Whole study')
+        for k,l in [('below_zero','other_levels'),('gnss5','gap5')]:
+            for val in ('references','pass5','floor_count','pass3','changes_joint'):
+                check(groups[k]['scores'][name][val]+groups[l]['scores'][name][val]==groups['all']['scores'][name][val],'Partition '+val)
+    print('Verified 311 training walks, pooled scores, sensor and display comparisons, and strata.')
 
 
 if __name__=='__main__':

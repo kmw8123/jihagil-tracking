@@ -79,6 +79,21 @@ class Scope(unittest.TestCase):
 
 
 class Scoring(unittest.TestCase):
+    def test_line_endings_and_binary_artifacts(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from magnetic_visits.verify import digest
+        with TemporaryDirectory() as folder:
+            for ext in ('.py','.json','.md','.npz'):
+                a=Path(folder)/('a'+ext)
+                b=Path(folder)/('b'+ext)
+                a.write_bytes(b'row1\r\nrow2\r\n')
+                b.write_bytes(b'row1\nrow2\n')
+                self.assertEqual(replay.content_hash(a),digest(a))
+                self.assertEqual(replay.content_hash(a)==replay.content_hash(b),ext!='.npz')
+                b.write_bytes(b'row1\nrow3\n')
+                self.assertNotEqual(replay.content_hash(a),replay.content_hash(b))
+
     def test_failures_remain(self):
         clock=np.array([.5,1.,1.5,2.])
         trail=np.array([[3.,4.,0.],[0.,0.,1.],[np.nan,np.nan,np.nan],[0.,0.,0.]])

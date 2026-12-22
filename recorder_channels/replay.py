@@ -3,7 +3,8 @@ import os
 for k in ('OMP_NUM_THREADS','MKL_NUM_THREADS','OPENBLAS_NUM_THREADS','BLIS_NUM_THREADS'):
     os.environ[k]='1'
 from pathlib import Path
-import json
+import json,hashlib
+from concurrent.futures import ProcessPoolExecutor
 from functools import lru_cache
 import numpy as np
 from threadpoolctl import threadpool_limits
@@ -25,7 +26,7 @@ N={'2018':15,'2019':9,'2020':13,'2022':24,'2025':2}
 MODES={'default':(False,False),'gps':(True,False),
        'rotation':(False,True),'both':(True,True)}
 CHANNELS=('ACCE','GYRO','PRES','GNSS','AHRS')
-OUT=LOCAL/'recorder-channels01'
+OUT=Path(os.environ.get('LOCALAPPDATA',Path.home()/'.cache'))/'Jihagil'/'recorder-channels02'
 
 
 def source(year,i):
@@ -131,6 +132,12 @@ def file(year,i):
     return OUT/f'{year}-{i}.npz'
 
 
+def content_hash(path):
+    if path.suffix in ('.py','.md','.json'):
+        return hashlib.sha256(path.read_bytes().replace(b'\r\n',b'\n')).hexdigest()
+    return sha(path)
+
+
 def signature():
     paths=('recorder_channels/replay.py','recorder_channels/PLAN.md','tracking/motion.py',
            'tracking/attitude.py','tracking/filter.py','tracking/evaluate.py','tracking/train.py',
@@ -141,26 +148,33 @@ def signature():
            'floorflow/teacher_v3.json','floorflow/decision_v3.json','floorflow/trees.json',
            'floors/linear_2022.json','models/ipin2025/speed.npz','heading_drift/rank.npz',
            'paired/validation_xy.json','compass/velocity.npz')
-    return {k:sha(ROOT/k) for k in paths}
+    return {k:content_hash(ROOT/k) for k in paths}
+
+
+def worker(item):
+    year,i=item
+    with threadpool_limits(limits=1):
+        s,data=record(year,i)
+        t,views,count=run(year,s,data,i==0)
+        dest=file(year,i)
+        np.savez(dest,**views,t=t,**count)
+        return dest.name,sha(dest),len(t),count['checks']
 
 
 def main():
     if LOCAL.resolve().is_relative_to(ROOT) or OUT.resolve().is_relative_to(ROOT):
         raise ValueError('Private cache outside the repository required')
     src=signature()
-    OUT.mkdir(exist_ok=True)
+    OUT.mkdir(parents=True,exist_ok=True)
     log=dict(source=src,files={},ticks=0,checks=0)
-    for year,n in N.items():
-        for i in range(n):
-            s,data=record(year,i)
-            t,views,count=run(year,s,data,i==0)
-            dest=file(year,i)
-            np.savez(dest,**views,t=t,**count)
-            log['ticks']+=len(t)
-            log['checks']+=count['checks']
-            log['files'][dest.name]=sha(dest)
-            if i%5==0:
-                print(year,len(log['files']),log['ticks'],flush=True)
+    items=[(y,i) for y,n in N.items() for i in range(n)]
+    with ProcessPoolExecutor(max_workers=3) as pool:
+        for name,digest,n,checks in pool.map(worker,items):
+            log['ticks']+=n
+            log['checks']+=checks
+            log['files'][name]=digest
+            if len(log['files'])%8==0:
+                print('walks',len(log['files']),log['ticks'],flush=True)
     if (len(log['files'])!=63 or log['ticks']!=56533 or log['checks']!=20 or signature()!=src):
         raise ValueError('Changed source or coverage')
     (OUT/'manifest.json').write_text(json.dumps(log,allow_nan=False),'utf8')

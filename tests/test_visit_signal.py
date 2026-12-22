@@ -151,6 +151,13 @@ class Follow(unittest.TestCase):
         self.assertTrue(a['wifi'][1].any())
         self.assertFalse(a['wifi'][3:].any())
 
+    def test_gnss_cutoff(self):
+        from magnetic_visits.strata import recent
+        stamp=np.array([1.,2.,7.,7.01,8.,9.,10.])
+        gps=np.array([[2.,0.,0.,50.],[3.,0.,0.,51.],[7.,0.,0.,0.],[10.,0.,0.,5.]])
+        np.testing.assert_array_equal(recent(stamp,gps,5.),[False,True,True,False,False,False,True])
+        self.assertFalse(recent(stamp,gps[:0],5.).any())
+
     def test_aggregates(self):
         import contextlib,io
         from magnetic_visits import verify
