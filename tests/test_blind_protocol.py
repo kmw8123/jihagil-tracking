@@ -31,6 +31,13 @@ class ProtocolTests(unittest.TestCase):
             list(layout.markers([b'9,41,2,0\n', b'10,2,41,1\n']))
         self.assertEqual(len(layout.CASES), 10)
 
+    def test_official_app_epoch(self):
+        rows = list(layout.markers([b'1515688724000,-1,45,1,1',
+                                    b'1515688786500,-1,45,0,2']))
+        self.assertEqual([r[0] for r in rows], [0., 62.5])
+        with self.assertRaises(ValueError):
+            next(layout.markers([b'1800000000000,-1,45,0']))
+
     def test_measurements_only(self):
         blob = b'POSI;3\nWIFI;2\nPOSI;2\n#GPS\nACCE;5\nGARBAGE;7\n'
         self.assertEqual(layout.ROWS.findall(blob), [b'WIFI;2', b'ACCE;5'])

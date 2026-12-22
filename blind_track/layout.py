@@ -34,6 +34,12 @@ def markers(lines):
         if order is None and ('timestamp' in line.lower() or 'latitude' in line.lower()):
             continue
         t, a, b, f, *_ = map(float, re.split(r'[;,\s]+', line))
+        # IPIN 2018, 03-Evaluation_alternative/evaluate2018.m,
+        # indexestoinject. The competition specifies the app epoch in ms.
+        if t >= 1e12:
+            t = (t - 1515688724000) / 1000.
+            if not 0 <= t < 86400:
+                raise ValueError('Unexpected release epoch')
         if order is None:
             order = (a > b)
         lat, lon = (a, b) if order else (b, a)
