@@ -16,7 +16,10 @@ HEADERS={'acc':IMU,'gyro':IMU,
          'modes':('t_ns','carry','motion')}
 SENSORS=('acc','gyro','baro','gps')
 _HEADERS_V2={**HEADERS,'rotation':IMU}
-_FORMATS={'jihagil.recorder.v1':HEADERS,'jihagil.recorder.v2':_HEADERS_V2}
+_HEADERS_V3={**HEADERS,'magnetic':IMU}
+_HEADERS_V3_ROT={**_HEADERS_V2,'magnetic':IMU}
+_FORMATS={'jihagil.recorder.v1':HEADERS,'jihagil.recorder.v2':_HEADERS_V2,
+          'jihagil.recorder.v3':_HEADERS_V3}
 VOCAB={'kind':'waypoint entrance gate connector_entry landing platform turn'.split(),
        'carry':'hand pocket other'.split(),
        'motion':'walk run still stairs escalator elevator other'.split()}
@@ -30,6 +33,13 @@ class Measurement(NamedTuple):
     quality: float
 
 
+def _headers(meta):
+    # Rotation is independent of magnetometer consent. Both variants require magnetic.csv.
+    if meta.get('schema')=='jihagil.recorder.v3' and 'rotation' in meta['channels']:
+        return _HEADERS_V3_ROT
+    return _FORMATS.get(meta.get('schema'))
+
+
 def _metadata(z):
     names=z.namelist()
     if names.count('meta.json')!=1:
@@ -37,13 +47,24 @@ def _metadata(z):
     if z.getinfo('meta.json').file_size>8192:
         raise ValueError('Invalid metadata size')
     m=json.loads(z.read('meta.json'))
-    headers=_FORMATS.get(m.get('schema'))
+    if not isinstance(m,dict) or not isinstance(m.get('channels'),dict):
+        raise ValueError('Invalid recording metadata')
+    headers=_headers(m)
     if headers is None or m.get('clock')!='elapsedRealtimeNanos_relative':
         raise ValueError('Unknown format or clock')
     if sorted(names)!=sorted(['meta.json']+[key+'.csv' for key in headers]):
         raise ValueError('Invalid member list or duplicate')
-    if not isinstance(m.get('channels'),dict) or set(m['channels'])!=set(headers):
+    if set(m['channels'])!=set(headers):
         raise ValueError('Metadata channel mismatch')
+    if 'magnetic' in headers:
+        stats=m['channels']['magnetic']
+        if (not isinstance(stats,dict) or stats.get('state') not in
+                ('WAIT','ON','ABSENT','FAILED','NO_PERMISSION')):
+            raise ValueError('Invalid magnetic sensor state')
+        if (any(type(stats.get(k)) is not int or stats[k]<0 for k in ('count','rejected','max_gap_ns'))
+                or type(stats.get('last_ns')) is not int
+                or (stats['state']=='ON')!=(stats['count']>0)):
+            raise ValueError('Invalid magnetic sensor statistics')
     if m.get('complete') is not True:
         raise ValueError('Incomplete recording')
     if type(m.get('duration_ns')) is not int or m['duration_ns']<0:
@@ -53,10 +74,10 @@ def _metadata(z):
 
 def _rows(z,meta,channel):
     stats=meta['channels'][channel]
-    header=_FORMATS[meta['schema']][channel]
-    is_input=channel in SENSORS or channel=='rotation'
+    header=_headers(meta)[channel]
+    is_input=channel in SENSORS or channel in ('rotation','magnetic')
     t0=a0=-1
-    cnt=0
+    cnt=max_gap=0
     with z.open(channel+'.csv') as raw:
         rows=csv.reader(io.TextIOWrapper(raw,encoding='utf-8',newline=''))
         if tuple(next(rows,[]))!=header:
@@ -81,6 +102,11 @@ def _rows(z,meta,channel):
                     raise ValueError('Invalid barometer')
                 if channel=='rotation' and sum(v*v for v in vals)>=1.003:
                     raise ValueError('Invalid rotation vector')
+                if channel=='magnetic':
+                    if not quality.is_integer() or not -(2**31)<=quality<2**31:
+                        raise ValueError('Invalid magnetic accuracy flag')
+                    if t0>=0:
+                        max_gap=max(max_gap,t-t0)
                 a0=a
                 yield Measurement(a,t,channel,vals,quality)
             else:
@@ -95,15 +121,19 @@ def _rows(z,meta,channel):
             t0=t
     if cnt!=stats['count'] or t0!=stats['last_ns']:
         raise ValueError('Incomplete records in '+channel)
+    if channel=='magnetic' and max_gap!=stats['max_gap_ns']:
+        raise ValueError('Magnetic clock gap mismatch')
 
 
-def iter_inputs(path, *, include_rotation=False):
-    """Merge only sensors by reception time. The optional v2 stream is opt-in."""
+def iter_inputs(path, *, include_rotation=False, include_magnetic=False):
+    """Merge by receipt time. Rotation and magnetic field are independent opt-ins."""
     with zipfile.ZipFile(path) as z:
         m=_metadata(z)
         channels=SENSORS
         if include_rotation and 'rotation' in m['channels']:
             channels+=('rotation',)
+        if include_magnetic and 'magnetic' in m['channels']:
+            channels+=('magnetic',)
         yield from heapq.merge(*(_rows(z,m,key) for key in channels))
 
 
@@ -117,8 +147,8 @@ def reference_only(path):
 def validate(path):
     with zipfile.ZipFile(path) as z:
         m=_metadata(z)
-        headers=_FORMATS[m['schema']]
-        sensors=SENSORS+(('rotation',) if 'rotation' in headers else ())
+        headers=_headers(m)
+        sensors=SENSORS+tuple(k for k in ('rotation','magnetic') if k in headers)
         for channel in headers:
             for _ in _rows(z,m,channel):
                 pass

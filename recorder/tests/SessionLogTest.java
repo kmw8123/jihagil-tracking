@@ -17,6 +17,8 @@ public final class SessionLogTest {
         assert !s.imu(ACC,1,1,Float.NaN,2f,3f,3);
         assert !s.rotation(1,1,new float[]{0,0,0},3);
         assert s.stats[ROT].state==State.DISABLED;
+        assert !s.magnetic(1,1,new float[]{11,22,33},3);
+        assert s.stats[MAG].state==State.DISABLED&&!new File(folder,"magnetic.csv").exists();
         assert !s.pressure(1,2,Float.NEGATIVE_INFINITY,3);
         assert !s.pressure(1,2,0f,3);
         assert !s.gps(0,2,39,181,2f);
@@ -53,6 +55,8 @@ public final class SessionLogTest {
         SessionLog.export(folder,new FileOutputStream(new File(args[0],"nogps.zip")));
         assert discard(folder);
         SessionLog pose=new SessionLog(folder,0,0,true);
+        assert !pose.magnetic(1,1,new float[]{11,22,33},3);
+        assert pose.stats[MAG].state==State.DISABLED&&!new File(folder,"magnetic.csv").exists();
         pose.stats[GPS].state=State.DISABLED;
         assert pose.rotation(0,ms(2),new float[]{0,0,0},0);
         assert pose.imu(ACC,ms(1),ms(3),1f,2f,9.8f,2);
@@ -75,6 +79,47 @@ public final class SessionLogTest {
             assert empty.gps(ms(5),ms(15),1.1,2.2,8f);
             empty.finish(ms(1000),false,false);
             SessionLog.export(folder,new FileOutputStream(new File(args[0],state.name()+".zip")));
+            assert discard(folder);
+        }
+        for(boolean rotate:new boolean[]{false,true}){
+            SessionLog field=new SessionLog(folder,0,0,rotate,true);
+            field.stats[GPS].state=State.DISABLED;
+            assert field.stats[MAG].state==State.WAIT;
+            assert !field.magnetic(-1,0,new float[]{1,2,3},1);
+            assert !field.magnetic(0,1,null,1);
+            assert !field.magnetic(0,1,new float[]{1,2},1);
+            assert !field.magnetic(0,1,new float[]{Float.NaN,1,0},1);
+            assert !field.magnetic(0,1,new float[]{0,Float.NEGATIVE_INFINITY,0},1);
+            assert !field.magnetic(0,1,new float[]{0,1,Float.POSITIVE_INFINITY},1);
+            assert !field.magnetic(1,0,new float[]{0,1,2},1);
+            float[] value={12f,-16f,15f};
+            for(int j=0;j<100;j++){
+                long t=ms(20L*j);
+                assert field.imu(ACC,t,t+ms(1),0,0,9.81f,3);
+                assert field.imu(GYRO,t,t+ms(2),0,0,0,3);
+                assert field.magnetic(t,t+ms(8),value,j==0?-1:3);
+                assert field.rotation(t,t+ms(4),new float[]{0,0,0},3)==rotate;
+            }
+            assert !field.magnetic(ms(1980),ms(1989),value,3);
+            assert !field.magnetic(ms(1981),ms(1987),value,3);
+            assert field.magnetic(ms(2000),ms(2500),new float[]{-20,30,40},2);
+            assert field.magnetic(ms(2020),ms(2521),new float[]{20,30,-40},0);
+            assert field.stats[MAG].count==102&&field.stats[MAG].rejected==9;
+            assert field.stats[MAG].maxGap==ms(20);
+            field.point(ms(2600),2,3);
+            field.finish(ms(3000),true,false);
+            assert !field.magnetic(ms(3000),ms(3001),value,3);
+            SessionLog.export(folder,new FileOutputStream(new File(args[0],rotate?"both.zip":"field.zip")));
+            assert discard(folder);
+        }
+        for(State state:new State[]{State.ABSENT,State.WAIT,State.FAILED}){
+            SessionLog missing=new SessionLog(folder,0,0,true,true);
+            missing.stats[MAG].state=state;
+            missing.stats[GPS].state=State.DISABLED;
+            assert missing.rotation(0,ms(4),new float[]{0,0,0},3);
+            assert missing.imu(ACC,0,ms(1),0,0,9.81f,3);
+            missing.finish(ms(1000),false,false);
+            SessionLog.export(folder,new FileOutputStream(new File(args[0],"field-"+state.name()+".zip")));
             assert discard(folder);
         }
         SessionLog bad=new SessionLog(folder,0,0);

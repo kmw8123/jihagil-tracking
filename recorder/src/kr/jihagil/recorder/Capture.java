@@ -35,6 +35,7 @@ final class Capture implements SensorEventListener, LocationListener {
         listen(GYRO,Sensor.TYPE_GYROSCOPE);
         listen(BARO,Sensor.TYPE_PRESSURE);
         if(log.rotationEnabled)listen(ROT,Sensor.TYPE_ROTATION_VECTOR);
+        if(log.magneticEnabled)listen(MAG,Sensor.TYPE_MAGNETIC_FIELD);
         Stats g=log.stats[GPS];
         try{
             if(!recordGps)g.state=State.DISABLED;
@@ -73,6 +74,8 @@ final class Capture implements SensorEventListener, LocationListener {
                     log.pressure(t,recv,v[0],e.accuracy);break;
                 case Sensor.TYPE_ROTATION_VECTOR:
                     log.rotation(t,recv,v,e.accuracy);break;
+                case Sensor.TYPE_MAGNETIC_FIELD:
+                    log.magnetic(t,recv,v,e.accuracy);break;
             }
         }catch(IOException problem){fail();}
     }
