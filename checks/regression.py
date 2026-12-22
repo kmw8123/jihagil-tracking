@@ -1,0 +1,12 @@
+"""Offline checks for a fresh clone. No network, private recordings or Android SDK required."""
+import subprocess,sys
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+SUITES=["checks.test_tracking","checks.test_guard","carry.test_runtime","carry_transfer.test_transfer","carry_transfer.test_positions","heading.test_heading","checks.test_gnss","checks.test_indoor24","discovery.check2019","indoor_geometry.test_geometry","azimuth.test_azimuth","heading_prior.test_diagnose","joint_eval.test_metrics","checks.test_compass","diagnostics.test_check_imu","vertical_modes.check","multifloor_heading.test_track","resilience.test_fallback"]
+def main():
+    for cmd in [['unittest',*SUITES],['vertical_modes.audit']]:
+        subprocess.run([sys.executable,'-B','-m',*cmd],cwd=ROOT,check=True)
+    from checks.chart import build
+    if build()!=(ROOT/'docs/duration.svg').read_text('utf8'):
+        raise ValueError('Regenerate docs/duration.svg with python -B -m checks.chart')
+if __name__=='__main__':main()
