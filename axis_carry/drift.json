@@ -1,0 +1,732 @@
+{
+  "source": {
+    "axis_carry/PLAN.md": "37c650160c6cac840746bcf75ae20793dd923b34ec28639683f4d816a06a611b",
+    "axis_carry/study.py": "46d92749d7a1225332e60a322114f547d671e807ba5fb00e4bff15f213a2a54e",
+    "axis_walk/bearing.py": "1f9832c4510f2564c599656f267530a6f14aace57b2dac0bfbab6ae56aab5bcf",
+    "axis_walk/bearing.json": "200aa0d3dc37e4d93b5670296cccd46df2e1e419185981a43a6e1d0ea49c0b19",
+    "carry_vector/experiment.py": "a0de401d17b09ddb160b686fc7ce5e2da1dccb988cf57453101bc1e51d97dd9a",
+    "carry_vector/metrics.json": "1f0bf2d5c5f82166691c38517db79b7996c4626bf8325b5886c22cfc05c069fa",
+    "carry_evidence/running.py": "605c3de38518950b3b0ab3830de986438163d42ac2c0aab6bf8801722e393c6a",
+    "carry_evidence/manifest.json": "32be4149d93e549047b349c344e3dc7fd509dca46ce6b1fde580bab524beb0bd",
+    "carry_field/study.py": "b310f54333d8f9ed9f8bd013410273a11bf6314772495864cdd09978ce654f46",
+    "field_turn/inertial.py": "7f31fd5fbfad169e6ce8b6e61fc719e16586ab40259218ac8cb0222a6efd4e6c",
+    "carry_distance/model.py": "58c97883f33734d2d4fbd73c634bfc333d65efdd3b65367ef81c787998c03191",
+    "carry/motion.py": "03fe2e1180d5b77d1884458ffb2401ce290cdbfbb277da04dc46edefe3365907",
+    "carry_motion/full.json": "431e17eb820a55e7be3a59634397a5ddfae1fd73a1d1ae7b1909249e034ce706",
+    "run_motion/source.py": "3bff891fdef53e53ad39b92774a2481e99fe0b903b8ad494e824096a8ad7762c",
+    "tracking/motion.py": "214e2933225dd4000bcd910ebb5092fc58520e4ffb584163b2edb3f434c25afe",
+    "axis_carry/results.json": "c805e6b392401aadf8e57147a89c206157bebdc4cf8f0afd191983244f058d39",
+    "axis_carry/DRIFT.md": "e36bd7722f2f5b83d07a7799445d5bd122f40d0f7d9f6b5016ebbb3ec7bd20fe",
+    "axis_carry/drift.py": "cae1dd0378918184cebfd0e582aeea6757290a5b9e92ee8fcd010295d393b1c1"
+  },
+  "oxiod": {
+    "running": {
+      "position": {
+        "n": 3100,
+        "drift_gain": {
+          "missing": 0,
+          "none": 1683,
+          "partial": 1417,
+          "full": 0
+        },
+        "errors_m": {
+          "gyro": {
+            "mae": 6.76795,
+            "median": 6.89878,
+            "p90": 11.64572,
+            "within3": 668,
+            "pct3": 21.548,
+            "within5": 1067,
+            "pct5": 34.419,
+            "gain_logs": 0
+          },
+          "screen": {
+            "mae": 7.15087,
+            "median": 7.11952,
+            "p90": 12.60679,
+            "within3": 571,
+            "pct3": 18.419,
+            "within5": 1002,
+            "pct5": 32.323,
+            "gain_logs": 0
+          },
+          "best_axis": {
+            "mae": 6.86275,
+            "median": 6.96253,
+            "p90": 11.84658,
+            "within3": 667,
+            "pct3": 21.516,
+            "within5": 1060,
+            "pct5": 34.194,
+            "gain_logs": 0
+          },
+          "bearing": {
+            "mae": 8.22414,
+            "median": 7.64131,
+            "p90": 15.92204,
+            "within3": 618,
+            "pct3": 19.935,
+            "within5": 1063,
+            "pct5": 34.29,
+            "gain_logs": 3
+          },
+          "bearing_gyro": {
+            "mae": 6.63904,
+            "median": 6.47934,
+            "p90": 11.752,
+            "within3": 674,
+            "pct3": 21.742,
+            "within5": 1120,
+            "pct5": 36.129,
+            "gain_logs": 3
+          },
+          "field_gyro": {
+            "mae": 6.69886,
+            "median": 6.71419,
+            "p90": 11.57334,
+            "within3": 691,
+            "pct3": 22.29,
+            "within5": 1128,
+            "pct5": 36.387,
+            "gain_logs": 3
+          },
+          "adaptive": {
+            "mae": 6.7801,
+            "median": 6.92026,
+            "p90": 11.67058,
+            "within3": 706,
+            "pct3": 22.774,
+            "within5": 1073,
+            "pct5": 34.613,
+            "gain_logs": 3
+          },
+          "stationary": {
+            "mae": 2.14943,
+            "median": 2.16437,
+            "p90": 3.34997,
+            "within3": 2578,
+            "pct3": 83.161,
+            "within5": 3080,
+            "pct5": 99.355,
+            "gain_logs": 5
+          }
+        },
+        "periods": {
+          "early": {
+            "n": 150,
+            "angle_n": 149,
+            "scores": {
+              "gyro": {
+                "xy_mae": 1.05708,
+                "yaw_mae": 15.8664
+              },
+              "screen": {
+                "xy_mae": 1.03809,
+                "yaw_mae": 16.31707
+              },
+              "best_axis": {
+                "xy_mae": 1.0572,
+                "yaw_mae": 15.97521
+              },
+              "bearing": {
+                "xy_mae": 1.25871,
+                "yaw_mae": 19.83926
+              },
+              "bearing_gyro": {
+                "xy_mae": 1.14368,
+                "yaw_mae": 21.34064
+              },
+              "field_gyro": {
+                "xy_mae": 1.26411,
+                "yaw_mae": 23.67114
+              },
+              "adaptive": {
+                "xy_mae": 1.04958,
+                "yaw_mae": 17.15111
+              }
+            }
+          },
+          "middle": {
+            "n": 450,
+            "angle_n": 443,
+            "scores": {
+              "gyro": {
+                "xy_mae": 2.74974,
+                "yaw_mae": 17.08475
+              },
+              "screen": {
+                "xy_mae": 2.79648,
+                "yaw_mae": 17.91699
+              },
+              "best_axis": {
+                "xy_mae": 2.75652,
+                "yaw_mae": 17.15688
+              },
+              "bearing": {
+                "xy_mae": 3.45884,
+                "yaw_mae": 21.77051
+              },
+              "bearing_gyro": {
+                "xy_mae": 2.86077,
+                "yaw_mae": 25.86677
+              },
+              "field_gyro": {
+                "xy_mae": 2.99622,
+                "yaw_mae": 27.89163
+              },
+              "adaptive": {
+                "xy_mae": 2.80617,
+                "yaw_mae": 19.17732
+              }
+            }
+          },
+          "late": {
+            "n": 2500,
+            "angle_n": 2403,
+            "scores": {
+              "gyro": {
+                "xy_mae": 7.83389,
+                "yaw_mae": 21.49939
+              },
+              "screen": {
+                "xy_mae": 8.30143,
+                "yaw_mae": 21.89552
+              },
+              "best_axis": {
+                "xy_mae": 7.95021,
+                "yaw_mae": 21.58165
+              },
+              "bearing": {
+                "xy_mae": 9.49982,
+                "yaw_mae": 21.93412
+              },
+              "bearing_gyro": {
+                "xy_mae": 7.64885,
+                "yaw_mae": 26.03621
+              },
+              "field_gyro": {
+                "xy_mae": 7.69142,
+                "yaw_mae": 28.46066
+              },
+              "adaptive": {
+                "xy_mae": 7.83923,
+                "yaw_mae": 22.95127
+              }
+            }
+          }
+        }
+      },
+      "adaptive_intervals": {
+        "1": {
+          "vector_m": {
+            "mae": 0.51264,
+            "p90": 0.92662
+          },
+          "angle_deg": {
+            "mae": 22.1045,
+            "p90": 43.05302
+          },
+          "vector_gain_logs": 1
+        },
+        "3": {
+          "vector_m": {
+            "mae": 1.16706,
+            "p90": 2.13033
+          },
+          "angle_deg": {
+            "mae": 22.43856,
+            "p90": 43.98565
+          },
+          "vector_gain_logs": 1
+        },
+        "5": {
+          "vector_m": {
+            "mae": 1.34868,
+            "p90": 2.56443
+          },
+          "angle_deg": {
+            "mae": 24.49254,
+            "p90": 47.90267
+          },
+          "vector_gain_logs": 1
+        }
+      },
+      "adaptive_turn_deg": {
+        "mae": 8.1555,
+        "p90": 17.25417
+      }
+    },
+    "handheld": {
+      "position": {
+        "n": 1299,
+        "drift_gain": {
+          "missing": 0,
+          "none": 288,
+          "partial": 482,
+          "full": 529
+        },
+        "errors_m": {
+          "gyro": {
+            "mae": 2.34528,
+            "median": 1.91768,
+            "p90": 4.85803,
+            "within3": 896,
+            "pct3": 68.976,
+            "within5": 1186,
+            "pct5": 91.301,
+            "gain_logs": 0
+          },
+          "screen": {
+            "mae": 2.37373,
+            "median": 1.9948,
+            "p90": 4.79429,
+            "within3": 898,
+            "pct3": 69.13,
+            "within5": 1188,
+            "pct5": 91.455,
+            "gain_logs": 3
+          },
+          "best_axis": {
+            "mae": 2.34758,
+            "median": 1.9313,
+            "p90": 4.86,
+            "within3": 895,
+            "pct3": 68.899,
+            "within5": 1187,
+            "pct5": 91.378,
+            "gain_logs": 3
+          },
+          "bearing": {
+            "mae": 3.12135,
+            "median": 2.12679,
+            "p90": 7.03327,
+            "within3": 809,
+            "pct3": 62.279,
+            "within5": 1007,
+            "pct5": 77.521,
+            "gain_logs": 2
+          },
+          "bearing_gyro": {
+            "mae": 1.38938,
+            "median": 1.20126,
+            "p90": 2.58685,
+            "within3": 1222,
+            "pct3": 94.072,
+            "within5": 1299,
+            "pct5": 100.0,
+            "gain_logs": 4
+          },
+          "field_gyro": {
+            "mae": 2.11011,
+            "median": 1.81427,
+            "p90": 4.40796,
+            "within3": 990,
+            "pct3": 76.212,
+            "within5": 1228,
+            "pct5": 94.534,
+            "gain_logs": 3
+          },
+          "adaptive": {
+            "mae": 1.59837,
+            "median": 1.28687,
+            "p90": 3.41145,
+            "within3": 1123,
+            "pct3": 86.451,
+            "within5": 1268,
+            "pct5": 97.614,
+            "gain_logs": 4
+          },
+          "stationary": {
+            "mae": 2.52364,
+            "median": 2.76497,
+            "p90": 3.9783,
+            "within3": 824,
+            "pct3": 63.433,
+            "within5": 1299,
+            "pct5": 100.0,
+            "gain_logs": 2
+          }
+        },
+        "periods": {
+          "early": {
+            "n": 150,
+            "angle_n": 150,
+            "scores": {
+              "gyro": {
+                "xy_mae": 0.7745,
+                "yaw_mae": 15.30483
+              },
+              "screen": {
+                "xy_mae": 0.77927,
+                "yaw_mae": 15.43841
+              },
+              "best_axis": {
+                "xy_mae": 0.77404,
+                "yaw_mae": 15.293
+              },
+              "bearing": {
+                "xy_mae": 0.82985,
+                "yaw_mae": 13.78562
+              },
+              "bearing_gyro": {
+                "xy_mae": 0.77061,
+                "yaw_mae": 15.67589
+              },
+              "field_gyro": {
+                "xy_mae": 0.81046,
+                "yaw_mae": 16.50471
+              },
+              "adaptive": {
+                "xy_mae": 0.80529,
+                "yaw_mae": 16.01534
+              }
+            }
+          },
+          "middle": {
+            "n": 450,
+            "angle_n": 450,
+            "scores": {
+              "gyro": {
+                "xy_mae": 1.83164,
+                "yaw_mae": 50.18603
+              },
+              "screen": {
+                "xy_mae": 1.83881,
+                "yaw_mae": 50.53711
+              },
+              "best_axis": {
+                "xy_mae": 1.83041,
+                "yaw_mae": 50.17608
+              },
+              "bearing": {
+                "xy_mae": 1.49527,
+                "yaw_mae": 14.13206
+              },
+              "bearing_gyro": {
+                "xy_mae": 0.98344,
+                "yaw_mae": 21.32718
+              },
+              "field_gyro": {
+                "xy_mae": 1.40955,
+                "yaw_mae": 22.26488
+              },
+              "adaptive": {
+                "xy_mae": 1.34509,
+                "yaw_mae": 25.531
+              }
+            }
+          },
+          "late": {
+            "n": 699,
+            "angle_n": 691,
+            "scores": {
+              "gyro": {
+                "xy_mae": 3.01302,
+                "yaw_mae": 90.55914
+              },
+              "screen": {
+                "xy_mae": 3.06026,
+                "yaw_mae": 90.65641
+              },
+              "best_axis": {
+                "xy_mae": 3.0182,
+                "yaw_mae": 90.53304
+              },
+              "bearing": {
+                "xy_mae": 4.65993,
+                "yaw_mae": 12.25324
+              },
+              "bearing_gyro": {
+                "xy_mae": 1.78349,
+                "yaw_mae": 17.36036
+              },
+              "field_gyro": {
+                "xy_mae": 2.84001,
+                "yaw_mae": 18.53364
+              },
+              "adaptive": {
+                "xy_mae": 1.93162,
+                "yaw_mae": 22.28563
+              }
+            }
+          }
+        }
+      },
+      "adaptive_intervals": {
+        "1": {
+          "vector_m": {
+            "mae": 0.32738,
+            "p90": 0.61906
+          },
+          "angle_deg": {
+            "mae": 22.68832,
+            "p90": 45.34035
+          },
+          "vector_gain_logs": 5
+        },
+        "3": {
+          "vector_m": {
+            "mae": 0.88508,
+            "p90": 1.66871
+          },
+          "angle_deg": {
+            "mae": 22.5121,
+            "p90": 45.45452
+          },
+          "vector_gain_logs": 5
+        },
+        "5": {
+          "vector_m": {
+            "mae": 1.31262,
+            "p90": 2.41384
+          },
+          "angle_deg": {
+            "mae": 22.4778,
+            "p90": 44.76318
+          },
+          "vector_gain_logs": 5
+        }
+      },
+      "adaptive_turn_deg": {
+        "mae": 6.56628,
+        "p90": 14.07374
+      }
+    },
+    "pocket": {
+      "position": {
+        "n": 1973,
+        "drift_gain": {
+          "missing": 0,
+          "none": 299,
+          "partial": 415,
+          "full": 1259
+        },
+        "errors_m": {
+          "gyro": {
+            "mae": 2.48346,
+            "median": 2.09169,
+            "p90": 4.94834,
+            "within3": 1309,
+            "pct3": 66.346,
+            "within5": 1781,
+            "pct5": 90.269,
+            "gain_logs": 0
+          },
+          "screen": {
+            "mae": 2.68849,
+            "median": 2.28652,
+            "p90": 5.15885,
+            "within3": 1240,
+            "pct3": 62.848,
+            "within5": 1755,
+            "pct5": 88.951,
+            "gain_logs": 0
+          },
+          "best_axis": {
+            "mae": 2.48038,
+            "median": 2.08955,
+            "p90": 4.94065,
+            "within3": 1310,
+            "pct3": 66.396,
+            "within5": 1782,
+            "pct5": 90.319,
+            "gain_logs": 3
+          },
+          "bearing": {
+            "mae": 3.93753,
+            "median": 2.30914,
+            "p90": 8.02533,
+            "within3": 1193,
+            "pct3": 60.466,
+            "within5": 1580,
+            "pct5": 80.081,
+            "gain_logs": 0
+          },
+          "bearing_gyro": {
+            "mae": 2.48346,
+            "median": 2.09169,
+            "p90": 4.94834,
+            "within3": 1309,
+            "pct3": 66.346,
+            "within5": 1781,
+            "pct5": 90.269,
+            "gain_logs": 0
+          },
+          "field_gyro": {
+            "mae": 1.47003,
+            "median": 1.25484,
+            "p90": 2.8464,
+            "within3": 1813,
+            "pct3": 91.891,
+            "within5": 1953,
+            "pct5": 98.986,
+            "gain_logs": 5
+          },
+          "adaptive": {
+            "mae": 1.41814,
+            "median": 1.16084,
+            "p90": 2.7043,
+            "within3": 1826,
+            "pct3": 92.549,
+            "within5": 1965,
+            "pct5": 99.595,
+            "gain_logs": 5
+          },
+          "stationary": {
+            "mae": 2.26305,
+            "median": 2.27983,
+            "p90": 3.65109,
+            "within3": 1429,
+            "pct3": 72.428,
+            "within5": 1973,
+            "pct5": 100.0,
+            "gain_logs": 3
+          }
+        },
+        "periods": {
+          "early": {
+            "n": 150,
+            "angle_n": 150,
+            "scores": {
+              "gyro": {
+                "xy_mae": 0.48352,
+                "yaw_mae": 9.52171
+              },
+              "screen": {
+                "xy_mae": 0.56085,
+                "yaw_mae": 12.6853
+              },
+              "best_axis": {
+                "xy_mae": 0.48556,
+                "yaw_mae": 9.57572
+              },
+              "bearing": {
+                "xy_mae": 0.53813,
+                "yaw_mae": 9.71122
+              },
+              "bearing_gyro": {
+                "xy_mae": 0.48352,
+                "yaw_mae": 9.52171
+              },
+              "field_gyro": {
+                "xy_mae": 0.46977,
+                "yaw_mae": 7.70479
+              },
+              "adaptive": {
+                "xy_mae": 0.48301,
+                "yaw_mae": 9.47659
+              }
+            }
+          },
+          "middle": {
+            "n": 450,
+            "angle_n": 447,
+            "scores": {
+              "gyro": {
+                "xy_mae": 1.25953,
+                "yaw_mae": 30.26791
+              },
+              "screen": {
+                "xy_mae": 1.42515,
+                "yaw_mae": 33.46642
+              },
+              "best_axis": {
+                "xy_mae": 1.25823,
+                "yaw_mae": 30.3178
+              },
+              "bearing": {
+                "xy_mae": 1.49165,
+                "yaw_mae": 27.48328
+              },
+              "bearing_gyro": {
+                "xy_mae": 1.25953,
+                "yaw_mae": 30.26791
+              },
+              "field_gyro": {
+                "xy_mae": 0.81779,
+                "yaw_mae": 6.91066
+              },
+              "adaptive": {
+                "xy_mae": 0.90221,
+                "yaw_mae": 11.89943
+              }
+            }
+          },
+          "late": {
+            "n": 1373,
+            "angle_n": 1312,
+            "scores": {
+              "gyro": {
+                "xy_mae": 3.10309,
+                "yaw_mae": 95.75811
+              },
+              "screen": {
+                "xy_mae": 3.335,
+                "yaw_mae": 99.61384
+              },
+              "best_axis": {
+                "xy_mae": 3.09888,
+                "yaw_mae": 95.78195
+              },
+              "bearing": {
+                "xy_mae": 5.11055,
+                "yaw_mae": 89.36699
+              },
+              "bearing_gyro": {
+                "xy_mae": 3.10309,
+                "yaw_mae": 95.75811
+              },
+              "field_gyro": {
+                "xy_mae": 1.79308,
+                "yaw_mae": 7.74352
+              },
+              "adaptive": {
+                "xy_mae": 1.6894,
+                "yaw_mae": 8.53484
+              }
+            }
+          }
+        }
+      },
+      "adaptive_intervals": {
+        "1": {
+          "vector_m": {
+            "mae": 0.18507,
+            "p90": 0.31935
+          },
+          "angle_deg": {
+            "mae": 9.39667,
+            "p90": 19.18496
+          },
+          "vector_gain_logs": 5
+        },
+        "3": {
+          "vector_m": {
+            "mae": 0.43605,
+            "p90": 0.76267
+          },
+          "angle_deg": {
+            "mae": 8.6815,
+            "p90": 18.27392
+          },
+          "vector_gain_logs": 5
+        },
+        "5": {
+          "vector_m": {
+            "mae": 0.60803,
+            "p90": 1.06832
+          },
+          "angle_deg": {
+            "mae": 8.78629,
+            "p90": 17.88953
+          },
+          "vector_gain_logs": 5
+        }
+      },
+      "adaptive_turn_deg": {
+        "mae": 5.92048,
+        "p90": 11.03878
+      }
+    }
+  }
+}

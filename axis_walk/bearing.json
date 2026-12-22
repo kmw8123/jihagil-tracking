@@ -1,0 +1,111 @@
+{
+  "source": {
+    "bearing.py": "1f9832c4510f2564c599656f267530a6f14aace57b2dac0bfbab6ae56aab5bcf",
+    "../field16/magnetic.py": "eb173c2d43c2dfa5d83a66a8fcdfd8e22b1cacb1158eada6fe7ce44841b15d9f",
+    "../field16/prepare.py": "37312c6c242029422bb6e41d56a85ff084dd86c2478cba789f697dab1c5c002e",
+    "../tracking/motion.py": "214e2933225dd4000bcd910ebb5092fc58520e4ffb584163b2edb3f434c25afe",
+    "../tracking/train.py": "0cdef8d77cd4b0b02454a6a922f5adc7303e572fb14978473e60f7108797b8da",
+    "../outage/cache.py": "6b16b0416e4a1f31c9da08e8daaabfbb54d7f40f624de030b1b361bb54c928f0",
+    "../uah_trial/odometry.py": "990847569cee0f093973ac20f88da9d15ca6018f38a52667582f1e9249961842",
+    "../uah_trial/release.py": "8dabc62cc526297ebaab60f84deadca74d179725d843724beb797fcc5519506a",
+    "../uah_trial/calibration.py": "f376f6132117d75376ce87ec94007ef2e932fab3c22d2224879bf1b5b0da8a78",
+    "../uah_trial/convert.py": "c740a4262cc0e22af49b10947c4a29e33e77d150f452e73f38973f66162c6084",
+    "../uah_trial/survey.py": "9efd13273e34cea9d7673990f5724b480ef1a1287561fe59d2054b8de6b88f0b",
+    "../uah_trial/development.py": "83014d7d055737aba241e3f1d72387ae816b9ca2876d314a357da2f165a41007"
+  },
+  "groups": {
+    "development": {
+      "logs": 6,
+      "ticks": 11023,
+      "missing": 1,
+      "prefix": 5510
+    },
+    "regression": {
+      "logs": 4,
+      "ticks": 9438,
+      "missing": 2,
+      "prefix": 4717
+    }
+  },
+  "folds": {
+    "1": {
+      "routes": [
+        2,
+        4
+      ],
+      "chords": 122,
+      "radians": 0.2229461301749237,
+      "degrees": 12.77387
+    },
+    "2": {
+      "routes": [
+        1,
+        4
+      ],
+      "chords": 112,
+      "radians": 0.24993485509107288,
+      "degrees": 14.32021
+    },
+    "4": {
+      "routes": [
+        1,
+        2
+      ],
+      "chords": 154,
+      "radians": 0.2839940876994015,
+      "degrees": 16.27166
+    },
+    "None": {
+      "routes": [
+        1,
+        2,
+        4
+      ],
+      "chords": 194,
+      "radians": 0.25703606332953766,
+      "degrees": 14.72708
+    }
+  },
+  "diagnostic": {
+    "heading": {
+      "n": 242,
+      "directions": 242,
+      "yaw_median_deg": 19.9105,
+      "yaw_p90_deg": 53.1479,
+      "median_m": 3.7994,
+      "p90_m": 10.5237,
+      "within3": 100,
+      "within5": 151
+    },
+    "velocity": {
+      "n": 242,
+      "directions": 242,
+      "yaw_median_deg": 11.7777,
+      "yaw_p90_deg": 34.9287,
+      "median_m": 2.6337,
+      "p90_m": 6.8706,
+      "within3": 137,
+      "within5": 192
+    },
+    "corrected": {
+      "n": 242,
+      "directions": 242,
+      "yaw_median_deg": 16.0719,
+      "yaw_p90_deg": 37.6581,
+      "median_m": 3.3069,
+      "p90_m": 8.3676,
+      "within3": 110,
+      "within5": 178
+    },
+    "calibrated": {
+      "n": 242,
+      "directions": 242,
+      "yaw_median_deg": 7.9698,
+      "yaw_p90_deg": 27.3913,
+      "median_m": 2.5055,
+      "p90_m": 6.1092,
+      "within3": 152,
+      "within5": 205
+    }
+  }
+}
