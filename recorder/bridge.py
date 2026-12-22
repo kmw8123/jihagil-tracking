@@ -10,19 +10,22 @@ import numpy as np
 
 from .recording import iter_inputs, reference_only
 
-_KEYS = {"acc": "ACCE", "gyro": "GYRO", "baro": "PRES", "gps": "GNSS"}
+_KEYS = {"acc": "ACCE", "gyro": "GYRO", "baro": "PRES", "gps": "GNSS", "rotation": "AHRS"}
 _DEFAULT_AGE_S = {"ACCE": 0.5, "GYRO": 0.5, "PRES": 2.0, "GNSS": 3.0}
 
 
-def load_signals(path, *, max_age_s=None):
+def load_signals(path, *, max_age_s=None, include_rotation=False):
     """Return ACCE, GYRO [s,x,y,z], PRES [s,hPa], GNSS [s,lat,lon,accuracy_m].
 
     All channels share zero at recording start. Time in seconds is the
     arrival timestamp, never the (possibly delayed) sensor timestamp.
-    max_age_s is a partial dictionary keyed by ACCE, GYRO, PRES, GNSS.
+    include_rotation adds AHRS [s,x,y,z], or an empty (0,4) array for v1.
+    max_age_s is a partial dictionary keyed by the enabled sensor names.
     No resampling, normalization, filling or label-dependent cropping.
     """
     limits = _DEFAULT_AGE_S.copy()
+    if include_rotation:
+        limits["AHRS"] = 0.5
     if max_age_s is not None:
         for key, value in max_age_s.items():
             if key not in limits or not math.isfinite(value) or value < 0:
@@ -30,7 +33,7 @@ def load_signals(path, *, max_age_s=None):
             limits[key] = float(value)
     limits_ns = {k: round(v * 1e9) for k, v in limits.items()}
     data = {key: array("d") for key in limits}
-    for sample in iter_inputs(path):
+    for sample in iter_inputs(path, include_rotation=include_rotation):
         key = _KEYS[sample.channel]
         if sample.recv_ns - sample.t_ns > limits_ns[key]:
             continue

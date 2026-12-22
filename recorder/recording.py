@@ -15,6 +15,8 @@ HEADERS={'acc':IMU,'gyro':IMU,
          'labels':('t_ns','point_id','kind'),
          'modes':('t_ns','carry','motion')}
 SENSORS=('acc','gyro','baro','gps')
+_HEADERS_V2={**HEADERS,'rotation':IMU}
+_FORMATS={'jihagil.recorder.v1':HEADERS,'jihagil.recorder.v2':_HEADERS_V2}
 VOCAB={'kind':'waypoint entrance gate connector_entry landing platform turn'.split(),
        'carry':'hand pocket other'.split(),
        'motion':'walk run still stairs escalator elevator other'.split()}
@@ -29,13 +31,19 @@ class Measurement(NamedTuple):
 
 
 def _metadata(z):
-    if sorted(z.namelist())!=sorted(['meta.json']+[key+'.csv' for key in HEADERS]):
+    names=z.namelist()
+    if names.count('meta.json')!=1:
         raise ValueError('Invalid member list or duplicate')
     if z.getinfo('meta.json').file_size>8192:
         raise ValueError('Invalid metadata size')
     m=json.loads(z.read('meta.json'))
-    if m.get('schema')!='jihagil.recorder.v1' or m.get('clock')!='elapsedRealtimeNanos_relative':
+    headers=_FORMATS.get(m.get('schema'))
+    if headers is None or m.get('clock')!='elapsedRealtimeNanos_relative':
         raise ValueError('Unknown format or clock')
+    if sorted(names)!=sorted(['meta.json']+[key+'.csv' for key in headers]):
+        raise ValueError('Invalid member list or duplicate')
+    if not isinstance(m.get('channels'),dict) or set(m['channels'])!=set(headers):
+        raise ValueError('Metadata channel mismatch')
     if m.get('complete') is not True:
         raise ValueError('Incomplete recording')
     if type(m.get('duration_ns')) is not int or m['duration_ns']<0:
@@ -45,15 +53,16 @@ def _metadata(z):
 
 def _rows(z,meta,channel):
     stats=meta['channels'][channel]
-    is_input=channel in SENSORS
+    header=_FORMATS[meta['schema']][channel]
+    is_input=channel in SENSORS or channel=='rotation'
     t0=a0=-1
     cnt=0
     with z.open(channel+'.csv') as raw:
         rows=csv.reader(io.TextIOWrapper(raw,encoding='utf-8',newline=''))
-        if tuple(next(rows,[]))!=HEADERS[channel]:
+        if tuple(next(rows,[]))!=header:
             raise ValueError('Unexpected header for '+channel)
         for row in rows:
-            if len(row)!=len(HEADERS[channel]):
+            if len(row)!=len(header):
                 raise ValueError('Unexpected width')
             t=int(row[0])
             if t<0 or t<t0 or t>meta['duration_ns']:
@@ -70,10 +79,12 @@ def _rows(z,meta,channel):
                     raise ValueError('Invalid GPS')
                 if channel=='baro' and vals[0]<=0:
                     raise ValueError('Invalid barometer')
+                if channel=='rotation' and sum(v*v for v in vals)>=1.003:
+                    raise ValueError('Invalid rotation vector')
                 a0=a
                 yield Measurement(a,t,channel,vals,quality)
             else:
-                for key,value in zip(HEADERS[channel][1:],row[1:]):
+                for key,value in zip(header[1:],row[1:]):
                     if key=='point_id':
                         if not 1<=int(value)<=999999:
                             raise ValueError('Invalid point identifier')
@@ -86,11 +97,14 @@ def _rows(z,meta,channel):
         raise ValueError('Incomplete records in '+channel)
 
 
-def iter_inputs(path):
-    """Only four sensor streams reach the model, ordered by reception time."""
+def iter_inputs(path, *, include_rotation=False):
+    """Merge only sensors by reception time. The optional v2 stream is opt-in."""
     with zipfile.ZipFile(path) as z:
         m=_metadata(z)
-        yield from heapq.merge(*(_rows(z,m,key) for key in SENSORS))
+        channels=SENSORS
+        if include_rotation and 'rotation' in m['channels']:
+            channels+=('rotation',)
+        yield from heapq.merge(*(_rows(z,m,key) for key in channels))
 
 
 def reference_only(path):
@@ -103,13 +117,15 @@ def reference_only(path):
 def validate(path):
     with zipfile.ZipFile(path) as z:
         m=_metadata(z)
-        for channel in HEADERS:
+        headers=_FORMATS[m['schema']]
+        sensors=SENSORS+(('rotation',) if 'rotation' in headers else ())
+        for channel in headers:
             for _ in _rows(z,m,channel):
                 pass
         return {'seconds':round(m['duration_ns']/1e9,2),'stop':m['stop'],
-                'events':{key:m['channels'][key]['count'] for key in HEADERS},
-                'dropped':{key:m['channels'][key]['rejected'] for key in SENSORS},
-                'longest_gap_s':{key:round(m['channels'][key]['max_gap_ns']/1e9,3) for key in SENSORS}}
+                'events':{key:m['channels'][key]['count'] for key in headers},
+                'dropped':{key:m['channels'][key]['rejected'] for key in sensors},
+                'longest_gap_s':{key:round(m['channels'][key]['max_gap_ns']/1e9,3) for key in sensors}}
 
 
 if __name__=='__main__':

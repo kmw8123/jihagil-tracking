@@ -12,15 +12,16 @@ import java.util.zip.ZipOutputStream;
  * elapsed offsets. No wall clock, hardware ID, station or absolute time.
  */
 final class SessionLog {
-    static final int ACC=0, GYRO=1, BARO=2, GPS=3, LABEL=4, MODE=5;
-    static final String[] NAMES={"acc","gyro","baro","gps","labels","modes"};
+    static final int ACC=0, GYRO=1, BARO=2, GPS=3, LABEL=4, MODE=5, ROT=6;
+    static final String[] NAMES={"acc","gyro","baro","gps","labels","modes","rotation"};
     static final String[] HEADERS={
         "t_ns,recv_ns,x,y,z,accuracy",
         "t_ns,recv_ns,x,y,z,accuracy",
         "t_ns,recv_ns,pressure_pa,accuracy",
         "t_ns,recv_ns,latitude,longitude,accuracy_m",
         "t_ns,point_id,kind",
-        "t_ns,carry,motion"
+        "t_ns,carry,motion",
+        "t_ns,recv_ns,x,y,z,accuracy"
     };
     static final String[] CARRY={"hand","pocket","other"};
     static final String[] MOTION={"walk","run","still","stairs","escalator","elevator","other"};
@@ -33,18 +34,25 @@ final class SessionLog {
     }
     final File dir;
     final String id;
+    final boolean rotationEnabled;
     final Stats[] stats=new Stats[NAMES.length];
     private final BufferedWriter[] files=new BufferedWriter[NAMES.length];
     private long flushed,latestNs;
     private boolean closed;
 
     SessionLog(File folder,int carry,int motion) throws IOException {
+        this(folder,carry,motion,false);
+    }
+
+    SessionLog(File folder,int carry,int motion,boolean recordRotation) throws IOException {
+        rotationEnabled=recordRotation;
         dir=folder;
         if(!dir.mkdir())throw new IOException("Session already exists or storage unavailable");
         id=UUID.randomUUID().toString().replace("-","").substring(0,16);
         try{
             for(int i=0;i<NAMES.length;i++){
                 stats[i]=new Stats();
+                if(i==ROT&&!rotationEnabled){stats[i].state=State.DISABLED;continue;}
                 files[i]=Files.newBufferedWriter(new File(dir,NAMES[i]+".csv").toPath(),StandardCharsets.UTF_8);
                 files[i].write(HEADERS[i]+"\n");
             }
@@ -84,6 +92,19 @@ final class SessionLog {
         return sample(BARO,t,recv,Float.isFinite(pa)&&pa>0?pa+","+quality:null,quality);
     }
 
+    boolean rotation(long t,long recv,float[] vector,int quality) throws IOException {
+        if(!rotationEnabled)return false;
+        // Only the vector part of Android's unit quaternion. The optional
+        // scalar and heading accuracy are not substitutes for the three axes.
+        String values=null;
+        if(vector!=null&&vector.length>=3){
+            float x=vector[0],y=vector[1],z=vector[2];
+            double norm2=(double)x*x+(double)y*y+(double)z*z;
+            if(norm2<1.003)values=x+","+y+","+z+","+quality;
+        }
+        return sample(ROT,t,recv,values,quality);
+    }
+
     boolean gps(long t,long recv,double lat,double lon,float accuracy) throws IOException {
         String values=Math.abs(lat)<=90&&Math.abs(lon)<=180&&Float.isFinite(accuracy)&&accuracy>0
             ?lat+","+lon+","+accuracy:null;
@@ -108,7 +129,7 @@ final class SessionLog {
     }
 
     private void flush(long at) throws IOException {
-        for(BufferedWriter w:files)w.flush();
+        for(BufferedWriter w:files)if(w!=null)w.flush();
         flushed=at;
     }
     private void closeAll() throws IOException {
@@ -124,7 +145,8 @@ final class SessionLog {
     }
 
     private void writeMeta(boolean complete,long duration,String reason) throws IOException {
-        StringBuilder b=new StringBuilder("{\n  \"schema\":\"jihagil.recorder.v1\",\n");
+        StringBuilder b=new StringBuilder("{\n  \"schema\":\"jihagil.recorder.");
+        b.append(rotationEnabled?"v2":"v1").append("\",\n");
         b.append("  \"session\":\"").append(id).append("\",\n");
         b.append("  \"clock\":\"elapsedRealtimeNanos_relative\",\n");
         b.append("  \"complete\":").append(complete).append(",\n");
@@ -132,10 +154,11 @@ final class SessionLog {
         b.append("  \"stop\":\"").append(reason).append("\",\n");
         b.append("  \"channels\":{\n");
         for(int i=0;i<NAMES.length;i++){
+            if(i==ROT&&!rotationEnabled)continue;
             Stats s=stats[i];
             if(i>0)b.append(",\n");
             b.append("    \"").append(NAMES[i]).append("\":{");
-            if(i<4)b.append("\"state\":\"").append(s.state.name()).append("\",");
+            if(i<4||i==ROT)b.append("\"state\":\"").append(s.state.name()).append("\",");
             b.append("\"count\":").append(s.count).append(",\"rejected\":").append(s.rejected);
             b.append(",\"last_ns\":").append(s.last).append(",\"max_gap_ns\":").append(s.maxGap).append("}");
         }
@@ -155,6 +178,8 @@ final class SessionLog {
         try(ZipOutputStream out=new ZipOutputStream(new BufferedOutputStream(destination))){
             for(int i=0;i<=NAMES.length;i++){
                 String name=i==NAMES.length?"meta.json":NAMES[i]+".csv";
+                // Existing v1 sessions stay exportable after the app is updated.
+                if(i==ROT&&!new File(dir,name).isFile())continue;
                 ZipEntry entry=new ZipEntry(name);
                 entry.setTime(315532800000L); // Do not embed the time of the trip.
                 out.putNextEntry(entry);

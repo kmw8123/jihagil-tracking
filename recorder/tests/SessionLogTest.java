@@ -15,6 +15,8 @@ public final class SessionLogTest {
         assert !s.imu(ACC,-2,0,1f,2f,3f,3);
         assert !s.imu(ACC,2,1,1f,2f,3f,3);
         assert !s.imu(ACC,1,1,Float.NaN,2f,3f,3);
+        assert !s.rotation(1,1,new float[]{0,0,0},3);
+        assert s.stats[ROT].state==State.DISABLED;
         assert !s.pressure(1,2,Float.NEGATIVE_INFINITY,3);
         assert !s.pressure(1,2,0f,3);
         assert !s.gps(0,2,39,181,2f);
@@ -50,6 +52,31 @@ public final class SessionLogTest {
         noGeo.finish(ms(1200),false,false);
         SessionLog.export(folder,new FileOutputStream(new File(args[0],"nogps.zip")));
         assert discard(folder);
+        SessionLog pose=new SessionLog(folder,0,0,true);
+        pose.stats[GPS].state=State.DISABLED;
+        assert pose.rotation(0,ms(2),new float[]{0,0,0},0);
+        assert pose.imu(ACC,ms(1),ms(3),1f,2f,9.8f,2);
+        assert !pose.rotation(0,ms(4),new float[]{0,0,0},3);
+        assert !pose.rotation(ms(10),ms(11),new float[]{Float.NaN,0,0},3);
+        assert !pose.rotation(ms(11),ms(12),new float[]{1,1,1},3);
+        assert !pose.rotation(ms(12),ms(13),new float[]{0,0},3);
+        assert pose.rotation(ms(20),ms(520),new float[]{.1f,-.2f,.3f,.9f,.4f},3);
+        assert pose.rotation(ms(40),ms(541),new float[]{0,1,0},2);
+        assert pose.rotation(ms(3040),ms(3045),new float[]{0,0,-1},2);
+        assert pose.stats[ROT].count==4&&pose.stats[ROT].rejected==4;
+        assert pose.stats[ROT].maxGap==ms(3000);
+        pose.point(ms(3050),1,2);
+        pose.finish(ms(3200),false,false);
+        SessionLog.export(folder,new FileOutputStream(new File(args[0],"pose.zip")));
+        assert discard(folder);
+        for(State state:new State[]{State.ABSENT,State.WAIT,State.FAILED}){
+            SessionLog empty=new SessionLog(folder,0,0,true);
+            empty.stats[ROT].state=state;
+            assert empty.gps(ms(5),ms(15),1.1,2.2,8f);
+            empty.finish(ms(1000),false,false);
+            SessionLog.export(folder,new FileOutputStream(new File(args[0],state.name()+".zip")));
+            assert discard(folder);
+        }
         SessionLog bad=new SessionLog(folder,0,0);
         bad.finish(ms(5),false,true);
         SessionLog.export(folder,new FileOutputStream(new File(args[0],"bad.zip")));

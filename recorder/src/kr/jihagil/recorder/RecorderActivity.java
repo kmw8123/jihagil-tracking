@@ -29,7 +29,8 @@ public final class RecorderActivity extends Activity {
     private static final String[] CARRY_KO={"손에 들기","주머니","기타"};
     private static final String[] MOTION_KO={"걷기","뛰기","정지","계단","에스컬레이터","엘리베이터","기타"};
     private static final String[] KIND_KO={"일반 지점","출입구","개찰구","층간 진입","층간 도착","승강장","갈림길"};
-    private static final String[] CHANNEL_KO={"가속도","자이로","기압","GPS"};
+    private static final int[] CHANNELS={ACC,GYRO,BARO,GPS,ROT};
+    private static final String[] CHANNEL_KO={"가속도","자이로","기압","GPS","","","회전벡터"};
     private static final HandlerThread writer = new HandlerThread("JihagilSensorWriter");
     static {writer.start();}
     private final Handler worker=new Handler(writer.getLooper());
@@ -39,7 +40,7 @@ public final class RecorderActivity extends Activity {
     private File dir;
     private TextView headline,timer,info,quality,pointStatus;
     private Spinner carry,motion,kind;
-    private CheckBox gps,auto;
+    private CheckBox gps,rotation,auto;
     private EditText point;
     private Button go,stop,marker,protect,export,discard;
     private LinearLayout config,live,complete,controls;
@@ -142,6 +143,8 @@ public final class RecorderActivity extends Activity {
                     Manifest.permission.ACCESS_FINE_LOCATION},ASK);
             }
         });
+        rotation=option(config,"휴대폰 방향도 기록하기 (회전벡터)");
+        rotation.setChecked(false);
 
         controls=box(body);
         text(controls,"다음 기준점",18,INK,true,0);
@@ -175,10 +178,14 @@ public final class RecorderActivity extends Activity {
     }
     private String hardware(){
         SensorManager sm=getSystemService(SensorManager.class);
-        int[] type={Sensor.TYPE_ACCELEROMETER,Sensor.TYPE_GYROSCOPE,Sensor.TYPE_PRESSURE};
+        int[] type={Sensor.TYPE_ACCELEROMETER,Sensor.TYPE_GYROSCOPE,Sensor.TYPE_PRESSURE,Sensor.TYPE_ROTATION_VECTOR};
         StringBuilder sb=new StringBuilder();
-        for(int i=0;i<3;i++)sb.append(CHANNEL_KO[i]).append("   ")
-            .append(sm!=null&&sm.getDefaultSensor(type[i])!=null?"사용 가능":"센서 없음").append("\n");
+        for(int i=0;i<type.length;i++){
+            sb.append(CHANNEL_KO[type[i]==Sensor.TYPE_ROTATION_VECTOR?ROT:i]).append("   ");
+            try{sb.append(sm!=null&&sm.getDefaultSensor(type[i])!=null?"사용 가능":"센서 없음");}
+            catch(RuntimeException unavailable){sb.append("사용 불가");}
+            sb.append("\n");
+        }
         return sb.append("GPS   정확한 위치 권한 선택 시 사용").toString();
     }
 
@@ -190,7 +197,9 @@ public final class RecorderActivity extends Activity {
         controls.setVisibility(saved?View.GONE:View.VISIBLE);
         complete.setVisibility(saved?View.VISIBLE:View.GONE);
         gps.setEnabled(true);
+        rotation.setEnabled(true);
         if(!saved){
+            rotation.setChecked(false);
             savedId=null;headline.setText("측정 준비");timer.setText(duration(0));
             info.setText("휴대 방식과 이동 상태를 선택하세요. 측정 중에도 바꿀 수 있어요.");
             quality.setText(hardware());return;
@@ -206,7 +215,8 @@ public final class RecorderActivity extends Activity {
             String extra="background".equals(meta.getString("stop"))?"화면을 벗어나 자동 종료됐어요.\n":"";
             info.setText(ok?extra+"기준점 "+n+"개  ·  "+savedId.substring(0,6):"저장이 중단됐어요. 확인용 파일만 내보낼 수 있습니다.");
             StringBuilder q=new StringBuilder();
-            for(int i=0;i<4;i++){
+            for(int i:CHANNELS){
+                if(i==ROT&&!channels.has(NAMES[i]))continue;
                 JSONObject s=channels.getJSONObject(NAMES[i]);
                 q.append(CHANNEL_KO[i]).append("   ").append(s.getLong("count")).append("건");
                 if(s.getLong("count")==0)q.append(" · ").append(explain(s.getString("state")));
@@ -239,13 +249,14 @@ public final class RecorderActivity extends Activity {
         if(!foreground||busy||capture!=null||dir.exists())return;
         modeCarry=carry.getSelectedItemPosition();modeMotion=motion.getSelectedItemPosition();
         SessionLog log;
-        try{log=new SessionLog(dir,modeCarry,modeMotion);}
+        try{log=new SessionLog(dir,modeCarry,modeMotion,rotation.isChecked());}
         catch(IOException ex){renderIdle();info.setText("저장 공간이 부족하거나 파일을 열 수 없습니다.");return;}
         capture=new Capture(this,worker,log,()->main.post(()->stop(false)));
         marked=lastId=0;lastClick=-1000000000L;
         downKeyHeld=false;
         capture.start(this,gps.isChecked());
         go.setVisibility(View.GONE);live.setVisibility(View.VISIBLE);gps.setEnabled(false);
+        rotation.setEnabled(false);
         stop.setEnabled(true);marker.setEnabled(true);
         headline.setText("측정 중");pointStatus.setText("표시한 지점 없음");
         lock(false);
@@ -257,7 +268,7 @@ public final class RecorderActivity extends Activity {
             if(capture==null||!capture.open)return;
             long now=capture.now();timer.setText(duration(now));
             StringBuilder q=new StringBuilder();
-            for(int i=0;i<4;i++){
+            for(int i:CHANNELS){
                 Stats s=capture.log.stats[i];q.append(CHANNEL_KO[i]).append("   ");
                 if(s.state!=State.ON)q.append(explain(s.state.name()));
                 else{

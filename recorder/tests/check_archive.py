@@ -1,4 +1,5 @@
 import sys
+import json
 from pathlib import Path
 from zipfile import ZipFile
 from collections import Counter
@@ -63,3 +64,56 @@ for limits in ({'UNKNOWN':1},{'GNSS':-1},{'ACCE':float('nan')}):
     except ValueError:
         pass
 print('Recorder bridge tests passed')
+
+# Reading a v1 archive must not create a synthetic rotation signal.
+with ZipFile(src) as z:
+    m=json.loads(z.read("meta.json"))
+    assert m["schema"]=="jihagil.recorder.v1" and len(z.namelist())==7
+    assert "rotation.csv" not in z.namelist() and "rotation" not in m["channels"]
+assert load_signals(src,include_rotation=True)["AHRS"].shape==(0,4)
+pose=tmp/"pose.zip"
+with ZipFile(pose) as z:
+    m=json.loads(z.read("meta.json"))
+    assert m["schema"]=="jihagil.recorder.v2" and len(z.namelist())==8
+    assert m["channels"]["rotation"]["state"]=="ON"
+    assert m["channels"]["gps"]["state"]=="DISABLED"
+    assert z.read("rotation.csv").splitlines()[0]==b"t_ns,recv_ns,x,y,z,accuracy"
+report=validate(pose)
+assert report["events"]["rotation"]==4 and report["dropped"]["rotation"]==4
+assert report["longest_gap_s"]["rotation"]==3
+assert load_points(pose)==[(3.05,1)]
+pose_rows=list(iter_inputs(pose,include_rotation=True))
+assert len(pose_rows)==5 and pose_rows==sorted(pose_rows)
+assert set(load_signals(pose))==set(streams)
+assert len(list(iter_inputs(pose)))==1
+signals=load_signals(pose,include_rotation=True)
+assert signals["GNSS"].shape==(0,4)
+np.testing.assert_allclose(signals["AHRS"],[[.002,0,0,0],[.520,.1,-.2,.3],[3.045,0,0,-1]])
+assert len(load_signals(pose,include_rotation=True,max_age_s={"AHRS":.501})["AHRS"])==4
+for state in ("ABSENT","WAIT","FAILED"):
+    path=tmp/(state+".zip")
+    assert validate(path)["events"]["rotation"]==0
+    assert load_signals(path,include_rotation=True)["AHRS"].shape==(0,4)
+    assert len(load_signals(path)["GNSS"])==1
+    with ZipFile(path) as z:
+        assert json.loads(z.read("meta.json"))["channels"]["rotation"]["state"]==state
+for change in ("missing","bad_vector","wrong_version","extra"):
+    out=tmp/(change+".zip")
+    with ZipFile(pose) as z, ZipFile(out,"w") as altered:
+        for name in z.namelist():
+            if change=="missing" and name=="rotation.csv":
+                continue
+            data=z.read(name)
+            if change=="bad_vector" and name=="rotation.csv":
+                data=data.replace(b"0.0,0.0,0.0",b"1.0,1.0,1.0",1)
+            if change=="wrong_version" and name=="meta.json":
+                data=data.replace(b"recorder.v2",b"recorder.v1")
+            altered.writestr(name,data)
+        if change=="extra":
+            altered.writestr("unknown.csv",b"")
+    try:
+        validate(out)
+        raise AssertionError(change+" should have failed")
+    except ValueError:
+        pass
+print("Recorder v1/v2 interoperability, optional rotation and delay tests passed")

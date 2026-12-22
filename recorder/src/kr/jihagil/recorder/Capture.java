@@ -31,16 +31,10 @@ final class Capture implements SensorEventListener, LocationListener {
     void start(Context context,boolean recordGps){
         origin=SystemClock.elapsedRealtimeNanos();
         open=true;
-        int[] types={Sensor.TYPE_ACCELEROMETER,Sensor.TYPE_GYROSCOPE,Sensor.TYPE_PRESSURE};
-        for(int i=0;i<types.length;i++){
-            Stats s=log.stats[i];
-            try{
-                Sensor sensor=sensors==null?null:sensors.getDefaultSensor(types[i]);
-                if(sensor==null)s.state=State.ABSENT;
-                else if(!sensors.registerListener(this,sensor,i==BARO?100000:20000,0,queue))
-                    s.state=State.FAILED;
-            }catch(RuntimeException unavailable){s.state=State.FAILED;}
-        }
+        listen(ACC,Sensor.TYPE_ACCELEROMETER);
+        listen(GYRO,Sensor.TYPE_GYROSCOPE);
+        listen(BARO,Sensor.TYPE_PRESSURE);
+        if(log.rotationEnabled)listen(ROT,Sensor.TYPE_ROTATION_VECTOR);
         Stats g=log.stats[GPS];
         try{
             if(!recordGps)g.state=State.DISABLED;
@@ -55,6 +49,16 @@ final class Capture implements SensorEventListener, LocationListener {
         catch(RuntimeException unavailable){g.state=State.FAILED;}
     }
 
+    private void listen(int channel,int type){
+        Stats s=log.stats[channel];
+        try{
+            Sensor sensor=sensors==null?null:sensors.getDefaultSensor(type);
+            if(sensor==null)s.state=State.ABSENT;
+            else if(!sensors.registerListener(this,sensor,channel==BARO?100000:20000,0,queue))
+                s.state=State.FAILED;
+        }catch(RuntimeException unavailable){s.state=State.FAILED;}
+    }
+
     @Override public void onSensorChanged(SensorEvent e){
         if(!open||failed)return;
         long recv=now(),t=e.timestamp-origin;
@@ -67,6 +71,8 @@ final class Capture implements SensorEventListener, LocationListener {
                     log.imu(GYRO,t,recv,v[0],v[1],v[2],e.accuracy);break;
                 case Sensor.TYPE_PRESSURE:
                     log.pressure(t,recv,v[0],e.accuracy);break;
+                case Sensor.TYPE_ROTATION_VECTOR:
+                    log.rotation(t,recv,v,e.accuracy);break;
             }
         }catch(IOException problem){fail();}
     }

@@ -16,7 +16,7 @@ BASE = Path(os.getenv("STATION_ANDROID_TOOLS", Path(os.environ.get("LOCALAPPDATA
 JDK = next((BASE / "java").glob("jdk-21*")) / "bin"
 TOOLS = BASE / "tools/android-16"
 JAR = BASE / "platform/android-36/android.jar"
-APK = "Jihagil-Recorder-1.0.0.apk"
+APK = "Jihagil-Recorder-1.1.0.apk"
 NAME = "kr.jihagil.recorder.RecorderActivity"
 
 
@@ -85,6 +85,7 @@ def package(out):
         info=run(aapt,"dump","badging",tmp/"signed.apk",capture=True,wd=tmp)
         assert NAME in info and re.search(r"(?:minSdkVersion|sdkVersion):'26'",info),info[:800]
         assert "targetSdkVersion:'36'" in info
+        assert "versionCode='10100'" in info and "versionName='1.1.0'" in info
         assert set(re.findall(r"uses-permission: name='([^']+)'", info)) == {
             "android.permission.ACCESS_COARSE_LOCATION", "android.permission.ACCESS_FINE_LOCATION"}
         with zipfile.ZipFile(tmp/"signed.apk") as z:
@@ -96,7 +97,7 @@ def package(out):
         apk=out/APK
         shutil.copyfile(tmp/"signed.apk", apk)
         digest=hashlib.sha256(apk.read_bytes()).hexdigest()
-        (out/"verify-recorder.txt").write_text(check+"\n"+info+"\nSHA256 "+digest+"\n",encoding="utf8")
+        (out/"verify-recorder-1.1.0.txt").write_text(check+"\n"+info+"\nSHA256 "+digest+"\n",encoding="utf8")
         print(f"{NAME}\n{apk}\n{apk.stat().st_size} bytes\nSHA256 {digest}")
 
 
