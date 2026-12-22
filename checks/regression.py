@@ -20,6 +20,8 @@ SUITES=["checks.test_tracking","checks.test_guard","carry.test_runtime","carry_t
         "corridor_bank.test_bank","corridor_bank.test_joint","floor_interplay.test_replay",
         "signal_path.test_path","stable_level.test_policy","radio_budget.test_budget",
         "carry_evidence.test_running","sparse_recovery.test_recovery","signal_path.test_replay",
+        "floor_comparison.test_compare","level_evidence.continuity.test_floor","gap_recovery.test_gap",
+        "gap_control.test_control","gap_control.test_online",
         "transfer_audit.test_audit","dense_sources.test_audit"]
 def main():
     for cmd in [['unittest',*SUITES],['unittest','discover','-s','carry_motion','-p','test_*.py'],['unittest','discover','-s','run_motion','-p','test_*.py'],['vertical_modes.audit']]:
