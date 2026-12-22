@@ -1,0 +1,2095 @@
+{
+  "decision": {
+    "teacher_weight": 0.2,
+    "tree_weight": 0.0,
+    "duration": 26,
+    "threshold": 0.55,
+    "repeat": 1.6
+  },
+  "metrics": {
+    "constant": {
+      "2019": {
+        "recordings": 9,
+        "references": 83,
+        "hits": 58,
+        "pct": 69.88,
+        "changed": 8,
+        "changed_hits": 2,
+        "changed_pct": 25.0,
+        "switches": 0,
+        "switches_within_12s": 0,
+        "unavailable": 0,
+        "end_hits": 7
+      },
+      "all": {
+        "recordings": 48,
+        "references": 514,
+        "hits": 266,
+        "pct": 51.751,
+        "changed": 90,
+        "changed_hits": 12,
+        "changed_pct": 13.333,
+        "switches": 0,
+        "switches_within_12s": 0,
+        "unavailable": 0,
+        "end_hits": 19
+      },
+      "others": {
+        "recordings": 24,
+        "references": 226,
+        "hits": 136,
+        "pct": 60.177,
+        "changed": 26,
+        "changed_hits": 4,
+        "changed_pct": 15.385,
+        "switches": 0,
+        "switches_within_12s": 0,
+        "unavailable": 0,
+        "end_hits": 19
+      },
+      "2020": {
+        "recordings": 13,
+        "references": 99,
+        "hits": 74,
+        "pct": 74.747,
+        "changed": 12,
+        "changed_hits": 2,
+        "changed_pct": 16.667,
+        "switches": 0,
+        "switches_within_12s": 0,
+        "unavailable": 0,
+        "end_hits": 12
+      },
+      "2022": {
+        "recordings": 24,
+        "references": 288,
+        "hits": 130,
+        "pct": 45.139,
+        "changed": 64,
+        "changed_hits": 8,
+        "changed_pct": 12.5,
+        "switches": 0,
+        "switches_within_12s": 0,
+        "unavailable": 0,
+        "end_hits": 0
+      },
+      "natural22": {
+        "recordings": 12,
+        "references": 144,
+        "hits": 65,
+        "pct": 45.139,
+        "changed": 32,
+        "changed_hits": 4,
+        "changed_pct": 12.5,
+        "switches": 0,
+        "switches_within_12s": 0,
+        "unavailable": 0,
+        "end_hits": 0
+      },
+      "masked22": {
+        "recordings": 12,
+        "references": 144,
+        "hits": 65,
+        "pct": 45.139,
+        "changed": 32,
+        "changed_hits": 4,
+        "changed_pct": 12.5,
+        "switches": 0,
+        "switches_within_12s": 0,
+        "unavailable": 0,
+        "end_hits": 0
+      },
+      "2025": {
+        "recordings": 2,
+        "references": 44,
+        "hits": 4,
+        "pct": 9.091,
+        "changed": 6,
+        "changed_hits": 0,
+        "changed_pct": 0.0,
+        "switches": 0,
+        "switches_within_12s": 0,
+        "unavailable": 0,
+        "end_hits": 0
+      }
+    },
+    "baseline": {
+      "2019": {
+        "recordings": 9,
+        "references": 83,
+        "hits": 57,
+        "pct": 68.675,
+        "changed": 8,
+        "changed_hits": 5,
+        "changed_pct": 62.5,
+        "switches": 11,
+        "switches_within_12s": 0,
+        "unavailable": 0,
+        "end_hits": 5
+      },
+      "all": {
+        "recordings": 48,
+        "references": 514,
+        "hits": 359,
+        "pct": 69.844,
+        "changed": 90,
+        "changed_hits": 53,
+        "changed_pct": 58.889,
+        "switches": 116,
+        "switches_within_12s": 0,
+        "unavailable": 0,
+        "end_hits": 30
+      },
+      "others": {
+        "recordings": 24,
+        "references": 226,
+        "hits": 151,
+        "pct": 66.814,
+        "changed": 26,
+        "changed_hits": 12,
+        "changed_pct": 46.154,
+        "switches": 35,
+        "switches_within_12s": 0,
+        "unavailable": 0,
+        "end_hits": 16
+      },
+      "2020": {
+        "recordings": 13,
+        "references": 99,
+        "hits": 77,
+        "pct": 77.778,
+        "changed": 12,
+        "changed_hits": 5,
+        "changed_pct": 41.667,
+        "switches": 5,
+        "switches_within_12s": 0,
+        "unavailable": 0,
+        "end_hits": 11
+      },
+      "2022": {
+        "recordings": 24,
+        "references": 288,
+        "hits": 208,
+        "pct": 72.222,
+        "changed": 64,
+        "changed_hits": 41,
+        "changed_pct": 64.062,
+        "switches": 81,
+        "switches_within_12s": 0,
+        "unavailable": 0,
+        "end_hits": 14
+      },
+      "natural22": {
+        "recordings": 12,
+        "references": 144,
+        "hits": 113,
+        "pct": 78.472,
+        "changed": 32,
+        "changed_hits": 22,
+        "changed_pct": 68.75,
+        "switches": 46,
+        "switches_within_12s": 0,
+        "unavailable": 0,
+        "end_hits": 7
+      },
+      "masked22": {
+        "recordings": 12,
+        "references": 144,
+        "hits": 95,
+        "pct": 65.972,
+        "changed": 32,
+        "changed_hits": 19,
+        "changed_pct": 59.375,
+        "switches": 35,
+        "switches_within_12s": 0,
+        "unavailable": 0,
+        "end_hits": 7
+      },
+      "2025": {
+        "recordings": 2,
+        "references": 44,
+        "hits": 17,
+        "pct": 38.636,
+        "changed": 6,
+        "changed_hits": 2,
+        "changed_pct": 33.333,
+        "switches": 19,
+        "switches_within_12s": 0,
+        "unavailable": 0,
+        "end_hits": 0
+      }
+    },
+    "selected": {
+      "2019": {
+        "recordings": 9,
+        "references": 83,
+        "hits": 56,
+        "pct": 67.47,
+        "changed": 8,
+        "changed_hits": 5,
+        "changed_pct": 62.5,
+        "switches": 10,
+        "switches_within_12s": 0,
+        "unavailable": 0,
+        "end_hits": 5
+      },
+      "all": {
+        "recordings": 48,
+        "references": 514,
+        "hits": 385,
+        "pct": 74.903,
+        "changed": 90,
+        "changed_hits": 56,
+        "changed_pct": 62.222,
+        "switches": 116,
+        "switches_within_12s": 0,
+        "unavailable": 0,
+        "end_hits": 33
+      },
+      "others": {
+        "recordings": 24,
+        "references": 226,
+        "hits": 165,
+        "pct": 73.009,
+        "changed": 26,
+        "changed_hits": 14,
+        "changed_pct": 53.846,
+        "switches": 35,
+        "switches_within_12s": 0,
+        "unavailable": 0,
+        "end_hits": 18
+      },
+      "2020": {
+        "recordings": 13,
+        "references": 99,
+        "hits": 77,
+        "pct": 77.778,
+        "changed": 12,
+        "changed_hits": 5,
+        "changed_pct": 41.667,
+        "switches": 5,
+        "switches_within_12s": 0,
+        "unavailable": 0,
+        "end_hits": 11
+      },
+      "2022": {
+        "recordings": 24,
+        "references": 288,
+        "hits": 220,
+        "pct": 76.389,
+        "changed": 64,
+        "changed_hits": 42,
+        "changed_pct": 65.625,
+        "switches": 81,
+        "switches_within_12s": 0,
+        "unavailable": 0,
+        "end_hits": 15
+      },
+      "natural22": {
+        "recordings": 12,
+        "references": 144,
+        "hits": 125,
+        "pct": 86.806,
+        "changed": 32,
+        "changed_hits": 22,
+        "changed_pct": 68.75,
+        "switches": 48,
+        "switches_within_12s": 0,
+        "unavailable": 0,
+        "end_hits": 8
+      },
+      "masked22": {
+        "recordings": 12,
+        "references": 144,
+        "hits": 95,
+        "pct": 65.972,
+        "changed": 32,
+        "changed_hits": 20,
+        "changed_pct": 62.5,
+        "switches": 33,
+        "switches_within_12s": 0,
+        "unavailable": 0,
+        "end_hits": 7
+      },
+      "2025": {
+        "recordings": 2,
+        "references": 44,
+        "hits": 32,
+        "pct": 72.727,
+        "changed": 6,
+        "changed_hits": 4,
+        "changed_pct": 66.667,
+        "switches": 20,
+        "switches_within_12s": 0,
+        "unavailable": 0,
+        "end_hits": 2
+      }
+    }
+  },
+  "grid": [
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.0,
+        "duration": 18,
+        "threshold": 0.55,
+        "repeat": 1.6
+      },
+      "objective": 0.6408231932153393,
+      "natural": 65.278,
+      "all22": 64.236,
+      "change22": 56.25,
+      "others": 69.469
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.0,
+        "duration": 18,
+        "threshold": 0.55,
+        "repeat": 0.0
+      },
+      "objective": 0.6394957595870207,
+      "natural": 65.278,
+      "all22": 64.236,
+      "change22": 56.25,
+      "others": 68.142
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.0,
+        "duration": 18,
+        "threshold": 0.65,
+        "repeat": 1.6
+      },
+      "objective": 0.6798710975909539,
+      "natural": 70.833,
+      "all22": 68.056,
+      "change22": 60.938,
+      "others": 64.159
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.0,
+        "duration": 18,
+        "threshold": 0.65,
+        "repeat": 0.0
+      },
+      "objective": 0.6803135754670601,
+      "natural": 70.833,
+      "all22": 68.056,
+      "change22": 60.938,
+      "others": 64.602
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.0,
+        "duration": 18,
+        "threshold": 0.75,
+        "repeat": 1.6
+      },
+      "objective": 0.7273537364798427,
+      "natural": 78.472,
+      "all22": 70.833,
+      "change22": 62.5,
+      "others": 64.159
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.0,
+        "duration": 18,
+        "threshold": 0.75,
+        "repeat": 0.0
+      },
+      "objective": 0.7273537364798427,
+      "natural": 78.472,
+      "all22": 70.833,
+      "change22": 62.5,
+      "others": 64.159
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.0,
+        "duration": 22,
+        "threshold": 0.55,
+        "repeat": 1.6
+      },
+      "objective": 0.6749062807276303,
+      "natural": 71.528,
+      "all22": 65.972,
+      "change22": 59.375,
+      "others": 63.274
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.0,
+        "duration": 22,
+        "threshold": 0.55,
+        "repeat": 0.0
+      },
+      "objective": 0.6735788470993117,
+      "natural": 71.528,
+      "all22": 65.972,
+      "change22": 59.375,
+      "others": 61.947
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.0,
+        "duration": 22,
+        "threshold": 0.65,
+        "repeat": 1.6
+      },
+      "objective": 0.735824575958702,
+      "natural": 78.472,
+      "all22": 72.222,
+      "change22": 64.062,
+      "others": 66.814
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.0,
+        "duration": 22,
+        "threshold": 0.65,
+        "repeat": 0.0
+      },
+      "objective": 0.735824575958702,
+      "natural": 78.472,
+      "all22": 72.222,
+      "change22": 64.062,
+      "others": 66.814
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.0,
+        "duration": 22,
+        "threshold": 0.75,
+        "repeat": 1.6
+      },
+      "objective": 0.7094187868731564,
+      "natural": 75.0,
+      "all22": 70.833,
+      "change22": 60.938,
+      "others": 65.929
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.0,
+        "duration": 22,
+        "threshold": 0.75,
+        "repeat": 0.0
+      },
+      "objective": 0.7094187868731564,
+      "natural": 75.0,
+      "all22": 70.833,
+      "change22": 60.938,
+      "others": 65.929
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.0,
+        "duration": 26,
+        "threshold": 0.55,
+        "repeat": 1.6
+      },
+      "objective": 0.6792020034414946,
+      "natural": 70.139,
+      "all22": 67.708,
+      "change22": 62.5,
+      "others": 65.487
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.0,
+        "duration": 26,
+        "threshold": 0.55,
+        "repeat": 0.0
+      },
+      "objective": 0.6792020034414946,
+      "natural": 70.139,
+      "all22": 67.708,
+      "change22": 62.5,
+      "others": 65.487
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.0,
+        "duration": 26,
+        "threshold": 0.65,
+        "repeat": 1.6
+      },
+      "objective": 0.7198884587020649,
+      "natural": 75.694,
+      "all22": 71.528,
+      "change22": 65.625,
+      "others": 64.159
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.0,
+        "duration": 26,
+        "threshold": 0.65,
+        "repeat": 0.0
+      },
+      "objective": 0.7198884587020649,
+      "natural": 75.694,
+      "all22": 71.528,
+      "change22": 65.625,
+      "others": 64.159
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.0,
+        "duration": 26,
+        "threshold": 0.75,
+        "repeat": 1.6
+      },
+      "objective": 0.6634563974926253,
+      "natural": 69.444,
+      "all22": 66.319,
+      "change22": 57.812,
+      "others": 63.717
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.0,
+        "duration": 26,
+        "threshold": 0.75,
+        "repeat": 0.0
+      },
+      "objective": 0.6634563974926253,
+      "natural": 69.444,
+      "all22": 66.319,
+      "change22": 57.812,
+      "others": 63.717
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.0,
+        "duration": 18,
+        "threshold": 0.55,
+        "repeat": 1.6
+      },
+      "objective": 0.6479665990658801,
+      "natural": 67.361,
+      "all22": 61.458,
+      "change22": 57.812,
+      "others": 70.796
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.0,
+        "duration": 18,
+        "threshold": 0.55,
+        "repeat": 0.0
+      },
+      "objective": 0.6475241211897739,
+      "natural": 67.361,
+      "all22": 61.458,
+      "change22": 57.812,
+      "others": 70.354
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.0,
+        "duration": 18,
+        "threshold": 0.65,
+        "repeat": 1.6
+      },
+      "objective": 0.7774912426253686,
+      "natural": 85.417,
+      "all22": 75.0,
+      "change22": 64.062,
+      "others": 66.814
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.0,
+        "duration": 18,
+        "threshold": 0.65,
+        "repeat": 0.0
+      },
+      "objective": 0.7774912426253686,
+      "natural": 85.417,
+      "all22": 75.0,
+      "change22": 64.062,
+      "others": 66.814
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.0,
+        "duration": 18,
+        "threshold": 0.75,
+        "repeat": 1.6
+      },
+      "objective": 0.7132658861848574,
+      "natural": 76.389,
+      "all22": 70.833,
+      "change22": 60.938,
+      "others": 62.832
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.0,
+        "duration": 18,
+        "threshold": 0.75,
+        "repeat": 0.0
+      },
+      "objective": 0.7132658861848574,
+      "natural": 76.389,
+      "all22": 70.833,
+      "change22": 60.938,
+      "others": 62.832
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.0,
+        "duration": 22,
+        "threshold": 0.55,
+        "repeat": 1.6
+      },
+      "objective": 0.761819382989184,
+      "natural": 82.639,
+      "all22": 72.569,
+      "change22": 62.5,
+      "others": 73.451
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.0,
+        "duration": 22,
+        "threshold": 0.55,
+        "repeat": 0.0
+      },
+      "objective": 0.7600494714847591,
+      "natural": 82.639,
+      "all22": 72.569,
+      "change22": 62.5,
+      "others": 71.681
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.0,
+        "duration": 22,
+        "threshold": 0.65,
+        "repeat": 1.6
+      },
+      "objective": 0.7326296705998033,
+      "natural": 78.472,
+      "all22": 71.528,
+      "change22": 62.5,
+      "others": 67.699
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.0,
+        "duration": 22,
+        "threshold": 0.65,
+        "repeat": 0.0
+      },
+      "objective": 0.7326296705998033,
+      "natural": 78.472,
+      "all22": 71.528,
+      "change22": 62.5,
+      "others": 67.699
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.0,
+        "duration": 22,
+        "threshold": 0.75,
+        "repeat": 1.6
+      },
+      "objective": 0.6953816371681416,
+      "natural": 72.917,
+      "all22": 69.792,
+      "change22": 59.375,
+      "others": 67.257
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.0,
+        "duration": 22,
+        "threshold": 0.75,
+        "repeat": 0.0
+      },
+      "objective": 0.6953816371681416,
+      "natural": 72.917,
+      "all22": 69.792,
+      "change22": 59.375,
+      "others": 67.257
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.0,
+        "duration": 26,
+        "threshold": 0.55,
+        "repeat": 1.6
+      },
+      "objective": 0.796446349557522,
+      "natural": 86.806,
+      "all22": 76.389,
+      "change22": 65.625,
+      "others": 73.009
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.0,
+        "duration": 26,
+        "threshold": 0.55,
+        "repeat": 0.0
+      },
+      "objective": 0.7960038716814158,
+      "natural": 86.806,
+      "all22": 76.389,
+      "change22": 65.625,
+      "others": 72.566
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.0,
+        "duration": 26,
+        "threshold": 0.65,
+        "repeat": 1.6
+      },
+      "objective": 0.7020994653392332,
+      "natural": 73.611,
+      "all22": 69.444,
+      "change22": 60.938,
+      "others": 69.027
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.0,
+        "duration": 26,
+        "threshold": 0.65,
+        "repeat": 0.0
+      },
+      "objective": 0.7020994653392332,
+      "natural": 73.611,
+      "all22": 69.444,
+      "change22": 60.938,
+      "others": 69.027
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.0,
+        "duration": 26,
+        "threshold": 0.75,
+        "repeat": 1.6
+      },
+      "objective": 0.653333947885939,
+      "natural": 67.361,
+      "all22": 66.667,
+      "change22": 56.25,
+      "others": 65.487
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.0,
+        "duration": 26,
+        "threshold": 0.75,
+        "repeat": 0.0
+      },
+      "objective": 0.653333947885939,
+      "natural": 67.361,
+      "all22": 66.667,
+      "change22": 56.25,
+      "others": 65.487
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.4,
+        "tree_weight": 0.0,
+        "duration": 18,
+        "threshold": 0.55,
+        "repeat": 1.6
+      },
+      "objective": 0.6814458886430678,
+      "natural": 72.222,
+      "all22": 63.889,
+      "change22": 57.812,
+      "others": 73.894
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.4,
+        "tree_weight": 0.0,
+        "duration": 18,
+        "threshold": 0.55,
+        "repeat": 0.0
+      },
+      "objective": 0.6801184550147491,
+      "natural": 72.222,
+      "all22": 63.889,
+      "change22": 57.812,
+      "others": 72.566
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.4,
+        "tree_weight": 0.0,
+        "duration": 18,
+        "threshold": 0.65,
+        "repeat": 1.6
+      },
+      "objective": 0.6720731932153393,
+      "natural": 71.528,
+      "all22": 64.236,
+      "change22": 56.25,
+      "others": 69.469
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.4,
+        "tree_weight": 0.0,
+        "duration": 18,
+        "threshold": 0.65,
+        "repeat": 0.0
+      },
+      "objective": 0.6707457595870207,
+      "natural": 71.528,
+      "all22": 64.236,
+      "change22": 56.25,
+      "others": 68.142
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.4,
+        "tree_weight": 0.0,
+        "duration": 18,
+        "threshold": 0.75,
+        "repeat": 1.6
+      },
+      "objective": 0.6977192416420845,
+      "natural": 75.0,
+      "all22": 69.444,
+      "change22": 57.812,
+      "others": 62.389
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.4,
+        "tree_weight": 0.0,
+        "duration": 18,
+        "threshold": 0.75,
+        "repeat": 0.0
+      },
+      "objective": 0.6977192416420845,
+      "natural": 75.0,
+      "all22": 69.444,
+      "change22": 57.812,
+      "others": 62.389
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.4,
+        "tree_weight": 0.0,
+        "duration": 22,
+        "threshold": 0.55,
+        "repeat": 1.6
+      },
+      "objective": 0.7446172873647984,
+      "natural": 81.944,
+      "all22": 70.139,
+      "change22": 60.938,
+      "others": 68.142
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.4,
+        "tree_weight": 0.0,
+        "duration": 22,
+        "threshold": 0.55,
+        "repeat": 0.0
+      },
+      "objective": 0.7441748094886922,
+      "natural": 81.944,
+      "all22": 70.139,
+      "change22": 60.938,
+      "others": 67.699
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.4,
+        "tree_weight": 0.0,
+        "duration": 22,
+        "threshold": 0.65,
+        "repeat": 1.6
+      },
+      "objective": 0.7361802482792528,
+      "natural": 79.167,
+      "all22": 73.611,
+      "change22": 59.375,
+      "others": 67.257
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.4,
+        "tree_weight": 0.0,
+        "duration": 22,
+        "threshold": 0.65,
+        "repeat": 0.0
+      },
+      "objective": 0.7361802482792528,
+      "natural": 79.167,
+      "all22": 73.611,
+      "change22": 59.375,
+      "others": 67.257
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.4,
+        "tree_weight": 0.0,
+        "duration": 22,
+        "threshold": 0.75,
+        "repeat": 1.6
+      },
+      "objective": 0.6511891592920354,
+      "natural": 66.667,
+      "all22": 66.667,
+      "change22": 56.25,
+      "others": 66.814
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.4,
+        "tree_weight": 0.0,
+        "duration": 22,
+        "threshold": 0.75,
+        "repeat": 0.0
+      },
+      "objective": 0.6511891592920354,
+      "natural": 66.667,
+      "all22": 66.667,
+      "change22": 56.25,
+      "others": 66.814
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.4,
+        "tree_weight": 0.0,
+        "duration": 26,
+        "threshold": 0.55,
+        "repeat": 1.6
+      },
+      "objective": 0.7687469272369715,
+      "natural": 83.333,
+      "all22": 74.306,
+      "change22": 62.5,
+      "others": 72.566
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.4,
+        "tree_weight": 0.0,
+        "duration": 26,
+        "threshold": 0.55,
+        "repeat": 0.0
+      },
+      "objective": 0.7683044493608653,
+      "natural": 83.333,
+      "all22": 74.306,
+      "change22": 62.5,
+      "others": 72.124
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.4,
+        "tree_weight": 0.0,
+        "duration": 26,
+        "threshold": 0.65,
+        "repeat": 1.6
+      },
+      "objective": 0.6366926315142576,
+      "natural": 64.583,
+      "all22": 65.972,
+      "change22": 54.688,
+      "others": 66.814
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.4,
+        "tree_weight": 0.0,
+        "duration": 26,
+        "threshold": 0.65,
+        "repeat": 0.0
+      },
+      "objective": 0.6366926315142576,
+      "natural": 64.583,
+      "all22": 65.972,
+      "change22": 54.688,
+      "others": 66.814
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.4,
+        "tree_weight": 0.0,
+        "duration": 26,
+        "threshold": 0.75,
+        "repeat": 1.6
+      },
+      "objective": 0.6414077863815142,
+      "natural": 65.972,
+      "all22": 66.319,
+      "change22": 54.688,
+      "others": 63.717
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.4,
+        "tree_weight": 0.0,
+        "duration": 26,
+        "threshold": 0.75,
+        "repeat": 0.0
+      },
+      "objective": 0.6414077863815142,
+      "natural": 65.972,
+      "all22": 66.319,
+      "change22": 54.688,
+      "others": 63.717
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.6,
+        "tree_weight": 0.0,
+        "duration": 18,
+        "threshold": 0.55,
+        "repeat": 1.6
+      },
+      "objective": 0.6613515548180924,
+      "natural": 68.75,
+      "all22": 61.806,
+      "change22": 60.938,
+      "others": 71.681
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.6,
+        "tree_weight": 0.0,
+        "duration": 18,
+        "threshold": 0.55,
+        "repeat": 0.0
+      },
+      "objective": 0.6613515548180924,
+      "natural": 68.75,
+      "all22": 61.806,
+      "change22": 60.938,
+      "others": 71.681
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.6,
+        "tree_weight": 0.0,
+        "duration": 18,
+        "threshold": 0.65,
+        "repeat": 1.6
+      },
+      "objective": 0.67633511553589,
+      "natural": 70.833,
+      "all22": 65.278,
+      "change22": 59.375,
+      "others": 69.912
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.6,
+        "tree_weight": 0.0,
+        "duration": 18,
+        "threshold": 0.65,
+        "repeat": 0.0
+      },
+      "objective": 0.67633511553589,
+      "natural": 70.833,
+      "all22": 65.278,
+      "change22": 59.375,
+      "others": 69.912
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.6,
+        "tree_weight": 0.0,
+        "duration": 18,
+        "threshold": 0.75,
+        "repeat": 1.6
+      },
+      "objective": 0.6134986479842675,
+      "natural": 62.5,
+      "all22": 62.153,
+      "change22": 53.125,
+      "others": 65.929
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.6,
+        "tree_weight": 0.0,
+        "duration": 18,
+        "threshold": 0.75,
+        "repeat": 0.0
+      },
+      "objective": 0.6134986479842675,
+      "natural": 62.5,
+      "all22": 62.153,
+      "change22": 53.125,
+      "others": 65.929
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.6,
+        "tree_weight": 0.0,
+        "duration": 22,
+        "threshold": 0.55,
+        "repeat": 1.6
+      },
+      "objective": 0.672238354228122,
+      "natural": 70.833,
+      "all22": 64.931,
+      "change22": 57.812,
+      "others": 69.027
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.6,
+        "tree_weight": 0.0,
+        "duration": 22,
+        "threshold": 0.55,
+        "repeat": 0.0
+      },
+      "objective": 0.6789223820058998,
+      "natural": 71.528,
+      "all22": 65.278,
+      "change22": 59.375,
+      "others": 69.027
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.6,
+        "tree_weight": 0.0,
+        "duration": 22,
+        "threshold": 0.65,
+        "repeat": 1.6
+      },
+      "objective": 0.6999715769419862,
+      "natural": 72.222,
+      "all22": 70.486,
+      "change22": 60.938,
+      "others": 71.239
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.6,
+        "tree_weight": 0.0,
+        "duration": 22,
+        "threshold": 0.65,
+        "repeat": 0.0
+      },
+      "objective": 0.6956312991642085,
+      "natural": 71.528,
+      "all22": 70.139,
+      "change22": 60.938,
+      "others": 71.239
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.6,
+        "tree_weight": 0.0,
+        "duration": 22,
+        "threshold": 0.75,
+        "repeat": 1.6
+      },
+      "objective": 0.6737586037364798,
+      "natural": 70.139,
+      "all22": 68.75,
+      "change22": 56.25,
+      "others": 66.814
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.6,
+        "tree_weight": 0.0,
+        "duration": 22,
+        "threshold": 0.75,
+        "repeat": 0.0
+      },
+      "objective": 0.6737586037364798,
+      "natural": 70.139,
+      "all22": 68.75,
+      "change22": 56.25,
+      "others": 66.814
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.6,
+        "tree_weight": 0.0,
+        "duration": 26,
+        "threshold": 0.55,
+        "repeat": 1.6
+      },
+      "objective": 0.669651087758112,
+      "natural": 69.444,
+      "all22": 66.319,
+      "change22": 57.812,
+      "others": 69.912
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.6,
+        "tree_weight": 0.0,
+        "duration": 26,
+        "threshold": 0.55,
+        "repeat": 0.0
+      },
+      "objective": 0.669651087758112,
+      "natural": 69.444,
+      "all22": 66.319,
+      "change22": 57.812,
+      "others": 69.912
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.6,
+        "tree_weight": 0.0,
+        "duration": 26,
+        "threshold": 0.65,
+        "repeat": 1.6
+      },
+      "objective": 0.6542358038348082,
+      "natural": 66.667,
+      "all22": 67.708,
+      "change22": 56.25,
+      "others": 67.257
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.6,
+        "tree_weight": 0.0,
+        "duration": 26,
+        "threshold": 0.65,
+        "repeat": 0.0
+      },
+      "objective": 0.6542358038348082,
+      "natural": 66.667,
+      "all22": 67.708,
+      "change22": 56.25,
+      "others": 67.257
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.6,
+        "tree_weight": 0.0,
+        "duration": 26,
+        "threshold": 0.75,
+        "repeat": 1.6
+      },
+      "objective": 0.6364767699115045,
+      "natural": 65.278,
+      "all22": 66.319,
+      "change22": 53.125,
+      "others": 64.602
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.6,
+        "tree_weight": 0.0,
+        "duration": 26,
+        "threshold": 0.75,
+        "repeat": 0.0
+      },
+      "objective": 0.6364767699115045,
+      "natural": 65.278,
+      "all22": 66.319,
+      "change22": 53.125,
+      "others": 64.602
+    },
+    {
+      "parameters": {
+        "teacher_weight": 1.0,
+        "tree_weight": 0.0,
+        "duration": 18,
+        "threshold": 0.55,
+        "repeat": 1.6
+      },
+      "objective": 0.5880838249754179,
+      "natural": 60.417,
+      "all22": 53.819,
+      "change22": 59.375,
+      "others": 62.389
+    },
+    {
+      "parameters": {
+        "teacher_weight": 1.0,
+        "tree_weight": 0.0,
+        "duration": 18,
+        "threshold": 0.55,
+        "repeat": 0.0
+      },
+      "objective": 0.5924241027531957,
+      "natural": 61.111,
+      "all22": 54.167,
+      "change22": 59.375,
+      "others": 62.389
+    },
+    {
+      "parameters": {
+        "teacher_weight": 1.0,
+        "tree_weight": 0.0,
+        "duration": 18,
+        "threshold": 0.65,
+        "repeat": 1.6
+      },
+      "objective": 0.5768943584070796,
+      "natural": 58.333,
+      "all22": 55.208,
+      "change22": 56.25,
+      "others": 62.832
+    },
+    {
+      "parameters": {
+        "teacher_weight": 1.0,
+        "tree_weight": 0.0,
+        "duration": 18,
+        "threshold": 0.65,
+        "repeat": 0.0
+      },
+      "objective": 0.5879186639626351,
+      "natural": 59.722,
+      "all22": 55.903,
+      "change22": 57.812,
+      "others": 62.832
+    },
+    {
+      "parameters": {
+        "teacher_weight": 1.0,
+        "tree_weight": 0.0,
+        "duration": 18,
+        "threshold": 0.75,
+        "repeat": 1.6
+      },
+      "objective": 0.6012782694198623,
+      "natural": 62.5,
+      "all22": 58.681,
+      "change22": 53.125,
+      "others": 62.389
+    },
+    {
+      "parameters": {
+        "teacher_weight": 1.0,
+        "tree_weight": 0.0,
+        "duration": 18,
+        "threshold": 0.75,
+        "repeat": 0.0
+      },
+      "objective": 0.6012782694198623,
+      "natural": 62.5,
+      "all22": 58.681,
+      "change22": 53.125,
+      "others": 62.389
+    },
+    {
+      "parameters": {
+        "teacher_weight": 1.0,
+        "tree_weight": 0.0,
+        "duration": 22,
+        "threshold": 0.55,
+        "repeat": 1.6
+      },
+      "objective": 0.5922904375614554,
+      "natural": 61.111,
+      "all22": 55.208,
+      "change22": 53.125,
+      "others": 69.027
+    },
+    {
+      "parameters": {
+        "teacher_weight": 1.0,
+        "tree_weight": 0.0,
+        "duration": 22,
+        "threshold": 0.55,
+        "repeat": 0.0
+      },
+      "objective": 0.5966307153392331,
+      "natural": 61.806,
+      "all22": 55.556,
+      "change22": 53.125,
+      "others": 69.027
+    },
+    {
+      "parameters": {
+        "teacher_weight": 1.0,
+        "tree_weight": 0.0,
+        "duration": 22,
+        "threshold": 0.65,
+        "repeat": 1.6
+      },
+      "objective": 0.5940096484759094,
+      "natural": 60.417,
+      "all22": 57.639,
+      "change22": 53.125,
+      "others": 68.142
+    },
+    {
+      "parameters": {
+        "teacher_weight": 1.0,
+        "tree_weight": 0.0,
+        "duration": 22,
+        "threshold": 0.65,
+        "repeat": 0.0
+      },
+      "objective": 0.5983499262536873,
+      "natural": 61.111,
+      "all22": 57.986,
+      "change22": 53.125,
+      "others": 68.142
+    },
+    {
+      "parameters": {
+        "teacher_weight": 1.0,
+        "tree_weight": 0.0,
+        "duration": 22,
+        "threshold": 0.75,
+        "repeat": 1.6
+      },
+      "objective": 0.6082096546214356,
+      "natural": 61.806,
+      "all22": 60.417,
+      "change22": 51.562,
+      "others": 70.796
+    },
+    {
+      "parameters": {
+        "teacher_weight": 1.0,
+        "tree_weight": 0.0,
+        "duration": 22,
+        "threshold": 0.75,
+        "repeat": 0.0
+      },
+      "objective": 0.6082096546214356,
+      "natural": 61.806,
+      "all22": 60.417,
+      "change22": 51.562,
+      "others": 70.796
+    },
+    {
+      "parameters": {
+        "teacher_weight": 1.0,
+        "tree_weight": 0.0,
+        "duration": 26,
+        "threshold": 0.55,
+        "repeat": 1.6
+      },
+      "objective": 0.6020994653392331,
+      "natural": 61.806,
+      "all22": 58.681,
+      "change22": 51.562,
+      "others": 69.027
+    },
+    {
+      "parameters": {
+        "teacher_weight": 1.0,
+        "tree_weight": 0.0,
+        "duration": 26,
+        "threshold": 0.55,
+        "repeat": 0.0
+      },
+      "objective": 0.6064397431170109,
+      "natural": 62.5,
+      "all22": 59.028,
+      "change22": 51.562,
+      "others": 69.027
+    },
+    {
+      "parameters": {
+        "teacher_weight": 1.0,
+        "tree_weight": 0.0,
+        "duration": 26,
+        "threshold": 0.65,
+        "repeat": 1.6
+      },
+      "objective": 0.5929933321042281,
+      "natural": 60.417,
+      "all22": 57.639,
+      "change22": 51.562,
+      "others": 69.469
+    },
+    {
+      "parameters": {
+        "teacher_weight": 1.0,
+        "tree_weight": 0.0,
+        "duration": 26,
+        "threshold": 0.65,
+        "repeat": 0.0
+      },
+      "objective": 0.5929933321042281,
+      "natural": 60.417,
+      "all22": 57.639,
+      "change22": 51.562,
+      "others": 69.469
+    },
+    {
+      "parameters": {
+        "teacher_weight": 1.0,
+        "tree_weight": 0.0,
+        "duration": 26,
+        "threshold": 0.75,
+        "repeat": 1.6
+      },
+      "objective": 0.5949053588987218,
+      "natural": 60.417,
+      "all22": 61.111,
+      "change22": 50.0,
+      "others": 65.044
+    },
+    {
+      "parameters": {
+        "teacher_weight": 1.0,
+        "tree_weight": 0.0,
+        "duration": 26,
+        "threshold": 0.75,
+        "repeat": 0.0
+      },
+      "objective": 0.5949053588987218,
+      "natural": 60.417,
+      "all22": 61.111,
+      "change22": 50.0,
+      "others": 65.044
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.2,
+        "duration": 18,
+        "threshold": 0.55,
+        "repeat": 1.6
+      },
+      "objective": 0.6004839601769911,
+      "natural": 59.722,
+      "all22": 58.681,
+      "change22": 56.25,
+      "others": 70.796
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.2,
+        "duration": 18,
+        "threshold": 0.55,
+        "repeat": 0.0
+      },
+      "objective": 0.5987140486725664,
+      "natural": 59.722,
+      "all22": 58.681,
+      "change22": 56.25,
+      "others": 69.027
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.2,
+        "duration": 18,
+        "threshold": 0.65,
+        "repeat": 1.6
+      },
+      "objective": 0.6963810533431662,
+      "natural": 72.917,
+      "all22": 70.139,
+      "change22": 60.938,
+      "others": 65.044
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.2,
+        "duration": 18,
+        "threshold": 0.65,
+        "repeat": 0.0
+      },
+      "objective": 0.6950536197148476,
+      "natural": 72.917,
+      "all22": 70.139,
+      "change22": 60.938,
+      "others": 63.717
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.2,
+        "duration": 18,
+        "threshold": 0.75,
+        "repeat": 1.6
+      },
+      "objective": 0.6585253810226156,
+      "natural": 68.75,
+      "all22": 66.319,
+      "change22": 56.25,
+      "others": 64.602
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.2,
+        "duration": 18,
+        "threshold": 0.75,
+        "repeat": 0.0
+      },
+      "objective": 0.6585253810226156,
+      "natural": 68.75,
+      "all22": 66.319,
+      "change22": 56.25,
+      "others": 64.602
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.2,
+        "duration": 22,
+        "threshold": 0.55,
+        "repeat": 1.6
+      },
+      "objective": 0.7232946165191741,
+      "natural": 77.083,
+      "all22": 69.792,
+      "change22": 59.375,
+      "others": 74.336
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.2,
+        "duration": 22,
+        "threshold": 0.55,
+        "repeat": 0.0
+      },
+      "objective": 0.7273237770403147,
+      "natural": 77.778,
+      "all22": 70.139,
+      "change22": 60.938,
+      "others": 71.681
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.2,
+        "duration": 22,
+        "threshold": 0.65,
+        "repeat": 1.6
+      },
+      "objective": 0.7232907755653885,
+      "natural": 77.778,
+      "all22": 71.181,
+      "change22": 60.938,
+      "others": 65.044
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.2,
+        "duration": 22,
+        "threshold": 0.65,
+        "repeat": 0.0
+      },
+      "objective": 0.7232907755653885,
+      "natural": 77.778,
+      "all22": 71.181,
+      "change22": 60.938,
+      "others": 65.044
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.2,
+        "duration": 22,
+        "threshold": 0.75,
+        "repeat": 1.6
+      },
+      "objective": 0.6368408923303835,
+      "natural": 64.583,
+      "all22": 65.625,
+      "change22": 56.25,
+      "others": 65.487
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.2,
+        "duration": 22,
+        "threshold": 0.75,
+        "repeat": 0.0
+      },
+      "objective": 0.6368408923303835,
+      "natural": 64.583,
+      "all22": 65.625,
+      "change22": 56.25,
+      "others": 65.487
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.2,
+        "duration": 26,
+        "threshold": 0.55,
+        "repeat": 1.6
+      },
+      "objective": 0.7339909046214356,
+      "natural": 78.472,
+      "all22": 70.833,
+      "change22": 62.5,
+      "others": 70.796
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.2,
+        "duration": 26,
+        "threshold": 0.55,
+        "repeat": 0.0
+      },
+      "objective": 0.7339909046214356,
+      "natural": 78.472,
+      "all22": 70.833,
+      "change22": 62.5,
+      "others": 70.796
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.2,
+        "duration": 26,
+        "threshold": 0.65,
+        "repeat": 1.6
+      },
+      "objective": 0.7079791973942969,
+      "natural": 74.306,
+      "all22": 70.833,
+      "change22": 64.062,
+      "others": 63.274
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.2,
+        "duration": 26,
+        "threshold": 0.65,
+        "repeat": 0.0
+      },
+      "objective": 0.7079791973942969,
+      "natural": 74.306,
+      "all22": 70.833,
+      "change22": 64.062,
+      "others": 63.274
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.2,
+        "duration": 26,
+        "threshold": 0.75,
+        "repeat": 1.6
+      },
+      "objective": 0.5884502519665684,
+      "natural": 59.028,
+      "all22": 62.847,
+      "change22": 51.562,
+      "others": 58.85
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.2,
+        "tree_weight": 0.2,
+        "duration": 26,
+        "threshold": 0.75,
+        "repeat": 0.0
+      },
+      "objective": 0.5884502519665684,
+      "natural": 59.028,
+      "all22": 62.847,
+      "change22": 51.562,
+      "others": 58.85
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.2,
+        "duration": 18,
+        "threshold": 0.55,
+        "repeat": 1.6
+      },
+      "objective": 0.5928366211897738,
+      "natural": 57.639,
+      "all22": 59.028,
+      "change22": 57.812,
+      "others": 70.354
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.2,
+        "duration": 18,
+        "threshold": 0.55,
+        "repeat": 0.0
+      },
+      "objective": 0.5923941433136676,
+      "natural": 57.639,
+      "all22": 59.028,
+      "change22": 57.812,
+      "others": 69.912
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.2,
+        "duration": 18,
+        "threshold": 0.65,
+        "repeat": 1.6
+      },
+      "objective": 0.6668333640609636,
+      "natural": 68.75,
+      "all22": 67.361,
+      "change22": 60.938,
+      "others": 63.274
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.2,
+        "duration": 18,
+        "threshold": 0.65,
+        "repeat": 0.0
+      },
+      "objective": 0.6659484083087512,
+      "natural": 68.75,
+      "all22": 67.361,
+      "change22": 60.938,
+      "others": 62.389
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.2,
+        "duration": 18,
+        "threshold": 0.75,
+        "repeat": 1.6
+      },
+      "objective": 0.7090608099803344,
+      "natural": 75.0,
+      "all22": 69.097,
+      "change22": 60.938,
+      "others": 69.912
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.2,
+        "duration": 18,
+        "threshold": 0.75,
+        "repeat": 0.0
+      },
+      "objective": 0.7090608099803344,
+      "natural": 75.0,
+      "all22": 69.097,
+      "change22": 60.938,
+      "others": 69.912
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.2,
+        "duration": 22,
+        "threshold": 0.55,
+        "repeat": 1.6
+      },
+      "objective": 0.6986272431170109,
+      "natural": 73.611,
+      "all22": 68.056,
+      "change22": 60.938,
+      "others": 69.027
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.2,
+        "duration": 22,
+        "threshold": 0.55,
+        "repeat": 0.0
+      },
+      "objective": 0.6959723758603736,
+      "natural": 73.611,
+      "all22": 68.056,
+      "change22": 60.938,
+      "others": 66.372
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.2,
+        "duration": 22,
+        "threshold": 0.65,
+        "repeat": 1.6
+      },
+      "objective": 0.7314842981809242,
+      "natural": 77.778,
+      "all22": 71.875,
+      "change22": 64.062,
+      "others": 66.814
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.2,
+        "duration": 22,
+        "threshold": 0.65,
+        "repeat": 0.0
+      },
+      "objective": 0.7314842981809242,
+      "natural": 77.778,
+      "all22": 71.875,
+      "change22": 64.062,
+      "others": 66.814
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.2,
+        "duration": 22,
+        "threshold": 0.75,
+        "repeat": 1.6
+      },
+      "objective": 0.6862586037364798,
+      "natural": 71.528,
+      "all22": 69.097,
+      "change22": 59.375,
+      "others": 66.814
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.2,
+        "duration": 22,
+        "threshold": 0.75,
+        "repeat": 0.0
+      },
+      "objective": 0.6862586037364798,
+      "natural": 71.528,
+      "all22": 69.097,
+      "change22": 59.375,
+      "others": 66.814
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.2,
+        "duration": 26,
+        "threshold": 0.55,
+        "repeat": 1.6
+      },
+      "objective": 0.6863454092920354,
+      "natural": 70.833,
+      "all22": 67.708,
+      "change22": 64.062,
+      "others": 66.814
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.2,
+        "duration": 26,
+        "threshold": 0.55,
+        "repeat": 0.0
+      },
+      "objective": 0.6859029314159292,
+      "natural": 70.833,
+      "all22": 67.708,
+      "change22": 64.062,
+      "others": 66.372
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.2,
+        "duration": 26,
+        "threshold": 0.65,
+        "repeat": 1.6
+      },
+      "objective": 0.706226186086529,
+      "natural": 74.306,
+      "all22": 70.486,
+      "change22": 64.062,
+      "others": 62.389
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.2,
+        "duration": 26,
+        "threshold": 0.65,
+        "repeat": 0.0
+      },
+      "objective": 0.706226186086529,
+      "natural": 74.306,
+      "all22": 70.486,
+      "change22": 64.062,
+      "others": 62.389
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.2,
+        "duration": 26,
+        "threshold": 0.75,
+        "repeat": 1.6
+      },
+      "objective": 0.6354627581120944,
+      "natural": 65.278,
+      "all22": 65.278,
+      "change22": 56.25,
+      "others": 61.504
+    },
+    {
+      "parameters": {
+        "teacher_weight": 0.0,
+        "tree_weight": 0.2,
+        "duration": 26,
+        "threshold": 0.75,
+        "repeat": 0.0
+      },
+      "objective": 0.6354627581120944,
+      "natural": 65.278,
+      "all22": 65.278,
+      "change22": 56.25,
+      "others": 61.504
+    }
+  ]
+}
