@@ -114,7 +114,10 @@ def track(raw,start,geo,atlas,weights):
     return t,out,int(w['valid'].sum())
 
 
-def aggregate(refs,queries,station,table,survey,weights):
+def aggregate(refs,queries,station,table,survey,weights,*,compare_gps=False):
+    tracker=track
+    if compare_gps:
+        from radio_shadow.field import track as tracker
     seen=(set(),set())
     atlas,marks=reference(refs,station,table,survey,seen)
     sums=defaultdict(list)
@@ -122,7 +125,7 @@ def aggregate(refs,queries,station,table,survey,weights):
     active=0
     for file in queries:
         raw,start=open_session(file,station,table,survey,seen)
-        t,views,n=track(raw,start,station.geo,atlas,weights)
+        t,views,n=tracker(raw,start,station.geo,atlas,weights)
         active+=n
         # No subsequent point, mode or session ID is visible to track().
         for k,x in views.items():
@@ -148,10 +151,13 @@ def main(argv=None):
     g.add_argument('--survey')
     p.add_argument('--reference',action='append',required=True)
     p.add_argument('--evaluate',action='append',required=True)
+    p.add_argument('--compare-gps',action='store_true',
+                   help='GPS 사용·제외와 자기장에 따른 GPS 반영 비율 조절을 함께 비교합니다.')
     a=p.parse_args(argv)
     try:
         table=field.read_table(a.survey or a.node_map,a.station)
-        result=aggregate(a.reference,a.evaluate,load_station(a.app,a.station),table,bool(a.survey),models())
+        result=aggregate(a.reference,a.evaluate,load_station(a.app,a.station),table,bool(a.survey),
+                         models(),compare_gps=a.compare_gps)
     except field.InputError as e:
         p.exit(2,str(e)+'\n')
     except (ValueError,OSError,KeyError,IndexError,TypeError,ArithmeticError,zipfile.BadZipFile):

@@ -1,0 +1,178 @@
+{
+  "source": {
+    "streams.py": "426bb594b8edf120bb990d895e5d5e14d23e10d7839ccd6d1f0f7b794e001282",
+    "PLAN.md": "d651e976dc57216e5484112cb9fd1e318d7a72c19cb3e3bfb435256f9b420281",
+    "../cross_support/metrics.json": "d73b6ff3df1fdb72dcbdb4f25cf18b69f545b2bc09f75c732f4ba0dc77e34496",
+    "../cross_support/control.py": "ee06d2df6f3e06bf762b6c9a6ca064793b318366a66dba9fccaa7e798ac2e1e2",
+    "../sequence_match/policy.py": "7b8967e684bdd0b08a65db6e2cfdf0c43ece7dc39ff7c0c5c8b8c2496c4468be",
+    "../signal_sequence/control.py": "3e24541996ece2a7bf1e9e451811669cfb23ca358a1c57457b907d1501a89eb4",
+    "../anchor_memory/base.py": "aa21c27d80fd63ef41c1a4ca898034c8cfd1a2fa4d838cf6dbe92214ffa18227",
+    "audit.py": "9801dfbd2fc763e2c038073f9812d8b9c77244e71cac38fe0816056ba7381778",
+    "../signal_match/score.py": "81213f5d13d324a77b3e5a1bab183e2efd61b125cef14f9a3c3fb12fce1d03cd"
+  },
+  "base": {
+    "full": 651,
+    "sparse": 600,
+    "none": 584,
+    "fast": 651
+  },
+  "counts": {
+    "none": {
+      "gain": 3,
+      "loss": 58
+    },
+    "none_shape4": {
+      "gain": 3,
+      "loss": 67
+    },
+    "none_shape10": {
+      "gain": 5,
+      "loss": 102
+    },
+    "none_shape20": {
+      "gain": 3,
+      "loss": 106
+    },
+    "none_coast": {
+      "gain": 6,
+      "loss": 20
+    },
+    "sparse": {
+      "gain": 4,
+      "loss": 45
+    },
+    "sparse_shape4": {
+      "gain": 2,
+      "loss": 60
+    },
+    "sparse_shape10": {
+      "gain": 5,
+      "loss": 81
+    },
+    "sparse_shape20": {
+      "gain": 5,
+      "loss": 89
+    },
+    "sparse_coast": {
+      "gain": 3,
+      "loss": 27
+    },
+    "fast": {
+      "gain": 0,
+      "loss": 0
+    },
+    "fast_shape4": {
+      "gain": 0,
+      "loss": 0
+    },
+    "fast_shape10": {
+      "gain": 0,
+      "loss": 5
+    },
+    "fast_shape20": {
+      "gain": 0,
+      "loss": 6
+    },
+    "fast_coast": {
+      "gain": 0,
+      "loss": 1
+    },
+    "imu4": {
+      "gain": 4,
+      "loss": 51
+    },
+    "imu10": {
+      "gain": 9,
+      "loss": 128
+    },
+    "imu20": {
+      "gain": 9,
+      "loss": 220
+    },
+    "either_mask": {
+      "gain": 5,
+      "loss": 40
+    },
+    "both_mask": {
+      "gain": 2,
+      "loss": 63
+    },
+    "any_imu": {
+      "gain": 13,
+      "loss": 25
+    },
+    "some_shape": {
+      "gain": 8,
+      "loss": 22
+    }
+  },
+  "groups": {
+    "all": {
+      "n": 691,
+      "pass5": 651,
+      "xy_only": 33
+    },
+    "repeated": {
+      "n": 272,
+      "pass5": 264,
+      "xy_only": 5
+    },
+    "new_pair": {
+      "n": 419,
+      "pass5": 387,
+      "xy_only": 28
+    },
+    "known_ends": {
+      "n": 407,
+      "pass5": 379,
+      "xy_only": 24
+    },
+    "new_end": {
+      "n": 12,
+      "pass5": 8,
+      "xy_only": 4
+    },
+    "2018": {
+      "n": 177,
+      "pass5": 166,
+      "xy_only": 11
+    },
+    "2019": {
+      "n": 83,
+      "pass5": 81,
+      "xy_only": 2
+    },
+    "2020": {
+      "n": 99,
+      "pass5": 95,
+      "xy_only": 3
+    },
+    "2022": {
+      "n": 288,
+      "pass5": 266,
+      "xy_only": 16
+    },
+    "2025": {
+      "n": 44,
+      "pass5": 43,
+      "xy_only": 1
+    }
+  },
+  "errors": {
+    "miss": 33,
+    "after_change": 2,
+    "previous_hit": 28,
+    "resolved": 28,
+    "direction": 16,
+    "length": 12,
+    "imu_from_previous": 17
+  },
+  "routes": {
+    "total": 25,
+    "imperfect": 11,
+    "interval": [
+      91.493,
+      96.754
+    ]
+  }
+}

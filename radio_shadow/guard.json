@@ -1,0 +1,1549 @@
+{
+  "source": {
+    "MODEL.md": "115f643499647d36a2c2691f4beeadf427b265f5cc356863e9f7cfca18e1c61d",
+    "train.py": "66d50c6923ab46fe474182752c8e618694f2a7ddfc63e1fde77449c31b9f19fa",
+    "features.py": "aee2515c049b0e815c9cbcb2d0ee3a775ce3386c4d673e2ffa21855938868f24",
+    "survey.py": "ea2d1ee454b6e543db10ba57673e7cc11726993d1f1d93b920643fc1df59f50a",
+    "streams.py": "426bb594b8edf120bb990d895e5d5e14d23e10d7839ccd6d1f0f7b794e001282",
+    "../sequence_match/samples.py": "fdc3de4b703950e3a3a6ae656d21438c13e64a193afd6daa045d127f8d582cc1",
+    "../anchor_memory/features.py": "3f973313f96c2f24e0102adde5ffdc08bad956a0b9a3f66ff1837b085c732216",
+    "../signal_sequence/early.py": "51a675ac8e4b586a7e767059ab9571eb33bcecae596f98987f73d9b3a1c36f91",
+    "../corridor_bank/crossfit.py": "8cc43f64451a4276965489a88e1d0385ab5d0752d8c2d67d366845e103bcc06d",
+    "../aihub71420/advantage_data.py": "c9166f7b9e34294dbc0300530d6368102451e18e80945351bd49e4459255ce0b",
+    "PLAN.md": "d651e976dc57216e5484112cb9fd1e318d7a72c19cb3e3bfb435256f9b420281",
+    "../cross_support/metrics.json": "d73b6ff3df1fdb72dcbdb4f25cf18b69f545b2bc09f75c732f4ba0dc77e34496",
+    "../cross_support/control.py": "ee06d2df6f3e06bf762b6c9a6ca064793b318366a66dba9fccaa7e798ac2e1e2",
+    "../sequence_match/policy.py": "7b8967e684bdd0b08a65db6e2cfdf0c43ece7dc39ff7c0c5c8b8c2496c4468be",
+    "../signal_sequence/control.py": "3e24541996ece2a7bf1e9e451811669cfb23ca358a1c57457b907d1501a89eb4",
+    "../anchor_memory/base.py": "aa21c27d80fd63ef41c1a4ca898034c8cfd1a2fa4d838cf6dbe92214ffa18227",
+    "training.json": "e9b70c61601d9c37118839eb2ac4feb6a24e9c3570298cd4cfc21713ad3048bf",
+    "policy.py": "0f9abe4171a826ebbd9fa4c4eb12a668b4e6750bf539364d9a110c1858137e38",
+    "predict.py": "5d9f9d01e95afceb05e8e01d6d917f89264a3298165d8f8d111280865767463d",
+    "evaluate.py": "6292a3c853f84ede0af88747b5d13666de3c56d95a3e35011188ef9c991dfa36",
+    "audit.py": "9801dfbd2fc763e2c038073f9812d8b9c77244e71cac38fe0816056ba7381778",
+    "audit.json": "6ec23e265005d8af14ec7d7df2f9fb730461f58533357985da9519d3f030eabc",
+    "../aihub71420/transfer_eval.py": "930e19e499c90d5a44c8ebc68a04914948d04d77749d3128e5f97457920aeab9",
+    "../field_turn/audit.py": "91d4f4e2c835ef87c22ff20ff51093ad0c1aec1514de88ccc1062b23b162bf9f",
+    "../turn_arrival/evaluate.py": "e18ff4cbdfb0cf3f2c8faadc4efcf289d505c8b7231d541ee2a1a302e7efce03",
+    "../aihub71420/brake_eval.py": "44fbdcd78c58d235a313de9a245b16d12a3014e23105e43b1c653a6da9191d10",
+    "GUARD.md": "5098787545ba4f3796a175316ebb81c1354bed11cdd2d22f0c0cebe9247060c7",
+    "guard.py": "afe0fb878405382cceb8fc4bbde7d16140fc039ccf73c4084f0ee1013e3449b4",
+    "metrics.json": "8f273208cc3f4bdf91d4b882af1c8d3f7a439bd06837ee7be5bf889639faa9d6",
+    "../magnetic_visits/motion.py": "2c9cae4dd439a59bf48565bcd242809a843a1ce594ff08c31cb8182b8d5db4c9"
+  },
+  "scores": {
+    "baseline": {
+      "references": 691,
+      "pass3": 597,
+      "pass5": 651,
+      "floor_count": 684,
+      "horizontal5": 653,
+      "missing": 0,
+      "changes_joint": 92,
+      "changes": 98,
+      "wrong_xy_only": 33,
+      "wrong_floor_only": 2,
+      "wrong_both": 5,
+      "median_m": 1.097,
+      "p90_m": 3.519,
+      "vs_baseline": {
+        "3m": {
+          "gain": 0,
+          "loss": 0,
+          "delta_pp": 0.0,
+          "routes_better": 0,
+          "routes_worse": 0,
+          "routes_equal": 25,
+          "route_resample_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "5m": {
+          "gain": 0,
+          "loss": 0,
+          "delta_pp": 0.0,
+          "routes_better": 0,
+          "routes_worse": 0,
+          "routes_equal": 25,
+          "route_resample_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "tracks": {
+      "references": 691,
+      "pass3": 596,
+      "pass5": 648,
+      "floor_count": 684,
+      "horizontal5": 650,
+      "missing": 0,
+      "changes_joint": 89,
+      "changes": 98,
+      "wrong_xy_only": 36,
+      "wrong_floor_only": 2,
+      "wrong_both": 5,
+      "median_m": 1.11,
+      "p90_m": 3.519,
+      "vs_baseline": {
+        "3m": {
+          "gain": 0,
+          "loss": 1,
+          "delta_pp": -0.1447,
+          "routes_better": 0,
+          "routes_worse": 1,
+          "routes_equal": 24,
+          "route_resample_pp": [
+            -0.5236,
+            0.0
+          ]
+        },
+        "5m": {
+          "gain": 1,
+          "loss": 4,
+          "delta_pp": -0.4342,
+          "routes_better": 0,
+          "routes_worse": 3,
+          "routes_equal": 22,
+          "route_resample_pp": [
+            -0.9417,
+            0.0
+          ]
+        }
+      }
+    },
+    "age": {
+      "references": 691,
+      "pass3": 597,
+      "pass5": 651,
+      "floor_count": 684,
+      "horizontal5": 653,
+      "missing": 0,
+      "changes_joint": 92,
+      "changes": 98,
+      "wrong_xy_only": 33,
+      "wrong_floor_only": 2,
+      "wrong_both": 5,
+      "median_m": 1.108,
+      "p90_m": 3.492,
+      "vs_baseline": {
+        "3m": {
+          "gain": 0,
+          "loss": 0,
+          "delta_pp": 0.0,
+          "routes_better": 0,
+          "routes_worse": 0,
+          "routes_equal": 25,
+          "route_resample_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "5m": {
+          "gain": 1,
+          "loss": 1,
+          "delta_pp": 0.0,
+          "routes_better": 1,
+          "routes_worse": 1,
+          "routes_equal": 23,
+          "route_resample_pp": [
+            -0.463,
+            0.4268
+          ]
+        }
+      }
+    },
+    "signal": {
+      "references": 691,
+      "pass3": 597,
+      "pass5": 651,
+      "floor_count": 684,
+      "horizontal5": 653,
+      "missing": 0,
+      "changes_joint": 92,
+      "changes": 98,
+      "wrong_xy_only": 33,
+      "wrong_floor_only": 2,
+      "wrong_both": 5,
+      "median_m": 1.097,
+      "p90_m": 3.519,
+      "vs_baseline": {
+        "3m": {
+          "gain": 0,
+          "loss": 0,
+          "delta_pp": 0.0,
+          "routes_better": 0,
+          "routes_worse": 0,
+          "routes_equal": 25,
+          "route_resample_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "5m": {
+          "gain": 0,
+          "loss": 0,
+          "delta_pp": 0.0,
+          "routes_better": 0,
+          "routes_worse": 0,
+          "routes_equal": 25,
+          "route_resample_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "combined": {
+      "references": 691,
+      "pass3": 597,
+      "pass5": 651,
+      "floor_count": 684,
+      "horizontal5": 653,
+      "missing": 0,
+      "changes_joint": 92,
+      "changes": 98,
+      "wrong_xy_only": 33,
+      "wrong_floor_only": 2,
+      "wrong_both": 5,
+      "median_m": 1.097,
+      "p90_m": 3.519,
+      "vs_baseline": {
+        "3m": {
+          "gain": 0,
+          "loss": 0,
+          "delta_pp": 0.0,
+          "routes_better": 0,
+          "routes_worse": 0,
+          "routes_equal": 25,
+          "route_resample_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "5m": {
+          "gain": 0,
+          "loss": 0,
+          "delta_pp": 0.0,
+          "routes_better": 0,
+          "routes_worse": 0,
+          "routes_equal": 25,
+          "route_resample_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "veto": {
+      "references": 691,
+      "pass3": 597,
+      "pass5": 652,
+      "floor_count": 684,
+      "horizontal5": 654,
+      "missing": 0,
+      "changes_joint": 92,
+      "changes": 98,
+      "wrong_xy_only": 32,
+      "wrong_floor_only": 2,
+      "wrong_both": 5,
+      "median_m": 1.097,
+      "p90_m": 3.492,
+      "vs_baseline": {
+        "3m": {
+          "gain": 0,
+          "loss": 0,
+          "delta_pp": 0.0,
+          "routes_better": 0,
+          "routes_worse": 0,
+          "routes_equal": 25,
+          "route_resample_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "5m": {
+          "gain": 1,
+          "loss": 0,
+          "delta_pp": 0.1447,
+          "routes_better": 1,
+          "routes_worse": 0,
+          "routes_equal": 24,
+          "route_resample_pp": [
+            0.0,
+            0.5068
+          ]
+        }
+      }
+    },
+    "speed": {
+      "references": 691,
+      "pass3": 597,
+      "pass5": 652,
+      "floor_count": 684,
+      "horizontal5": 654,
+      "missing": 0,
+      "changes_joint": 92,
+      "changes": 98,
+      "wrong_xy_only": 32,
+      "wrong_floor_only": 2,
+      "wrong_both": 5,
+      "median_m": 1.099,
+      "p90_m": 3.492,
+      "vs_baseline": {
+        "3m": {
+          "gain": 0,
+          "loss": 0,
+          "delta_pp": 0.0,
+          "routes_better": 0,
+          "routes_worse": 0,
+          "routes_equal": 25,
+          "route_resample_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "5m": {
+          "gain": 1,
+          "loss": 0,
+          "delta_pp": 0.1447,
+          "routes_better": 1,
+          "routes_worse": 0,
+          "routes_equal": 24,
+          "route_resample_pp": [
+            0.0,
+            0.5068
+          ]
+        }
+      }
+    },
+    "loose": {
+      "references": 691,
+      "pass3": 596,
+      "pass5": 651,
+      "floor_count": 684,
+      "horizontal5": 653,
+      "missing": 0,
+      "changes_joint": 92,
+      "changes": 98,
+      "wrong_xy_only": 33,
+      "wrong_floor_only": 2,
+      "wrong_both": 5,
+      "median_m": 1.099,
+      "p90_m": 3.492,
+      "vs_baseline": {
+        "3m": {
+          "gain": 0,
+          "loss": 1,
+          "delta_pp": -0.1447,
+          "routes_better": 0,
+          "routes_worse": 1,
+          "routes_equal": 24,
+          "route_resample_pp": [
+            -0.5497,
+            0.0
+          ]
+        },
+        "5m": {
+          "gain": 0,
+          "loss": 0,
+          "delta_pp": 0.0,
+          "routes_better": 0,
+          "routes_worse": 0,
+          "routes_equal": 25,
+          "route_resample_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "smooth": {
+      "references": 691,
+      "pass3": 597,
+      "pass5": 651,
+      "floor_count": 684,
+      "horizontal5": 653,
+      "missing": 0,
+      "changes_joint": 92,
+      "changes": 98,
+      "wrong_xy_only": 33,
+      "wrong_floor_only": 2,
+      "wrong_both": 5,
+      "median_m": 1.097,
+      "p90_m": 3.492,
+      "vs_baseline": {
+        "3m": {
+          "gain": 0,
+          "loss": 0,
+          "delta_pp": 0.0,
+          "routes_better": 0,
+          "routes_worse": 0,
+          "routes_equal": 25,
+          "route_resample_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "5m": {
+          "gain": 0,
+          "loss": 0,
+          "delta_pp": 0.0,
+          "routes_better": 0,
+          "routes_worse": 0,
+          "routes_equal": 25,
+          "route_resample_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "subsets": {
+    "baseline": {
+      "places": {
+        "groups": 163,
+        "hits": 651,
+        "mean_pct": 95.3476,
+        "min_pct": 0.0,
+        "above95": 136,
+        "perfect": 136
+      },
+      "routes": {
+        "groups": 25,
+        "hits": 651,
+        "mean_pct": 95.1668,
+        "min_pct": 77.7778,
+        "above95": 18,
+        "perfect": 14
+      },
+      "xy_only": {
+        "count": 33,
+        "place_count": 24,
+        "pass5": 0,
+        "wrong_xy_only": 33
+      },
+      "subsets": {
+        "unfamiliar": {
+          "count": 6,
+          "place_count": 3,
+          "pass5": 2,
+          "wrong_xy_only": 4
+        },
+        "late": {
+          "count": 357,
+          "place_count": 136,
+          "pass5": 339,
+          "wrong_xy_only": 14
+        },
+        "walking": {
+          "count": 627,
+          "place_count": 161,
+          "pass5": 592,
+          "wrong_xy_only": 28
+        },
+        "changed": {
+          "count": 98,
+          "place_count": 35,
+          "pass5": 92,
+          "wrong_xy_only": 2
+        },
+        "2018": {
+          "count": 177,
+          "place_count": 37,
+          "pass5": 166,
+          "wrong_xy_only": 11
+        },
+        "2019": {
+          "count": 83,
+          "place_count": 28,
+          "pass5": 81,
+          "wrong_xy_only": 2
+        },
+        "2020": {
+          "count": 99,
+          "place_count": 47,
+          "pass5": 95,
+          "wrong_xy_only": 3
+        },
+        "2022": {
+          "count": 288,
+          "place_count": 32,
+          "pass5": 266,
+          "wrong_xy_only": 16
+        },
+        "2025": {
+          "count": 44,
+          "place_count": 19,
+          "pass5": 43,
+          "wrong_xy_only": 1
+        },
+        "repeated": {
+          "count": 272,
+          "pass5": 264
+        },
+        "new_pair": {
+          "count": 419,
+          "pass5": 387
+        },
+        "known_ends": {
+          "count": 407,
+          "pass5": 379
+        },
+        "new_end": {
+          "count": 12,
+          "pass5": 8
+        }
+      },
+      "xy_error_bands": [
+        4,
+        7,
+        3,
+        5,
+        6,
+        2,
+        6
+      ]
+    },
+    "tracks": {
+      "places": {
+        "groups": 163,
+        "hits": 648,
+        "mean_pct": 94.683,
+        "min_pct": 0.0,
+        "above95": 134,
+        "perfect": 134
+      },
+      "routes": {
+        "groups": 25,
+        "hits": 648,
+        "mean_pct": 94.5112,
+        "min_pct": 66.6667,
+        "above95": 17,
+        "perfect": 14
+      },
+      "xy_only": {
+        "count": 36,
+        "place_count": 26,
+        "pass5": 0,
+        "wrong_xy_only": 36
+      },
+      "subsets": {
+        "unfamiliar": {
+          "count": 6,
+          "place_count": 3,
+          "pass5": 2,
+          "wrong_xy_only": 4
+        },
+        "late": {
+          "count": 357,
+          "place_count": 136,
+          "pass5": 336,
+          "wrong_xy_only": 17
+        },
+        "walking": {
+          "count": 627,
+          "place_count": 161,
+          "pass5": 589,
+          "wrong_xy_only": 31
+        },
+        "changed": {
+          "count": 98,
+          "place_count": 35,
+          "pass5": 89,
+          "wrong_xy_only": 5
+        },
+        "2018": {
+          "count": 177,
+          "place_count": 37,
+          "pass5": 165,
+          "wrong_xy_only": 12
+        },
+        "2019": {
+          "count": 83,
+          "place_count": 28,
+          "pass5": 80,
+          "wrong_xy_only": 3
+        },
+        "2020": {
+          "count": 99,
+          "place_count": 47,
+          "pass5": 95,
+          "wrong_xy_only": 3
+        },
+        "2022": {
+          "count": 288,
+          "place_count": 32,
+          "pass5": 265,
+          "wrong_xy_only": 17
+        },
+        "2025": {
+          "count": 44,
+          "place_count": 19,
+          "pass5": 43,
+          "wrong_xy_only": 1
+        },
+        "repeated": {
+          "count": 272,
+          "pass5": 264
+        },
+        "new_pair": {
+          "count": 419,
+          "pass5": 384
+        },
+        "known_ends": {
+          "count": 407,
+          "pass5": 376
+        },
+        "new_end": {
+          "count": 12,
+          "pass5": 8
+        }
+      },
+      "xy_error_bands": [
+        3,
+        8,
+        4,
+        6,
+        7,
+        4,
+        4
+      ]
+    },
+    "age": {
+      "places": {
+        "groups": 163,
+        "hits": 651,
+        "mean_pct": 95.3988,
+        "min_pct": 0.0,
+        "above95": 136,
+        "perfect": 136
+      },
+      "routes": {
+        "groups": 25,
+        "hits": 651,
+        "mean_pct": 94.8474,
+        "min_pct": 66.6667,
+        "above95": 18,
+        "perfect": 14
+      },
+      "xy_only": {
+        "count": 33,
+        "place_count": 24,
+        "pass5": 0,
+        "wrong_xy_only": 33
+      },
+      "subsets": {
+        "unfamiliar": {
+          "count": 6,
+          "place_count": 3,
+          "pass5": 2,
+          "wrong_xy_only": 4
+        },
+        "late": {
+          "count": 357,
+          "place_count": 136,
+          "pass5": 338,
+          "wrong_xy_only": 15
+        },
+        "walking": {
+          "count": 627,
+          "place_count": 161,
+          "pass5": 592,
+          "wrong_xy_only": 28
+        },
+        "changed": {
+          "count": 98,
+          "place_count": 35,
+          "pass5": 92,
+          "wrong_xy_only": 2
+        },
+        "2018": {
+          "count": 177,
+          "place_count": 37,
+          "pass5": 166,
+          "wrong_xy_only": 11
+        },
+        "2019": {
+          "count": 83,
+          "place_count": 28,
+          "pass5": 81,
+          "wrong_xy_only": 2
+        },
+        "2020": {
+          "count": 99,
+          "place_count": 47,
+          "pass5": 95,
+          "wrong_xy_only": 3
+        },
+        "2022": {
+          "count": 288,
+          "place_count": 32,
+          "pass5": 266,
+          "wrong_xy_only": 16
+        },
+        "2025": {
+          "count": 44,
+          "place_count": 19,
+          "pass5": 43,
+          "wrong_xy_only": 1
+        },
+        "repeated": {
+          "count": 272,
+          "pass5": 265
+        },
+        "new_pair": {
+          "count": 419,
+          "pass5": 386
+        },
+        "known_ends": {
+          "count": 407,
+          "pass5": 378
+        },
+        "new_end": {
+          "count": 12,
+          "pass5": 8
+        }
+      },
+      "xy_error_bands": [
+        4,
+        7,
+        3,
+        5,
+        6,
+        4,
+        4
+      ]
+    },
+    "signal": {
+      "places": {
+        "groups": 163,
+        "hits": 651,
+        "mean_pct": 95.3476,
+        "min_pct": 0.0,
+        "above95": 136,
+        "perfect": 136
+      },
+      "routes": {
+        "groups": 25,
+        "hits": 651,
+        "mean_pct": 95.1668,
+        "min_pct": 77.7778,
+        "above95": 18,
+        "perfect": 14
+      },
+      "xy_only": {
+        "count": 33,
+        "place_count": 24,
+        "pass5": 0,
+        "wrong_xy_only": 33
+      },
+      "subsets": {
+        "unfamiliar": {
+          "count": 6,
+          "place_count": 3,
+          "pass5": 2,
+          "wrong_xy_only": 4
+        },
+        "late": {
+          "count": 357,
+          "place_count": 136,
+          "pass5": 339,
+          "wrong_xy_only": 14
+        },
+        "walking": {
+          "count": 627,
+          "place_count": 161,
+          "pass5": 592,
+          "wrong_xy_only": 28
+        },
+        "changed": {
+          "count": 98,
+          "place_count": 35,
+          "pass5": 92,
+          "wrong_xy_only": 2
+        },
+        "2018": {
+          "count": 177,
+          "place_count": 37,
+          "pass5": 166,
+          "wrong_xy_only": 11
+        },
+        "2019": {
+          "count": 83,
+          "place_count": 28,
+          "pass5": 81,
+          "wrong_xy_only": 2
+        },
+        "2020": {
+          "count": 99,
+          "place_count": 47,
+          "pass5": 95,
+          "wrong_xy_only": 3
+        },
+        "2022": {
+          "count": 288,
+          "place_count": 32,
+          "pass5": 266,
+          "wrong_xy_only": 16
+        },
+        "2025": {
+          "count": 44,
+          "place_count": 19,
+          "pass5": 43,
+          "wrong_xy_only": 1
+        },
+        "repeated": {
+          "count": 272,
+          "pass5": 264
+        },
+        "new_pair": {
+          "count": 419,
+          "pass5": 387
+        },
+        "known_ends": {
+          "count": 407,
+          "pass5": 379
+        },
+        "new_end": {
+          "count": 12,
+          "pass5": 8
+        }
+      },
+      "xy_error_bands": [
+        4,
+        8,
+        2,
+        5,
+        6,
+        2,
+        6
+      ]
+    },
+    "combined": {
+      "places": {
+        "groups": 163,
+        "hits": 651,
+        "mean_pct": 95.3476,
+        "min_pct": 0.0,
+        "above95": 136,
+        "perfect": 136
+      },
+      "routes": {
+        "groups": 25,
+        "hits": 651,
+        "mean_pct": 95.1668,
+        "min_pct": 77.7778,
+        "above95": 18,
+        "perfect": 14
+      },
+      "xy_only": {
+        "count": 33,
+        "place_count": 24,
+        "pass5": 0,
+        "wrong_xy_only": 33
+      },
+      "subsets": {
+        "unfamiliar": {
+          "count": 6,
+          "place_count": 3,
+          "pass5": 2,
+          "wrong_xy_only": 4
+        },
+        "late": {
+          "count": 357,
+          "place_count": 136,
+          "pass5": 339,
+          "wrong_xy_only": 14
+        },
+        "walking": {
+          "count": 627,
+          "place_count": 161,
+          "pass5": 592,
+          "wrong_xy_only": 28
+        },
+        "changed": {
+          "count": 98,
+          "place_count": 35,
+          "pass5": 92,
+          "wrong_xy_only": 2
+        },
+        "2018": {
+          "count": 177,
+          "place_count": 37,
+          "pass5": 166,
+          "wrong_xy_only": 11
+        },
+        "2019": {
+          "count": 83,
+          "place_count": 28,
+          "pass5": 81,
+          "wrong_xy_only": 2
+        },
+        "2020": {
+          "count": 99,
+          "place_count": 47,
+          "pass5": 95,
+          "wrong_xy_only": 3
+        },
+        "2022": {
+          "count": 288,
+          "place_count": 32,
+          "pass5": 266,
+          "wrong_xy_only": 16
+        },
+        "2025": {
+          "count": 44,
+          "place_count": 19,
+          "pass5": 43,
+          "wrong_xy_only": 1
+        },
+        "repeated": {
+          "count": 272,
+          "pass5": 264
+        },
+        "new_pair": {
+          "count": 419,
+          "pass5": 387
+        },
+        "known_ends": {
+          "count": 407,
+          "pass5": 379
+        },
+        "new_end": {
+          "count": 12,
+          "pass5": 8
+        }
+      },
+      "xy_error_bands": [
+        4,
+        8,
+        2,
+        5,
+        6,
+        2,
+        6
+      ]
+    },
+    "veto": {
+      "places": {
+        "groups": 163,
+        "hits": 652,
+        "mean_pct": 95.501,
+        "min_pct": 0.0,
+        "above95": 137,
+        "perfect": 137
+      },
+      "routes": {
+        "groups": 25,
+        "hits": 652,
+        "mean_pct": 95.2918,
+        "min_pct": 77.7778,
+        "above95": 18,
+        "perfect": 14
+      },
+      "xy_only": {
+        "count": 32,
+        "place_count": 23,
+        "pass5": 0,
+        "wrong_xy_only": 32
+      },
+      "subsets": {
+        "unfamiliar": {
+          "count": 6,
+          "place_count": 3,
+          "pass5": 2,
+          "wrong_xy_only": 4
+        },
+        "late": {
+          "count": 357,
+          "place_count": 136,
+          "pass5": 339,
+          "wrong_xy_only": 14
+        },
+        "walking": {
+          "count": 627,
+          "place_count": 161,
+          "pass5": 593,
+          "wrong_xy_only": 27
+        },
+        "changed": {
+          "count": 98,
+          "place_count": 35,
+          "pass5": 92,
+          "wrong_xy_only": 2
+        },
+        "2018": {
+          "count": 177,
+          "place_count": 37,
+          "pass5": 167,
+          "wrong_xy_only": 10
+        },
+        "2019": {
+          "count": 83,
+          "place_count": 28,
+          "pass5": 81,
+          "wrong_xy_only": 2
+        },
+        "2020": {
+          "count": 99,
+          "place_count": 47,
+          "pass5": 95,
+          "wrong_xy_only": 3
+        },
+        "2022": {
+          "count": 288,
+          "place_count": 32,
+          "pass5": 266,
+          "wrong_xy_only": 16
+        },
+        "2025": {
+          "count": 44,
+          "place_count": 19,
+          "pass5": 43,
+          "wrong_xy_only": 1
+        },
+        "repeated": {
+          "count": 272,
+          "pass5": 265
+        },
+        "new_pair": {
+          "count": 419,
+          "pass5": 387
+        },
+        "known_ends": {
+          "count": 407,
+          "pass5": 379
+        },
+        "new_end": {
+          "count": 12,
+          "pass5": 8
+        }
+      },
+      "xy_error_bands": [
+        4,
+        7,
+        2,
+        5,
+        6,
+        4,
+        4
+      ]
+    },
+    "speed": {
+      "places": {
+        "groups": 163,
+        "hits": 652,
+        "mean_pct": 95.501,
+        "min_pct": 0.0,
+        "above95": 137,
+        "perfect": 137
+      },
+      "routes": {
+        "groups": 25,
+        "hits": 652,
+        "mean_pct": 95.2918,
+        "min_pct": 77.7778,
+        "above95": 18,
+        "perfect": 14
+      },
+      "xy_only": {
+        "count": 32,
+        "place_count": 23,
+        "pass5": 0,
+        "wrong_xy_only": 32
+      },
+      "subsets": {
+        "unfamiliar": {
+          "count": 6,
+          "place_count": 3,
+          "pass5": 2,
+          "wrong_xy_only": 4
+        },
+        "late": {
+          "count": 357,
+          "place_count": 136,
+          "pass5": 339,
+          "wrong_xy_only": 14
+        },
+        "walking": {
+          "count": 627,
+          "place_count": 161,
+          "pass5": 593,
+          "wrong_xy_only": 27
+        },
+        "changed": {
+          "count": 98,
+          "place_count": 35,
+          "pass5": 92,
+          "wrong_xy_only": 2
+        },
+        "2018": {
+          "count": 177,
+          "place_count": 37,
+          "pass5": 167,
+          "wrong_xy_only": 10
+        },
+        "2019": {
+          "count": 83,
+          "place_count": 28,
+          "pass5": 81,
+          "wrong_xy_only": 2
+        },
+        "2020": {
+          "count": 99,
+          "place_count": 47,
+          "pass5": 95,
+          "wrong_xy_only": 3
+        },
+        "2022": {
+          "count": 288,
+          "place_count": 32,
+          "pass5": 266,
+          "wrong_xy_only": 16
+        },
+        "2025": {
+          "count": 44,
+          "place_count": 19,
+          "pass5": 43,
+          "wrong_xy_only": 1
+        },
+        "repeated": {
+          "count": 272,
+          "pass5": 265
+        },
+        "new_pair": {
+          "count": 419,
+          "pass5": 387
+        },
+        "known_ends": {
+          "count": 407,
+          "pass5": 379
+        },
+        "new_end": {
+          "count": 12,
+          "pass5": 8
+        }
+      },
+      "xy_error_bands": [
+        4,
+        7,
+        2,
+        5,
+        6,
+        3,
+        5
+      ]
+    },
+    "loose": {
+      "places": {
+        "groups": 163,
+        "hits": 651,
+        "mean_pct": 95.3476,
+        "min_pct": 0.0,
+        "above95": 136,
+        "perfect": 136
+      },
+      "routes": {
+        "groups": 25,
+        "hits": 651,
+        "mean_pct": 95.1668,
+        "min_pct": 77.7778,
+        "above95": 18,
+        "perfect": 14
+      },
+      "xy_only": {
+        "count": 33,
+        "place_count": 24,
+        "pass5": 0,
+        "wrong_xy_only": 33
+      },
+      "subsets": {
+        "unfamiliar": {
+          "count": 6,
+          "place_count": 3,
+          "pass5": 2,
+          "wrong_xy_only": 4
+        },
+        "late": {
+          "count": 357,
+          "place_count": 136,
+          "pass5": 339,
+          "wrong_xy_only": 14
+        },
+        "walking": {
+          "count": 627,
+          "place_count": 161,
+          "pass5": 592,
+          "wrong_xy_only": 28
+        },
+        "changed": {
+          "count": 98,
+          "place_count": 35,
+          "pass5": 92,
+          "wrong_xy_only": 2
+        },
+        "2018": {
+          "count": 177,
+          "place_count": 37,
+          "pass5": 166,
+          "wrong_xy_only": 11
+        },
+        "2019": {
+          "count": 83,
+          "place_count": 28,
+          "pass5": 81,
+          "wrong_xy_only": 2
+        },
+        "2020": {
+          "count": 99,
+          "place_count": 47,
+          "pass5": 95,
+          "wrong_xy_only": 3
+        },
+        "2022": {
+          "count": 288,
+          "place_count": 32,
+          "pass5": 266,
+          "wrong_xy_only": 16
+        },
+        "2025": {
+          "count": 44,
+          "place_count": 19,
+          "pass5": 43,
+          "wrong_xy_only": 1
+        },
+        "repeated": {
+          "count": 272,
+          "pass5": 264
+        },
+        "new_pair": {
+          "count": 419,
+          "pass5": 387
+        },
+        "known_ends": {
+          "count": 407,
+          "pass5": 379
+        },
+        "new_end": {
+          "count": 12,
+          "pass5": 8
+        }
+      },
+      "xy_error_bands": [
+        4,
+        8,
+        2,
+        5,
+        6,
+        2,
+        6
+      ]
+    },
+    "smooth": {
+      "places": {
+        "groups": 163,
+        "hits": 651,
+        "mean_pct": 95.3476,
+        "min_pct": 0.0,
+        "above95": 136,
+        "perfect": 136
+      },
+      "routes": {
+        "groups": 25,
+        "hits": 651,
+        "mean_pct": 95.1668,
+        "min_pct": 77.7778,
+        "above95": 18,
+        "perfect": 14
+      },
+      "xy_only": {
+        "count": 33,
+        "place_count": 24,
+        "pass5": 0,
+        "wrong_xy_only": 33
+      },
+      "subsets": {
+        "unfamiliar": {
+          "count": 6,
+          "place_count": 3,
+          "pass5": 2,
+          "wrong_xy_only": 4
+        },
+        "late": {
+          "count": 357,
+          "place_count": 136,
+          "pass5": 339,
+          "wrong_xy_only": 14
+        },
+        "walking": {
+          "count": 627,
+          "place_count": 161,
+          "pass5": 592,
+          "wrong_xy_only": 28
+        },
+        "changed": {
+          "count": 98,
+          "place_count": 35,
+          "pass5": 92,
+          "wrong_xy_only": 2
+        },
+        "2018": {
+          "count": 177,
+          "place_count": 37,
+          "pass5": 166,
+          "wrong_xy_only": 11
+        },
+        "2019": {
+          "count": 83,
+          "place_count": 28,
+          "pass5": 81,
+          "wrong_xy_only": 2
+        },
+        "2020": {
+          "count": 99,
+          "place_count": 47,
+          "pass5": 95,
+          "wrong_xy_only": 3
+        },
+        "2022": {
+          "count": 288,
+          "place_count": 32,
+          "pass5": 266,
+          "wrong_xy_only": 16
+        },
+        "2025": {
+          "count": 44,
+          "place_count": 19,
+          "pass5": 43,
+          "wrong_xy_only": 1
+        },
+        "repeated": {
+          "count": 272,
+          "pass5": 264
+        },
+        "new_pair": {
+          "count": 419,
+          "pass5": 387
+        },
+        "known_ends": {
+          "count": 407,
+          "pass5": 379
+        },
+        "new_end": {
+          "count": 12,
+          "pass5": 8
+        }
+      },
+      "xy_error_bands": [
+        4,
+        7,
+        3,
+        5,
+        6,
+        2,
+        6
+      ]
+    }
+  },
+  "motion": {
+    "baseline": {
+      "ticks": 56533,
+      "changed": 0,
+      "pairs": 42943,
+      "reverse": 1037,
+      "low_motion_jump": 800,
+      "pairs_2s": 42718,
+      "reverse_2s": 2102,
+      "move_then_stop": 185,
+      "ratio": 1.204345
+    },
+    "tracks": {
+      "ticks": 56533,
+      "changed": 2553,
+      "pairs": 43119,
+      "reverse": 1312,
+      "low_motion_jump": 878,
+      "pairs_2s": 42660,
+      "reverse_2s": 2233,
+      "move_then_stop": 187,
+      "ratio": 1.218306
+    },
+    "age": {
+      "ticks": 56533,
+      "changed": 2101,
+      "pairs": 43078,
+      "reverse": 1259,
+      "low_motion_jump": 872,
+      "pairs_2s": 42681,
+      "reverse_2s": 2214,
+      "move_then_stop": 186,
+      "ratio": 1.215593
+    },
+    "signal": {
+      "ticks": 56533,
+      "changed": 489,
+      "pairs": 42955,
+      "reverse": 1097,
+      "low_motion_jump": 803,
+      "pairs_2s": 42680,
+      "reverse_2s": 2116,
+      "move_then_stop": 185,
+      "ratio": 1.206074
+    },
+    "combined": {
+      "ticks": 56533,
+      "changed": 448,
+      "pairs": 42955,
+      "reverse": 1089,
+      "low_motion_jump": 797,
+      "pairs_2s": 42693,
+      "reverse_2s": 2107,
+      "move_then_stop": 185,
+      "ratio": 1.205777
+    },
+    "veto": {
+      "ticks": 56533,
+      "changed": 1877,
+      "pairs": 43045,
+      "reverse": 1225,
+      "low_motion_jump": 865,
+      "pairs_2s": 42689,
+      "reverse_2s": 2202,
+      "move_then_stop": 188,
+      "ratio": 1.213266
+    },
+    "speed": {
+      "ticks": 56533,
+      "changed": 1008,
+      "pairs": 43088,
+      "reverse": 1143,
+      "low_motion_jump": 876,
+      "pairs_2s": 42804,
+      "reverse_2s": 2255,
+      "move_then_stop": 184,
+      "ratio": 1.216141
+    },
+    "loose": {
+      "ticks": 56533,
+      "changed": 1614,
+      "pairs": 43035,
+      "reverse": 1175,
+      "low_motion_jump": 837,
+      "pairs_2s": 42731,
+      "reverse_2s": 2111,
+      "move_then_stop": 180,
+      "ratio": 1.209854
+    },
+    "smooth": {
+      "ticks": 56533,
+      "changed": 1479,
+      "pairs": 42950,
+      "reverse": 1042,
+      "low_motion_jump": 797,
+      "pairs_2s": 42719,
+      "reverse_2s": 2101,
+      "move_then_stop": 185,
+      "ratio": 1.201082
+    }
+  },
+  "changes": {
+    "baseline": {
+      "changes": 151,
+      "5s": 3,
+      "10s": 3,
+      "15s": 7,
+      "20s": 11,
+      "30s": 15,
+      "changed_ticks": 0
+    },
+    "tracks": {
+      "changes": 151,
+      "5s": 3,
+      "10s": 3,
+      "15s": 7,
+      "20s": 11,
+      "30s": 15,
+      "changed_ticks": 0
+    },
+    "age": {
+      "changes": 151,
+      "5s": 3,
+      "10s": 3,
+      "15s": 7,
+      "20s": 11,
+      "30s": 15,
+      "changed_ticks": 0
+    },
+    "signal": {
+      "changes": 151,
+      "5s": 3,
+      "10s": 3,
+      "15s": 7,
+      "20s": 11,
+      "30s": 15,
+      "changed_ticks": 0
+    },
+    "combined": {
+      "changes": 151,
+      "5s": 3,
+      "10s": 3,
+      "15s": 7,
+      "20s": 11,
+      "30s": 15,
+      "changed_ticks": 0
+    },
+    "veto": {
+      "changes": 151,
+      "5s": 3,
+      "10s": 3,
+      "15s": 7,
+      "20s": 11,
+      "30s": 15,
+      "changed_ticks": 0
+    },
+    "speed": {
+      "changes": 151,
+      "5s": 3,
+      "10s": 3,
+      "15s": 7,
+      "20s": 11,
+      "30s": 15,
+      "changed_ticks": 0
+    },
+    "loose": {
+      "changes": 151,
+      "5s": 3,
+      "10s": 3,
+      "15s": 7,
+      "20s": 11,
+      "30s": 15,
+      "changed_ticks": 0
+    },
+    "smooth": {
+      "changes": 151,
+      "5s": 3,
+      "10s": 3,
+      "15s": 7,
+      "20s": 11,
+      "30s": 15,
+      "changed_ticks": 0
+    }
+  },
+  "requests": {
+    "tracks": 1316,
+    "age": 1078,
+    "signal": 212,
+    "combined": 198,
+    "veto": 985,
+    "speed": 471,
+    "loose": 721,
+    "smooth": 198
+  },
+  "cuts": 691,
+  "peak_step": 1.5,
+  "walks": 63
+}

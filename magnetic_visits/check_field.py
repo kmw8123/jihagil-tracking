@@ -8,7 +8,7 @@ from stationmap import load_station
 from . import field
 
 
-def sample(session,seed,alternate=False,gap=False,no_mag=False):
+def sample(session,seed,alternate=False,gap=False,no_mag=False,fix=None):
     rows={k:[] for k in _HEADERS_V3_ROT}
     for j in range(501):
         ns=j*20_000_000
@@ -17,6 +17,8 @@ def sample(session,seed,alternate=False,gap=False,no_mag=False):
             rows['gyro'].append([ns,ns,0,0,.001*seed,3])
         if j%5==0:
             rows['baro'].append([ns,ns,101325,3])
+        if fix is not None and 300<=j<=450 and j%50==0:
+            rows['gps'].append([ns,ns,float(fix[0]),float(fix[1]),5.])
         rows['rotation'].append([ns,ns,0,0,0,3])
         if not no_mag:
             rows['magnetic'].append([ns,ns,9+np.cos(j*.04),15,-39,3])
