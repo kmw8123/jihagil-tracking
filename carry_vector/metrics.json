@@ -1,0 +1,771 @@
+{
+  "code": {
+    "carry_vector/PLAN.md": "d336f3a807b227bf07d1eaa69e557a8fdd1d68ac2a64036e3b66e9efc2163309",
+    "carry_vector/experiment.py": "a0de401d17b09ddb160b686fc7ce5e2da1dccb988cf57453101bc1e51d97dd9a",
+    "carry_evidence/manifest.json": "32be4149d93e549047b349c344e3dc7fd509dca46ce6b1fde580bab524beb0bd",
+    "carry_evidence/running.py": "605c3de38518950b3b0ab3830de986438163d42ac2c0aab6bf8801722e393c6a",
+    "field_turn/inertial.py": "7f31fd5fbfad169e6ce8b6e61fc719e16586ab40259218ac8cb0222a6efd4e6c",
+    "carry_distance/model.py": "58c97883f33734d2d4fbd73c634bfc333d65efdd3b65367ef81c787998c03191",
+    "tracking/motion.py": "c46b8d7cc28d6cf370f110a27b7022b18c7a0d3421fb0daf782624d27eedb311"
+  },
+  "training_count": 222,
+  "seed": 20261222,
+  "train_average_m": 1.87007,
+  "features": 143,
+  "development": {
+    "pocket": {
+      "anchor_second": 9,
+      "initial_rule_met": false,
+      "waiting_valid_seconds": 7,
+      "intervals": {
+        "1": {
+          "n": 104,
+          "excluded": 6,
+          "angle_n": 104,
+          "shift_n": 104,
+          "magnitude_m": 1.80593,
+          "scores": {
+            "still": {
+              "vector_m": {
+                "mae": 1.80593,
+                "p90": 2.27259
+              },
+              "length_m": {
+                "mae": 1.80593,
+                "p90": 2.27259
+              },
+              "angle_deg": {
+                "mae": 180.0,
+                "p90": 180.0
+              },
+              "time_shift_mae_m": [
+                1.80636,
+                1.80593,
+                1.80557
+              ]
+            },
+            "straight": {
+              "vector_m": {
+                "mae": 2.3966,
+                "p90": 3.79032
+              },
+              "length_m": {
+                "mae": 0.29757,
+                "p90": 0.72515
+              },
+              "angle_deg": {
+                "mae": 91.98799,
+                "p90": 169.45801
+              },
+              "time_shift_mae_m": [
+                2.39363,
+                2.3966,
+                2.39867
+              ]
+            },
+            "rotate": {
+              "vector_m": {
+                "mae": 0.43229,
+                "p90": 0.78226
+              },
+              "length_m": {
+                "mae": 0.29757,
+                "p90": 0.72515
+              },
+              "angle_deg": {
+                "mae": 8.57242,
+                "p90": 17.449
+              },
+              "time_shift_mae_m": [
+                0.46084,
+                0.43229,
+                0.42089
+              ]
+            },
+            "speed": {
+              "vector_m": {
+                "mae": 0.42649,
+                "p90": 0.76964
+              },
+              "length_m": {
+                "mae": 0.29955,
+                "p90": 0.65596
+              },
+              "angle_deg": {
+                "mae": 8.57242,
+                "p90": 17.449
+              },
+              "time_shift_mae_m": [
+                0.45613,
+                0.42649,
+                0.4127
+              ]
+            },
+            "vector": {
+              "vector_m": {
+                "mae": 0.62191,
+                "p90": 0.98579
+              },
+              "length_m": {
+                "mae": 0.28901,
+                "p90": 0.72126
+              },
+              "angle_deg": {
+                "mae": 16.18414,
+                "p90": 25.08543
+              },
+              "time_shift_mae_m": [
+                0.57068,
+                0.62191,
+                0.67769
+              ]
+            }
+          }
+        },
+        "3": {
+          "n": 31,
+          "excluded": 5,
+          "angle_n": 31,
+          "shift_n": 31,
+          "magnitude_m": 3.92466,
+          "scores": {
+            "still": {
+              "vector_m": {
+                "mae": 3.92466,
+                "p90": 4.61313
+              },
+              "length_m": {
+                "mae": 3.92466,
+                "p90": 4.61313
+              },
+              "angle_deg": {
+                "mae": 180.0,
+                "p90": 180.0
+              },
+              "time_shift_mae_m": [
+                3.91651,
+                3.92466,
+                3.93011
+              ]
+            },
+            "straight": {
+              "vector_m": {
+                "mae": 6.55633,
+                "p90": 9.72267
+              },
+              "length_m": {
+                "mae": 1.68555,
+                "p90": 2.74559
+              },
+              "angle_deg": {
+                "mae": 95.89369,
+                "p90": 168.09799
+              },
+              "time_shift_mae_m": [
+                6.56201,
+                6.55633,
+                6.55082
+              ]
+            },
+            "rotate": {
+              "vector_m": {
+                "mae": 0.74257,
+                "p90": 1.56801
+              },
+              "length_m": {
+                "mae": 0.38222,
+                "p90": 0.84309
+              },
+              "angle_deg": {
+                "mae": 7.98592,
+                "p90": 23.52034
+              },
+              "time_shift_mae_m": [
+                0.81425,
+                0.74257,
+                0.70637
+              ]
+            },
+            "speed": {
+              "vector_m": {
+                "mae": 0.73826,
+                "p90": 1.46555
+              },
+              "length_m": {
+                "mae": 0.44727,
+                "p90": 0.75074
+              },
+              "angle_deg": {
+                "mae": 8.01559,
+                "p90": 22.47785
+              },
+              "time_shift_mae_m": [
+                0.80897,
+                0.73826,
+                0.70764
+              ]
+            },
+            "vector": {
+              "vector_m": {
+                "mae": 1.23757,
+                "p90": 1.7159
+              },
+              "length_m": {
+                "mae": 0.45217,
+                "p90": 0.91318
+              },
+              "angle_deg": {
+                "mae": 15.46618,
+                "p90": 21.47938
+              },
+              "time_shift_mae_m": [
+                1.12719,
+                1.23757,
+                1.36084
+              ]
+            }
+          }
+        },
+        "5": {
+          "n": 17,
+          "excluded": 5,
+          "angle_n": 17,
+          "shift_n": 17,
+          "magnitude_m": 3.06073,
+          "scores": {
+            "still": {
+              "vector_m": {
+                "mae": 3.06073,
+                "p90": 4.39409
+              },
+              "length_m": {
+                "mae": 3.06073,
+                "p90": 4.39409
+              },
+              "angle_deg": {
+                "mae": 180.0,
+                "p90": 180.0
+              },
+              "time_shift_mae_m": [
+                3.06718,
+                3.06073,
+                3.05551
+              ]
+            },
+            "straight": {
+              "vector_m": {
+                "mae": 9.70467,
+                "p90": 12.52018
+              },
+              "length_m": {
+                "mae": 6.28961,
+                "p90": 7.38919
+              },
+              "angle_deg": {
+                "mae": 95.37807,
+                "p90": 161.25899
+              },
+              "time_shift_mae_m": [
+                9.6751,
+                9.70467,
+                9.73389
+              ]
+            },
+            "rotate": {
+              "vector_m": {
+                "mae": 0.73559,
+                "p90": 1.37204
+              },
+              "length_m": {
+                "mae": 0.53262,
+                "p90": 0.86835
+              },
+              "angle_deg": {
+                "mae": 11.99671,
+                "p90": 17.5946
+              },
+              "time_shift_mae_m": [
+                0.78423,
+                0.73559,
+                0.71326
+              ]
+            },
+            "speed": {
+              "vector_m": {
+                "mae": 0.72346,
+                "p90": 1.19822
+              },
+              "length_m": {
+                "mae": 0.54267,
+                "p90": 1.01456
+              },
+              "angle_deg": {
+                "mae": 11.82377,
+                "p90": 16.4888
+              },
+              "time_shift_mae_m": [
+                0.76953,
+                0.72346,
+                0.69757
+              ]
+            },
+            "vector": {
+              "vector_m": {
+                "mae": 1.07353,
+                "p90": 1.55834
+              },
+              "length_m": {
+                "mae": 0.49977,
+                "p90": 0.82892
+              },
+              "angle_deg": {
+                "mae": 18.98684,
+                "p90": 31.39537
+              },
+              "time_shift_mae_m": [
+                0.99043,
+                1.07353,
+                1.16394
+              ]
+            }
+          }
+        }
+      },
+      "course": {
+        "n": 50,
+        "excluded": 5,
+        "angle_change_deg": {
+          "straight": {
+            "mae": 48.93486,
+            "p90": 70.32715
+          },
+          "rotate": {
+            "mae": 10.09915,
+            "p90": 18.84762
+          },
+          "speed": {
+            "mae": 10.09915,
+            "p90": 18.84762
+          },
+          "vector": {
+            "mae": 11.25429,
+            "p90": 20.35034
+          }
+        }
+      },
+      "cumulative": {
+        "n": 110,
+        "excluded": 0,
+        "position_m": {
+          "still": {
+            "mae": 2.38262,
+            "p90": 3.52759,
+            "pass3": 75,
+            "pass5": 110
+          },
+          "straight": {
+            "mae": 102.98639,
+            "p90": 186.26053,
+            "pass3": 2,
+            "pass5": 3
+          },
+          "rotate": {
+            "mae": 1.53679,
+            "p90": 2.18755,
+            "pass3": 110,
+            "pass5": 110
+          },
+          "speed": {
+            "mae": 1.42117,
+            "p90": 2.311,
+            "pass3": 109,
+            "pass5": 110
+          },
+          "vector": {
+            "mae": 1.73699,
+            "p90": 2.40069,
+            "pass3": 107,
+            "pass5": 110
+          }
+        }
+      }
+    },
+    "hand": {
+      "anchor_second": 2,
+      "initial_rule_met": true,
+      "waiting_valid_seconds": 0,
+      "intervals": {
+        "1": {
+          "n": 94,
+          "excluded": 23,
+          "angle_n": 93,
+          "shift_n": 94,
+          "magnitude_m": 1.6693,
+          "scores": {
+            "still": {
+              "vector_m": {
+                "mae": 1.6693,
+                "p90": 1.99056
+              },
+              "length_m": {
+                "mae": 1.6693,
+                "p90": 1.99056
+              },
+              "angle_deg": {
+                "mae": 180.0,
+                "p90": 180.0
+              },
+              "time_shift_mae_m": [
+                1.67151,
+                1.6693,
+                1.66742
+              ]
+            },
+            "straight": {
+              "vector_m": {
+                "mae": 2.21899,
+                "p90": 3.57773
+              },
+              "length_m": {
+                "mae": 0.25317,
+                "p90": 0.51389
+              },
+              "angle_deg": {
+                "mae": 89.72916,
+                "p90": 170.01754
+              },
+              "time_shift_mae_m": [
+                2.21882,
+                2.21899,
+                2.2208
+              ]
+            },
+            "rotate": {
+              "vector_m": {
+                "mae": 0.54614,
+                "p90": 0.9164
+              },
+              "length_m": {
+                "mae": 0.25317,
+                "p90": 0.51389
+              },
+              "angle_deg": {
+                "mae": 14.4303,
+                "p90": 26.47165
+              },
+              "time_shift_mae_m": [
+                0.56543,
+                0.54614,
+                0.53285
+              ]
+            },
+            "speed": {
+              "vector_m": {
+                "mae": 0.50282,
+                "p90": 0.88993
+              },
+              "length_m": {
+                "mae": 0.19223,
+                "p90": 0.36471
+              },
+              "angle_deg": {
+                "mae": 14.4303,
+                "p90": 26.47165
+              },
+              "time_shift_mae_m": [
+                0.51744,
+                0.50282,
+                0.49418
+              ]
+            },
+            "vector": {
+              "vector_m": {
+                "mae": 0.92704,
+                "p90": 1.22922
+              },
+              "length_m": {
+                "mae": 0.20389,
+                "p90": 0.42502
+              },
+              "angle_deg": {
+                "mae": 29.5716,
+                "p90": 40.45837
+              },
+              "time_shift_mae_m": [
+                0.90882,
+                0.92704,
+                0.94656
+              ]
+            }
+          }
+        },
+        "3": {
+          "n": 24,
+          "excluded": 15,
+          "angle_n": 24,
+          "shift_n": 24,
+          "magnitude_m": 3.88131,
+          "scores": {
+            "still": {
+              "vector_m": {
+                "mae": 3.88131,
+                "p90": 4.38983
+              },
+              "length_m": {
+                "mae": 3.88131,
+                "p90": 4.38983
+              },
+              "angle_deg": {
+                "mae": 180.0,
+                "p90": 180.0
+              },
+              "time_shift_mae_m": [
+                3.8864,
+                3.88131,
+                3.87978
+              ]
+            },
+            "straight": {
+              "vector_m": {
+                "mae": 6.24296,
+                "p90": 9.51337
+              },
+              "length_m": {
+                "mae": 1.72889,
+                "p90": 2.31069
+              },
+              "angle_deg": {
+                "mae": 90.59703,
+                "p90": 157.63082
+              },
+              "time_shift_mae_m": [
+                6.23262,
+                6.24296,
+                6.25248
+              ]
+            },
+            "rotate": {
+              "vector_m": {
+                "mae": 1.25396,
+                "p90": 2.22636
+              },
+              "length_m": {
+                "mae": 0.48903,
+                "p90": 0.8301
+              },
+              "angle_deg": {
+                "mae": 15.52255,
+                "p90": 27.96659
+              },
+              "time_shift_mae_m": [
+                1.26427,
+                1.25396,
+                1.25685
+              ]
+            },
+            "speed": {
+              "vector_m": {
+                "mae": 1.14675,
+                "p90": 2.05508
+              },
+              "length_m": {
+                "mae": 0.3067,
+                "p90": 0.56043
+              },
+              "angle_deg": {
+                "mae": 15.41744,
+                "p90": 29.15395
+              },
+              "time_shift_mae_m": [
+                1.15111,
+                1.14675,
+                1.15438
+              ]
+            },
+            "vector": {
+              "vector_m": {
+                "mae": 2.15457,
+                "p90": 2.8665
+              },
+              "length_m": {
+                "mae": 0.33597,
+                "p90": 0.62943
+              },
+              "angle_deg": {
+                "mae": 30.85718,
+                "p90": 40.64768
+              },
+              "time_shift_mae_m": [
+                2.14891,
+                2.15457,
+                2.16013
+              ]
+            }
+          }
+        },
+        "5": {
+          "n": 10,
+          "excluded": 13,
+          "angle_n": 10,
+          "shift_n": 10,
+          "magnitude_m": 3.9691,
+          "scores": {
+            "still": {
+              "vector_m": {
+                "mae": 3.9691,
+                "p90": 4.34406
+              },
+              "length_m": {
+                "mae": 3.9691,
+                "p90": 4.34406
+              },
+              "angle_deg": {
+                "mae": 180.0,
+                "p90": 180.0
+              },
+              "time_shift_mae_m": [
+                3.97823,
+                3.9691,
+                3.97208
+              ]
+            },
+            "straight": {
+              "vector_m": {
+                "mae": 10.28465,
+                "p90": 12.68091
+              },
+              "length_m": {
+                "mae": 5.38125,
+                "p90": 6.11209
+              },
+              "angle_deg": {
+                "mae": 99.06442,
+                "p90": 170.26328
+              },
+              "time_shift_mae_m": [
+                10.24811,
+                10.28465,
+                10.32562
+              ]
+            },
+            "rotate": {
+              "vector_m": {
+                "mae": 1.45888,
+                "p90": 1.93819
+              },
+              "length_m": {
+                "mae": 0.67431,
+                "p90": 1.48367
+              },
+              "angle_deg": {
+                "mae": 15.72835,
+                "p90": 22.47458
+              },
+              "time_shift_mae_m": [
+                1.45455,
+                1.45888,
+                1.47233
+              ]
+            },
+            "speed": {
+              "vector_m": {
+                "mae": 1.30141,
+                "p90": 1.77602
+              },
+              "length_m": {
+                "mae": 0.51059,
+                "p90": 1.27849
+              },
+              "angle_deg": {
+                "mae": 15.72415,
+                "p90": 22.17727
+              },
+              "time_shift_mae_m": [
+                1.30097,
+                1.30141,
+                1.31423
+              ]
+            },
+            "vector": {
+              "vector_m": {
+                "mae": 2.21802,
+                "p90": 2.68365
+              },
+              "length_m": {
+                "mae": 0.57372,
+                "p90": 1.31599
+              },
+              "angle_deg": {
+                "mae": 28.70823,
+                "p90": 38.46604
+              },
+              "time_shift_mae_m": [
+                2.22376,
+                2.21802,
+                2.213
+              ]
+            }
+          }
+        }
+      },
+      "course": {
+        "n": 41,
+        "excluded": 17,
+        "angle_change_deg": {
+          "straight": {
+            "mae": 44.3694,
+            "p90": 61.48314
+          },
+          "rotate": {
+            "mae": 8.56892,
+            "p90": 12.60779
+          },
+          "speed": {
+            "mae": 8.56892,
+            "p90": 12.60779
+          },
+          "vector": {
+            "mae": 8.94869,
+            "p90": 17.76358
+          }
+        }
+      },
+      "cumulative": {
+        "n": 105,
+        "excluded": 12,
+        "position_m": {
+          "still": {
+            "mae": 3.05501,
+            "p90": 4.62739,
+            "pass3": 46,
+            "pass5": 103
+          },
+          "straight": {
+            "mae": 115.954,
+            "p90": 202.72602,
+            "pass3": 1,
+            "pass5": 2
+          },
+          "rotate": {
+            "mae": 2.94058,
+            "p90": 5.02475,
+            "pass3": 48,
+            "pass5": 92
+          },
+          "speed": {
+            "mae": 2.17245,
+            "p90": 3.91238,
+            "pass3": 74,
+            "pass5": 104
+          },
+          "vector": {
+            "mae": 4.17497,
+            "p90": 6.10181,
+            "pass3": 24,
+            "pass5": 69
+          }
+        }
+      }
+    }
+  }
+}
