@@ -4,7 +4,8 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 SUITES=["checks.test_tracking","checks.test_guard","carry.test_runtime","carry_transfer.test_transfer","carry_transfer.test_positions","heading.test_heading","checks.test_gnss","checks.test_indoor24","discovery.check2019","indoor_geometry.test_geometry","azimuth.test_azimuth","heading_prior.test_diagnose","joint_eval.test_metrics","checks.test_compass","diagnostics.test_check_imu","vertical_modes.check","multifloor_heading.test_track","resilience.test_fallback",
         "floorflow.test_flow","floorflow.test_v2","floorflow.test_v3","channel_floor.check",
-        "station_context.test_tracker","station_context.test_lift","paired.test_paired"]
+        "station_context.test_tracker","station_context.test_lift","paired.test_paired",
+        "motion_history.test_history"]
 def main():
     for cmd in [['unittest',*SUITES],['vertical_modes.audit']]:
         subprocess.run([sys.executable,'-B','-m',*cmd],cwd=ROOT,check=True)
