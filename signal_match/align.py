@@ -29,7 +29,9 @@ def votes(path,steps,points,prob):
     width = min(len(points),5)
     level = path[:,2]
     allowed = np.isfinite(path).all(1)
-    current = path[:,0]+1j*path[:,1]
+    # Invalid fixes do not vote. Use a finite intermediate before the final
+    # validity mask to avoid an undefined complex division in those frames.
+    current = np.where(allowed,path[:,0]+1j*path[:,1],0j)
     hist = np.cumsum(steps)
     reset = (np.r_[True,level[1:]!=level[:-1]] | ~allowed)
     start = np.maximum.accumulate(np.where(reset,np.arange(n),0))

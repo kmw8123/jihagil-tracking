@@ -56,3 +56,28 @@ class GateTest(unittest.TestCase):
             self.assertEqual(a['pass5'],a['gain']-a['loss']+z['all']['all']['prior']['pass5'])
             self.assertEqual(a['references'],691)
             self.assertEqual(a['jumps_over_3m'],0)
+
+    def test_missing_fixes_not_published(self):
+        from .align import votes
+        p=np.array([[0.,0.,0.],[1.,1.,0.]])
+        path=np.zeros((16,3))
+        path[8:11]=np.nan
+        prob=np.c_[np.linspace(.2,.7,16),np.linspace(.8,.3,16)]
+        with np.errstate(invalid='raise',divide='raise'):
+            delta,w=votes(path,np.ones(16,complex),p,prob)
+        np.testing.assert_array_equal(w[8:15],0.)
+        np.testing.assert_array_equal(delta[8:11],0.)
+
+    def test_reproduction_and_no_rf_control(self):
+        from .without import signature as radio_free
+        def read(k):return json.loads((HERE/(k+'.json')).read_text())
+        for k,h in read('numerics')['required_unchanged'].items():
+            self.assertEqual(checksum(HERE/k),h)
+        self.assertEqual(radio_free(),read('without_lock'))
+        a=read('without')['all']['all']
+        b=read('followup')['all']['all']['plain']
+        for k,v in a.items():
+            self.assertEqual(v['floor_count'],b['floor_count'])
+            self.assertEqual(v['references'],691)
+        self.assertEqual(a['prior']['pass5'],b['pass5'])
+        self.assertEqual(max(read('prefix')['max_changes'].values()),0.)
