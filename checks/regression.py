@@ -10,7 +10,9 @@ SUITES=["checks.test_tracking","checks.test_guard","carry.test_runtime","carry_t
         "transfer17.test_site","route_audit.test_audit","accel_only.test_model","magnetic_backup.test_signals",
         "signal_match.test_match","signal_match.test_gate","carry_distance.test_distance","carry_distance.test_history",
         "motion_bank.test_bank","motion_bank.test_display","carry_ipin.test_offline","timing_audit.test_measure",
-        "survey_gap.test_gap","gps_influence.test_audit"]
+        "survey_gap.test_gap","gps_influence.test_audit",
+        "fix_trust.test_trust","walking_signal.test_positions","walking_signal.test_radio","level_audit.test_hold",
+        "transfer_audit.test_audit","dense_sources.test_audit"]
 def main():
     for cmd in [['unittest',*SUITES],['unittest','discover','-s','carry_motion','-p','test_*.py'],['unittest','discover','-s','run_motion','-p','test_*.py'],['vertical_modes.audit']]:
         subprocess.run([sys.executable,'-B','-m',*cmd],cwd=ROOT,check=True)

@@ -1,0 +1,245 @@
+{
+  "accord": {
+    "vio01": {
+      "android": {
+        "imu": 46359,
+        "refs": 212,
+        "max_imu_gap_ms": 4.7598,
+        "max_ref_gap_s": 2.0335,
+        "matched": 212,
+        "elapsed_s": 215.669,
+        "z_span_m": 0.597,
+        "reference_xy_m": 127.445,
+        "models_m": [
+          120.464,
+          128.073,
+          125.763
+        ],
+        "blocks": {
+          "n": 7,
+          "mae_m": [
+            1.91,
+            1.456,
+            1.579
+          ],
+          "bias_m": [
+            -1.036,
+            0.05,
+            -0.302
+          ]
+        },
+        "blocks_z_span_ge_1_5m": {
+          "n": 0
+        },
+        "diagnostic_vertical_3d": {
+          "n": 0
+        },
+        "diagnostic_vertical_lag_1s": {
+          "n": 0
+        }
+      },
+      "iphone": {
+        "imu": 12027,
+        "refs": 212,
+        "max_imu_gap_ms": 18.789,
+        "max_ref_gap_s": 2.0335,
+        "matched": 116,
+        "elapsed_s": 118.011,
+        "z_span_m": 0.529,
+        "reference_xy_m": 70.209,
+        "models_m": [
+          66.648,
+          70.368,
+          69.844
+        ],
+        "blocks": {
+          "n": 3,
+          "mae_m": [
+            1.465,
+            0.976,
+            1.012
+          ],
+          "bias_m": [
+            -1.465,
+            -0.33,
+            -0.643
+          ]
+        },
+        "blocks_z_span_ge_1_5m": {
+          "n": 0
+        },
+        "diagnostic_vertical_3d": {
+          "n": 0
+        },
+        "diagnostic_vertical_lag_1s": {
+          "n": 0
+        }
+      }
+    },
+    "vio02": {
+      "android": {
+        "imu": 82933,
+        "refs": 383,
+        "max_imu_gap_ms": 4.762,
+        "max_ref_gap_s": 3.0503,
+        "matched": 383,
+        "elapsed_s": 391.801,
+        "z_span_m": 10.392,
+        "reference_xy_m": 244.688,
+        "models_m": [
+          296.008,
+          315.611,
+          310.71
+        ],
+        "blocks": {
+          "n": 12,
+          "mae_m": [
+            4.338,
+            5.71,
+            5.289
+          ],
+          "bias_m": [
+            4.159,
+            5.71,
+            5.289
+          ]
+        },
+        "blocks_z_span_ge_1_5m": {
+          "n": 7,
+          "mae_m": [
+            5.868,
+            7.454,
+            6.551
+          ],
+          "bias_m": [
+            5.868,
+            7.454,
+            6.551
+          ]
+        },
+        "diagnostic_vertical_3d": {
+          "n": 7,
+          "mae_m": [
+            5.323,
+            6.909,
+            6.006
+          ],
+          "bias_m": [
+            5.323,
+            6.909,
+            6.006
+          ]
+        },
+        "diagnostic_vertical_lag_1s": {
+          "n": 7,
+          "mae_m": [
+            5.907,
+            7.471,
+            6.592
+          ],
+          "bias_m": [
+            5.907,
+            7.471,
+            6.592
+          ]
+        }
+      },
+      "iphone": {
+        "imu": 12962,
+        "refs": 383,
+        "max_imu_gap_ms": 18.79,
+        "max_ref_gap_s": 3.0503,
+        "matched": 127,
+        "elapsed_s": 128.211,
+        "z_span_m": 3.63,
+        "reference_xy_m": 70.167,
+        "models_m": [
+          83.564,
+          90.092,
+          87.694
+        ],
+        "blocks": {
+          "n": 4,
+          "mae_m": [
+            3.264,
+            4.809,
+            4.282
+          ],
+          "bias_m": [
+            3.264,
+            4.809,
+            4.282
+          ]
+        },
+        "blocks_z_span_ge_1_5m": {
+          "n": 2,
+          "mae_m": [
+            4.688,
+            6.178,
+            5.177
+          ],
+          "bias_m": [
+            4.688,
+            6.178,
+            5.177
+          ]
+        },
+        "diagnostic_vertical_3d": {
+          "n": 2,
+          "mae_m": [
+            4.262,
+            5.752,
+            4.752
+          ],
+          "bias_m": [
+            4.262,
+            5.752,
+            4.752
+          ]
+        },
+        "diagnostic_vertical_lag_1s": {
+          "n": 2,
+          "mae_m": [
+            4.796,
+            6.312,
+            5.267
+          ],
+          "bias_m": [
+            4.796,
+            6.312,
+            5.267
+          ]
+        }
+      }
+    }
+  },
+  "pocket": {
+    "circle": {
+      "imu": 4357,
+      "gyros": 4357,
+      "refs": 196,
+      "unique": 44,
+      "all_integer_seconds": true,
+      "imu_starts_after_first_reference_s": 1.308,
+      "median_acceleration_norm": 0.995
+    },
+    "rectangular": {
+      "imu": 7136,
+      "gyros": 7134,
+      "refs": 413,
+      "unique": 90,
+      "all_integer_seconds": true,
+      "imu_starts_after_first_reference_s": 1.354,
+      "median_acceleration_norm": 0.992
+    },
+    "straight": {
+      "imu": 9782,
+      "gyros": 9781,
+      "refs": 600,
+      "unique": 129,
+      "all_integer_seconds": true,
+      "imu_starts_after_first_reference_s": -3.651,
+      "median_acceleration_norm": 0.992
+    }
+  }
+}
