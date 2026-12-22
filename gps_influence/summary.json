@@ -1,0 +1,1264 @@
+{
+  "2018": {
+    "sessions": 15,
+    "with_eligible": 12,
+    "reported_radius": {
+      "n": 2358,
+      "p50_m": 28.0,
+      "p90_m": 65.0,
+      "above_5": 2341,
+      "above_20": 1575,
+      "above_50": 506
+    },
+    "eligible": 1852,
+    "pf": 616,
+    "adjacent_under_10cm": 282,
+    "adjacent_over_20m": 2,
+    "quality": {
+      "reported_within_1s": {
+        "error": {
+          "n": 65,
+          "p50_m": 16.54,
+          "p90_m": 40.79,
+          "above_5": 62,
+          "above_20": 27,
+          "above_50": 6
+        },
+        "reported": {
+          "n": 65,
+          "p50_m": 24.0,
+          "p90_m": 39.0,
+          "above_5": 63,
+          "above_20": 40,
+          "above_50": 0
+        },
+        "exceeds_reported": 23,
+        "above_twice_reported": 12
+      },
+      "within_1s_radius_le10": {
+        "error": {
+          "n": 12,
+          "p50_m": 14.88,
+          "p90_m": 23.75,
+          "above_5": 11,
+          "above_20": 3,
+          "above_50": 0
+        },
+        "reported": {
+          "n": 12,
+          "p50_m": 9.0,
+          "p90_m": 10.0,
+          "above_5": 10,
+          "above_20": 0,
+          "above_50": 0
+        },
+        "exceeds_reported": 10,
+        "above_twice_reported": 6
+      }
+    },
+    "plain": {
+      "normal_error": {
+        "n": 177,
+        "p50_m": 3.29,
+        "p90_m": 17.87,
+        "above_5": 69,
+        "above_20": 15,
+        "above_50": 0
+      },
+      "masked_error": {
+        "n": 177,
+        "p50_m": 2.95,
+        "p90_m": 17.87,
+        "above_5": 67,
+        "above_20": 15,
+        "above_50": 0
+      },
+      "improved_sessions": 3,
+      "worse_sessions": 1,
+      "max_gain": 2,
+      "max_loss": -2,
+      "gain_from_over20": 0,
+      "loss_to_over20": 0,
+      "gain_from_over10": 0,
+      "loss_to_over10": 0,
+      "groups": {
+        "all": {
+          "n": 177,
+          "normal": 108,
+          "masked": 110,
+          "gained": 4,
+          "lost": 2
+        },
+        "reported_within_1s": {
+          "n": 65,
+          "normal": 56,
+          "masked": 55,
+          "gained": 1,
+          "lost": 2
+        },
+        "within_1s_error_le5": {
+          "n": 3,
+          "normal": 2,
+          "masked": 2,
+          "gained": 0,
+          "lost": 0
+        },
+        "within_1s_error_gt20": {
+          "n": 27,
+          "normal": 23,
+          "masked": 23,
+          "gained": 1,
+          "lost": 1
+        },
+        "older_than_1s": {
+          "n": 112,
+          "normal": 52,
+          "masked": 55,
+          "gained": 3,
+          "lost": 0
+        },
+        "no_fix_yet": {
+          "n": 61,
+          "normal": 17,
+          "masked": 17,
+          "gained": 0,
+          "lost": 0
+        },
+        "within_1s_radius_le10": {
+          "n": 12,
+          "normal": 12,
+          "masked": 12,
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "prior": {
+      "normal_error": {
+        "n": 177,
+        "p50_m": 3.29,
+        "p90_m": 17.87,
+        "above_5": 69,
+        "above_20": 15,
+        "above_50": 0
+      },
+      "masked_error": {
+        "n": 177,
+        "p50_m": 2.95,
+        "p90_m": 17.87,
+        "above_5": 67,
+        "above_20": 15,
+        "above_50": 0
+      },
+      "improved_sessions": 3,
+      "worse_sessions": 1,
+      "max_gain": 2,
+      "max_loss": -2,
+      "gain_from_over20": 0,
+      "loss_to_over20": 0,
+      "gain_from_over10": 0,
+      "loss_to_over10": 0,
+      "groups": {
+        "all": {
+          "n": 177,
+          "normal": 108,
+          "masked": 110,
+          "gained": 4,
+          "lost": 2
+        },
+        "reported_within_1s": {
+          "n": 65,
+          "normal": 56,
+          "masked": 55,
+          "gained": 1,
+          "lost": 2
+        },
+        "within_1s_error_le5": {
+          "n": 3,
+          "normal": 2,
+          "masked": 2,
+          "gained": 0,
+          "lost": 0
+        },
+        "within_1s_error_gt20": {
+          "n": 27,
+          "normal": 23,
+          "masked": 23,
+          "gained": 1,
+          "lost": 1
+        },
+        "older_than_1s": {
+          "n": 112,
+          "normal": 52,
+          "masked": 55,
+          "gained": 3,
+          "lost": 0
+        },
+        "no_fix_yet": {
+          "n": 61,
+          "normal": 17,
+          "masked": 17,
+          "gained": 0,
+          "lost": 0
+        },
+        "within_1s_radius_le10": {
+          "n": 12,
+          "normal": 12,
+          "masked": 12,
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    }
+  },
+  "2019": {
+    "sessions": 9,
+    "with_eligible": 8,
+    "reported_radius": {
+      "n": 909,
+      "p50_m": 32.0,
+      "p90_m": 60.0,
+      "above_5": 830,
+      "above_20": 639,
+      "above_50": 186
+    },
+    "eligible": 723,
+    "pf": 264,
+    "adjacent_under_10cm": 70,
+    "adjacent_over_20m": 31,
+    "quality": {
+      "reported_within_1s": {
+        "error": {
+          "n": 9,
+          "p50_m": 13.08,
+          "p90_m": 21.63,
+          "above_5": 6,
+          "above_20": 2,
+          "above_50": 0
+        },
+        "reported": {
+          "n": 9,
+          "p50_m": 28.0,
+          "p90_m": 44.8,
+          "above_5": 7,
+          "above_20": 6,
+          "above_50": 0
+        },
+        "exceeds_reported": 0,
+        "above_twice_reported": 0
+      },
+      "within_1s_radius_le10": {
+        "error": {
+          "n": 3,
+          "p50_m": 3.71,
+          "p90_m": 6.93,
+          "above_5": 1,
+          "above_20": 0,
+          "above_50": 0
+        },
+        "reported": {
+          "n": 3,
+          "p50_m": 5.0,
+          "p90_m": 8.2,
+          "above_5": 1,
+          "above_20": 0,
+          "above_50": 0
+        },
+        "exceeds_reported": 0,
+        "above_twice_reported": 0
+      }
+    },
+    "plain": {
+      "normal_error": {
+        "n": 83,
+        "p50_m": 3.27,
+        "p90_m": 9.12,
+        "above_5": 26,
+        "above_20": 5,
+        "above_50": 0
+      },
+      "masked_error": {
+        "n": 83,
+        "p50_m": 3.15,
+        "p90_m": 9.2,
+        "above_5": 25,
+        "above_20": 6,
+        "above_50": 0
+      },
+      "improved_sessions": 2,
+      "worse_sessions": 2,
+      "max_gain": 2,
+      "max_loss": -1,
+      "gain_from_over20": 0,
+      "loss_to_over20": 0,
+      "gain_from_over10": 0,
+      "loss_to_over10": 0,
+      "groups": {
+        "all": {
+          "n": 83,
+          "normal": 57,
+          "masked": 58,
+          "gained": 4,
+          "lost": 3
+        },
+        "reported_within_1s": {
+          "n": 9,
+          "normal": 4,
+          "masked": 5,
+          "gained": 1,
+          "lost": 0
+        },
+        "within_1s_error_le5": {
+          "n": 3,
+          "normal": 1,
+          "masked": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        "within_1s_error_gt20": {
+          "n": 2,
+          "normal": 1,
+          "masked": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        "older_than_1s": {
+          "n": 74,
+          "normal": 53,
+          "masked": 53,
+          "gained": 3,
+          "lost": 3
+        },
+        "no_fix_yet": {
+          "n": 22,
+          "normal": 16,
+          "masked": 16,
+          "gained": 0,
+          "lost": 0
+        },
+        "within_1s_radius_le10": {
+          "n": 3,
+          "normal": 2,
+          "masked": 2,
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "prior": {
+      "normal_error": {
+        "n": 83,
+        "p50_m": 3.27,
+        "p90_m": 9.12,
+        "above_5": 26,
+        "above_20": 5,
+        "above_50": 0
+      },
+      "masked_error": {
+        "n": 83,
+        "p50_m": 3.15,
+        "p90_m": 9.2,
+        "above_5": 25,
+        "above_20": 6,
+        "above_50": 0
+      },
+      "improved_sessions": 2,
+      "worse_sessions": 2,
+      "max_gain": 2,
+      "max_loss": -1,
+      "gain_from_over20": 0,
+      "loss_to_over20": 0,
+      "gain_from_over10": 0,
+      "loss_to_over10": 0,
+      "groups": {
+        "all": {
+          "n": 83,
+          "normal": 57,
+          "masked": 58,
+          "gained": 4,
+          "lost": 3
+        },
+        "reported_within_1s": {
+          "n": 9,
+          "normal": 4,
+          "masked": 5,
+          "gained": 1,
+          "lost": 0
+        },
+        "within_1s_error_le5": {
+          "n": 3,
+          "normal": 1,
+          "masked": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        "within_1s_error_gt20": {
+          "n": 2,
+          "normal": 1,
+          "masked": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        "older_than_1s": {
+          "n": 74,
+          "normal": 53,
+          "masked": 53,
+          "gained": 3,
+          "lost": 3
+        },
+        "no_fix_yet": {
+          "n": 22,
+          "normal": 16,
+          "masked": 16,
+          "gained": 0,
+          "lost": 0
+        },
+        "within_1s_radius_le10": {
+          "n": 3,
+          "normal": 2,
+          "masked": 2,
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    }
+  },
+  "2020": {
+    "sessions": 13,
+    "with_eligible": 13,
+    "reported_radius": {
+      "n": 1208,
+      "p50_m": 27.0,
+      "p90_m": 51.3,
+      "above_5": 1208,
+      "above_20": 904,
+      "above_50": 125
+    },
+    "eligible": 1083,
+    "pf": 366,
+    "adjacent_under_10cm": 94,
+    "adjacent_over_20m": 2,
+    "quality": {
+      "reported_within_1s": {
+        "error": {
+          "n": 38,
+          "p50_m": 18.17,
+          "p90_m": 52.16,
+          "above_5": 37,
+          "above_20": 18,
+          "above_50": 4
+        },
+        "reported": {
+          "n": 38,
+          "p50_m": 27.0,
+          "p90_m": 41.0,
+          "above_5": 38,
+          "above_20": 30,
+          "above_50": 0
+        },
+        "exceeds_reported": 14,
+        "above_twice_reported": 3
+      },
+      "within_1s_radius_le10": {
+        "error": {
+          "n": 1,
+          "p50_m": 14.65,
+          "p90_m": 14.65,
+          "above_5": 1,
+          "above_20": 0,
+          "above_50": 0
+        },
+        "reported": {
+          "n": 1,
+          "p50_m": 9.0,
+          "p90_m": 9.0,
+          "above_5": 1,
+          "above_20": 0,
+          "above_50": 0
+        },
+        "exceeds_reported": 1,
+        "above_twice_reported": 0
+      }
+    },
+    "plain": {
+      "normal_error": {
+        "n": 99,
+        "p50_m": 2.15,
+        "p90_m": 8.76,
+        "above_5": 18,
+        "above_20": 3,
+        "above_50": 0
+      },
+      "masked_error": {
+        "n": 99,
+        "p50_m": 2.21,
+        "p90_m": 8.63,
+        "above_5": 16,
+        "above_20": 3,
+        "above_50": 0
+      },
+      "improved_sessions": 2,
+      "worse_sessions": 0,
+      "max_gain": 1,
+      "max_loss": 0,
+      "gain_from_over20": 0,
+      "loss_to_over20": 0,
+      "gain_from_over10": 0,
+      "loss_to_over10": 0,
+      "groups": {
+        "all": {
+          "n": 99,
+          "normal": 81,
+          "masked": 83,
+          "gained": 3,
+          "lost": 1
+        },
+        "reported_within_1s": {
+          "n": 38,
+          "normal": 35,
+          "masked": 37,
+          "gained": 2,
+          "lost": 0
+        },
+        "within_1s_error_le5": {
+          "n": 1,
+          "normal": 1,
+          "masked": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        "within_1s_error_gt20": {
+          "n": 18,
+          "normal": 18,
+          "masked": 18,
+          "gained": 0,
+          "lost": 0
+        },
+        "older_than_1s": {
+          "n": 61,
+          "normal": 46,
+          "masked": 46,
+          "gained": 1,
+          "lost": 1
+        },
+        "no_fix_yet": {
+          "n": 10,
+          "normal": 10,
+          "masked": 10,
+          "gained": 0,
+          "lost": 0
+        },
+        "within_1s_radius_le10": {
+          "n": 1,
+          "normal": 0,
+          "masked": 0,
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "prior": {
+      "normal_error": {
+        "n": 99,
+        "p50_m": 2.15,
+        "p90_m": 8.76,
+        "above_5": 18,
+        "above_20": 3,
+        "above_50": 0
+      },
+      "masked_error": {
+        "n": 99,
+        "p50_m": 2.21,
+        "p90_m": 8.63,
+        "above_5": 16,
+        "above_20": 3,
+        "above_50": 0
+      },
+      "improved_sessions": 2,
+      "worse_sessions": 0,
+      "max_gain": 1,
+      "max_loss": 0,
+      "gain_from_over20": 0,
+      "loss_to_over20": 0,
+      "gain_from_over10": 0,
+      "loss_to_over10": 0,
+      "groups": {
+        "all": {
+          "n": 99,
+          "normal": 81,
+          "masked": 83,
+          "gained": 3,
+          "lost": 1
+        },
+        "reported_within_1s": {
+          "n": 38,
+          "normal": 35,
+          "masked": 37,
+          "gained": 2,
+          "lost": 0
+        },
+        "within_1s_error_le5": {
+          "n": 1,
+          "normal": 1,
+          "masked": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        "within_1s_error_gt20": {
+          "n": 18,
+          "normal": 18,
+          "masked": 18,
+          "gained": 0,
+          "lost": 0
+        },
+        "older_than_1s": {
+          "n": 61,
+          "normal": 46,
+          "masked": 46,
+          "gained": 1,
+          "lost": 1
+        },
+        "no_fix_yet": {
+          "n": 10,
+          "normal": 10,
+          "masked": 10,
+          "gained": 0,
+          "lost": 0
+        },
+        "within_1s_radius_le10": {
+          "n": 1,
+          "normal": 0,
+          "masked": 0,
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    }
+  },
+  "2022": {
+    "sessions": 24,
+    "with_eligible": 22,
+    "reported_radius": {
+      "n": 10700,
+      "p50_m": 10.0,
+      "p90_m": 36.0,
+      "above_5": 7486,
+      "above_20": 1890,
+      "above_50": 624
+    },
+    "eligible": 10076,
+    "pf": 3396,
+    "adjacent_under_10cm": 1755,
+    "adjacent_over_20m": 238,
+    "quality": {
+      "reported_within_1s": {
+        "error": {
+          "n": 140,
+          "p50_m": 14.61,
+          "p90_m": 31.3,
+          "above_5": 124,
+          "above_20": 48,
+          "above_50": 3
+        },
+        "reported": {
+          "n": 140,
+          "p50_m": 9.95,
+          "p90_m": 28.91,
+          "above_5": 97,
+          "above_20": 22,
+          "above_50": 0
+        },
+        "exceeds_reported": 103,
+        "above_twice_reported": 50
+      },
+      "within_1s_radius_le10": {
+        "error": {
+          "n": 71,
+          "p50_m": 11.76,
+          "p90_m": 28.13,
+          "above_5": 59,
+          "above_20": 14,
+          "above_50": 1
+        },
+        "reported": {
+          "n": 71,
+          "p50_m": 4.3,
+          "p90_m": 8.0,
+          "above_5": 28,
+          "above_20": 0,
+          "above_50": 0
+        },
+        "exceeds_reported": 64,
+        "above_twice_reported": 41
+      }
+    },
+    "plain": {
+      "normal_error": {
+        "n": 288,
+        "p50_m": 3.37,
+        "p90_m": 20.91,
+        "above_5": 110,
+        "above_20": 30,
+        "above_50": 7
+      },
+      "masked_error": {
+        "n": 288,
+        "p50_m": 2.68,
+        "p90_m": 21.72,
+        "above_5": 96,
+        "above_20": 31,
+        "above_50": 9
+      },
+      "improved_sessions": 12,
+      "worse_sessions": 5,
+      "max_gain": 4,
+      "max_loss": -4,
+      "gain_from_over20": 3,
+      "loss_to_over20": 2,
+      "gain_from_over10": 9,
+      "loss_to_over10": 7,
+      "groups": {
+        "all": {
+          "n": 288,
+          "normal": 172,
+          "masked": 187,
+          "gained": 29,
+          "lost": 14
+        },
+        "reported_within_1s": {
+          "n": 140,
+          "normal": 87,
+          "masked": 89,
+          "gained": 12,
+          "lost": 10
+        },
+        "within_1s_error_le5": {
+          "n": 16,
+          "normal": 12,
+          "masked": 11,
+          "gained": 0,
+          "lost": 1
+        },
+        "within_1s_error_gt20": {
+          "n": 48,
+          "normal": 33,
+          "masked": 38,
+          "gained": 8,
+          "lost": 3
+        },
+        "older_than_1s": {
+          "n": 148,
+          "normal": 85,
+          "masked": 98,
+          "gained": 17,
+          "lost": 4
+        },
+        "no_fix_yet": {
+          "n": 19,
+          "normal": 13,
+          "masked": 13,
+          "gained": 0,
+          "lost": 0
+        },
+        "within_1s_radius_le10": {
+          "n": 71,
+          "normal": 43,
+          "masked": 44,
+          "gained": 6,
+          "lost": 5
+        }
+      }
+    },
+    "prior": {
+      "normal_error": {
+        "n": 288,
+        "p50_m": 3.28,
+        "p90_m": 11.89,
+        "above_5": 95,
+        "above_20": 14,
+        "above_50": 6
+      },
+      "masked_error": {
+        "n": 288,
+        "p50_m": 3.06,
+        "p90_m": 13.96,
+        "above_5": 93,
+        "above_20": 21,
+        "above_50": 9
+      },
+      "improved_sessions": 6,
+      "worse_sessions": 3,
+      "max_gain": 2,
+      "max_loss": -3,
+      "gain_from_over20": 0,
+      "loss_to_over20": 4,
+      "gain_from_over10": 1,
+      "loss_to_over10": 5,
+      "groups": {
+        "all": {
+          "n": 288,
+          "normal": 188,
+          "masked": 190,
+          "gained": 13,
+          "lost": 11
+        },
+        "reported_within_1s": {
+          "n": 140,
+          "normal": 92,
+          "masked": 89,
+          "gained": 4,
+          "lost": 7
+        },
+        "within_1s_error_le5": {
+          "n": 16,
+          "normal": 10,
+          "masked": 9,
+          "gained": 0,
+          "lost": 1
+        },
+        "within_1s_error_gt20": {
+          "n": 48,
+          "normal": 31,
+          "masked": 32,
+          "gained": 3,
+          "lost": 2
+        },
+        "older_than_1s": {
+          "n": 148,
+          "normal": 96,
+          "masked": 101,
+          "gained": 9,
+          "lost": 4
+        },
+        "no_fix_yet": {
+          "n": 19,
+          "normal": 15,
+          "masked": 15,
+          "gained": 0,
+          "lost": 0
+        },
+        "within_1s_radius_le10": {
+          "n": 71,
+          "normal": 42,
+          "masked": 45,
+          "gained": 3,
+          "lost": 0
+        }
+      }
+    }
+  },
+  "2025": {
+    "sessions": 2,
+    "with_eligible": 1,
+    "reported_radius": {
+      "n": 169,
+      "p50_m": 17.9,
+      "p90_m": 152.22,
+      "above_5": 143,
+      "above_20": 84,
+      "above_50": 55
+    },
+    "eligible": 114,
+    "pf": 39,
+    "adjacent_under_10cm": 22,
+    "adjacent_over_20m": 1,
+    "quality": {
+      "reported_within_1s": {
+        "error": {
+          "n": 2,
+          "p50_m": 8.35,
+          "p90_m": 9.62,
+          "above_5": 2,
+          "above_20": 0,
+          "above_50": 0
+        },
+        "reported": {
+          "n": 2,
+          "p50_m": 12.65,
+          "p90_m": 13.25,
+          "above_5": 2,
+          "above_20": 0,
+          "above_50": 0
+        },
+        "exceeds_reported": 0,
+        "above_twice_reported": 0
+      },
+      "within_1s_radius_le10": {
+        "error": {
+          "n": 0
+        },
+        "reported": {
+          "n": 0
+        },
+        "exceeds_reported": 0,
+        "above_twice_reported": 0
+      }
+    },
+    "plain": {
+      "normal_error": {
+        "n": 44,
+        "p50_m": 2.88,
+        "p90_m": 12.06,
+        "above_5": 16,
+        "above_20": 0,
+        "above_50": 0
+      },
+      "masked_error": {
+        "n": 44,
+        "p50_m": 2.68,
+        "p90_m": 11.69,
+        "above_5": 14,
+        "above_20": 0,
+        "above_50": 0
+      },
+      "improved_sessions": 1,
+      "worse_sessions": 0,
+      "max_gain": 2,
+      "max_loss": 0,
+      "gain_from_over20": 0,
+      "loss_to_over20": 0,
+      "gain_from_over10": 1,
+      "loss_to_over10": 0,
+      "groups": {
+        "all": {
+          "n": 44,
+          "normal": 28,
+          "masked": 30,
+          "gained": 2,
+          "lost": 0
+        },
+        "reported_within_1s": {
+          "n": 2,
+          "normal": 1,
+          "masked": 2,
+          "gained": 1,
+          "lost": 0
+        },
+        "within_1s_error_le5": {
+          "n": 0,
+          "normal": 0,
+          "masked": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        "within_1s_error_gt20": {
+          "n": 0,
+          "normal": 0,
+          "masked": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        "older_than_1s": {
+          "n": 42,
+          "normal": 27,
+          "masked": 28,
+          "gained": 1,
+          "lost": 0
+        },
+        "no_fix_yet": {
+          "n": 23,
+          "normal": 16,
+          "masked": 16,
+          "gained": 0,
+          "lost": 0
+        },
+        "within_1s_radius_le10": {
+          "n": 0,
+          "normal": 0,
+          "masked": 0,
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "prior": {
+      "normal_error": {
+        "n": 44,
+        "p50_m": 2.88,
+        "p90_m": 12.06,
+        "above_5": 16,
+        "above_20": 0,
+        "above_50": 0
+      },
+      "masked_error": {
+        "n": 44,
+        "p50_m": 2.68,
+        "p90_m": 11.69,
+        "above_5": 14,
+        "above_20": 0,
+        "above_50": 0
+      },
+      "improved_sessions": 1,
+      "worse_sessions": 0,
+      "max_gain": 2,
+      "max_loss": 0,
+      "gain_from_over20": 0,
+      "loss_to_over20": 0,
+      "gain_from_over10": 1,
+      "loss_to_over10": 0,
+      "groups": {
+        "all": {
+          "n": 44,
+          "normal": 28,
+          "masked": 30,
+          "gained": 2,
+          "lost": 0
+        },
+        "reported_within_1s": {
+          "n": 2,
+          "normal": 1,
+          "masked": 2,
+          "gained": 1,
+          "lost": 0
+        },
+        "within_1s_error_le5": {
+          "n": 0,
+          "normal": 0,
+          "masked": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        "within_1s_error_gt20": {
+          "n": 0,
+          "normal": 0,
+          "masked": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        "older_than_1s": {
+          "n": 42,
+          "normal": 27,
+          "masked": 28,
+          "gained": 1,
+          "lost": 0
+        },
+        "no_fix_yet": {
+          "n": 23,
+          "normal": 16,
+          "masked": 16,
+          "gained": 0,
+          "lost": 0
+        },
+        "within_1s_radius_le10": {
+          "n": 0,
+          "normal": 0,
+          "masked": 0,
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    }
+  },
+  "all": {
+    "sessions": 63,
+    "with_eligible": 56,
+    "reported_radius": {
+      "n": 15344,
+      "p50_m": 12.0,
+      "p90_m": 50.0,
+      "above_5": 12008,
+      "above_20": 5092,
+      "above_50": 1496
+    },
+    "eligible": 13848,
+    "pf": 4681,
+    "adjacent_under_10cm": 2223,
+    "adjacent_over_20m": 274,
+    "quality": {
+      "reported_within_1s": {
+        "error": {
+          "n": 254,
+          "p50_m": 15.47,
+          "p90_m": 34.38,
+          "above_5": 231,
+          "above_20": 95,
+          "above_50": 13
+        },
+        "reported": {
+          "n": 254,
+          "p50_m": 13.2,
+          "p90_m": 38.49,
+          "above_5": 207,
+          "above_20": 98,
+          "above_50": 0
+        },
+        "exceeds_reported": 140,
+        "above_twice_reported": 65
+      },
+      "within_1s_radius_le10": {
+        "error": {
+          "n": 87,
+          "p50_m": 11.76,
+          "p90_m": 26.51,
+          "above_5": 72,
+          "above_20": 17,
+          "above_50": 1
+        },
+        "reported": {
+          "n": 87,
+          "p50_m": 5.0,
+          "p90_m": 9.0,
+          "above_5": 40,
+          "above_20": 0,
+          "above_50": 0
+        },
+        "exceeds_reported": 75,
+        "above_twice_reported": 47
+      }
+    },
+    "plain": {
+      "normal_error": {
+        "n": 691,
+        "p50_m": 2.97,
+        "p90_m": 17.18,
+        "above_5": 239,
+        "above_20": 53,
+        "above_50": 7
+      },
+      "masked_error": {
+        "n": 691,
+        "p50_m": 2.73,
+        "p90_m": 16.81,
+        "above_5": 218,
+        "above_20": 55,
+        "above_50": 9
+      },
+      "improved_sessions": 20,
+      "worse_sessions": 8,
+      "max_gain": 4,
+      "max_loss": -4,
+      "gain_from_over20": 3,
+      "loss_to_over20": 2,
+      "gain_from_over10": 10,
+      "loss_to_over10": 7,
+      "groups": {
+        "all": {
+          "n": 691,
+          "normal": 446,
+          "masked": 468,
+          "gained": 42,
+          "lost": 20
+        },
+        "reported_within_1s": {
+          "n": 254,
+          "normal": 183,
+          "masked": 188,
+          "gained": 17,
+          "lost": 12
+        },
+        "within_1s_error_le5": {
+          "n": 23,
+          "normal": 16,
+          "masked": 15,
+          "gained": 0,
+          "lost": 1
+        },
+        "within_1s_error_gt20": {
+          "n": 95,
+          "normal": 75,
+          "masked": 80,
+          "gained": 9,
+          "lost": 4
+        },
+        "older_than_1s": {
+          "n": 437,
+          "normal": 263,
+          "masked": 280,
+          "gained": 25,
+          "lost": 8
+        },
+        "no_fix_yet": {
+          "n": 135,
+          "normal": 72,
+          "masked": 72,
+          "gained": 0,
+          "lost": 0
+        },
+        "within_1s_radius_le10": {
+          "n": 87,
+          "normal": 57,
+          "masked": 58,
+          "gained": 6,
+          "lost": 5
+        }
+      }
+    },
+    "prior": {
+      "normal_error": {
+        "n": 691,
+        "p50_m": 3.06,
+        "p90_m": 13.14,
+        "above_5": 224,
+        "above_20": 37,
+        "above_50": 6
+      },
+      "masked_error": {
+        "n": 691,
+        "p50_m": 2.85,
+        "p90_m": 15.4,
+        "above_5": 215,
+        "above_20": 45,
+        "above_50": 9
+      },
+      "improved_sessions": 14,
+      "worse_sessions": 6,
+      "max_gain": 2,
+      "max_loss": -3,
+      "gain_from_over20": 0,
+      "loss_to_over20": 4,
+      "gain_from_over10": 2,
+      "loss_to_over10": 5,
+      "groups": {
+        "all": {
+          "n": 691,
+          "normal": 462,
+          "masked": 471,
+          "gained": 26,
+          "lost": 17
+        },
+        "reported_within_1s": {
+          "n": 254,
+          "normal": 188,
+          "masked": 188,
+          "gained": 9,
+          "lost": 9
+        },
+        "within_1s_error_le5": {
+          "n": 23,
+          "normal": 14,
+          "masked": 13,
+          "gained": 0,
+          "lost": 1
+        },
+        "within_1s_error_gt20": {
+          "n": 95,
+          "normal": 73,
+          "masked": 74,
+          "gained": 4,
+          "lost": 3
+        },
+        "older_than_1s": {
+          "n": 437,
+          "normal": 274,
+          "masked": 283,
+          "gained": 17,
+          "lost": 8
+        },
+        "no_fix_yet": {
+          "n": 135,
+          "normal": 74,
+          "masked": 74,
+          "gained": 0,
+          "lost": 0
+        },
+        "within_1s_radius_le10": {
+          "n": 87,
+          "normal": 56,
+          "masked": 59,
+          "gained": 3,
+          "lost": 0
+        }
+      }
+    }
+  }
+}
