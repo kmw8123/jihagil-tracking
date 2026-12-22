@@ -12,7 +12,7 @@ class Fixture:
 
     def read(self, name):
         assert name==GT_PATH
-        return ("\n".join(f"{1553850591000+500*i},7.5,49.8,2" for i in range(99))).encode()
+        return ("\n".join(f"{1553850591000+500*i},7.5,49.8,2" for i in range(92))).encode()
 
 
 class Test(unittest.TestCase):
@@ -20,7 +20,7 @@ class Test(unittest.TestCase):
         z = Fixture()
         refs = scoring_refs(z, split_members(z.namelist())["test"][0])
         np.testing.assert_array_equal(refs[1],[.5,49.8,7.5,2])
-        self.assertEqual(refs.shape,(99,4))
+        self.assertEqual(refs.shape,(92,4))
         with self.assertRaises(ValueError):
             scoring_refs(z, "training.txt")
 

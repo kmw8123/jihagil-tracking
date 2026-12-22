@@ -117,7 +117,7 @@ def scoring_refs(archive, n):
             raise ValueError("Missing evaluation columns")
         rows.append(values)
     q = np.array(rows, dtype=float)
-    if len(q)!=99 or not np.isfinite(q).all() or not np.all(np.diff(q[:,0])>0):
+    if len(q)!=92 or not np.isfinite(q).all() or not np.all(np.diff(q[:,0])>0):
         raise ValueError("Check GT count, timestamps or column layout")
     # Official evaluateCompetitor2019.m computes the 2 Hz index using this epoch.
     q[:,0] = (q[:,0] - 1553850591000.) / 1000.
