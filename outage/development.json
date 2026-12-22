@@ -1,0 +1,689 @@
+{
+  "source": {
+    "cache.py": "6b16b0416e4a1f31c9da08e8daaabfbb54d7f40f624de030b1b361bb54c928f0",
+    "gyro.py": "6b3fd626169aa56bb8373c2c52ac3cdd7b3976e1e387044abe0e7f160ad25a77",
+    "course.py": "96f98bbc83b7239b6534a41c585f09162acb47d37b3774b8a961849488798b98",
+    "rotations.py": "44d96abe83c70db8f209fad21b0eaf1ae117701db31a9c057124fd7af6233584",
+    "recovery.py": "421fc53c7f6185f7f276ac80ebcbf79eeb9d54dbc40d33e9f2b17edd5e477d4a",
+    "training.py": "74da57731052e1249110ba94b61cc1d02edfbcd16c50c03b8a6009d496513efa",
+    "fit.json": "a6201bf4654d3818aa7388689c2c8ca964202e6d84d7db98c9f06f046db2729f",
+    "replay.py": "7257e267f1bbf69fcd4753836313fb556d60d1403ef0b0160de81f7b3a77418a",
+    "../uah_trial/result.json": "e279e185ab391399e951f109eff8f87ee8e68f7d52859ef5978a78f0f6d47fee",
+    "../uah_trial/tracker.py": "b4f71c9ce1117b3afcfc5660b14ce46f03bde88d9785728b00685f7ac02993a0",
+    "../uah_trial/sensitivity.json": "2a0840400e2b57c8f882e04e729fc57e7272efc8e5092279d6f302fa502da31d"
+  },
+  "scoring": "d3fa3745c07d5810ed5f85bf3f7c97f7c51b8e1b1709a6b3044e301b5a33aa0a",
+  "modes": {
+    "full": {
+      "scores": {
+        "baseline": {
+          "references": 314,
+          "joint": 99,
+          "joint_pct": 31.53,
+          "joint_3m_pct": 15.29,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 31.53,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 4,
+          "median_m": 7.674,
+          "p90_m": 30.44,
+          "pass5": 99,
+          "wrong_xy_only": 215,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 99,
+          "pass3": 48
+        },
+        "learned": {
+          "references": 314,
+          "joint": 119,
+          "joint_pct": 37.9,
+          "joint_3m_pct": 21.02,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 37.9,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 5,
+          "median_m": 6.537,
+          "p90_m": 29.142,
+          "pass5": 119,
+          "wrong_xy_only": 195,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 119,
+          "pass3": 66
+        },
+        "recover": {
+          "references": 314,
+          "joint": 132,
+          "joint_pct": 42.04,
+          "joint_3m_pct": 25.16,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 42.04,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 7,
+          "median_m": 6.517,
+          "p90_m": 29.979,
+          "pass5": 132,
+          "wrong_xy_only": 182,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 132,
+          "pass3": 79
+        }
+      },
+      "screens": {
+        "baseline": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 148,
+          "reverse_4": 154
+        },
+        "learned": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 116,
+          "reverse_4": 121
+        },
+        "recover": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 185,
+          "reverse_4": 174
+        }
+      },
+      "paired": {
+        "learned": {
+          "all": {
+            "n": 314,
+            "before": 99,
+            "after": 119,
+            "gain": 39,
+            "loss": 19
+          },
+          "recent": {
+            "n": 242,
+            "before": 89,
+            "after": 99,
+            "gain": 27,
+            "loss": 17
+          },
+          "between": {
+            "n": 9,
+            "before": 2,
+            "after": 3,
+            "gain": 1,
+            "loss": 0
+          },
+          "stale": {
+            "n": 63,
+            "before": 8,
+            "after": 17,
+            "gain": 11,
+            "loss": 2
+          },
+          "changed": {
+            "n": 20,
+            "before": 4,
+            "after": 5,
+            "gain": 2,
+            "loss": 1
+          },
+          "phone_3": {
+            "n": 157,
+            "before": 36,
+            "after": 50,
+            "gain": 24,
+            "loss": 10
+          },
+          "phone_4": {
+            "n": 157,
+            "before": 63,
+            "after": 69,
+            "gain": 15,
+            "loss": 9
+          },
+          "route_1": {
+            "n": 132,
+            "before": 48,
+            "after": 50,
+            "gain": 12,
+            "loss": 10
+          },
+          "route_2": {
+            "n": 126,
+            "before": 20,
+            "after": 42,
+            "gain": 24,
+            "loss": 2
+          },
+          "route_4": {
+            "n": 56,
+            "before": 31,
+            "after": 27,
+            "gain": 3,
+            "loss": 7
+          }
+        },
+        "recover": {
+          "all": {
+            "n": 314,
+            "before": 99,
+            "after": 132,
+            "gain": 52,
+            "loss": 19
+          },
+          "recent": {
+            "n": 242,
+            "before": 89,
+            "after": 112,
+            "gain": 37,
+            "loss": 14
+          },
+          "between": {
+            "n": 9,
+            "before": 2,
+            "after": 4,
+            "gain": 3,
+            "loss": 1
+          },
+          "stale": {
+            "n": 63,
+            "before": 8,
+            "after": 16,
+            "gain": 12,
+            "loss": 4
+          },
+          "changed": {
+            "n": 20,
+            "before": 4,
+            "after": 7,
+            "gain": 3,
+            "loss": 0
+          },
+          "phone_3": {
+            "n": 157,
+            "before": 36,
+            "after": 56,
+            "gain": 30,
+            "loss": 10
+          },
+          "phone_4": {
+            "n": 157,
+            "before": 63,
+            "after": 76,
+            "gain": 22,
+            "loss": 9
+          },
+          "route_1": {
+            "n": 132,
+            "before": 48,
+            "after": 48,
+            "gain": 13,
+            "loss": 13
+          },
+          "route_2": {
+            "n": 126,
+            "before": 20,
+            "after": 42,
+            "gain": 25,
+            "loss": 3
+          },
+          "route_4": {
+            "n": 56,
+            "before": 31,
+            "after": 42,
+            "gain": 14,
+            "loss": 3
+          }
+        }
+      }
+    },
+    "sparse": {
+      "scores": {
+        "baseline": {
+          "references": 314,
+          "joint": 66,
+          "joint_pct": 21.02,
+          "joint_3m_pct": 13.69,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 21.02,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 2,
+          "median_m": 10.407,
+          "p90_m": 41.117,
+          "pass5": 66,
+          "wrong_xy_only": 248,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 66,
+          "pass3": 43
+        },
+        "learned": {
+          "references": 314,
+          "joint": 82,
+          "joint_pct": 26.11,
+          "joint_3m_pct": 11.15,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 26.11,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 2,
+          "median_m": 9.193,
+          "p90_m": 27.201,
+          "pass5": 82,
+          "wrong_xy_only": 232,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 82,
+          "pass3": 35
+        },
+        "recover": {
+          "references": 314,
+          "joint": 82,
+          "joint_pct": 26.11,
+          "joint_3m_pct": 11.15,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 26.11,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 2,
+          "median_m": 9.193,
+          "p90_m": 27.201,
+          "pass5": 82,
+          "wrong_xy_only": 232,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 82,
+          "pass3": 35
+        }
+      },
+      "screens": {
+        "baseline": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 40,
+          "reverse_4": 149
+        },
+        "learned": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 30,
+          "reverse_4": 102
+        },
+        "recover": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 30,
+          "reverse_4": 102
+        }
+      },
+      "paired": {
+        "learned": {
+          "all": {
+            "n": 314,
+            "before": 66,
+            "after": 82,
+            "gain": 44,
+            "loss": 28
+          },
+          "recent": {
+            "n": 38,
+            "before": 11,
+            "after": 11,
+            "gain": 5,
+            "loss": 5
+          },
+          "between": {
+            "n": 74,
+            "before": 17,
+            "after": 20,
+            "gain": 10,
+            "loss": 7
+          },
+          "stale": {
+            "n": 202,
+            "before": 38,
+            "after": 51,
+            "gain": 29,
+            "loss": 16
+          },
+          "changed": {
+            "n": 20,
+            "before": 2,
+            "after": 2,
+            "gain": 2,
+            "loss": 2
+          },
+          "phone_3": {
+            "n": 157,
+            "before": 20,
+            "after": 30,
+            "gain": 20,
+            "loss": 10
+          },
+          "phone_4": {
+            "n": 157,
+            "before": 46,
+            "after": 52,
+            "gain": 24,
+            "loss": 18
+          },
+          "route_1": {
+            "n": 132,
+            "before": 33,
+            "after": 32,
+            "gain": 19,
+            "loss": 20
+          },
+          "route_2": {
+            "n": 126,
+            "before": 14,
+            "after": 24,
+            "gain": 12,
+            "loss": 2
+          },
+          "route_4": {
+            "n": 56,
+            "before": 19,
+            "after": 26,
+            "gain": 13,
+            "loss": 6
+          }
+        },
+        "recover": {
+          "all": {
+            "n": 314,
+            "before": 66,
+            "after": 82,
+            "gain": 44,
+            "loss": 28
+          },
+          "recent": {
+            "n": 38,
+            "before": 11,
+            "after": 11,
+            "gain": 5,
+            "loss": 5
+          },
+          "between": {
+            "n": 74,
+            "before": 17,
+            "after": 20,
+            "gain": 10,
+            "loss": 7
+          },
+          "stale": {
+            "n": 202,
+            "before": 38,
+            "after": 51,
+            "gain": 29,
+            "loss": 16
+          },
+          "changed": {
+            "n": 20,
+            "before": 2,
+            "after": 2,
+            "gain": 2,
+            "loss": 2
+          },
+          "phone_3": {
+            "n": 157,
+            "before": 20,
+            "after": 30,
+            "gain": 20,
+            "loss": 10
+          },
+          "phone_4": {
+            "n": 157,
+            "before": 46,
+            "after": 52,
+            "gain": 24,
+            "loss": 18
+          },
+          "route_1": {
+            "n": 132,
+            "before": 33,
+            "after": 32,
+            "gain": 19,
+            "loss": 20
+          },
+          "route_2": {
+            "n": 126,
+            "before": 14,
+            "after": 24,
+            "gain": 12,
+            "loss": 2
+          },
+          "route_4": {
+            "n": 56,
+            "before": 19,
+            "after": 26,
+            "gain": 13,
+            "loss": 6
+          }
+        }
+      }
+    },
+    "none": {
+      "scores": {
+        "baseline": {
+          "references": 314,
+          "joint": 31,
+          "joint_pct": 9.87,
+          "joint_3m_pct": 6.37,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 9.87,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 2,
+          "median_m": 28.811,
+          "p90_m": 55.733,
+          "pass5": 31,
+          "wrong_xy_only": 283,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 31,
+          "pass3": 20
+        },
+        "learned": {
+          "references": 314,
+          "joint": 46,
+          "joint_pct": 14.65,
+          "joint_3m_pct": 8.28,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 14.65,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 1,
+          "median_m": 16.089,
+          "p90_m": 105.53,
+          "pass5": 46,
+          "wrong_xy_only": 268,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 46,
+          "pass3": 26
+        },
+        "recover": {
+          "references": 314,
+          "joint": 46,
+          "joint_pct": 14.65,
+          "joint_3m_pct": 8.28,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 14.65,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 1,
+          "median_m": 16.089,
+          "p90_m": 105.53,
+          "pass5": 46,
+          "wrong_xy_only": 268,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 46,
+          "pass3": 26
+        }
+      },
+      "screens": {
+        "baseline": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 10,
+          "reverse_4": 26
+        },
+        "learned": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 42,
+          "reverse_4": 39
+        },
+        "recover": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 42,
+          "reverse_4": 39
+        }
+      },
+      "paired": {
+        "learned": {
+          "all": {
+            "n": 314,
+            "before": 31,
+            "after": 46,
+            "gain": 30,
+            "loss": 15
+          },
+          "stale": {
+            "n": 314,
+            "before": 31,
+            "after": 46,
+            "gain": 30,
+            "loss": 15
+          },
+          "changed": {
+            "n": 20,
+            "before": 2,
+            "after": 1,
+            "gain": 1,
+            "loss": 2
+          },
+          "phone_3": {
+            "n": 157,
+            "before": 4,
+            "after": 9,
+            "gain": 8,
+            "loss": 3
+          },
+          "phone_4": {
+            "n": 157,
+            "before": 27,
+            "after": 37,
+            "gain": 22,
+            "loss": 12
+          },
+          "route_1": {
+            "n": 132,
+            "before": 8,
+            "after": 16,
+            "gain": 8,
+            "loss": 0
+          },
+          "route_2": {
+            "n": 126,
+            "before": 14,
+            "after": 14,
+            "gain": 11,
+            "loss": 11
+          },
+          "route_4": {
+            "n": 56,
+            "before": 9,
+            "after": 16,
+            "gain": 11,
+            "loss": 4
+          }
+        },
+        "recover": {
+          "all": {
+            "n": 314,
+            "before": 31,
+            "after": 46,
+            "gain": 30,
+            "loss": 15
+          },
+          "stale": {
+            "n": 314,
+            "before": 31,
+            "after": 46,
+            "gain": 30,
+            "loss": 15
+          },
+          "changed": {
+            "n": 20,
+            "before": 2,
+            "after": 1,
+            "gain": 1,
+            "loss": 2
+          },
+          "phone_3": {
+            "n": 157,
+            "before": 4,
+            "after": 9,
+            "gain": 8,
+            "loss": 3
+          },
+          "phone_4": {
+            "n": 157,
+            "before": 27,
+            "after": 37,
+            "gain": 22,
+            "loss": 12
+          },
+          "route_1": {
+            "n": 132,
+            "before": 8,
+            "after": 16,
+            "gain": 8,
+            "loss": 0
+          },
+          "route_2": {
+            "n": 126,
+            "before": 14,
+            "after": 14,
+            "gain": 11,
+            "loss": 11
+          },
+          "route_4": {
+            "n": 56,
+            "before": 9,
+            "after": 16,
+            "gain": 11,
+            "loss": 4
+          }
+        }
+      }
+    }
+  }
+}

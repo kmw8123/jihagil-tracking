@@ -1,0 +1,178 @@
+{
+  "source": {
+    "outage/carry.py": "710dc410aa76c12ae3bebadb9a6c0449a0e77f6b16b576870d4fbc5630200106",
+    "outage/gyro.py": "6b3fd626169aa56bb8373c2c52ac3cdd7b3976e1e387044abe0e7f160ad25a77",
+    "field_turn/inertial.py": "7f31fd5fbfad169e6ce8b6e61fc719e16586ab40259218ac8cb0222a6efd4e6c",
+    "carry_evidence/running.py": "605c3de38518950b3b0ab3830de986438163d42ac2c0aab6bf8801722e393c6a",
+    "carry_evidence/manifest.json": "32be4149d93e549047b349c344e3dc7fd509dca46ce6b1fde580bab524beb0bd"
+  },
+  "revision": "8ad1100294465251560723c3bfa4e823e9feed52",
+  "split": "development A/B",
+  "reference_shifts_ms": [
+    -50,
+    0,
+    50
+  ],
+  "sessions": {
+    "A_pocket": {
+      "pairs": 53,
+      "excluded": 5,
+      "common_shift_pairs": 53,
+      "scores": {
+        "straight": {
+          "mae_deg": 59.39398,
+          "p90_deg": 89.00227,
+          "within_15": 1,
+          "shift_mae_deg": [
+            59.86969,
+            59.39398,
+            58.89646
+          ]
+        },
+        "native": {
+          "mae_deg": 3.65124,
+          "p90_deg": 6.6048,
+          "within_15": 52,
+          "shift_mae_deg": [
+            3.88165,
+            3.65124,
+            4.39999
+          ]
+        },
+        "calibrated": {
+          "mae_deg": 3.65124,
+          "p90_deg": 6.6048,
+          "within_15": 52,
+          "shift_mae_deg": [
+            3.88165,
+            3.65124,
+            4.39999
+          ]
+        }
+      },
+      "half_seconds": 250,
+      "nonzero_bias": 0,
+      "max_abs_bias_deg_s": 0.0
+    },
+    "A_hand": {
+      "pairs": 51,
+      "excluded": 7,
+      "common_shift_pairs": 51,
+      "scores": {
+        "straight": {
+          "mae_deg": 67.56567,
+          "p90_deg": 106.20809,
+          "within_15": 2,
+          "shift_mae_deg": [
+            67.70465,
+            67.56567,
+            67.33076
+          ]
+        },
+        "native": {
+          "mae_deg": 9.24436,
+          "p90_deg": 17.30236,
+          "within_15": 42,
+          "shift_mae_deg": [
+            8.60609,
+            9.24436,
+            10.71955
+          ]
+        },
+        "calibrated": {
+          "mae_deg": 9.24436,
+          "p90_deg": 17.30236,
+          "within_15": 42,
+          "shift_mae_deg": [
+            8.60609,
+            9.24436,
+            10.71955
+          ]
+        }
+      },
+      "half_seconds": 244,
+      "nonzero_bias": 0,
+      "max_abs_bias_deg_s": 0.0
+    },
+    "B_pocket": {
+      "pairs": 49,
+      "excluded": 9,
+      "common_shift_pairs": 49,
+      "scores": {
+        "straight": {
+          "mae_deg": 57.69257,
+          "p90_deg": 86.70816,
+          "within_15": 1,
+          "shift_mae_deg": [
+            57.23688,
+            57.69257,
+            57.98242
+          ]
+        },
+        "native": {
+          "mae_deg": 11.04585,
+          "p90_deg": 20.00333,
+          "within_15": 38,
+          "shift_mae_deg": [
+            11.25084,
+            11.04585,
+            10.84462
+          ]
+        },
+        "calibrated": {
+          "mae_deg": 11.04585,
+          "p90_deg": 20.00333,
+          "within_15": 38,
+          "shift_mae_deg": [
+            11.25084,
+            11.04585,
+            10.84462
+          ]
+        }
+      },
+      "half_seconds": 258,
+      "nonzero_bias": 0,
+      "max_abs_bias_deg_s": 0.0
+    },
+    "B_hand": {
+      "pairs": 41,
+      "excluded": 17,
+      "common_shift_pairs": 41,
+      "scores": {
+        "straight": {
+          "mae_deg": 44.3694,
+          "p90_deg": 61.48314,
+          "within_15": 2,
+          "shift_mae_deg": [
+            44.03289,
+            44.3694,
+            44.69046
+          ]
+        },
+        "native": {
+          "mae_deg": 7.24537,
+          "p90_deg": 12.91409,
+          "within_15": 38,
+          "shift_mae_deg": [
+            6.48494,
+            7.24537,
+            8.17035
+          ]
+        },
+        "calibrated": {
+          "mae_deg": 7.24537,
+          "p90_deg": 12.91409,
+          "within_15": 38,
+          "shift_mae_deg": [
+            6.48494,
+            7.24537,
+            8.17035
+          ]
+        }
+      },
+      "half_seconds": 246,
+      "nonzero_bias": 0,
+      "max_abs_bias_deg_s": 0.0
+    }
+  }
+}
