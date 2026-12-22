@@ -1,0 +1,163 @@
+{
+  "source": {
+    "__init__.py": "3f520ebd0ddc6b0ace1293c441b69e67b0c2cd55864c0696990ac071a496f885",
+    "train.py": "c8bc878a5525feadf8fd990506201b6bbb7d74a7d7fce2214da4383691e417c3",
+    "sources.py": "4b3b3dee7afa5af87f48867041a0da97cb868038c8e4a2c980e8110a41b37fc3",
+    "relative.py": "074dd07cb611f323f79b70a97fb9aeebad338fed9f1662928ce6b7f49fc1d00e",
+    "../field16/sequence.py": "b6c6a2af9c126ec58242be224a0f011a1641a725aa86b72a28320591c84710cc",
+    "../field16/portable.py": "3a33300ea388b96ae6753b3160d697e67d2d13168eb3551311dfa5b266032d78",
+    "../corridor_bank/crossfit.py": "8cc43f64451a4276965489a88e1d0385ab5d0752d8c2d67d366845e103bcc06d",
+    "../signal_match/gate.py": "2e6e9db1c99ca90d6d63127a9abe3e42ec2925cc0bf9c25ff73b3c7759f30c12",
+    "../signal_match/score.py": "81213f5d13d324a77b3e5a1bab183e2efd61b125cef14f9a3c3fb12fce1d03cd"
+  },
+  "inputs": {
+    "version": {
+      "sources.py": "4b3b3dee7afa5af87f48867041a0da97cb868038c8e4a2c980e8110a41b37fc3",
+      "../field16/model.py": "3a4a99e7d190c84a106576f8d84c1bb0f8464bcf933746a35b210b1a47c38da4",
+      "../field16/sequence.py": "b6c6a2af9c126ec58242be224a0f011a1641a725aa86b72a28320591c84710cc",
+      "../field16/survey.py": "75557fccb5e71ed10ddd3004d2afcca9dc607748d80dd5fedd3f7acca404a98c",
+      "../field16/magnetic.py": "eb173c2d43c2dfa5d83a66a8fcdfd8e22b1cacb1158eada6fe7ce44841b15d9f",
+      "../uah_trial/odometry.py": "990847569cee0f093973ac20f88da9d15ca6018f38a52667582f1e9249961842",
+      "../signal_match/extract.py": "950d00565a3236c997313b2d37cbb02b4e0c7d8e4d09effbedea33c35b0e44dd",
+      "../signal_sequence/prepare.py": "db6d567e3a57c270d36675032a6a31d9c8d198e0dec9f08d353fb37751c4506f",
+      "../tracking/source.py": "7379e76b8be7f7696161202e951bb2c5beabdae623d8a69355e5bbe24928ff70",
+      "../tracking/train.py": "0cdef8d77cd4b0b02454a6a922f5adc7303e572fb14978473e60f7108797b8da",
+      "../tracking/motion.py": "214e2933225dd4000bcd910ebb5092fc58520e4ffb584163b2edb3f434c25afe"
+    },
+    "counts": {
+      "2018": {
+        "walks": 22,
+        "markers": 321,
+        "post_launch": 299,
+        "bad_sensor_rows": 0,
+        "magnetic_walks": 22,
+        "ticks": 12386,
+        "magnetic": 12386,
+        "query": 2407,
+        "bank": 18160,
+        "query_walks": 22,
+        "bank_walks": 22
+      },
+      "2019": {
+        "walks": 50,
+        "markers": 528,
+        "post_launch": 478,
+        "bad_sensor_rows": 1,
+        "magnetic_walks": 50,
+        "ticks": 27087,
+        "magnetic": 27087,
+        "query": 4252,
+        "bank": 32556,
+        "query_walks": 42,
+        "bank_walks": 40
+      },
+      "2020": {
+        "walks": 78,
+        "markers": 1308,
+        "post_launch": 1230,
+        "bad_sensor_rows": 0,
+        "magnetic_walks": 78,
+        "ticks": 23419,
+        "magnetic": 23419,
+        "query": 3846,
+        "bank": 24349,
+        "query_walks": 76,
+        "bank_walks": 75
+      },
+      "2022": {
+        "walks": 89,
+        "markers": 1338,
+        "post_launch": 1249,
+        "bad_sensor_rows": 0,
+        "magnetic_walks": 85,
+        "ticks": 42415,
+        "magnetic": 40655,
+        "query": 5519,
+        "bank": 42534,
+        "query_walks": 75,
+        "bank_walks": 77
+      },
+      "2025": {
+        "walks": 72,
+        "markers": 848,
+        "post_launch": 776,
+        "bad_sensor_rows": 0,
+        "magnetic_walks": 72,
+        "ticks": 33714,
+        "magnetic": 33713,
+        "query": 4390,
+        "bank": 32733,
+        "query_walks": 48,
+        "bank_walks": 48
+      }
+    }
+  },
+  "sites": {
+    "2018": {
+      "logs": 22,
+      "used_logs": 19,
+      "query_logs": 19,
+      "atlas_logs": 19,
+      "queries": 2407,
+      "atlas": 18160,
+      "pairs": 62592,
+      "used": 62592,
+      "near": 10465,
+      "width": 40
+    },
+    "2019": {
+      "logs": 50,
+      "used_logs": 38,
+      "query_logs": 38,
+      "atlas_logs": 36,
+      "queries": 4252,
+      "atlas": 32556,
+      "pairs": 119680,
+      "used": 119680,
+      "near": 463,
+      "width": 40
+    },
+    "2020": {
+      "logs": 78,
+      "used_logs": 72,
+      "query_logs": 72,
+      "atlas_logs": 71,
+      "queries": 3846,
+      "atlas": 24349,
+      "pairs": 117824,
+      "used": 117824,
+      "near": 29931,
+      "width": 40
+    },
+    "2022": {
+      "logs": 89,
+      "used_logs": 70,
+      "query_logs": 68,
+      "atlas_logs": 70,
+      "queries": 5519,
+      "atlas": 42534,
+      "pairs": 141504,
+      "used": 141504,
+      "near": 3079,
+      "width": 40
+    },
+    "2025": {
+      "logs": 72,
+      "used_logs": 44,
+      "query_logs": 44,
+      "atlas_logs": 44,
+      "queries": 4390,
+      "atlas": 32733,
+      "pairs": 138656,
+      "used": 138656,
+      "near": 786,
+      "width": 40
+    }
+  },
+  "pairs": 580256,
+  "near": 44724,
+  "trees": 90,
+  "width": 40,
+  "weight_sha256": "93c4c30638cf5a62f27c5f36912d48d9290b7d01234c73107fc990cfc4c7482c",
+  "local_weight_bytes": 30882
+}
