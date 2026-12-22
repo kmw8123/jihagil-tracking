@@ -3,7 +3,7 @@ import numpy as np
 from tracking.train import xy
 from tracking.filter import resample
 from route_transfer.online import cap
-from . import vertical
+from . import vertical, landings
 
 
 def evidence(scan, level, move, learned=True):
@@ -43,6 +43,25 @@ class Cloud:
         self.gps_tick = -100
         self.last = -1
         self.carry = 0j
+        self.arrival = -100
+
+    def landing(self, cores):
+        # At a confirmed level change only, allow recovery at a compatible
+        # vertical passage. Rank alternatives with the complete particle cloud.
+        if cores is None or not len(cores):
+            return
+        d = abs(self.z[:,None]-cores[None,:])
+        support = self.w @ np.exp(-.5*(d/10.)**2)/self.w.sum()
+        if support.max()<.13:
+            return
+        prob = support**2
+        prob /= prob.sum()
+        n = self.size//3
+        ids = np.argpartition(self.w,n)[:n]
+        chosen = self.rng.choice(len(cores),size=n,p=prob)
+        self.z[ids] = cores[chosen]+self.rng.normal(0.,1.45,n)+1j*self.rng.normal(0.,1.45,n)
+        self.bearing[ids] += self.rng.normal(0.,.68,n)
+        self.w[ids] = self.w.sum()/n*2.5*support.max()
 
     def correct(self, proposal):
         rng = self.rng
@@ -63,10 +82,10 @@ class Cloud:
             self.scale[ids] = rng.normal(1.,.10,n)
             self.w[ids] = self.w.sum()/n*(.012+.085*confidence**2)
 
-    def update(self, delta, turn, quality, level, gps, scan=None, learned=True, available=True):
+    def update(self, delta, turn, quality, level, gps, scan=None, learned=True, available=True, rise=0., cores=None):
         self.tick += 1
         rng, n = self.rng,self.size
-        step = min(1.5,abs(delta))
+        step = min(1.5,abs(delta))*(1.-.58*rise)
         motion = min(1.,step/.38)
         if self.bearing is None:
             angle = np.angle(delta)
@@ -77,7 +96,7 @@ class Cloud:
         confidence = np.clip(quality,0.,1.)*motion
         if confidence>0.:
             rel = np.angle(delta*np.exp(-1j*self.bearing))
-            self.bearing += .055*confidence*rel
+            self.bearing += .115*confidence*rel
             self.w *= (1.+(rel/.50)**2)**(-.25*confidence)
         self.scale = np.clip(.991*self.scale+.009+rng.normal(0.,.009,n),.66,1.38)
         d = np.exp(1j*self.bearing)*self.scale*step*rng.normal(1.,.08,n)
@@ -86,9 +105,12 @@ class Cloud:
         if level != self.level:
             self.carry = 0j
             self.level = level
+            self.arrival = self.tick
+            self.landing(cores)
         if self.plan is not None and motion>0:
             cost = self.plan.penalty(np.r_[self.z, self.z-.5*d], level).reshape(2,n)
-            self.w *= np.exp(-motion*3.5*cost.max(0))
+            intensity = (1.-rise)*(.12 if self.tick-self.arrival<8 else 1.)
+            self.w *= np.exp(-motion*intensity*1.45*cost.max(0))
         x,y,r = gps
         if 0 < r <= 40. and self.tick-self.gps_tick>=6:
             self.w *= (1.+(abs(self.z-complex(x,y))/max(9.,1.2*r))**2)**(-.67)
@@ -103,7 +125,7 @@ class Cloud:
         centre = self.w@self.z
         for _ in range(2):
             weights = self.w/(1.+(abs(self.z-centre)/6.)**2)
-            centre = weights@self.z/weights.sum()
+            centre = weights @ self.z/weights.sum()
         if self.w@self.w>1.95/n:
             j = resample(self.w,rng)
             self.z = self.z[j]+rng.normal(0.,.22,n)+1j*rng.normal(0.,.22,n)
@@ -118,7 +140,7 @@ class Cloud:
         return self.position.real,self.position.imag,level
 
 
-def estimate(a, plan, inertial, events, learned=True):
+def estimate(a, plan, inertial, events, learned=True, cores=None):
     t = a['t']
     if any(k in a for k in ('mark','reference','POSI','route','device')):
         raise ValueError('Forbidden query context')
@@ -126,11 +148,15 @@ def estimate(a, plan, inertial, events, learned=True):
     initial = complex(*xy(a['start'][None],a['origin'])[0])
     cloud = Cloud(initial,a['start'][3],plan)
     n = len(t)
+    change = landings.activity(a['pressure'],float(a['height']))
+    # The bearing at a half-step centre changes by the average of the two turns.
+    turns = inertial['turn']
+    turns = .5*(turns+np.r_[0.,turns[:-1]])
     if any(np.shape(inertial[k]) != (n,) for k in ('v','turn','quality')):
         raise ValueError('Incompatible motion clock')
     out = np.empty_like(a['s'])
     for i in range(n):
         ok = np.isfinite(a['s'][i]).all()
-        out[i] = cloud.update(inertial['v'][i],inertial['turn'][i],inertial['quality'][i],
-                              level[i],a['gps'][i],events.get(i),learned,ok)
+        out[i] = cloud.update(inertial['v'][i],turns[i],inertial['quality'][i],
+                              level[i],a['gps'][i],events.get(i),learned,ok,change[i],cores)
     return out

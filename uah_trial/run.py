@@ -3,7 +3,7 @@ import numpy as np
 from . import tracker, vertical, compare
 
 
-def replay(a, projected, inertial, plan, events):
+def replay(a, projected, inertial, plan, events, cores):
     if {'mark','POSI','reference','route','device'} & set(a):
         raise ValueError('Unexpected labels')
     out = dict(projected)
@@ -13,7 +13,7 @@ def replay(a, projected, inertial, plan, events):
     out['floor_only'] = old.copy()
     out['floor_only'][visible,2] = revised[visible]
     out['inertial'] = tracker.estimate(a,None,inertial,{})
-    out['map'] = tracker.estimate(a,plan,inertial,{})
-    out['cosine'] = tracker.estimate(a,plan,inertial,events,learned=False)
-    out['fused'] = tracker.estimate(a,plan,inertial,events)
+    out['map'] = tracker.estimate(a,plan,inertial,{},cores=cores)
+    out['cosine'] = tracker.estimate(a,plan,inertial,events,learned=False,cores=cores)
+    out['fused'] = tracker.estimate(a,plan,inertial,events,cores=cores)
     return out

@@ -3,13 +3,13 @@ from concurrent.futures import ProcessPoolExecutor
 from threadpoolctl import threadpool_limits
 import numpy as np
 import cv2
-from . import survey as sv, run, compare, plan, calibration, anchors, development as dev
+from . import survey as sv, landings, run, compare, plan, calibration, anchors, development as dev
 
 
 def version():
     names = ('development.json','anchors.json','tracker.py','odometry.py','calibration.py',
              'radio.py','signals.py','compare.py','run.py','plan.py','validate.py',
-             'vertical.py','PROTOCOL.md','anchors.py')
+             'vertical.py','landings.py','PROTOCOL.md','anchors.py')
     return {k:sv.train.digest(sv.HERE/k) for k in names}
 
 
@@ -23,10 +23,11 @@ def fold(pair):
         events = anchors.load(pair)
         with sv.data() as z:
             diagram = plan.build(z,a['origin'])
+            cores = landings.symbols(z, diagram, a['origin'], pair[0])
         base = {k[7:]:v for k,v in a.items() if k.startswith('screen_')}
         query = {k:a[k] for k in ('t','start','origin','s','pressure','gps','height')}
-        out = run.replay(query,base,inertial,diagram,events)
-        print('Fold predicted', pair,flush=True)
+        out = run.replay(query,base,inertial,diagram,events,cores)
+        print('Fold predicted', pair,len(cores),flush=True)
         return pair[0],pair[1],a['t'],a['origin'],out,a['reference']
 
 
