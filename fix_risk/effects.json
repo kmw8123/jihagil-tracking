@@ -1,0 +1,56 @@
+{
+  "buckets": {
+    "gain": {
+      "n": 1,
+      "off_correct": 1,
+      "level_changed": 0,
+      "wrong_gate_level": 0,
+      "level_transition": 0,
+      "gate_over10": 0,
+      "different_5s": 1,
+      "different_10s": 0,
+      "apart_5m": 1,
+      "apart_10m": 1
+    },
+    "loss": {
+      "n": 10,
+      "off_correct": 1,
+      "level_changed": 0,
+      "wrong_gate_level": 0,
+      "level_transition": 1,
+      "gate_over10": 1,
+      "different_5s": 3,
+      "different_10s": 2,
+      "apart_5m": 4,
+      "apart_10m": 1
+    },
+    "both_bad": {
+      "n": 33,
+      "off_correct": 1,
+      "level_changed": 0,
+      "wrong_gate_level": 6,
+      "level_transition": 5,
+      "gate_over10": 17,
+      "different_5s": 3,
+      "different_10s": 3,
+      "apart_5m": 0,
+      "apart_10m": 0
+    },
+    "both_good": {
+      "n": 647,
+      "off_correct": 640,
+      "level_changed": 0,
+      "wrong_gate_level": 0,
+      "level_transition": 92,
+      "gate_over10": 0,
+      "different_5s": 38,
+      "different_10s": 43,
+      "apart_5m": 0,
+      "apart_10m": 0
+    }
+  },
+  "source": {
+    "effects.py": "04376d49c159328e65154db9c38b1d5eefe0fb564fa4bf24347e425f5a4fbffe",
+    "scores.json": "70153735eb403fe067cca770b301a08862fb3448018648944fe9364c96ecb6d0"
+  }
+}

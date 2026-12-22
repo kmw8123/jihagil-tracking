@@ -1,0 +1,134 @@
+{
+  "source": {
+    "PLAN.md": "04a47718d63de17d226c417a993167d2eed5309e1c3e0e1a7b14dd2aab89f4fc",
+    "train.py": "a2dc2bfdf792960a7cb859e67949cc1250b50f3c96ca5c15b29857dd5ad13fc9",
+    "experts.py": "23d38f1de32e40bca32a0e201c38afc35de2084c6741aeb452c13723d24ceb76",
+    "evidence.py": "26de7dfc354d7f69b3a95f81c3bc20e2f87f2eabe7ecb4656363ffe555d51a94",
+    "../aihub71420/advantage_data.py": "c9166f7b9e34294dbc0300530d6368102451e18e80945351bd49e4459255ce0b",
+    "../aihub71420/transfer_fusion.py": "cc29df66974858b0f5353081a99a854fb4941a4d3243d6a763f46493f5b9f3e9",
+    "../aihub71420/transfer_data.py": "1f9ce210cceb3becc0fa2117bf3bdd0724eacbd0106a3281c8d8ec24d882a7fb",
+    "../aihub71420/timing.py": "07d17eb61cc419cf79a622c53a378b9da63923caf817f6231453e6a24942140e",
+    "../aihub71420/station_transfer.py": "d5f2837da1a156d221e620fb6df0ea699b7ad21e8538077fb64fce84309247a4",
+    "../aihub71420/model.py": "98785d7ca5af99990b21fcff5a237159e2e64c4bd94b2c2d383cc7550a31cb22",
+    "../corridor_bank/crossfit.py": "8cc43f64451a4276965489a88e1d0385ab5d0752d8c2d67d366845e103bcc06d"
+  },
+  "experts": {
+    "gangnam": "deced6bdf8399e11ae1e1e31c050ca827720b7a621df6de20540d157448ddd1e",
+    "ddp": "ca90b453487fbdc926d07bf1aa786cdaef9cd9d8d5343b3d00c0b75f5226c9c7"
+  },
+  "counts": {
+    "2018": {
+      "walks": 22,
+      "markers": 299,
+      "scans": 1583,
+      "eligible": 1222,
+      "supervised": 221,
+      "examples": 298,
+      "failure": 138
+    },
+    "2019": {
+      "walks": 50,
+      "markers": 478,
+      "scans": 3384,
+      "eligible": 1408,
+      "supervised": 208,
+      "examples": 239,
+      "failure": 225
+    },
+    "2020": {
+      "walks": 78,
+      "markers": 1230,
+      "scans": 2919,
+      "eligible": 2569,
+      "supervised": 1035,
+      "examples": 1253,
+      "failure": 547
+    },
+    "2022": {
+      "walks": 89,
+      "markers": 1249,
+      "scans": 6034,
+      "eligible": 2819,
+      "supervised": 620,
+      "examples": 867,
+      "failure": 784
+    },
+    "2025": {
+      "walks": 72,
+      "markers": 776,
+      "scans": 5669,
+      "eligible": 1553,
+      "supervised": 303,
+      "examples": 390,
+      "failure": 284
+    }
+  },
+  "params": {
+    "learning_rate": 0.07,
+    "max_iter": 90,
+    "max_leaf_nodes": 11,
+    "min_samples_leaf": 42,
+    "l2_regularization": 5.0,
+    "random_state": 714362,
+    "early_stopping": false
+  },
+  "columns": 67,
+  "threshold": 0.5,
+  "crossfit": {
+    "2018": {
+      "examples": 298,
+      "AUC": 0.990467,
+      "Brier": 0.045277,
+      "risk": 0.470588,
+      "withheld": 0.49095,
+      "risk_kept": 0.031111,
+      "risk_withheld": 0.926267
+    },
+    "2019": {
+      "examples": 239,
+      "AUC": 0.986193,
+      "Brier": 0.025347,
+      "risk": 0.932692,
+      "withheld": 0.911058,
+      "risk_kept": 0.297297,
+      "risk_withheld": 0.994723
+    },
+    "2020": {
+      "examples": 1253,
+      "AUC": 0.868622,
+      "Brier": 0.219214,
+      "risk": 0.445894,
+      "withheld": 0.679227,
+      "risk_kept": 0.105422,
+      "risk_withheld": 0.606686
+    },
+    "2022": {
+      "examples": 867,
+      "AUC": 0.85742,
+      "Brier": 0.108704,
+      "risk": 0.9,
+      "withheld": 0.824462,
+      "risk_kept": 0.666156,
+      "risk_withheld": 0.949788
+    },
+    "2025": {
+      "examples": 390,
+      "AUC": 0.98766,
+      "Brier": 0.035077,
+      "risk": 0.738724,
+      "withheld": 0.743674,
+      "risk_kept": 0.070815,
+      "risk_withheld": 0.968935
+    },
+    "pooled": {
+      "examples": 3047,
+      "AUC": 0.90811,
+      "Brier": 0.134139,
+      "risk": 0.64572,
+      "withheld": 0.727901,
+      "risk_kept": 0.187837,
+      "risk_withheld": 0.816882
+    }
+  },
+  "weights": "4b29c54f1f0dab7d90d0f3a7fe4ac22709d376ab39c88c58c218711f1cd688c7"
+}
