@@ -22,6 +22,8 @@ SUITES=["checks.test_tracking","checks.test_guard","carry.test_runtime","carry_t
         "carry_evidence.test_running","sparse_recovery.test_recovery","signal_path.test_replay",
         "floor_comparison.test_compare","level_evidence.continuity.test_floor","gap_recovery.test_gap",
         "gap_control.test_control","gap_control.test_online",
+        "heading_support.test_heading","landing_context.test_landing","signal_integrity.test_audit",
+        "route_lattice.test_lattice",
         "transfer_audit.test_audit","dense_sources.test_audit"]
 def main():
     for cmd in [['unittest',*SUITES],['unittest','discover','-s','carry_motion','-p','test_*.py'],['unittest','discover','-s','run_motion','-p','test_*.py'],['vertical_modes.audit']]:
