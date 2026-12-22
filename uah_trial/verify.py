@@ -77,6 +77,27 @@ def totals(doc,lock,test):
                   base+pair['gain']-pair['loss']==new,'Inconsistent paired evidence')
 
 
+def sensitivity(doc,trial):
+    check(doc['seal']==trial['seal'] and doc['commitment']==trial['commitment'], 'Replay origin')
+    check(doc['source']==digest(HERE/'sensitivity.py'), 'Mask procedure changed')
+    for key,baseline in (('full','fused'),('none','map'),('cosine','cosine')):
+        check(doc['scores'][key]==trial['scores'][baseline], 'Mask control differs')
+    fields = doc['groups']
+    for items in (('recent_5','age_5_15','older_15'),('near_survey','far_survey'),
+                  ('changed','other'),('phone_3','phone_4'),('recent_3','recent_4','stale_3','stale_4')):
+        check(sum(fields[k]['n'] for k in items)==210, 'Lost references')
+        for method,values in doc['scores'].items():
+            check(all(0<=fields[k][method]<=fields[k]['n'] for k in items),'Group hits')
+            check(sum(fields[k][method] for k in items)==values['pass5'],'Mask effect')
+            check(values['references']==210 and values['floor_count']==209, 'Timing or floor differed')
+    for phone in ('3','4'):
+        a,b,c = (fields[k+phone] for k in ('recent_','stale_','phone_'))
+        for key in c:
+            check(a[key]+b[key]==c[key], 'Device and age groups')
+        stats = doc['receivers'][phone]
+        check(0<stats['limited']<=stats['events'], 'Impossible receiver count')
+
+
 def main():
     lock = verify_freeze()
     totals(read('validation'),lock,False)
@@ -84,6 +105,7 @@ def main():
     check(report['seal']==digest(HERE/'freeze.json'),'Unexpected test protocol')
     check(report['commitment']==(HERE/'forecast.sha256').read_text('ascii').strip(),'New forecast')
     totals(report,lock,True)
+    sensitivity(read('sensitivity'),report)
     print('Verified frozen sources, training data, group denominators and all 10 comparisons.')
 
 

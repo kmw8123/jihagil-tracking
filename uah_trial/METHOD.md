@@ -36,7 +36,8 @@ python -B -m uah_trial.anchors
 python -B -m uah_trial.calibration
 python -B -m uah_trial.validate
 python -B -m uah_trial.seal
-python -B -m unittest discover -s tests -p "test_uah_*.py"
 python -B -m uah_trial.forecast
 python -B -m uah_trial.score
+python -B -m uah_trial.sensitivity
+python -B -m unittest discover -s tests -p "test_uah_*.py"
 ```
