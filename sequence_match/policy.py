@@ -36,7 +36,7 @@ def choose(s,v,r,pred):
     active=ok&(d>=1.)&(d<=20.)&(expected>=.18)&(q[i,j]>=.42)
     strict=active&(expected>=.40)&(q[i,j]>=.60)
     def run(goal,use):
-        return control.follow(s,v,goal,use,blend=.8,limit=12.,hold=4)
+        return control.follow(s,v,goal,use&(i%2==0),blend=.8,limit=12.,hold=4)
     views=dict(baseline=s,value=run(target,active),strict=run(target,strict),
            quality=run(top,accept),cluster=run(top,accept&(near.sum(1)>=2)))
     return a,views,dict(first=top,peak=came,goal=target,conf=q[i,j],trust=active,

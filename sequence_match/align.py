@@ -19,9 +19,10 @@ def build(rows,ref):
         groups=np.cumsum(np.isin(np.arange(n),split))-1
         link=np.r_[False,(np.diff(a['tick'])==2)&(np.diff(a['walk'])==0)&~a['reset'][1:]]
         prev=np.where(link,0.,1000.).astype('f4')
-        for k in ('mag','ok','speed','wifi','ble','err'):
+        for k in ('mag','ok','wifi','ble','err'):
             a[k]=np.ascontiguousarray(np.concatenate((a[k],a[k][::-1])))
-        a['heading']=np.ascontiguousarray(np.vstack((a['heading'],-a['heading'][::-1])))
+        a['speed']=np.r_[a['speed'],a['back_speed'][::-1]]
+        a['heading']=np.ascontiguousarray(np.vstack((a['heading'],a['back'][::-1])))
         cost=np.r_[prev,prev[0],prev[:0:-1]]
         a.update(step1=cost,step2=cost+np.roll(cost,1)+.23,step3=cost+np.roll(cost,1)+np.roll(cost,2)+.65,
                  split=split,groups=groups,idx=np.arange(n))
@@ -44,7 +45,7 @@ def fields(q,a):
     ble=radio(q,a,'ble')
     w=q['wifi'].any(1)
     b=q['ble'].any(1)
-    # Each fresh scan carries one similarity vote. Missing channels have zero weight.
+    # Each fresh scan carries one similarity vote. An absent query is neutral. No survey match on a received channel is negative.
     rf=(wifi-.44*w[:,None].astype('f4'))*4.6+(ble-.30*b[:,None].astype('f4'))*2.25
     heading=np.round(q['heading'].astype(float)@a['heading'].astype(float).T,6).astype('f4')
     v=q['mag'].astype(float)
@@ -61,7 +62,7 @@ def step(state,r,a,speed):
     np.maximum(best[1:],state[:-1]-a['step1'][1:],out=best[1:])
     np.maximum(best[2:],state[:-2]-a['step2'][2:],out=best[2:])
     np.maximum(best[3:],state[:-3]-a['step3'][3:],out=best[3:])
-    return np.maximum(0.,.94*best+r)
+    return np.maximum(0.,.94*np.maximum(best,0.)+r)
 
 
 def choose(state,a):

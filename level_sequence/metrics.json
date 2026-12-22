@@ -1,0 +1,1896 @@
+{
+  "source": {
+    "PLAN.md": "6c2f12d27d935d6422a9c5b37078c130e684d204b130de6aeed8a4b05ce5e11a",
+    "consensus.py": "91b9864d33de2a071c74b0e3101ec2a7524625c2c3432f043237ae3d1801083a",
+    "evaluate.py": "e0c77a28d9041d7f66f1b59ae58f2e1300b724f5509ba16c16316f2c163f296a",
+    "crossfit.py": "34a67f38be6a2f55cf39e3a9ac19e240bbb02fdde06dd429a3d4b2008a008f8a",
+    "encoder": "0f9409b88bf91e9511aba9bf56b6e567853b1f9ed7b8df194f11b4cb0e149124",
+    "control": "744001bd206d87b54a940d2799d2034aa5ce430e092bf688344b8eedaf5fb5e8"
+  },
+  "training": {
+    "folds": 4,
+    "missing_display": 1,
+    "missing_ticks": 3,
+    "missing_marks": 0,
+    "walks": 42,
+    "scores": {
+      "baseline": {
+        "references": 584,
+        "pass3": 115,
+        "pass5": 184,
+        "floor": 522,
+        "changes": 96,
+        "first_floor": 50,
+        "first_5m": 39,
+        "3m": {
+          "gain": 0,
+          "loss": 0
+        },
+        "5m": {
+          "gain": 0,
+          "loss": 0
+        },
+        "level": {
+          "gain": 0,
+          "loss": 0
+        }
+      },
+      "joint": {
+        "references": 584,
+        "pass3": 89,
+        "pass5": 151,
+        "floor": 474,
+        "changes": 96,
+        "first_floor": 43,
+        "first_5m": 28,
+        "3m": {
+          "gain": 8,
+          "loss": 34
+        },
+        "5m": {
+          "gain": 10,
+          "loss": 43
+        },
+        "level": {
+          "gain": 25,
+          "loss": 73
+        }
+      },
+      "floor": {
+        "references": 584,
+        "pass3": 96,
+        "pass5": 164,
+        "floor": 474,
+        "changes": 96,
+        "first_floor": 43,
+        "first_5m": 34,
+        "3m": {
+          "gain": 10,
+          "loss": 29
+        },
+        "5m": {
+          "gain": 19,
+          "loss": 39
+        },
+        "level": {
+          "gain": 25,
+          "loss": 73
+        }
+      },
+      "wifi": {
+        "references": 584,
+        "pass3": 75,
+        "pass5": 140,
+        "floor": 439,
+        "changes": 96,
+        "first_floor": 40,
+        "first_5m": 23,
+        "3m": {
+          "gain": 9,
+          "loss": 49
+        },
+        "5m": {
+          "gain": 16,
+          "loss": 60
+        },
+        "level": {
+          "gain": 30,
+          "loss": 113
+        }
+      }
+    },
+    "switches": {
+      "baseline": {
+        "changes": 62,
+        "5s": 0,
+        "10s": 0,
+        "15s": 0,
+        "20s": 0,
+        "30s": 3
+      },
+      "joint": {
+        "changes": 262,
+        "5s": 52,
+        "10s": 88,
+        "15s": 107,
+        "20s": 119,
+        "30s": 134
+      },
+      "floor": {
+        "changes": 262,
+        "5s": 52,
+        "10s": 88,
+        "15s": 107,
+        "20s": 119,
+        "30s": 134
+      },
+      "wifi": {
+        "changes": 307,
+        "5s": 51,
+        "10s": 87,
+        "15s": 109,
+        "20s": 123,
+        "30s": 137
+      }
+    }
+  },
+  "modes": {
+    "full": {
+      "scores": {
+        "baseline": {
+          "references": 691,
+          "pass3": 594,
+          "pass5": 646,
+          "floor_count": 684,
+          "horizontal5": 648,
+          "missing": 0,
+          "changes_joint": 92,
+          "changes": 98,
+          "wrong_xy_only": 38,
+          "wrong_floor_only": 2,
+          "wrong_both": 5,
+          "median_m": 1.105,
+          "p90_m": 3.704,
+          "vs_baseline": {
+            "3m": {
+              "gain": 0,
+              "loss": 0,
+              "delta_pp": 0.0,
+              "routes_better": 0,
+              "routes_worse": 0,
+              "routes_equal": 25,
+              "route_resample_pp": [
+                0.0,
+                0.0
+              ]
+            },
+            "5m": {
+              "gain": 0,
+              "loss": 0,
+              "delta_pp": 0.0,
+              "routes_better": 0,
+              "routes_worse": 0,
+              "routes_equal": 25,
+              "route_resample_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "joint": {
+          "references": 691,
+          "pass3": 595,
+          "pass5": 645,
+          "floor_count": 686,
+          "horizontal5": 647,
+          "missing": 0,
+          "changes_joint": 91,
+          "changes": 98,
+          "wrong_xy_only": 41,
+          "wrong_floor_only": 2,
+          "wrong_both": 3,
+          "median_m": 1.094,
+          "p90_m": 3.705,
+          "vs_baseline": {
+            "3m": {
+              "gain": 5,
+              "loss": 4,
+              "delta_pp": 0.1447,
+              "routes_better": 1,
+              "routes_worse": 1,
+              "routes_equal": 23,
+              "route_resample_pp": [
+                -0.6508,
+                1.312
+              ]
+            },
+            "5m": {
+              "gain": 3,
+              "loss": 4,
+              "delta_pp": -0.1447,
+              "routes_better": 0,
+              "routes_worse": 1,
+              "routes_equal": 24,
+              "route_resample_pp": [
+                -0.3464,
+                0.0
+              ]
+            }
+          }
+        },
+        "floor": {
+          "references": 691,
+          "pass3": 593,
+          "pass5": 645,
+          "floor_count": 686,
+          "horizontal5": 648,
+          "missing": 0,
+          "changes_joint": 91,
+          "changes": 98,
+          "wrong_xy_only": 41,
+          "wrong_floor_only": 3,
+          "wrong_both": 2,
+          "median_m": 1.105,
+          "p90_m": 3.704,
+          "vs_baseline": {
+            "3m": {
+              "gain": 1,
+              "loss": 2,
+              "delta_pp": -0.1447,
+              "routes_better": 0,
+              "routes_worse": 1,
+              "routes_equal": 24,
+              "route_resample_pp": [
+                -0.3464,
+                0.0
+              ]
+            },
+            "5m": {
+              "gain": 1,
+              "loss": 2,
+              "delta_pp": -0.1447,
+              "routes_better": 0,
+              "routes_worse": 1,
+              "routes_equal": 24,
+              "route_resample_pp": [
+                -0.3464,
+                0.0
+              ]
+            }
+          }
+        },
+        "wifi": {
+          "references": 691,
+          "pass3": 585,
+          "pass5": 633,
+          "floor_count": 678,
+          "horizontal5": 637,
+          "missing": 0,
+          "changes_joint": 87,
+          "changes": 98,
+          "wrong_xy_only": 45,
+          "wrong_floor_only": 4,
+          "wrong_both": 9,
+          "median_m": 1.105,
+          "p90_m": 4.318,
+          "vs_baseline": {
+            "3m": {
+              "gain": 4,
+              "loss": 13,
+              "delta_pp": -1.3025,
+              "routes_better": 1,
+              "routes_worse": 2,
+              "routes_equal": 22,
+              "route_resample_pp": [
+                -3.0403,
+                0.7106
+              ]
+            },
+            "5m": {
+              "gain": 3,
+              "loss": 16,
+              "delta_pp": -1.8813,
+              "routes_better": 0,
+              "routes_worse": 3,
+              "routes_equal": 22,
+              "route_resample_pp": [
+                -3.2968,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "paired": {
+        "baseline": {
+          "references": 691,
+          "pass3": 594,
+          "pass5": 646,
+          "floor": 684,
+          "changes": 98,
+          "first_floor": 94,
+          "first_5m": 92,
+          "3m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "5m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "level": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "joint": {
+          "references": 691,
+          "pass3": 595,
+          "pass5": 645,
+          "floor": 686,
+          "changes": 98,
+          "first_floor": 94,
+          "first_5m": 91,
+          "3m": {
+            "gain": 5,
+            "loss": 4
+          },
+          "5m": {
+            "gain": 3,
+            "loss": 4
+          },
+          "level": {
+            "gain": 4,
+            "loss": 2
+          }
+        },
+        "floor": {
+          "references": 691,
+          "pass3": 593,
+          "pass5": 645,
+          "floor": 686,
+          "changes": 98,
+          "first_floor": 94,
+          "first_5m": 91,
+          "3m": {
+            "gain": 1,
+            "loss": 2
+          },
+          "5m": {
+            "gain": 1,
+            "loss": 2
+          },
+          "level": {
+            "gain": 4,
+            "loss": 2
+          }
+        },
+        "wifi": {
+          "references": 691,
+          "pass3": 585,
+          "pass5": 633,
+          "floor": 678,
+          "changes": 98,
+          "first_floor": 92,
+          "first_5m": 87,
+          "3m": {
+            "gain": 4,
+            "loss": 13
+          },
+          "5m": {
+            "gain": 3,
+            "loss": 16
+          },
+          "level": {
+            "gain": 4,
+            "loss": 10
+          }
+        }
+      },
+      "absent": {
+        "baseline": {
+          "references": 144,
+          "pass3": 118,
+          "pass5": 133,
+          "floor": 138,
+          "changes": 32,
+          "first_floor": 29,
+          "first_5m": 29,
+          "3m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "5m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "level": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "joint": {
+          "references": 144,
+          "pass3": 119,
+          "pass5": 132,
+          "floor": 140,
+          "changes": 32,
+          "first_floor": 29,
+          "first_5m": 28,
+          "3m": {
+            "gain": 5,
+            "loss": 4
+          },
+          "5m": {
+            "gain": 3,
+            "loss": 4
+          },
+          "level": {
+            "gain": 4,
+            "loss": 2
+          }
+        },
+        "floor": {
+          "references": 144,
+          "pass3": 117,
+          "pass5": 132,
+          "floor": 140,
+          "changes": 32,
+          "first_floor": 29,
+          "first_5m": 28,
+          "3m": {
+            "gain": 1,
+            "loss": 2
+          },
+          "5m": {
+            "gain": 1,
+            "loss": 2
+          },
+          "level": {
+            "gain": 4,
+            "loss": 2
+          }
+        },
+        "wifi": {
+          "references": 144,
+          "pass3": 109,
+          "pass5": 120,
+          "floor": 132,
+          "changes": 32,
+          "first_floor": 27,
+          "first_5m": 24,
+          "3m": {
+            "gain": 4,
+            "loss": 13
+          },
+          "5m": {
+            "gain": 3,
+            "loss": 16
+          },
+          "level": {
+            "gain": 4,
+            "loss": 10
+          }
+        }
+      },
+      "absent_walks": 12,
+      "motion": {
+        "baseline": {
+          "ticks": 56533,
+          "changed": 0,
+          "pairs": 42497,
+          "reverse": 488,
+          "low_motion_jump": 733,
+          "pairs_2s": 42669,
+          "reverse_2s": 1854,
+          "move_then_stop": 187,
+          "ratio": 1.170798
+        },
+        "joint": {
+          "ticks": 56533,
+          "changed": 1208,
+          "pairs": 42303,
+          "reverse": 551,
+          "low_motion_jump": 732,
+          "pairs_2s": 42461,
+          "reverse_2s": 2029,
+          "move_then_stop": 226,
+          "ratio": 1.175509
+        },
+        "floor": {
+          "ticks": 56533,
+          "changed": 0,
+          "pairs": 42497,
+          "reverse": 488,
+          "low_motion_jump": 733,
+          "pairs_2s": 42669,
+          "reverse_2s": 1854,
+          "move_then_stop": 187,
+          "ratio": 1.170798
+        },
+        "wifi": {
+          "ticks": 56533,
+          "changed": 2180,
+          "pairs": 42330,
+          "reverse": 610,
+          "low_motion_jump": 754,
+          "pairs_2s": 42346,
+          "reverse_2s": 2157,
+          "move_then_stop": 233,
+          "ratio": 1.18624
+        }
+      },
+      "switches": {
+        "baseline": {
+          "changes": 151,
+          "5s": 3,
+          "10s": 3,
+          "15s": 7,
+          "20s": 11,
+          "30s": 15,
+          "changed_ticks": 0
+        },
+        "joint": {
+          "changes": 200,
+          "5s": 26,
+          "10s": 41,
+          "15s": 49,
+          "20s": 53,
+          "30s": 56,
+          "changed_ticks": 1060
+        },
+        "floor": {
+          "changes": 200,
+          "5s": 26,
+          "10s": 41,
+          "15s": 49,
+          "20s": 53,
+          "30s": 56,
+          "changed_ticks": 1060
+        },
+        "wifi": {
+          "changes": 263,
+          "5s": 44,
+          "10s": 75,
+          "15s": 86,
+          "20s": 91,
+          "30s": 96,
+          "changed_ticks": 1843
+        }
+      },
+      "usage": {
+        "joint": {
+          "starts": 55,
+          "active": 1060
+        },
+        "floor": {
+          "starts": 55,
+          "active": 1060
+        },
+        "wifi": {
+          "starts": 94,
+          "active": 1843
+        }
+      }
+    },
+    "sparse": {
+      "scores": {
+        "baseline": {
+          "references": 691,
+          "pass3": 549,
+          "pass5": 597,
+          "floor_count": 674,
+          "horizontal5": 602,
+          "missing": 0,
+          "changes_joint": 79,
+          "changes": 98,
+          "wrong_xy_only": 77,
+          "wrong_floor_only": 5,
+          "wrong_both": 12,
+          "median_m": 1.223,
+          "p90_m": 7.645,
+          "vs_baseline": {
+            "3m": {
+              "gain": 0,
+              "loss": 0,
+              "delta_pp": 0.0,
+              "routes_better": 0,
+              "routes_worse": 0,
+              "routes_equal": 25,
+              "route_resample_pp": [
+                0.0,
+                0.0
+              ]
+            },
+            "5m": {
+              "gain": 0,
+              "loss": 0,
+              "delta_pp": 0.0,
+              "routes_better": 0,
+              "routes_worse": 0,
+              "routes_equal": 25,
+              "route_resample_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "joint": {
+          "references": 691,
+          "pass3": 549,
+          "pass5": 597,
+          "floor_count": 674,
+          "horizontal5": 602,
+          "missing": 0,
+          "changes_joint": 79,
+          "changes": 98,
+          "wrong_xy_only": 77,
+          "wrong_floor_only": 5,
+          "wrong_both": 12,
+          "median_m": 1.223,
+          "p90_m": 7.645,
+          "vs_baseline": {
+            "3m": {
+              "gain": 0,
+              "loss": 0,
+              "delta_pp": 0.0,
+              "routes_better": 0,
+              "routes_worse": 0,
+              "routes_equal": 25,
+              "route_resample_pp": [
+                0.0,
+                0.0
+              ]
+            },
+            "5m": {
+              "gain": 0,
+              "loss": 0,
+              "delta_pp": 0.0,
+              "routes_better": 0,
+              "routes_worse": 0,
+              "routes_equal": 25,
+              "route_resample_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "floor": {
+          "references": 691,
+          "pass3": 549,
+          "pass5": 597,
+          "floor_count": 674,
+          "horizontal5": 602,
+          "missing": 0,
+          "changes_joint": 79,
+          "changes": 98,
+          "wrong_xy_only": 77,
+          "wrong_floor_only": 5,
+          "wrong_both": 12,
+          "median_m": 1.223,
+          "p90_m": 7.645,
+          "vs_baseline": {
+            "3m": {
+              "gain": 0,
+              "loss": 0,
+              "delta_pp": 0.0,
+              "routes_better": 0,
+              "routes_worse": 0,
+              "routes_equal": 25,
+              "route_resample_pp": [
+                0.0,
+                0.0
+              ]
+            },
+            "5m": {
+              "gain": 0,
+              "loss": 0,
+              "delta_pp": 0.0,
+              "routes_better": 0,
+              "routes_worse": 0,
+              "routes_equal": 25,
+              "route_resample_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "wifi": {
+          "references": 691,
+          "pass3": 549,
+          "pass5": 597,
+          "floor_count": 674,
+          "horizontal5": 602,
+          "missing": 0,
+          "changes_joint": 79,
+          "changes": 98,
+          "wrong_xy_only": 77,
+          "wrong_floor_only": 5,
+          "wrong_both": 12,
+          "median_m": 1.223,
+          "p90_m": 7.645,
+          "vs_baseline": {
+            "3m": {
+              "gain": 0,
+              "loss": 0,
+              "delta_pp": 0.0,
+              "routes_better": 0,
+              "routes_worse": 0,
+              "routes_equal": 25,
+              "route_resample_pp": [
+                0.0,
+                0.0
+              ]
+            },
+            "5m": {
+              "gain": 0,
+              "loss": 0,
+              "delta_pp": 0.0,
+              "routes_better": 0,
+              "routes_worse": 0,
+              "routes_equal": 25,
+              "route_resample_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "paired": {
+        "baseline": {
+          "references": 691,
+          "pass3": 549,
+          "pass5": 597,
+          "floor": 674,
+          "changes": 98,
+          "first_floor": 90,
+          "first_5m": 79,
+          "3m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "5m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "level": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "joint": {
+          "references": 691,
+          "pass3": 549,
+          "pass5": 597,
+          "floor": 674,
+          "changes": 98,
+          "first_floor": 90,
+          "first_5m": 79,
+          "3m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "5m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "level": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "floor": {
+          "references": 691,
+          "pass3": 549,
+          "pass5": 597,
+          "floor": 674,
+          "changes": 98,
+          "first_floor": 90,
+          "first_5m": 79,
+          "3m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "5m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "level": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "wifi": {
+          "references": 691,
+          "pass3": 549,
+          "pass5": 597,
+          "floor": 674,
+          "changes": 98,
+          "first_floor": 90,
+          "first_5m": 79,
+          "3m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "5m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "level": {
+            "gain": 0,
+            "loss": 0
+          }
+        }
+      },
+      "absent": {
+        "baseline": {
+          "references": 144,
+          "pass3": 92,
+          "pass5": 107,
+          "floor": 128,
+          "changes": 32,
+          "first_floor": 25,
+          "first_5m": 21,
+          "3m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "5m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "level": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "joint": {
+          "references": 144,
+          "pass3": 92,
+          "pass5": 107,
+          "floor": 128,
+          "changes": 32,
+          "first_floor": 25,
+          "first_5m": 21,
+          "3m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "5m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "level": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "floor": {
+          "references": 144,
+          "pass3": 92,
+          "pass5": 107,
+          "floor": 128,
+          "changes": 32,
+          "first_floor": 25,
+          "first_5m": 21,
+          "3m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "5m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "level": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "wifi": {
+          "references": 144,
+          "pass3": 92,
+          "pass5": 107,
+          "floor": 128,
+          "changes": 32,
+          "first_floor": 25,
+          "first_5m": 21,
+          "3m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "5m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "level": {
+            "gain": 0,
+            "loss": 0
+          }
+        }
+      },
+      "absent_walks": 12,
+      "motion": {
+        "baseline": {
+          "ticks": 56533,
+          "changed": 0,
+          "pairs": 45213,
+          "reverse": 469,
+          "low_motion_jump": 740,
+          "pairs_2s": 44908,
+          "reverse_2s": 1899,
+          "move_then_stop": 134,
+          "ratio": 1.202441
+        },
+        "joint": {
+          "ticks": 56533,
+          "changed": 0,
+          "pairs": 45213,
+          "reverse": 469,
+          "low_motion_jump": 740,
+          "pairs_2s": 44908,
+          "reverse_2s": 1899,
+          "move_then_stop": 134,
+          "ratio": 1.202441
+        },
+        "floor": {
+          "ticks": 56533,
+          "changed": 0,
+          "pairs": 45213,
+          "reverse": 469,
+          "low_motion_jump": 740,
+          "pairs_2s": 44908,
+          "reverse_2s": 1899,
+          "move_then_stop": 134,
+          "ratio": 1.202441
+        },
+        "wifi": {
+          "ticks": 56533,
+          "changed": 0,
+          "pairs": 45213,
+          "reverse": 469,
+          "low_motion_jump": 740,
+          "pairs_2s": 44908,
+          "reverse_2s": 1899,
+          "move_then_stop": 134,
+          "ratio": 1.202441
+        }
+      },
+      "switches": {
+        "baseline": {
+          "changes": 149,
+          "5s": 4,
+          "10s": 5,
+          "15s": 7,
+          "20s": 9,
+          "30s": 11,
+          "changed_ticks": 0
+        },
+        "joint": {
+          "changes": 149,
+          "5s": 4,
+          "10s": 5,
+          "15s": 7,
+          "20s": 9,
+          "30s": 11,
+          "changed_ticks": 0
+        },
+        "floor": {
+          "changes": 149,
+          "5s": 4,
+          "10s": 5,
+          "15s": 7,
+          "20s": 9,
+          "30s": 11,
+          "changed_ticks": 0
+        },
+        "wifi": {
+          "changes": 149,
+          "5s": 4,
+          "10s": 5,
+          "15s": 7,
+          "20s": 9,
+          "30s": 11,
+          "changed_ticks": 0
+        }
+      },
+      "usage": {
+        "joint": {
+          "starts": 0,
+          "active": 0
+        },
+        "floor": {
+          "starts": 0,
+          "active": 0
+        },
+        "wifi": {
+          "starts": 0,
+          "active": 0
+        }
+      }
+    },
+    "none": {
+      "scores": {
+        "baseline": {
+          "references": 691,
+          "pass3": 539,
+          "pass5": 580,
+          "floor_count": 673,
+          "horizontal5": 586,
+          "missing": 0,
+          "changes_joint": 77,
+          "changes": 98,
+          "wrong_xy_only": 93,
+          "wrong_floor_only": 6,
+          "wrong_both": 12,
+          "median_m": 1.216,
+          "p90_m": 9.676,
+          "vs_baseline": {
+            "3m": {
+              "gain": 0,
+              "loss": 0,
+              "delta_pp": 0.0,
+              "routes_better": 0,
+              "routes_worse": 0,
+              "routes_equal": 25,
+              "route_resample_pp": [
+                0.0,
+                0.0
+              ]
+            },
+            "5m": {
+              "gain": 0,
+              "loss": 0,
+              "delta_pp": 0.0,
+              "routes_better": 0,
+              "routes_worse": 0,
+              "routes_equal": 25,
+              "route_resample_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "joint": {
+          "references": 691,
+          "pass3": 539,
+          "pass5": 580,
+          "floor_count": 673,
+          "horizontal5": 586,
+          "missing": 0,
+          "changes_joint": 77,
+          "changes": 98,
+          "wrong_xy_only": 93,
+          "wrong_floor_only": 6,
+          "wrong_both": 12,
+          "median_m": 1.216,
+          "p90_m": 9.676,
+          "vs_baseline": {
+            "3m": {
+              "gain": 0,
+              "loss": 0,
+              "delta_pp": 0.0,
+              "routes_better": 0,
+              "routes_worse": 0,
+              "routes_equal": 25,
+              "route_resample_pp": [
+                0.0,
+                0.0
+              ]
+            },
+            "5m": {
+              "gain": 0,
+              "loss": 0,
+              "delta_pp": 0.0,
+              "routes_better": 0,
+              "routes_worse": 0,
+              "routes_equal": 25,
+              "route_resample_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "floor": {
+          "references": 691,
+          "pass3": 539,
+          "pass5": 580,
+          "floor_count": 673,
+          "horizontal5": 586,
+          "missing": 0,
+          "changes_joint": 77,
+          "changes": 98,
+          "wrong_xy_only": 93,
+          "wrong_floor_only": 6,
+          "wrong_both": 12,
+          "median_m": 1.216,
+          "p90_m": 9.676,
+          "vs_baseline": {
+            "3m": {
+              "gain": 0,
+              "loss": 0,
+              "delta_pp": 0.0,
+              "routes_better": 0,
+              "routes_worse": 0,
+              "routes_equal": 25,
+              "route_resample_pp": [
+                0.0,
+                0.0
+              ]
+            },
+            "5m": {
+              "gain": 0,
+              "loss": 0,
+              "delta_pp": 0.0,
+              "routes_better": 0,
+              "routes_worse": 0,
+              "routes_equal": 25,
+              "route_resample_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "wifi": {
+          "references": 691,
+          "pass3": 539,
+          "pass5": 580,
+          "floor_count": 673,
+          "horizontal5": 586,
+          "missing": 0,
+          "changes_joint": 77,
+          "changes": 98,
+          "wrong_xy_only": 93,
+          "wrong_floor_only": 6,
+          "wrong_both": 12,
+          "median_m": 1.216,
+          "p90_m": 9.676,
+          "vs_baseline": {
+            "3m": {
+              "gain": 0,
+              "loss": 0,
+              "delta_pp": 0.0,
+              "routes_better": 0,
+              "routes_worse": 0,
+              "routes_equal": 25,
+              "route_resample_pp": [
+                0.0,
+                0.0
+              ]
+            },
+            "5m": {
+              "gain": 0,
+              "loss": 0,
+              "delta_pp": 0.0,
+              "routes_better": 0,
+              "routes_worse": 0,
+              "routes_equal": 25,
+              "route_resample_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "paired": {
+        "baseline": {
+          "references": 691,
+          "pass3": 539,
+          "pass5": 580,
+          "floor": 673,
+          "changes": 98,
+          "first_floor": 89,
+          "first_5m": 77,
+          "3m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "5m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "level": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "joint": {
+          "references": 691,
+          "pass3": 539,
+          "pass5": 580,
+          "floor": 673,
+          "changes": 98,
+          "first_floor": 89,
+          "first_5m": 77,
+          "3m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "5m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "level": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "floor": {
+          "references": 691,
+          "pass3": 539,
+          "pass5": 580,
+          "floor": 673,
+          "changes": 98,
+          "first_floor": 89,
+          "first_5m": 77,
+          "3m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "5m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "level": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "wifi": {
+          "references": 691,
+          "pass3": 539,
+          "pass5": 580,
+          "floor": 673,
+          "changes": 98,
+          "first_floor": 89,
+          "first_5m": 77,
+          "3m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "5m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "level": {
+            "gain": 0,
+            "loss": 0
+          }
+        }
+      },
+      "absent": {
+        "baseline": {
+          "references": 144,
+          "pass3": 92,
+          "pass5": 103,
+          "floor": 127,
+          "changes": 32,
+          "first_floor": 24,
+          "first_5m": 19,
+          "3m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "5m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "level": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "joint": {
+          "references": 144,
+          "pass3": 92,
+          "pass5": 103,
+          "floor": 127,
+          "changes": 32,
+          "first_floor": 24,
+          "first_5m": 19,
+          "3m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "5m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "level": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "floor": {
+          "references": 144,
+          "pass3": 92,
+          "pass5": 103,
+          "floor": 127,
+          "changes": 32,
+          "first_floor": 24,
+          "first_5m": 19,
+          "3m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "5m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "level": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "wifi": {
+          "references": 144,
+          "pass3": 92,
+          "pass5": 103,
+          "floor": 127,
+          "changes": 32,
+          "first_floor": 24,
+          "first_5m": 19,
+          "3m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "5m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "level": {
+            "gain": 0,
+            "loss": 0
+          }
+        }
+      },
+      "absent_walks": 12,
+      "motion": {
+        "baseline": {
+          "ticks": 56533,
+          "changed": 0,
+          "pairs": 45795,
+          "reverse": 440,
+          "low_motion_jump": 504,
+          "pairs_2s": 45469,
+          "reverse_2s": 1763,
+          "move_then_stop": 124,
+          "ratio": 1.177612
+        },
+        "joint": {
+          "ticks": 56533,
+          "changed": 0,
+          "pairs": 45795,
+          "reverse": 440,
+          "low_motion_jump": 504,
+          "pairs_2s": 45469,
+          "reverse_2s": 1763,
+          "move_then_stop": 124,
+          "ratio": 1.177612
+        },
+        "floor": {
+          "ticks": 56533,
+          "changed": 0,
+          "pairs": 45795,
+          "reverse": 440,
+          "low_motion_jump": 504,
+          "pairs_2s": 45469,
+          "reverse_2s": 1763,
+          "move_then_stop": 124,
+          "ratio": 1.177612
+        },
+        "wifi": {
+          "ticks": 56533,
+          "changed": 0,
+          "pairs": 45795,
+          "reverse": 440,
+          "low_motion_jump": 504,
+          "pairs_2s": 45469,
+          "reverse_2s": 1763,
+          "move_then_stop": 124,
+          "ratio": 1.177612
+        }
+      },
+      "switches": {
+        "baseline": {
+          "changes": 149,
+          "5s": 4,
+          "10s": 5,
+          "15s": 8,
+          "20s": 8,
+          "30s": 10,
+          "changed_ticks": 0
+        },
+        "joint": {
+          "changes": 149,
+          "5s": 4,
+          "10s": 5,
+          "15s": 8,
+          "20s": 8,
+          "30s": 10,
+          "changed_ticks": 0
+        },
+        "floor": {
+          "changes": 149,
+          "5s": 4,
+          "10s": 5,
+          "15s": 8,
+          "20s": 8,
+          "30s": 10,
+          "changed_ticks": 0
+        },
+        "wifi": {
+          "changes": 149,
+          "5s": 4,
+          "10s": 5,
+          "15s": 8,
+          "20s": 8,
+          "30s": 10,
+          "changed_ticks": 0
+        }
+      },
+      "usage": {
+        "joint": {
+          "starts": 0,
+          "active": 0
+        },
+        "floor": {
+          "starts": 0,
+          "active": 0
+        },
+        "wifi": {
+          "starts": 0,
+          "active": 0
+        }
+      }
+    },
+    "fast": {
+      "scores": {
+        "baseline": {
+          "references": 691,
+          "pass3": 592,
+          "pass5": 647,
+          "floor_count": 684,
+          "horizontal5": 649,
+          "missing": 0,
+          "changes_joint": 92,
+          "changes": 98,
+          "wrong_xy_only": 37,
+          "wrong_floor_only": 2,
+          "wrong_both": 5,
+          "median_m": 1.088,
+          "p90_m": 3.716,
+          "vs_baseline": {
+            "3m": {
+              "gain": 0,
+              "loss": 0,
+              "delta_pp": 0.0,
+              "routes_better": 0,
+              "routes_worse": 0,
+              "routes_equal": 25,
+              "route_resample_pp": [
+                0.0,
+                0.0
+              ]
+            },
+            "5m": {
+              "gain": 0,
+              "loss": 0,
+              "delta_pp": 0.0,
+              "routes_better": 0,
+              "routes_worse": 0,
+              "routes_equal": 25,
+              "route_resample_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "joint": {
+          "references": 691,
+          "pass3": 594,
+          "pass5": 646,
+          "floor_count": 686,
+          "horizontal5": 648,
+          "missing": 0,
+          "changes_joint": 91,
+          "changes": 98,
+          "wrong_xy_only": 40,
+          "wrong_floor_only": 2,
+          "wrong_both": 3,
+          "median_m": 1.08,
+          "p90_m": 3.716,
+          "vs_baseline": {
+            "3m": {
+              "gain": 5,
+              "loss": 3,
+              "delta_pp": 0.2894,
+              "routes_better": 1,
+              "routes_worse": 1,
+              "routes_equal": 23,
+              "route_resample_pp": [
+                -0.325,
+                1.3334
+              ]
+            },
+            "5m": {
+              "gain": 3,
+              "loss": 4,
+              "delta_pp": -0.1447,
+              "routes_better": 0,
+              "routes_worse": 1,
+              "routes_equal": 24,
+              "route_resample_pp": [
+                -0.3464,
+                0.0
+              ]
+            }
+          }
+        },
+        "floor": {
+          "references": 691,
+          "pass3": 592,
+          "pass5": 646,
+          "floor_count": 686,
+          "horizontal5": 649,
+          "missing": 0,
+          "changes_joint": 91,
+          "changes": 98,
+          "wrong_xy_only": 40,
+          "wrong_floor_only": 3,
+          "wrong_both": 2,
+          "median_m": 1.088,
+          "p90_m": 3.716,
+          "vs_baseline": {
+            "3m": {
+              "gain": 1,
+              "loss": 1,
+              "delta_pp": 0.0,
+              "routes_better": 0,
+              "routes_worse": 0,
+              "routes_equal": 25,
+              "route_resample_pp": [
+                0.0,
+                0.0
+              ]
+            },
+            "5m": {
+              "gain": 1,
+              "loss": 2,
+              "delta_pp": -0.1447,
+              "routes_better": 0,
+              "routes_worse": 1,
+              "routes_equal": 24,
+              "route_resample_pp": [
+                -0.3464,
+                0.0
+              ]
+            }
+          }
+        },
+        "wifi": {
+          "references": 691,
+          "pass3": 585,
+          "pass5": 634,
+          "floor_count": 678,
+          "horizontal5": 639,
+          "missing": 0,
+          "changes_joint": 87,
+          "changes": 98,
+          "wrong_xy_only": 44,
+          "wrong_floor_only": 5,
+          "wrong_both": 8,
+          "median_m": 1.085,
+          "p90_m": 4.312,
+          "vs_baseline": {
+            "3m": {
+              "gain": 4,
+              "loss": 11,
+              "delta_pp": -1.013,
+              "routes_better": 1,
+              "routes_worse": 2,
+              "routes_equal": 22,
+              "route_resample_pp": [
+                -2.5689,
+                0.7194
+              ]
+            },
+            "5m": {
+              "gain": 3,
+              "loss": 16,
+              "delta_pp": -1.8813,
+              "routes_better": 0,
+              "routes_worse": 3,
+              "routes_equal": 22,
+              "route_resample_pp": [
+                -3.2968,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "paired": {
+        "baseline": {
+          "references": 691,
+          "pass3": 592,
+          "pass5": 647,
+          "floor": 684,
+          "changes": 98,
+          "first_floor": 94,
+          "first_5m": 92,
+          "3m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "5m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "level": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "joint": {
+          "references": 691,
+          "pass3": 594,
+          "pass5": 646,
+          "floor": 686,
+          "changes": 98,
+          "first_floor": 94,
+          "first_5m": 91,
+          "3m": {
+            "gain": 5,
+            "loss": 3
+          },
+          "5m": {
+            "gain": 3,
+            "loss": 4
+          },
+          "level": {
+            "gain": 4,
+            "loss": 2
+          }
+        },
+        "floor": {
+          "references": 691,
+          "pass3": 592,
+          "pass5": 646,
+          "floor": 686,
+          "changes": 98,
+          "first_floor": 94,
+          "first_5m": 91,
+          "3m": {
+            "gain": 1,
+            "loss": 1
+          },
+          "5m": {
+            "gain": 1,
+            "loss": 2
+          },
+          "level": {
+            "gain": 4,
+            "loss": 2
+          }
+        },
+        "wifi": {
+          "references": 691,
+          "pass3": 585,
+          "pass5": 634,
+          "floor": 678,
+          "changes": 98,
+          "first_floor": 92,
+          "first_5m": 87,
+          "3m": {
+            "gain": 4,
+            "loss": 11
+          },
+          "5m": {
+            "gain": 3,
+            "loss": 16
+          },
+          "level": {
+            "gain": 4,
+            "loss": 10
+          }
+        }
+      },
+      "absent": {
+        "baseline": {
+          "references": 144,
+          "pass3": 117,
+          "pass5": 133,
+          "floor": 138,
+          "changes": 32,
+          "first_floor": 29,
+          "first_5m": 29,
+          "3m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "5m": {
+            "gain": 0,
+            "loss": 0
+          },
+          "level": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "joint": {
+          "references": 144,
+          "pass3": 119,
+          "pass5": 132,
+          "floor": 140,
+          "changes": 32,
+          "first_floor": 29,
+          "first_5m": 28,
+          "3m": {
+            "gain": 5,
+            "loss": 3
+          },
+          "5m": {
+            "gain": 3,
+            "loss": 4
+          },
+          "level": {
+            "gain": 4,
+            "loss": 2
+          }
+        },
+        "floor": {
+          "references": 144,
+          "pass3": 117,
+          "pass5": 132,
+          "floor": 140,
+          "changes": 32,
+          "first_floor": 29,
+          "first_5m": 28,
+          "3m": {
+            "gain": 1,
+            "loss": 1
+          },
+          "5m": {
+            "gain": 1,
+            "loss": 2
+          },
+          "level": {
+            "gain": 4,
+            "loss": 2
+          }
+        },
+        "wifi": {
+          "references": 144,
+          "pass3": 110,
+          "pass5": 120,
+          "floor": 132,
+          "changes": 32,
+          "first_floor": 27,
+          "first_5m": 24,
+          "3m": {
+            "gain": 4,
+            "loss": 11
+          },
+          "5m": {
+            "gain": 3,
+            "loss": 16
+          },
+          "level": {
+            "gain": 4,
+            "loss": 10
+          }
+        }
+      },
+      "absent_walks": 12,
+      "motion": {
+        "baseline": {
+          "ticks": 56533,
+          "changed": 0,
+          "pairs": 42913,
+          "reverse": 1311,
+          "low_motion_jump": 883,
+          "pairs_2s": 42642,
+          "reverse_2s": 2123,
+          "move_then_stop": 178,
+          "ratio": 1.21553
+        },
+        "joint": {
+          "ticks": 56533,
+          "changed": 1210,
+          "pairs": 42715,
+          "reverse": 1372,
+          "low_motion_jump": 882,
+          "pairs_2s": 42418,
+          "reverse_2s": 2292,
+          "move_then_stop": 216,
+          "ratio": 1.219777
+        },
+        "floor": {
+          "ticks": 56533,
+          "changed": 0,
+          "pairs": 42913,
+          "reverse": 1311,
+          "low_motion_jump": 883,
+          "pairs_2s": 42642,
+          "reverse_2s": 2123,
+          "move_then_stop": 178,
+          "ratio": 1.21553
+        },
+        "wifi": {
+          "ticks": 56533,
+          "changed": 2185,
+          "pairs": 42725,
+          "reverse": 1405,
+          "low_motion_jump": 899,
+          "pairs_2s": 42305,
+          "reverse_2s": 2416,
+          "move_then_stop": 225,
+          "ratio": 1.22904
+        }
+      },
+      "switches": {
+        "baseline": {
+          "changes": 151,
+          "5s": 3,
+          "10s": 3,
+          "15s": 7,
+          "20s": 11,
+          "30s": 15,
+          "changed_ticks": 0
+        },
+        "joint": {
+          "changes": 200,
+          "5s": 26,
+          "10s": 41,
+          "15s": 49,
+          "20s": 53,
+          "30s": 56,
+          "changed_ticks": 1059
+        },
+        "floor": {
+          "changes": 200,
+          "5s": 26,
+          "10s": 41,
+          "15s": 49,
+          "20s": 53,
+          "30s": 56,
+          "changed_ticks": 1059
+        },
+        "wifi": {
+          "changes": 263,
+          "5s": 44,
+          "10s": 75,
+          "15s": 86,
+          "20s": 91,
+          "30s": 96,
+          "changed_ticks": 1843
+        }
+      },
+      "usage": {
+        "joint": {
+          "starts": 55,
+          "active": 1059
+        },
+        "floor": {
+          "starts": 55,
+          "active": 1059
+        },
+        "wifi": {
+          "starts": 94,
+          "active": 1843
+        }
+      }
+    }
+  },
+  "prefix_checks": 252
+}

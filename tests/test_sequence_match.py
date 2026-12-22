@@ -1,7 +1,7 @@
 import unittest
 import numpy as np
 from signal_sequence import history as h,control,predict,evaluate
-from sequence_match import samples,align,features,policy,learn
+from sequence_match import samples,align,features,policy,learn,check,online,stream_eval
 
 
 def make(n=44):
@@ -70,6 +70,37 @@ class Trace(unittest.TestCase):
         a=align.choose(np.ones(len(bank[0]['step1'])),bank[0])[0]
         self.assertEqual(len(np.unique(bank[0]['walk'][a])),3)
 
+    def test_reverse_arrival_at_turn(self):
+        # An eastbound survey turns north at the corner. The reverse walker enters from north.
+        v=np.r_[np.ones(5)+0j,np.ones(5)*1j]
+        t=np.array([4])
+        reverse=samples.reverse_motion(v,np.zeros(len(v)),t)
+        np.testing.assert_allclose(reverse['back'],[[0.,-1.]])
+        np.testing.assert_allclose(reverse['back_speed'],[2.])
+        v[5:7]=0j
+        stopped=samples.reverse_motion(v,np.zeros(len(v)),t)
+        np.testing.assert_array_equal(stopped['back_speed'],0.)
+        blocked=samples.reverse_motion(v,np.arange(len(v))>=5,t)
+        np.testing.assert_array_equal(blocked['back'],0.)
+
+    def test_unreliable_intervals_preserve_markers(self):
+        w=make()
+        w['v'][:]=0.
+        a=samples.anchors(w)
+        np.testing.assert_array_equal(np.flatnonzero(a['ok']),[12,28,38])
+        w=make()
+        w['f'][5:7]=2.
+        a=samples.anchors(w)
+        self.assertFalse(a['ok'][:12].any())
+        self.assertTrue(a['ok'][12])
+
+    def test_restart_is_local(self):
+        w,s,keys,bank,r=report()
+        b=bank[0]
+        n=len(b['step1'])
+        out=align.step(np.zeros(n),np.ones(n),b,1.)
+        np.testing.assert_array_equal(out,np.ones(n))
+
     def test_no_crossing_between_walks(self):
         w,s,keys,bank,r=report()
         b=bank[0]
@@ -124,6 +155,26 @@ class Decisions(unittest.TestCase):
         for x in views.values():
             np.testing.assert_allclose(x,s)
 
+    def test_independent_veto(self):
+        w,s,keys,bank,r=report()
+        z=features.xy(s)
+        r['z'][:]=z[::2,None]+7.
+        r['score'][:]=10.
+        k=np.full(r['z'].shape,.9)
+        pred=dict(score=k,gain=k)
+        valid=np.ones((len(s),1),bool)
+        evidence=dict(z=z[:,None],valid=valid,score=valid.astype(float))
+        a,views,d=check.solve(s,w['v'],r,pred,evidence)
+        self.assertTrue(d['veto'].any())
+        self.assertFalse(d['trust'].any())
+        np.testing.assert_allclose(views['veto'],s)
+        evidence['z']=z[:,None]+7.
+        b,u,g=check.solve(s,w['v'],r,pred,evidence)
+        self.assertTrue(g['trust'].any())
+        self.assertTrue(g['positive'].any())
+        self.assertFalse(g['trust'][1::2].any())
+        np.testing.assert_allclose(u['confirm'],u['strict'])
+
     def test_capped_and_causal(self):
         w,s,keys,bank,r=report()
         k=np.where(r['score']>0,.91,0.)
@@ -136,6 +187,36 @@ class Decisions(unittest.TestCase):
         for screen in views.values():
             np.testing.assert_array_equal(screen[:,2],s[:,2])
             self.assertLessEqual(np.max(abs(np.diff(features.xy(screen)))),1.50001)
+
+
+class Streaming(unittest.TestCase):
+    def test_bad_input(self):
+        w,s,keys,bank,r=report()
+        engine=online.Tracker(keys,bank,{})
+        packets={k:w[k][:1] for k in (*h.PACKET,'selected')}
+        with self.assertRaises(ValueError):
+            engine.push(0.,.1j,s[0],w['mag'][0],True,packets)
+        with self.assertRaises(ValueError):
+            engine.push(np.nan,.1j,s[0],w['mag'][0],True,packets)
+
+    def test_rolling_buffer(self):
+        w=make(255)
+        keys,bank=align.build([w,w],[0,1])
+        s=np.c_[np.arange(255)*.4,np.zeros(255),w['f']]
+        q=samples.sequence(w,w['v'],s[:,2],keys,'full')
+        alignments=align.search(q,bank)
+        class Score:
+            def predict(self,x):
+                return np.full(len(x),.9)
+        models={'benefit':Score(),'quality':Score()}
+        a=policy.assess(s,w['v'],alignments,models)
+        expected=policy.choose(s,w['v'],alignments,a)[1]['value']
+        engine=online.Tracker(keys,bank,models)
+        shown,_=stream_eval.replay(w,w['v'],s,engine)
+        np.testing.assert_allclose(shown,expected,atol=1.e-7,rtol=0)
+        self.assertEqual(len(engine.history),201)
+        self.assertEqual(len(engine.hits),101)
+        self.assertGreater(np.max(abs(shown-s)),1.)
 
 
 if __name__=='__main__':

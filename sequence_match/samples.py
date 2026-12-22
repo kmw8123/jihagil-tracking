@@ -22,10 +22,12 @@ def anchors(w):
     for j in range(1,len(k)):
         last=k[j]
         first=k[j-1]
-        if y[j,3]==y[j-1,3]:
-            sl=slice(first+1,last+1)
-            gap=z[j]-z[j-1]-(a[j]-a[j-1])
-            length=b[j]-b[j-1]
+        sl=slice(first+1,last+1)
+        gap=z[j]-z[j-1]-(a[j]-a[j-1])
+        length=b[j]-b[j-1]
+        stable=np.all(w['f'][sl]==y[j,3])
+        plausible=abs(gap)<=max(4.,.7*length) and (length>1.e-6 or abs(z[j]-z[j-1])<.1)
+        if y[j,3]==y[j-1,3] and stable and plausible:
             rate=(ds[sl]-b[j-1])/length if length>1.e-6 else np.arange(1,last-first+1)/(last-first)
             p[sl]=z[j-1]+(track[sl]-a[j-1])+rate*gap
             quality[sl]=np.minimum(rate,1.-rate)*abs(gap)
@@ -102,9 +104,20 @@ def sequence(w,v,f,keys,mode,survey=False):
     return out
 
 
+def reverse_motion(v,f,t):
+    # Arrival in the opposite direction uses displacement on the original outgoing side.
+    end=np.minimum.accumulate(np.where(np.r_[f[1:]!=f[:-1],True],np.arange(len(f)),len(f))[::-1])[::-1]
+    u=np.cumsum(v)
+    disp=u[t]-u[np.minimum(end[t],t+4)]
+    angle=disp/np.maximum(abs(disp),.60)
+    speed=abs(u[t]-u[np.minimum(end[t],t+2)])
+    return dict(back=np.c_[angle.real,angle.imag].astype('f4'),back_speed=speed.astype('f4'))
+
+
 def survey(w,keys,index):
     ref=anchors(w)
     bank=sequence(w,w['v'],ref['floor'],keys,'full',True)
     t=bank['tick']
+    bank.update(reverse_motion(w['v'],ref['floor'],t))
     keep=ref['ok'][t]
     return h.pick(dict(bank,z=ref['z'][t],err=ref['error'][t].astype('f4'),walk=np.full(len(t),index)),keep)
