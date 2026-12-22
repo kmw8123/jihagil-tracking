@@ -1,0 +1,547 @@
+{
+  "source": {
+    "field16/availability.py": "325a44b8e89964e3825fad835ae14fb7de40b34d18262117357a96a232dabd07",
+    "outage/cache.py": "6b16b0416e4a1f31c9da08e8daaabfbb54d7f40f624de030b1b361bb54c928f0",
+    "uah_trial/result.json": "e279e185ab391399e951f109eff8f87ee8e68f7d52859ef5978a78f0f6d47fee",
+    "uah_trial/score.py": "93adcb88bb6bbb3863babfe65131ad110a69f97be36b65efb09a14199732f368",
+    "uah_trial/release.py": "8dabc62cc526297ebaab60f84deadca74d179725d843724beb797fcc5519506a",
+    "uah_trial/survey.py": "9efd13273e34cea9d7673990f5724b480ef1a1287561fe59d2054b8de6b88f0b",
+    "uah_trial/sensitivity.py": "c8f554970809884563b64cf2960a835fe07646458109061d8ef1eb7077f27e33",
+    "uah_trial/sensitivity.json": "2a0840400e2b57c8f882e04e729fc57e7272efc8e5092279d6f302fa502da31d",
+    "uah_trial/convert.py": "c740a4262cc0e22af49b10947c4a29e33e77d150f452e73f38973f66162c6084",
+    "uah_trial/signals.py": "4463c76cd8b4e42f1446a3bd15636cd5ba85ff6f8ac9534bace20c8a7e33194e",
+    "uah_trial/radio.py": "308724922a582a432deba8f9211862aa76dd54e46d93db6a28696d3720cd754e",
+    "uah_trial/plan.py": "2af896069a45d2b6a97fe767b5d50d078c7af6e8eddf98eb417fb92783d8df96",
+    "tracking/train.py": "0cdef8d77cd4b0b02454a6a922f5adc7303e572fb14978473e60f7108797b8da",
+    "tracking/filter.py": "6a119ea48ec5f3979ea011bcd6cc4c785adbc17c82dafef8bf48093ee09e9bca",
+    "tracking/motion.py": "214e2933225dd4000bcd910ebb5092fc58520e4ffb584163b2edb3f434c25afe",
+    "route_transfer/site17.py": "5dd9f69612cb09cd57acd6c371447925861adb74485cb6143415ba001f6878d5",
+    "signal_match/features.py": "b2f16d7abd713f56c5c4927282ba9babafa4bd3bf8130420a30a8be1aa7006ed",
+    "signal_match/extract.py": "950d00565a3236c997313b2d37cbb02b4e0c7d8e4d09effbedea33c35b0e44dd",
+    "slot_signal/extract.py": "cfb71dce35334118ec37f7c4143ca8ca46aa1932c0a587afef60782eac42e05f",
+    "history_rank/ipin16_source.py": "58e18549b8fb4bce23e56ac430b151e7e850aeda9f971447b95648862a1402d3"
+  },
+  "definitions": {
+    "scope": "Four previously scored recordings, two paired routes. Counts are correlated.",
+    "groups": "Time since a usable Wi-Fi observation at the last display, including any fractional time to the marker. Seconds <=5, (5,15], >15. Never seen counts as old.",
+    "receipt": "Age since latest app receipt through each 2 Hz tick. For markers add time from the latest display. GPS40 and GPS15 require positive reported accuracy at most 40 or 15 m. A receipt is not evidence of a correct position.",
+    "raw_wifi": "WIFI counts include all raw callbacks before age, strength or survey matching. captured counts use signals.capture. Grouping uses outage.cache matched events.",
+    "motion": "Tick speed is twice the calibrated IMU step length. Marker speed averages the preceding 6 s. Moving means >0.25 m/s. Turn means absolute net 6 s yaw >60 deg.",
+    "mag_ready": "Gravity and magnetic sample checks of signal_match.features.magnetic passed.",
+    "chord": "Straight-line distance between consecutive measured horizontal positions.",
+    "coverage": "Nearest same-floor survey checkpoint or radio.positions training scan, within 5 m. Scan locations may be interpolated between training markers.",
+    "map": "Outside raster means beyond the calibrated floor image. This does not identify outdoor locations inside the image. Ground is level 0.",
+    "outcome": "Original fused display on the correct floor within 5 m. Subgroups overlap."
+  },
+  "ticks": {
+    "recent_5": {
+      "n": 7243,
+      "handset_types": 2,
+      "gaps": {
+        "ACCE": {
+          "over_half": 0,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "GYRO": {
+          "over_half": 0,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "AHRS": {
+          "over_half": 0,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "MAGN": {
+          "over_half": 0,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "PRES": {
+          "over_half": 0,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "GNSS": {
+          "over_half": 6053,
+          "over_5": 4182,
+          "over_15": 2710
+        },
+        "WIFI": {
+          "over_half": 6337,
+          "over_5": 11,
+          "over_15": 0
+        },
+        "GPS15": {
+          "over_half": 6331,
+          "over_5": 6082,
+          "over_15": 5772
+        },
+        "GPS40": {
+          "over_half": 5345,
+          "over_5": 4699,
+          "over_15": 3530
+        },
+        "captured": {
+          "over_half": 5432,
+          "over_5": 0,
+          "over_15": 0
+        }
+      },
+      "median_speed_mps": 0.656,
+      "moving": 5081,
+      "mag_ready": 7242
+    },
+    "age_5_15": {
+      "n": 313,
+      "handset_types": 2,
+      "gaps": {
+        "ACCE": {
+          "over_half": 0,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "GYRO": {
+          "over_half": 0,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "AHRS": {
+          "over_half": 0,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "MAGN": {
+          "over_half": 0,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "PRES": {
+          "over_half": 0,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "GNSS": {
+          "over_half": 287,
+          "over_5": 200,
+          "over_15": 91
+        },
+        "WIFI": {
+          "over_half": 304,
+          "over_5": 220,
+          "over_15": 11
+        },
+        "GPS15": {
+          "over_half": 287,
+          "over_5": 280,
+          "over_15": 280
+        },
+        "GPS40": {
+          "over_half": 265,
+          "over_5": 214,
+          "over_15": 136
+        },
+        "captured": {
+          "over_half": 295,
+          "over_5": 220,
+          "over_15": 0
+        }
+      },
+      "median_speed_mps": 0.583,
+      "moving": 226,
+      "mag_ready": 313
+    },
+    "older_15": {
+      "n": 1882,
+      "handset_types": 2,
+      "gaps": {
+        "ACCE": {
+          "over_half": 0,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "GYRO": {
+          "over_half": 0,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "AHRS": {
+          "over_half": 0,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "MAGN": {
+          "over_half": 0,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "PRES": {
+          "over_half": 0,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "GNSS": {
+          "over_half": 1698,
+          "over_5": 1153,
+          "over_15": 392
+        },
+        "WIFI": {
+          "over_half": 1882,
+          "over_5": 1870,
+          "over_15": 1870
+        },
+        "GPS15": {
+          "over_half": 1786,
+          "over_5": 1673,
+          "over_15": 1565
+        },
+        "GPS40": {
+          "over_half": 1623,
+          "over_5": 1568,
+          "over_15": 1411
+        },
+        "captured": {
+          "over_half": 1882,
+          "over_5": 1878,
+          "over_15": 1878
+        }
+      },
+      "median_speed_mps": 0.63,
+      "moving": 1278,
+      "mag_ready": 1882
+    }
+  },
+  "markers": {
+    "recent_5": {
+      "n": 159,
+      "handset_types": 2,
+      "gaps": {
+        "ACCE": {
+          "over_half": 0,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "GYRO": {
+          "over_half": 0,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "AHRS": {
+          "over_half": 0,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "MAGN": {
+          "over_half": 0,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "PRES": {
+          "over_half": 0,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "GNSS": {
+          "over_half": 140,
+          "over_5": 90,
+          "over_15": 64
+        },
+        "WIFI": {
+          "over_half": 141,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "GPS15": {
+          "over_half": 138,
+          "over_5": 133,
+          "over_15": 128
+        },
+        "GPS40": {
+          "over_half": 121,
+          "over_5": 104,
+          "over_15": 80
+        },
+        "captured": {
+          "over_half": 123,
+          "over_5": 0,
+          "over_15": 0
+        }
+      },
+      "median_speed_mps": 0.654,
+      "moving": 147,
+      "mag_ready": 159,
+      "pass5": 102,
+      "floor": 159,
+      "median_chord_m": 9.625,
+      "median_nearest_scan_m": 2.007,
+      "median_nearest_marker_m": 2.83,
+      "subgroups": {
+        "ground": {
+          "n": 30,
+          "pass5": 17
+        },
+        "upper": {
+          "n": 129,
+          "pass5": 85
+        },
+        "near_scan": {
+          "n": 144,
+          "pass5": 94
+        },
+        "near_marker": {
+          "n": 127,
+          "pass5": 81
+        },
+        "moving": {
+          "n": 147,
+          "pass5": 98
+        },
+        "gps40_5": {
+          "n": 55,
+          "pass5": 31
+        },
+        "gps15_5": {
+          "n": 26,
+          "pass5": 13
+        },
+        "turn": {
+          "n": 75,
+          "pass5": 51
+        },
+        "previous_outside": {
+          "n": 59,
+          "pass5": 32
+        },
+        "beyond": {
+          "n": 1,
+          "pass5": 0
+        },
+        "change": {
+          "n": 16,
+          "pass5": 7
+        }
+      }
+    },
+    "age_5_15": {
+      "n": 8,
+      "handset_types": 2,
+      "gaps": {
+        "ACCE": {
+          "over_half": 0,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "GYRO": {
+          "over_half": 0,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "AHRS": {
+          "over_half": 0,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "MAGN": {
+          "over_half": 0,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "PRES": {
+          "over_half": 0,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "GNSS": {
+          "over_half": 7,
+          "over_5": 4,
+          "over_15": 2
+        },
+        "WIFI": {
+          "over_half": 8,
+          "over_5": 5,
+          "over_15": 0
+        },
+        "GPS15": {
+          "over_half": 8,
+          "over_5": 7,
+          "over_15": 7
+        },
+        "GPS40": {
+          "over_half": 7,
+          "over_5": 6,
+          "over_15": 5
+        },
+        "captured": {
+          "over_half": 7,
+          "over_5": 5,
+          "over_15": 0
+        }
+      },
+      "median_speed_mps": 0.572,
+      "moving": 6,
+      "mag_ready": 8,
+      "pass5": 4,
+      "floor": 7,
+      "median_chord_m": 14.998,
+      "median_nearest_scan_m": 2.618,
+      "median_nearest_marker_m": 3.145,
+      "subgroups": {
+        "ground": {
+          "n": 2,
+          "pass5": 1
+        },
+        "upper": {
+          "n": 6,
+          "pass5": 3
+        },
+        "near_scan": {
+          "n": 8,
+          "pass5": 4
+        },
+        "near_marker": {
+          "n": 7,
+          "pass5": 3
+        },
+        "moving": {
+          "n": 6,
+          "pass5": 2
+        },
+        "gps40_5": {
+          "n": 2,
+          "pass5": 1
+        },
+        "gps15_5": {
+          "n": 1,
+          "pass5": 1
+        },
+        "turn": {
+          "n": 2,
+          "pass5": 0
+        },
+        "previous_outside": {
+          "n": 2,
+          "pass5": 2
+        },
+        "beyond": {
+          "n": 0,
+          "pass5": 0
+        },
+        "change": {
+          "n": 4,
+          "pass5": 2
+        }
+      }
+    },
+    "older_15": {
+      "n": 43,
+      "handset_types": 1,
+      "gaps": {
+        "ACCE": {
+          "over_half": 0,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "GYRO": {
+          "over_half": 0,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "AHRS": {
+          "over_half": 0,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "MAGN": {
+          "over_half": 0,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "PRES": {
+          "over_half": 0,
+          "over_5": 0,
+          "over_15": 0
+        },
+        "GNSS": {
+          "over_half": 38,
+          "over_5": 24,
+          "over_15": 9
+        },
+        "WIFI": {
+          "over_half": 43,
+          "over_5": 43,
+          "over_15": 43
+        },
+        "GPS15": {
+          "over_half": 40,
+          "over_5": 36,
+          "over_15": 35
+        },
+        "GPS40": {
+          "over_half": 35,
+          "over_5": 34,
+          "over_15": 29
+        },
+        "captured": {
+          "over_half": 43,
+          "over_5": 43,
+          "over_15": 43
+        }
+      },
+      "median_speed_mps": 0.59,
+      "moving": 39,
+      "mag_ready": 43,
+      "pass5": 6,
+      "floor": 43,
+      "median_chord_m": 9.701,
+      "median_nearest_scan_m": 1.769,
+      "median_nearest_marker_m": 2.555,
+      "subgroups": {
+        "ground": {
+          "n": 10,
+          "pass5": 1
+        },
+        "upper": {
+          "n": 33,
+          "pass5": 5
+        },
+        "near_scan": {
+          "n": 40,
+          "pass5": 5
+        },
+        "near_marker": {
+          "n": 36,
+          "pass5": 5
+        },
+        "moving": {
+          "n": 39,
+          "pass5": 4
+        },
+        "gps40_5": {
+          "n": 9,
+          "pass5": 2
+        },
+        "gps15_5": {
+          "n": 7,
+          "pass5": 1
+        },
+        "turn": {
+          "n": 22,
+          "pass5": 1
+        },
+        "previous_outside": {
+          "n": 34,
+          "pass5": 3
+        },
+        "beyond": {
+          "n": 1,
+          "pass5": 0
+        },
+        "change": {
+          "n": 4,
+          "pass5": 0
+        }
+      }
+    }
+  }
+}
