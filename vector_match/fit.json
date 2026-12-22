@@ -1,0 +1,117 @@
+{
+  "source": {
+    "arc.py": "14408e8afe781857d9b1446af7f34a14313a599783b0440fab89beaff83995df",
+    "align.py": "c6692583577d0ba7dcfb39bba559f8c6b9d39a012dcd48f1b4699613cc19f93c",
+    "build.py": "fca903f3fa1534540dc44b3ddd49c0089989db64903e619027173b95205726c9",
+    "sensors.py": "21f4899ec17c2a978c7861ee4c722a16f83d40a304dfcb3b4af9926e9551de0f",
+    "../field16/survey.py": "75557fccb5e71ed10ddd3004d2afcca9dc607748d80dd5fedd3f7acca404a98c",
+    "../map_motion/motion.py": "bf8f4aa2b0b95866b92936f227af0664a23df31a9f6df12706a1c77fc6ad4bba",
+    "../map_motion/inputs.py": "3aaf99c331ea356695b6f29cfb9f6a9a1fe7a3529b2e3caab125a254023c3de7",
+    "../map_motion/surface.py": "210a1f88fab5151b648095de0593fb307ab81b9a5afd3193e750210c9a5a72d0",
+    "other.py": "f92e7794add92ca87d9c4a249dbf9d11f6e64711fd6499ba8eefa85c7dec2dc3",
+    "../match_guard/sources.py": "4b3b3dee7afa5af87f48867041a0da97cb868038c8e4a2c980e8110a41b37fc3",
+    "../match_guard/train.py": "c8bc878a5525feadf8fd990506201b6bbb7d74a7d7fce2214da4383691e417c3",
+    "../signal_sequence/prepare.py": "db6d567e3a57c270d36675032a6a31d9c8d198e0dec9f08d353fb37751c4506f",
+    "../signal_match/extract.py": "950d00565a3236c997313b2d37cbb02b4e0c7d8e4d09effbedea33c35b0e44dd",
+    "../uah_trial/odometry.py": "990847569cee0f093973ac20f88da9d15ca6018f38a52667582f1e9249961842",
+    "../corridor_bank/crossfit.py": "8cc43f64451a4276965489a88e1d0385ab5d0752d8c2d67d366845e103bcc06d",
+    "learn.py": "9137da8df3f11c79e6cd44046ee7b39636d96f9951e2848ca39f5b271031582f",
+    "other.json": "677b8600270eb2a5ccf2ec31651a7832d77c8324718c58473b216761b14f56d3",
+    "../field16/portable.py": "3a33300ea388b96ae6753b3160d697e67d2d13168eb3551311dfa5b266032d78",
+    "../field16/magnetic.py": "eb173c2d43c2dfa5d83a66a8fcdfd8e22b1cacb1158eada6fe7ce44841b15d9f",
+    "../field16/prepare.py": "37312c6c242029422bb6e41d56a85ff084dd86c2478cba789f697dab1c5c002e",
+    "../uah_trial/calibration.py": "f376f6132117d75376ce87ec94007ef2e932fab3c22d2224879bf1b5b0da8a78",
+    "../outage/cache.py": "6b16b0416e4a1f31c9da08e8daaabfbb54d7f40f624de030b1b361bb54c928f0",
+    "../outage/rotations.py": "44d96abe83c70db8f209fad21b0eaf1ae117701db31a9c057124fd7af6233584",
+    "../tracking/train.py": "0cdef8d77cd4b0b02454a6a922f5adc7303e572fb14978473e60f7108797b8da"
+  },
+  "folds": {
+    "1": {
+      "routes": [
+        2,
+        4
+      ],
+      "rows": 159393,
+      "local": 5835,
+      "local_close": 0,
+      "source_rows": 153558,
+      "close": 8208,
+      "sha": "dc0ca8563c45a3496b023def5dafe9d288540164a042641f91edab428538bd0d"
+    },
+    "2": {
+      "routes": [
+        1,
+        4
+      ],
+      "rows": 166836,
+      "local": 13278,
+      "local_close": 1302,
+      "source_rows": 153558,
+      "close": 9510,
+      "sha": "f962022c81bb5f0fcb38781d7f62f793b13e2e175111b3317bf7e88808769bfc"
+    },
+    "4": {
+      "routes": [
+        1,
+        2
+      ],
+      "rows": 166334,
+      "local": 12776,
+      "local_close": 174,
+      "source_rows": 153558,
+      "close": 8382,
+      "sha": "9a2bbe0cb013b68d5464a79c685a0af1029fdb23e4aef8558dc38ac4ae70f16c"
+    },
+    "None": {
+      "routes": [
+        1,
+        2,
+        4
+      ],
+      "rows": 174996,
+      "local": 21438,
+      "local_close": 1307,
+      "source_rows": 153558,
+      "close": 9515,
+      "sha": "6d7d2a6fc2bf33b87106aa441670ab832f9fdf1255ff952657741b4cd4893fee"
+    }
+  },
+  "surveys": {
+    "1_1": {
+      "rows": 4616,
+      "close": 169
+    },
+    "1_2": {
+      "rows": 926,
+      "close": 0
+    },
+    "1_4": {
+      "rows": 5082,
+      "close": 588
+    },
+    "2_1": {
+      "rows": 2382,
+      "close": 5
+    },
+    "2_2": {
+      "rows": 4852,
+      "close": 0
+    },
+    "2_4": {
+      "rows": 0,
+      "close": 0
+    },
+    "4_1": {
+      "rows": 2597,
+      "close": 545
+    },
+    "4_2": {
+      "rows": 0,
+      "close": 0
+    },
+    "4_4": {
+      "rows": 983,
+      "close": 0
+    }
+  }
+}

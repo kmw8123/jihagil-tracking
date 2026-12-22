@@ -1,0 +1,2602 @@
+{
+  "source": {
+    "arc.py": "14408e8afe781857d9b1446af7f34a14313a599783b0440fab89beaff83995df",
+    "align.py": "c6692583577d0ba7dcfb39bba559f8c6b9d39a012dcd48f1b4699613cc19f93c",
+    "build.py": "fca903f3fa1534540dc44b3ddd49c0089989db64903e619027173b95205726c9",
+    "sensors.py": "21f4899ec17c2a978c7861ee4c722a16f83d40a304dfcb3b4af9926e9551de0f",
+    "../field16/survey.py": "75557fccb5e71ed10ddd3004d2afcca9dc607748d80dd5fedd3f7acca404a98c",
+    "../map_motion/motion.py": "bf8f4aa2b0b95866b92936f227af0664a23df31a9f6df12706a1c77fc6ad4bba",
+    "../map_motion/inputs.py": "3aaf99c331ea356695b6f29cfb9f6a9a1fe7a3529b2e3caab125a254023c3de7",
+    "../map_motion/surface.py": "210a1f88fab5151b648095de0593fb307ab81b9a5afd3193e750210c9a5a72d0",
+    "other.py": "f92e7794add92ca87d9c4a249dbf9d11f6e64711fd6499ba8eefa85c7dec2dc3",
+    "../match_guard/sources.py": "4b3b3dee7afa5af87f48867041a0da97cb868038c8e4a2c980e8110a41b37fc3",
+    "../match_guard/train.py": "c8bc878a5525feadf8fd990506201b6bbb7d74a7d7fce2214da4383691e417c3",
+    "../signal_sequence/prepare.py": "db6d567e3a57c270d36675032a6a31d9c8d198e0dec9f08d353fb37751c4506f",
+    "../signal_match/extract.py": "950d00565a3236c997313b2d37cbb02b4e0c7d8e4d09effbedea33c35b0e44dd",
+    "../uah_trial/odometry.py": "990847569cee0f093973ac20f88da9d15ca6018f38a52667582f1e9249961842",
+    "../corridor_bank/crossfit.py": "8cc43f64451a4276965489a88e1d0385ab5d0752d8c2d67d366845e103bcc06d",
+    "learn.py": "9137da8df3f11c79e6cd44046ee7b39636d96f9951e2848ca39f5b271031582f",
+    "other.json": "677b8600270eb2a5ccf2ec31651a7832d77c8324718c58473b216761b14f56d3",
+    "../field16/portable.py": "3a33300ea388b96ae6753b3160d697e67d2d13168eb3551311dfa5b266032d78",
+    "../field16/magnetic.py": "eb173c2d43c2dfa5d83a66a8fcdfd8e22b1cacb1158eada6fe7ce44841b15d9f",
+    "../field16/prepare.py": "37312c6c242029422bb6e41d56a85ff084dd86c2478cba789f697dab1c5c002e",
+    "../uah_trial/calibration.py": "f376f6132117d75376ce87ec94007ef2e932fab3c22d2224879bf1b5b0da8a78",
+    "../outage/cache.py": "6b16b0416e4a1f31c9da08e8daaabfbb54d7f40f624de030b1b361bb54c928f0",
+    "../outage/rotations.py": "44d96abe83c70db8f209fad21b0eaf1ae117701db31a9c057124fd7af6233584",
+    "../tracking/train.py": "0cdef8d77cd4b0b02454a6a922f5adc7303e572fb14978473e60f7108797b8da",
+    "rank.py": "d13783c693407a0d9d740e9dfe1fe21fdd4923fbac18bfa903931c263bbd8fdc",
+    "evaluate.py": "1bc25d5b06461324e7101f2886a7af1dcd3a76125f6f7ea7512443ae588c930b",
+    "fit.json": "5e81331f6912a503289ab4e51806401b54bbba8fa015d547a6d9acfaca587be6",
+    "policy.py": "c783971ed081e6bb13ea9cc98ba6d3044bb318f3d5c6ad7c08394a5d155b8b15",
+    "../map_motion/returning.py": "b04ac7886362143cfa5620c600ef947adb240eb235578d17e000b785ea88a4c6",
+    "../map_motion/fallback.py": "210de06c017c7b19b0cb07f50f26b88a740f7710dc4d8ef93168c9e9e80579e0",
+    "../map_motion/preference.json": "890781a3e21f72fa7b987513ae594e9f1a682e2821473829e9827cd113ad9892",
+    "../map_motion/stride.json": "026e4150d5c0a84de7f17f40d582947f8c920b43cb812a62c7a5241c2c085754",
+    "../map_motion/diagnose.py": "3ccc93dbab472691416923cae9b155621efe331dd3514f39926a4a7d7f5631f9",
+    "../map_motion/compute.py": "93da7839685a3df17a34cde8b0114b21d3ca2e5d46c611451ac1f2fc2dbea0ee",
+    "../route_transfer/online.py": "f65c851bf83933da702de2f5f018985ca8b2fb118c52c426145f5bf02dae7356",
+    "../field16/assessment.py": "1a7216d93be7459e7196bfc08142f9a1cd30567e0fbedad3f036635538727978",
+    "../uah_trial/compare.py": "f9ca8567fb5c8c4b276c3844fae1eda4c407217ff27b1f1c2bf8bf87371ebb85",
+    "../outage/evaluate.py": "d3fa3745c07d5810ed5f85bf3f7c97f7c51b8e1b1709a6b3044e301b5a33aa0a",
+    "../paired/score.py": "58054b6d325fc98cee123f148eb183b5610ee43a344458c3224ff2be73245140",
+    "../tracking/evaluate.py": "0e4d599bcac5b8396f377098c5946921a82ced1992c0300feb52f66f4fa132b0",
+    "../map_motion/returning.json": "567682def55e96b3ddb8ae375928ea1e1b0d7cc4169dd481d19022cfddc0e920",
+    "causes.json": "ab3b76d58c8239b4f85a8b7b70b9a97104d0d6f049c26513f6507848d875ac69",
+    "carry.py": "3fb0106597c57158fb80c31950365287dd3994955d04b6958c0bf1be22762264",
+    "follow.py": "e7115124d58c98a7a8aea445ce9eb9154c198650cfc33e1494e7dfb3b9c6b4ac",
+    "development.json": "d8b612bd40e05a9f966603e240cb780c9260e47df47f1519d6e8f8faddbc3d26",
+    "choice.json": "f43cb833ebd3762659ecad55d0143ded8acab4afb56b3723d30a3ec684495c74"
+  },
+  "choice": {
+    "options": {
+      "prior": [
+        300,
+        185,
+        -117
+      ],
+      "direct": [
+        304,
+        198,
+        -132
+      ],
+      "guarded": [
+        303,
+        195,
+        -134
+      ]
+    },
+    "selected": "direct"
+  },
+  "modes": {
+    "full": {
+      "scores": {
+        "prior": {
+          "references": 314,
+          "joint": 125,
+          "joint_pct": 39.81,
+          "joint_3m_pct": 26.43,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 39.81,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 5,
+          "median_m": 6.977,
+          "p90_m": 30.15,
+          "pass5": 125,
+          "wrong_xy_only": 189,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 125,
+          "pass3": 83
+        },
+        "direct": {
+          "references": 314,
+          "joint": 127,
+          "joint_pct": 40.45,
+          "joint_3m_pct": 27.07,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 40.45,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 5,
+          "median_m": 6.735,
+          "p90_m": 30.15,
+          "pass5": 127,
+          "wrong_xy_only": 187,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 127,
+          "pass3": 85
+        },
+        "guarded": {
+          "references": 314,
+          "joint": 125,
+          "joint_pct": 39.81,
+          "joint_3m_pct": 26.43,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 39.81,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 5,
+          "median_m": 6.977,
+          "p90_m": 30.15,
+          "pass5": 125,
+          "wrong_xy_only": 189,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 125,
+          "pass3": 83
+        },
+        "tempered": {
+          "references": 314,
+          "joint": 125,
+          "joint_pct": 39.81,
+          "joint_3m_pct": 25.8,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 39.81,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 5,
+          "median_m": 6.647,
+          "p90_m": 30.15,
+          "pass5": 125,
+          "wrong_xy_only": 189,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 125,
+          "pass3": 81
+        },
+        "limited": {
+          "references": 314,
+          "joint": 125,
+          "joint_pct": 39.81,
+          "joint_3m_pct": 26.11,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 39.81,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 5,
+          "median_m": 6.835,
+          "p90_m": 30.15,
+          "pass5": 125,
+          "wrong_xy_only": 189,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 125,
+          "pass3": 82
+        }
+      },
+      "screens": {
+        "prior": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 0,
+          "reverse_4": 12
+        },
+        "direct": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 0,
+          "reverse_4": 14
+        },
+        "guarded": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 0,
+          "reverse_4": 14
+        },
+        "tempered": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 0,
+          "reverse_4": 29
+        },
+        "limited": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 0,
+          "reverse_4": 29
+        }
+      },
+      "paired": {
+        "direct": {
+          "all": {
+            "n": 314,
+            "before": 125,
+            "after": 127,
+            "gain": 2,
+            "loss": 0
+          },
+          "recent": {
+            "n": 242,
+            "before": 107,
+            "after": 109,
+            "gain": 2,
+            "loss": 0
+          },
+          "mid": {
+            "n": 9,
+            "before": 3,
+            "after": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "stale": {
+            "n": 63,
+            "before": 15,
+            "after": 15,
+            "gain": 0,
+            "loss": 0
+          },
+          "changed": {
+            "n": 20,
+            "before": 5,
+            "after": 5,
+            "gain": 0,
+            "loss": 0
+          },
+          "phone_3": {
+            "n": 157,
+            "before": 50,
+            "after": 51,
+            "gain": 1,
+            "loss": 0
+          },
+          "phone_4": {
+            "n": 157,
+            "before": 75,
+            "after": 76,
+            "gain": 1,
+            "loss": 0
+          },
+          "route_1": {
+            "n": 132,
+            "before": 57,
+            "after": 59,
+            "gain": 2,
+            "loss": 0
+          },
+          "route_2": {
+            "n": 126,
+            "before": 23,
+            "after": 23,
+            "gain": 0,
+            "loss": 0
+          },
+          "route_4": {
+            "n": 56,
+            "before": 45,
+            "after": 45,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "guarded": {
+          "all": {
+            "n": 314,
+            "before": 125,
+            "after": 125,
+            "gain": 0,
+            "loss": 0
+          },
+          "recent": {
+            "n": 242,
+            "before": 107,
+            "after": 107,
+            "gain": 0,
+            "loss": 0
+          },
+          "mid": {
+            "n": 9,
+            "before": 3,
+            "after": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "stale": {
+            "n": 63,
+            "before": 15,
+            "after": 15,
+            "gain": 0,
+            "loss": 0
+          },
+          "changed": {
+            "n": 20,
+            "before": 5,
+            "after": 5,
+            "gain": 0,
+            "loss": 0
+          },
+          "phone_3": {
+            "n": 157,
+            "before": 50,
+            "after": 50,
+            "gain": 0,
+            "loss": 0
+          },
+          "phone_4": {
+            "n": 157,
+            "before": 75,
+            "after": 75,
+            "gain": 0,
+            "loss": 0
+          },
+          "route_1": {
+            "n": 132,
+            "before": 57,
+            "after": 57,
+            "gain": 0,
+            "loss": 0
+          },
+          "route_2": {
+            "n": 126,
+            "before": 23,
+            "after": 23,
+            "gain": 0,
+            "loss": 0
+          },
+          "route_4": {
+            "n": 56,
+            "before": 45,
+            "after": 45,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "tempered": {
+          "all": {
+            "n": 314,
+            "before": 125,
+            "after": 125,
+            "gain": 0,
+            "loss": 0
+          },
+          "recent": {
+            "n": 242,
+            "before": 107,
+            "after": 107,
+            "gain": 0,
+            "loss": 0
+          },
+          "mid": {
+            "n": 9,
+            "before": 3,
+            "after": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "stale": {
+            "n": 63,
+            "before": 15,
+            "after": 15,
+            "gain": 0,
+            "loss": 0
+          },
+          "changed": {
+            "n": 20,
+            "before": 5,
+            "after": 5,
+            "gain": 0,
+            "loss": 0
+          },
+          "phone_3": {
+            "n": 157,
+            "before": 50,
+            "after": 50,
+            "gain": 0,
+            "loss": 0
+          },
+          "phone_4": {
+            "n": 157,
+            "before": 75,
+            "after": 75,
+            "gain": 0,
+            "loss": 0
+          },
+          "route_1": {
+            "n": 132,
+            "before": 57,
+            "after": 57,
+            "gain": 0,
+            "loss": 0
+          },
+          "route_2": {
+            "n": 126,
+            "before": 23,
+            "after": 23,
+            "gain": 0,
+            "loss": 0
+          },
+          "route_4": {
+            "n": 56,
+            "before": 45,
+            "after": 45,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "limited": {
+          "all": {
+            "n": 314,
+            "before": 125,
+            "after": 125,
+            "gain": 0,
+            "loss": 0
+          },
+          "recent": {
+            "n": 242,
+            "before": 107,
+            "after": 107,
+            "gain": 0,
+            "loss": 0
+          },
+          "mid": {
+            "n": 9,
+            "before": 3,
+            "after": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "stale": {
+            "n": 63,
+            "before": 15,
+            "after": 15,
+            "gain": 0,
+            "loss": 0
+          },
+          "changed": {
+            "n": 20,
+            "before": 5,
+            "after": 5,
+            "gain": 0,
+            "loss": 0
+          },
+          "phone_3": {
+            "n": 157,
+            "before": 50,
+            "after": 50,
+            "gain": 0,
+            "loss": 0
+          },
+          "phone_4": {
+            "n": 157,
+            "before": 75,
+            "after": 75,
+            "gain": 0,
+            "loss": 0
+          },
+          "route_1": {
+            "n": 132,
+            "before": 57,
+            "after": 57,
+            "gain": 0,
+            "loss": 0
+          },
+          "route_2": {
+            "n": 126,
+            "before": 23,
+            "after": 23,
+            "gain": 0,
+            "loss": 0
+          },
+          "route_4": {
+            "n": 56,
+            "before": 45,
+            "after": 45,
+            "gain": 0,
+            "loss": 0
+          }
+        }
+      }
+    },
+    "sparse": {
+      "scores": {
+        "prior": {
+          "references": 314,
+          "joint": 102,
+          "joint_pct": 32.48,
+          "joint_3m_pct": 19.43,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 32.48,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 1,
+          "median_m": 8.811,
+          "p90_m": 34.768,
+          "pass5": 102,
+          "wrong_xy_only": 212,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 102,
+          "pass3": 61
+        },
+        "direct": {
+          "references": 314,
+          "joint": 103,
+          "joint_pct": 32.8,
+          "joint_3m_pct": 20.7,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 32.8,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 1,
+          "median_m": 8.473,
+          "p90_m": 34.768,
+          "pass5": 103,
+          "wrong_xy_only": 211,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 103,
+          "pass3": 65
+        },
+        "guarded": {
+          "references": 314,
+          "joint": 104,
+          "joint_pct": 33.12,
+          "joint_3m_pct": 20.38,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 33.12,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 1,
+          "median_m": 8.497,
+          "p90_m": 34.768,
+          "pass5": 104,
+          "wrong_xy_only": 210,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 104,
+          "pass3": 64
+        },
+        "tempered": {
+          "references": 314,
+          "joint": 102,
+          "joint_pct": 32.48,
+          "joint_3m_pct": 20.38,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 32.48,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 1,
+          "median_m": 8.473,
+          "p90_m": 34.768,
+          "pass5": 102,
+          "wrong_xy_only": 212,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 102,
+          "pass3": 64
+        },
+        "limited": {
+          "references": 314,
+          "joint": 102,
+          "joint_pct": 32.48,
+          "joint_3m_pct": 20.38,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 32.48,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 1,
+          "median_m": 8.521,
+          "p90_m": 34.768,
+          "pass5": 102,
+          "wrong_xy_only": 212,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 102,
+          "pass3": 64
+        }
+      },
+      "screens": {
+        "prior": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 0,
+          "reverse_4": 63
+        },
+        "direct": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 0,
+          "reverse_4": 69
+        },
+        "guarded": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 0,
+          "reverse_4": 71
+        },
+        "tempered": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 0,
+          "reverse_4": 98
+        },
+        "limited": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 0,
+          "reverse_4": 96
+        }
+      },
+      "paired": {
+        "direct": {
+          "all": {
+            "n": 314,
+            "before": 102,
+            "after": 103,
+            "gain": 2,
+            "loss": 1
+          },
+          "recent": {
+            "n": 38,
+            "before": 13,
+            "after": 13,
+            "gain": 0,
+            "loss": 0
+          },
+          "mid": {
+            "n": 74,
+            "before": 27,
+            "after": 26,
+            "gain": 0,
+            "loss": 1
+          },
+          "stale": {
+            "n": 202,
+            "before": 62,
+            "after": 64,
+            "gain": 2,
+            "loss": 0
+          },
+          "changed": {
+            "n": 20,
+            "before": 1,
+            "after": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "phone_3": {
+            "n": 157,
+            "before": 36,
+            "after": 37,
+            "gain": 1,
+            "loss": 0
+          },
+          "phone_4": {
+            "n": 157,
+            "before": 66,
+            "after": 66,
+            "gain": 1,
+            "loss": 1
+          },
+          "route_1": {
+            "n": 132,
+            "before": 52,
+            "after": 54,
+            "gain": 2,
+            "loss": 0
+          },
+          "route_2": {
+            "n": 126,
+            "before": 16,
+            "after": 16,
+            "gain": 0,
+            "loss": 0
+          },
+          "route_4": {
+            "n": 56,
+            "before": 34,
+            "after": 33,
+            "gain": 0,
+            "loss": 1
+          }
+        },
+        "guarded": {
+          "all": {
+            "n": 314,
+            "before": 102,
+            "after": 104,
+            "gain": 2,
+            "loss": 0
+          },
+          "recent": {
+            "n": 38,
+            "before": 13,
+            "after": 13,
+            "gain": 0,
+            "loss": 0
+          },
+          "mid": {
+            "n": 74,
+            "before": 27,
+            "after": 27,
+            "gain": 0,
+            "loss": 0
+          },
+          "stale": {
+            "n": 202,
+            "before": 62,
+            "after": 64,
+            "gain": 2,
+            "loss": 0
+          },
+          "changed": {
+            "n": 20,
+            "before": 1,
+            "after": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "phone_3": {
+            "n": 157,
+            "before": 36,
+            "after": 37,
+            "gain": 1,
+            "loss": 0
+          },
+          "phone_4": {
+            "n": 157,
+            "before": 66,
+            "after": 67,
+            "gain": 1,
+            "loss": 0
+          },
+          "route_1": {
+            "n": 132,
+            "before": 52,
+            "after": 54,
+            "gain": 2,
+            "loss": 0
+          },
+          "route_2": {
+            "n": 126,
+            "before": 16,
+            "after": 16,
+            "gain": 0,
+            "loss": 0
+          },
+          "route_4": {
+            "n": 56,
+            "before": 34,
+            "after": 34,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "tempered": {
+          "all": {
+            "n": 314,
+            "before": 102,
+            "after": 102,
+            "gain": 5,
+            "loss": 5
+          },
+          "recent": {
+            "n": 38,
+            "before": 13,
+            "after": 13,
+            "gain": 0,
+            "loss": 0
+          },
+          "mid": {
+            "n": 74,
+            "before": 27,
+            "after": 26,
+            "gain": 0,
+            "loss": 1
+          },
+          "stale": {
+            "n": 202,
+            "before": 62,
+            "after": 63,
+            "gain": 5,
+            "loss": 4
+          },
+          "changed": {
+            "n": 20,
+            "before": 1,
+            "after": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "phone_3": {
+            "n": 157,
+            "before": 36,
+            "after": 36,
+            "gain": 1,
+            "loss": 1
+          },
+          "phone_4": {
+            "n": 157,
+            "before": 66,
+            "after": 66,
+            "gain": 4,
+            "loss": 4
+          },
+          "route_1": {
+            "n": 132,
+            "before": 52,
+            "after": 54,
+            "gain": 4,
+            "loss": 2
+          },
+          "route_2": {
+            "n": 126,
+            "before": 16,
+            "after": 15,
+            "gain": 0,
+            "loss": 1
+          },
+          "route_4": {
+            "n": 56,
+            "before": 34,
+            "after": 33,
+            "gain": 1,
+            "loss": 2
+          }
+        },
+        "limited": {
+          "all": {
+            "n": 314,
+            "before": 102,
+            "after": 102,
+            "gain": 5,
+            "loss": 5
+          },
+          "recent": {
+            "n": 38,
+            "before": 13,
+            "after": 13,
+            "gain": 0,
+            "loss": 0
+          },
+          "mid": {
+            "n": 74,
+            "before": 27,
+            "after": 26,
+            "gain": 0,
+            "loss": 1
+          },
+          "stale": {
+            "n": 202,
+            "before": 62,
+            "after": 63,
+            "gain": 5,
+            "loss": 4
+          },
+          "changed": {
+            "n": 20,
+            "before": 1,
+            "after": 1,
+            "gain": 0,
+            "loss": 0
+          },
+          "phone_3": {
+            "n": 157,
+            "before": 36,
+            "after": 36,
+            "gain": 1,
+            "loss": 1
+          },
+          "phone_4": {
+            "n": 157,
+            "before": 66,
+            "after": 66,
+            "gain": 4,
+            "loss": 4
+          },
+          "route_1": {
+            "n": 132,
+            "before": 52,
+            "after": 54,
+            "gain": 4,
+            "loss": 2
+          },
+          "route_2": {
+            "n": 126,
+            "before": 16,
+            "after": 15,
+            "gain": 0,
+            "loss": 1
+          },
+          "route_4": {
+            "n": 56,
+            "before": 34,
+            "after": 33,
+            "gain": 1,
+            "loss": 2
+          }
+        }
+      }
+    },
+    "none": {
+      "scores": {
+        "prior": {
+          "references": 314,
+          "joint": 73,
+          "joint_pct": 23.25,
+          "joint_3m_pct": 13.06,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 23.25,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 4,
+          "median_m": 19.444,
+          "p90_m": 53.043,
+          "pass5": 73,
+          "wrong_xy_only": 241,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 73,
+          "pass3": 41
+        },
+        "direct": {
+          "references": 314,
+          "joint": 74,
+          "joint_pct": 23.57,
+          "joint_3m_pct": 15.29,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 23.57,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 4,
+          "median_m": 18.743,
+          "p90_m": 53.019,
+          "pass5": 74,
+          "wrong_xy_only": 240,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 74,
+          "pass3": 48
+        },
+        "guarded": {
+          "references": 314,
+          "joint": 74,
+          "joint_pct": 23.57,
+          "joint_3m_pct": 15.29,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 23.57,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 4,
+          "median_m": 18.743,
+          "p90_m": 53.019,
+          "pass5": 74,
+          "wrong_xy_only": 240,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 74,
+          "pass3": 48
+        },
+        "tempered": {
+          "references": 314,
+          "joint": 70,
+          "joint_pct": 22.29,
+          "joint_3m_pct": 14.65,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 22.29,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 4,
+          "median_m": 18.5,
+          "p90_m": 52.907,
+          "pass5": 70,
+          "wrong_xy_only": 244,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 70,
+          "pass3": 46
+        },
+        "limited": {
+          "references": 314,
+          "joint": 70,
+          "joint_pct": 22.29,
+          "joint_3m_pct": 14.65,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 22.29,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 4,
+          "median_m": 18.5,
+          "p90_m": 52.907,
+          "pass5": 70,
+          "wrong_xy_only": 244,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 70,
+          "pass3": 46
+        }
+      },
+      "screens": {
+        "prior": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 0,
+          "reverse_4": 42
+        },
+        "direct": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 0,
+          "reverse_4": 49
+        },
+        "guarded": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 0,
+          "reverse_4": 49
+        },
+        "tempered": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 0,
+          "reverse_4": 72
+        },
+        "limited": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 0,
+          "reverse_4": 72
+        }
+      },
+      "paired": {
+        "direct": {
+          "all": {
+            "n": 314,
+            "before": 73,
+            "after": 74,
+            "gain": 1,
+            "loss": 0
+          },
+          "stale": {
+            "n": 314,
+            "before": 73,
+            "after": 74,
+            "gain": 1,
+            "loss": 0
+          },
+          "changed": {
+            "n": 20,
+            "before": 4,
+            "after": 4,
+            "gain": 0,
+            "loss": 0
+          },
+          "phone_3": {
+            "n": 157,
+            "before": 26,
+            "after": 27,
+            "gain": 1,
+            "loss": 0
+          },
+          "phone_4": {
+            "n": 157,
+            "before": 47,
+            "after": 47,
+            "gain": 0,
+            "loss": 0
+          },
+          "route_1": {
+            "n": 132,
+            "before": 25,
+            "after": 26,
+            "gain": 1,
+            "loss": 0
+          },
+          "route_2": {
+            "n": 126,
+            "before": 17,
+            "after": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "route_4": {
+            "n": 56,
+            "before": 31,
+            "after": 31,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "guarded": {
+          "all": {
+            "n": 314,
+            "before": 73,
+            "after": 74,
+            "gain": 1,
+            "loss": 0
+          },
+          "stale": {
+            "n": 314,
+            "before": 73,
+            "after": 74,
+            "gain": 1,
+            "loss": 0
+          },
+          "changed": {
+            "n": 20,
+            "before": 4,
+            "after": 4,
+            "gain": 0,
+            "loss": 0
+          },
+          "phone_3": {
+            "n": 157,
+            "before": 26,
+            "after": 27,
+            "gain": 1,
+            "loss": 0
+          },
+          "phone_4": {
+            "n": 157,
+            "before": 47,
+            "after": 47,
+            "gain": 0,
+            "loss": 0
+          },
+          "route_1": {
+            "n": 132,
+            "before": 25,
+            "after": 26,
+            "gain": 1,
+            "loss": 0
+          },
+          "route_2": {
+            "n": 126,
+            "before": 17,
+            "after": 17,
+            "gain": 0,
+            "loss": 0
+          },
+          "route_4": {
+            "n": 56,
+            "before": 31,
+            "after": 31,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "tempered": {
+          "all": {
+            "n": 314,
+            "before": 73,
+            "after": 70,
+            "gain": 6,
+            "loss": 9
+          },
+          "stale": {
+            "n": 314,
+            "before": 73,
+            "after": 70,
+            "gain": 6,
+            "loss": 9
+          },
+          "changed": {
+            "n": 20,
+            "before": 4,
+            "after": 4,
+            "gain": 0,
+            "loss": 0
+          },
+          "phone_3": {
+            "n": 157,
+            "before": 26,
+            "after": 26,
+            "gain": 3,
+            "loss": 3
+          },
+          "phone_4": {
+            "n": 157,
+            "before": 47,
+            "after": 44,
+            "gain": 3,
+            "loss": 6
+          },
+          "route_1": {
+            "n": 132,
+            "before": 25,
+            "after": 28,
+            "gain": 6,
+            "loss": 3
+          },
+          "route_2": {
+            "n": 126,
+            "before": 17,
+            "after": 14,
+            "gain": 0,
+            "loss": 3
+          },
+          "route_4": {
+            "n": 56,
+            "before": 31,
+            "after": 28,
+            "gain": 0,
+            "loss": 3
+          }
+        },
+        "limited": {
+          "all": {
+            "n": 314,
+            "before": 73,
+            "after": 70,
+            "gain": 6,
+            "loss": 9
+          },
+          "stale": {
+            "n": 314,
+            "before": 73,
+            "after": 70,
+            "gain": 6,
+            "loss": 9
+          },
+          "changed": {
+            "n": 20,
+            "before": 4,
+            "after": 4,
+            "gain": 0,
+            "loss": 0
+          },
+          "phone_3": {
+            "n": 157,
+            "before": 26,
+            "after": 26,
+            "gain": 3,
+            "loss": 3
+          },
+          "phone_4": {
+            "n": 157,
+            "before": 47,
+            "after": 44,
+            "gain": 3,
+            "loss": 6
+          },
+          "route_1": {
+            "n": 132,
+            "before": 25,
+            "after": 28,
+            "gain": 6,
+            "loss": 3
+          },
+          "route_2": {
+            "n": 126,
+            "before": 17,
+            "after": 14,
+            "gain": 0,
+            "loss": 3
+          },
+          "route_4": {
+            "n": 56,
+            "before": 31,
+            "after": 28,
+            "gain": 0,
+            "loss": 3
+          }
+        }
+      }
+    },
+    "0": {
+      "scores": {
+        "prior": {
+          "references": 314,
+          "joint": 118,
+          "joint_pct": 37.58,
+          "joint_3m_pct": 21.97,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 37.58,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 7,
+          "median_m": 7.92,
+          "p90_m": 27.356,
+          "pass5": 118,
+          "wrong_xy_only": 196,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 118,
+          "pass3": 69
+        },
+        "direct": {
+          "references": 314,
+          "joint": 124,
+          "joint_pct": 39.49,
+          "joint_3m_pct": 23.57,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 39.49,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 7,
+          "median_m": 7.732,
+          "p90_m": 27.356,
+          "pass5": 124,
+          "wrong_xy_only": 190,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 124,
+          "pass3": 74
+        },
+        "guarded": {
+          "references": 314,
+          "joint": 121,
+          "joint_pct": 38.54,
+          "joint_3m_pct": 22.93,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 38.54,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 7,
+          "median_m": 7.776,
+          "p90_m": 27.356,
+          "pass5": 121,
+          "wrong_xy_only": 193,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 121,
+          "pass3": 72
+        },
+        "tempered": {
+          "references": 314,
+          "joint": 118,
+          "joint_pct": 37.58,
+          "joint_3m_pct": 23.25,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 37.58,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 7,
+          "median_m": 7.776,
+          "p90_m": 27.807,
+          "pass5": 118,
+          "wrong_xy_only": 196,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 118,
+          "pass3": 73
+        },
+        "limited": {
+          "references": 314,
+          "joint": 118,
+          "joint_pct": 37.58,
+          "joint_3m_pct": 22.61,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 37.58,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 7,
+          "median_m": 7.815,
+          "p90_m": 27.807,
+          "pass5": 118,
+          "wrong_xy_only": 196,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 118,
+          "pass3": 71
+        }
+      },
+      "screens": {
+        "prior": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 0,
+          "reverse_4": 32
+        },
+        "direct": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 0,
+          "reverse_4": 35
+        },
+        "guarded": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 0,
+          "reverse_4": 35
+        },
+        "tempered": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 0,
+          "reverse_4": 41
+        },
+        "limited": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 0,
+          "reverse_4": 41
+        }
+      },
+      "paired": {
+        "direct": {
+          "all": {
+            "n": 314,
+            "before": 118,
+            "after": 124,
+            "gain": 6,
+            "loss": 0
+          },
+          "recent": {
+            "n": 120,
+            "before": 44,
+            "after": 47,
+            "gain": 3,
+            "loss": 0
+          },
+          "mid": {
+            "n": 20,
+            "before": 11,
+            "after": 11,
+            "gain": 0,
+            "loss": 0
+          },
+          "stale": {
+            "n": 174,
+            "before": 63,
+            "after": 66,
+            "gain": 3,
+            "loss": 0
+          },
+          "changed": {
+            "n": 20,
+            "before": 7,
+            "after": 7,
+            "gain": 0,
+            "loss": 0
+          },
+          "phone_3": {
+            "n": 157,
+            "before": 45,
+            "after": 48,
+            "gain": 3,
+            "loss": 0
+          },
+          "phone_4": {
+            "n": 157,
+            "before": 73,
+            "after": 76,
+            "gain": 3,
+            "loss": 0
+          },
+          "route_1": {
+            "n": 132,
+            "before": 57,
+            "after": 61,
+            "gain": 4,
+            "loss": 0
+          },
+          "route_2": {
+            "n": 126,
+            "before": 24,
+            "after": 24,
+            "gain": 0,
+            "loss": 0
+          },
+          "route_4": {
+            "n": 56,
+            "before": 37,
+            "after": 39,
+            "gain": 2,
+            "loss": 0
+          }
+        },
+        "guarded": {
+          "all": {
+            "n": 314,
+            "before": 118,
+            "after": 121,
+            "gain": 3,
+            "loss": 0
+          },
+          "recent": {
+            "n": 120,
+            "before": 44,
+            "after": 44,
+            "gain": 0,
+            "loss": 0
+          },
+          "mid": {
+            "n": 20,
+            "before": 11,
+            "after": 11,
+            "gain": 0,
+            "loss": 0
+          },
+          "stale": {
+            "n": 174,
+            "before": 63,
+            "after": 66,
+            "gain": 3,
+            "loss": 0
+          },
+          "changed": {
+            "n": 20,
+            "before": 7,
+            "after": 7,
+            "gain": 0,
+            "loss": 0
+          },
+          "phone_3": {
+            "n": 157,
+            "before": 45,
+            "after": 47,
+            "gain": 2,
+            "loss": 0
+          },
+          "phone_4": {
+            "n": 157,
+            "before": 73,
+            "after": 74,
+            "gain": 1,
+            "loss": 0
+          },
+          "route_1": {
+            "n": 132,
+            "before": 57,
+            "after": 59,
+            "gain": 2,
+            "loss": 0
+          },
+          "route_2": {
+            "n": 126,
+            "before": 24,
+            "after": 24,
+            "gain": 0,
+            "loss": 0
+          },
+          "route_4": {
+            "n": 56,
+            "before": 37,
+            "after": 38,
+            "gain": 1,
+            "loss": 0
+          }
+        },
+        "tempered": {
+          "all": {
+            "n": 314,
+            "before": 118,
+            "after": 118,
+            "gain": 6,
+            "loss": 6
+          },
+          "recent": {
+            "n": 120,
+            "before": 44,
+            "after": 44,
+            "gain": 1,
+            "loss": 1
+          },
+          "mid": {
+            "n": 20,
+            "before": 11,
+            "after": 11,
+            "gain": 0,
+            "loss": 0
+          },
+          "stale": {
+            "n": 174,
+            "before": 63,
+            "after": 63,
+            "gain": 5,
+            "loss": 5
+          },
+          "changed": {
+            "n": 20,
+            "before": 7,
+            "after": 7,
+            "gain": 0,
+            "loss": 0
+          },
+          "phone_3": {
+            "n": 157,
+            "before": 45,
+            "after": 48,
+            "gain": 3,
+            "loss": 0
+          },
+          "phone_4": {
+            "n": 157,
+            "before": 73,
+            "after": 70,
+            "gain": 3,
+            "loss": 6
+          },
+          "route_1": {
+            "n": 132,
+            "before": 57,
+            "after": 60,
+            "gain": 5,
+            "loss": 2
+          },
+          "route_2": {
+            "n": 126,
+            "before": 24,
+            "after": 22,
+            "gain": 0,
+            "loss": 2
+          },
+          "route_4": {
+            "n": 56,
+            "before": 37,
+            "after": 36,
+            "gain": 1,
+            "loss": 2
+          }
+        },
+        "limited": {
+          "all": {
+            "n": 314,
+            "before": 118,
+            "after": 118,
+            "gain": 5,
+            "loss": 5
+          },
+          "recent": {
+            "n": 120,
+            "before": 44,
+            "after": 44,
+            "gain": 0,
+            "loss": 0
+          },
+          "mid": {
+            "n": 20,
+            "before": 11,
+            "after": 11,
+            "gain": 0,
+            "loss": 0
+          },
+          "stale": {
+            "n": 174,
+            "before": 63,
+            "after": 63,
+            "gain": 5,
+            "loss": 5
+          },
+          "changed": {
+            "n": 20,
+            "before": 7,
+            "after": 7,
+            "gain": 0,
+            "loss": 0
+          },
+          "phone_3": {
+            "n": 157,
+            "before": 45,
+            "after": 48,
+            "gain": 3,
+            "loss": 0
+          },
+          "phone_4": {
+            "n": 157,
+            "before": 73,
+            "after": 70,
+            "gain": 2,
+            "loss": 5
+          },
+          "route_1": {
+            "n": 132,
+            "before": 57,
+            "after": 61,
+            "gain": 5,
+            "loss": 1
+          },
+          "route_2": {
+            "n": 126,
+            "before": 24,
+            "after": 22,
+            "gain": 0,
+            "loss": 2
+          },
+          "route_4": {
+            "n": 56,
+            "before": 37,
+            "after": 35,
+            "gain": 0,
+            "loss": 2
+          }
+        }
+      }
+    },
+    "40": {
+      "scores": {
+        "prior": {
+          "references": 314,
+          "joint": 118,
+          "joint_pct": 37.58,
+          "joint_3m_pct": 19.43,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 37.58,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 3,
+          "median_m": 7.487,
+          "p90_m": 26.27,
+          "pass5": 118,
+          "wrong_xy_only": 196,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 118,
+          "pass3": 61
+        },
+        "direct": {
+          "references": 314,
+          "joint": 120,
+          "joint_pct": 38.22,
+          "joint_3m_pct": 20.7,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 38.22,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 3,
+          "median_m": 7.487,
+          "p90_m": 26.27,
+          "pass5": 120,
+          "wrong_xy_only": 194,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 120,
+          "pass3": 65
+        },
+        "guarded": {
+          "references": 314,
+          "joint": 118,
+          "joint_pct": 37.58,
+          "joint_3m_pct": 20.06,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 37.58,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 3,
+          "median_m": 7.487,
+          "p90_m": 26.27,
+          "pass5": 118,
+          "wrong_xy_only": 196,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 118,
+          "pass3": 63
+        },
+        "tempered": {
+          "references": 314,
+          "joint": 116,
+          "joint_pct": 36.94,
+          "joint_3m_pct": 21.66,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 36.94,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 3,
+          "median_m": 7.369,
+          "p90_m": 26.338,
+          "pass5": 116,
+          "wrong_xy_only": 198,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 116,
+          "pass3": 68
+        },
+        "limited": {
+          "references": 314,
+          "joint": 118,
+          "joint_pct": 37.58,
+          "joint_3m_pct": 20.06,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 37.58,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 3,
+          "median_m": 7.369,
+          "p90_m": 26.338,
+          "pass5": 118,
+          "wrong_xy_only": 196,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 118,
+          "pass3": 63
+        }
+      },
+      "screens": {
+        "prior": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 0,
+          "reverse_4": 32
+        },
+        "direct": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 0,
+          "reverse_4": 30
+        },
+        "guarded": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 0,
+          "reverse_4": 33
+        },
+        "tempered": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 0,
+          "reverse_4": 46
+        },
+        "limited": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 0,
+          "reverse_4": 48
+        }
+      },
+      "paired": {
+        "direct": {
+          "all": {
+            "n": 314,
+            "before": 118,
+            "after": 120,
+            "gain": 2,
+            "loss": 0
+          },
+          "recent": {
+            "n": 123,
+            "before": 57,
+            "after": 59,
+            "gain": 2,
+            "loss": 0
+          },
+          "mid": {
+            "n": 24,
+            "before": 11,
+            "after": 11,
+            "gain": 0,
+            "loss": 0
+          },
+          "stale": {
+            "n": 167,
+            "before": 50,
+            "after": 50,
+            "gain": 0,
+            "loss": 0
+          },
+          "changed": {
+            "n": 20,
+            "before": 3,
+            "after": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "phone_3": {
+            "n": 157,
+            "before": 49,
+            "after": 49,
+            "gain": 0,
+            "loss": 0
+          },
+          "phone_4": {
+            "n": 157,
+            "before": 69,
+            "after": 71,
+            "gain": 2,
+            "loss": 0
+          },
+          "route_1": {
+            "n": 132,
+            "before": 49,
+            "after": 51,
+            "gain": 2,
+            "loss": 0
+          },
+          "route_2": {
+            "n": 126,
+            "before": 24,
+            "after": 24,
+            "gain": 0,
+            "loss": 0
+          },
+          "route_4": {
+            "n": 56,
+            "before": 45,
+            "after": 45,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "guarded": {
+          "all": {
+            "n": 314,
+            "before": 118,
+            "after": 118,
+            "gain": 0,
+            "loss": 0
+          },
+          "recent": {
+            "n": 123,
+            "before": 57,
+            "after": 57,
+            "gain": 0,
+            "loss": 0
+          },
+          "mid": {
+            "n": 24,
+            "before": 11,
+            "after": 11,
+            "gain": 0,
+            "loss": 0
+          },
+          "stale": {
+            "n": 167,
+            "before": 50,
+            "after": 50,
+            "gain": 0,
+            "loss": 0
+          },
+          "changed": {
+            "n": 20,
+            "before": 3,
+            "after": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "phone_3": {
+            "n": 157,
+            "before": 49,
+            "after": 49,
+            "gain": 0,
+            "loss": 0
+          },
+          "phone_4": {
+            "n": 157,
+            "before": 69,
+            "after": 69,
+            "gain": 0,
+            "loss": 0
+          },
+          "route_1": {
+            "n": 132,
+            "before": 49,
+            "after": 49,
+            "gain": 0,
+            "loss": 0
+          },
+          "route_2": {
+            "n": 126,
+            "before": 24,
+            "after": 24,
+            "gain": 0,
+            "loss": 0
+          },
+          "route_4": {
+            "n": 56,
+            "before": 45,
+            "after": 45,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "tempered": {
+          "all": {
+            "n": 314,
+            "before": 118,
+            "after": 116,
+            "gain": 3,
+            "loss": 5
+          },
+          "recent": {
+            "n": 123,
+            "before": 57,
+            "after": 56,
+            "gain": 1,
+            "loss": 2
+          },
+          "mid": {
+            "n": 24,
+            "before": 11,
+            "after": 11,
+            "gain": 1,
+            "loss": 1
+          },
+          "stale": {
+            "n": 167,
+            "before": 50,
+            "after": 49,
+            "gain": 1,
+            "loss": 2
+          },
+          "changed": {
+            "n": 20,
+            "before": 3,
+            "after": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "phone_3": {
+            "n": 157,
+            "before": 49,
+            "after": 48,
+            "gain": 1,
+            "loss": 2
+          },
+          "phone_4": {
+            "n": 157,
+            "before": 69,
+            "after": 68,
+            "gain": 2,
+            "loss": 3
+          },
+          "route_1": {
+            "n": 132,
+            "before": 49,
+            "after": 49,
+            "gain": 2,
+            "loss": 2
+          },
+          "route_2": {
+            "n": 126,
+            "before": 24,
+            "after": 24,
+            "gain": 0,
+            "loss": 0
+          },
+          "route_4": {
+            "n": 56,
+            "before": 45,
+            "after": 43,
+            "gain": 1,
+            "loss": 3
+          }
+        },
+        "limited": {
+          "all": {
+            "n": 314,
+            "before": 118,
+            "after": 118,
+            "gain": 2,
+            "loss": 2
+          },
+          "recent": {
+            "n": 123,
+            "before": 57,
+            "after": 57,
+            "gain": 0,
+            "loss": 0
+          },
+          "mid": {
+            "n": 24,
+            "before": 11,
+            "after": 12,
+            "gain": 1,
+            "loss": 0
+          },
+          "stale": {
+            "n": 167,
+            "before": 50,
+            "after": 49,
+            "gain": 1,
+            "loss": 2
+          },
+          "changed": {
+            "n": 20,
+            "before": 3,
+            "after": 3,
+            "gain": 0,
+            "loss": 0
+          },
+          "phone_3": {
+            "n": 157,
+            "before": 49,
+            "after": 49,
+            "gain": 1,
+            "loss": 1
+          },
+          "phone_4": {
+            "n": 157,
+            "before": 69,
+            "after": 69,
+            "gain": 1,
+            "loss": 1
+          },
+          "route_1": {
+            "n": 132,
+            "before": 49,
+            "after": 50,
+            "gain": 1,
+            "loss": 0
+          },
+          "route_2": {
+            "n": 126,
+            "before": 24,
+            "after": 24,
+            "gain": 0,
+            "loss": 0
+          },
+          "route_4": {
+            "n": 56,
+            "before": 45,
+            "after": 44,
+            "gain": 1,
+            "loss": 2
+          }
+        }
+      }
+    },
+    "80": {
+      "scores": {
+        "prior": {
+          "references": 314,
+          "joint": 133,
+          "joint_pct": 42.36,
+          "joint_3m_pct": 23.57,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 42.36,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 4,
+          "median_m": 6.211,
+          "p90_m": 31.804,
+          "pass5": 133,
+          "wrong_xy_only": 181,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 133,
+          "pass3": 74
+        },
+        "direct": {
+          "references": 314,
+          "joint": 133,
+          "joint_pct": 42.36,
+          "joint_3m_pct": 23.57,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 42.36,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 4,
+          "median_m": 6.181,
+          "p90_m": 31.804,
+          "pass5": 133,
+          "wrong_xy_only": 181,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 133,
+          "pass3": 74
+        },
+        "guarded": {
+          "references": 314,
+          "joint": 132,
+          "joint_pct": 42.04,
+          "joint_3m_pct": 23.57,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 42.04,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 4,
+          "median_m": 6.181,
+          "p90_m": 31.804,
+          "pass5": 132,
+          "wrong_xy_only": 182,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 132,
+          "pass3": 74
+        },
+        "tempered": {
+          "references": 314,
+          "joint": 131,
+          "joint_pct": 41.72,
+          "joint_3m_pct": 22.29,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 41.72,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 4,
+          "median_m": 6.306,
+          "p90_m": 31.804,
+          "pass5": 131,
+          "wrong_xy_only": 183,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 131,
+          "pass3": 70
+        },
+        "limited": {
+          "references": 314,
+          "joint": 130,
+          "joint_pct": 41.4,
+          "joint_3m_pct": 22.61,
+          "floor_pct": 100.0,
+          "horizontal_5m_pct": 41.4,
+          "no_fix": 0,
+          "level_changes": 20,
+          "changes_joint": 4,
+          "median_m": 6.306,
+          "p90_m": 31.804,
+          "pass5": 130,
+          "wrong_xy_only": 184,
+          "wrong_floor_only": 0,
+          "wrong_both": 0,
+          "missing": 0,
+          "floor_count": 314,
+          "xy_count": 130,
+          "pass3": 71
+        }
+      },
+      "screens": {
+        "prior": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 0,
+          "reverse_4": 21
+        },
+        "direct": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 0,
+          "reverse_4": 22
+        },
+        "guarded": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 0,
+          "reverse_4": 22
+        },
+        "tempered": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 0,
+          "reverse_4": 54
+        },
+        "limited": {
+          "ticks": 11023,
+          "missing": 0,
+          "reverse_1": 0,
+          "reverse_4": 56
+        }
+      },
+      "paired": {
+        "direct": {
+          "all": {
+            "n": 314,
+            "before": 133,
+            "after": 133,
+            "gain": 1,
+            "loss": 1
+          },
+          "recent": {
+            "n": 125,
+            "before": 68,
+            "after": 68,
+            "gain": 0,
+            "loss": 0
+          },
+          "mid": {
+            "n": 27,
+            "before": 9,
+            "after": 10,
+            "gain": 1,
+            "loss": 0
+          },
+          "stale": {
+            "n": 162,
+            "before": 56,
+            "after": 55,
+            "gain": 0,
+            "loss": 1
+          },
+          "changed": {
+            "n": 20,
+            "before": 4,
+            "after": 4,
+            "gain": 0,
+            "loss": 0
+          },
+          "phone_3": {
+            "n": 157,
+            "before": 53,
+            "after": 54,
+            "gain": 1,
+            "loss": 0
+          },
+          "phone_4": {
+            "n": 157,
+            "before": 80,
+            "after": 79,
+            "gain": 0,
+            "loss": 1
+          },
+          "route_1": {
+            "n": 132,
+            "before": 62,
+            "after": 63,
+            "gain": 1,
+            "loss": 0
+          },
+          "route_2": {
+            "n": 126,
+            "before": 24,
+            "after": 24,
+            "gain": 0,
+            "loss": 0
+          },
+          "route_4": {
+            "n": 56,
+            "before": 47,
+            "after": 46,
+            "gain": 0,
+            "loss": 1
+          }
+        },
+        "guarded": {
+          "all": {
+            "n": 314,
+            "before": 133,
+            "after": 132,
+            "gain": 0,
+            "loss": 1
+          },
+          "recent": {
+            "n": 125,
+            "before": 68,
+            "after": 68,
+            "gain": 0,
+            "loss": 0
+          },
+          "mid": {
+            "n": 27,
+            "before": 9,
+            "after": 9,
+            "gain": 0,
+            "loss": 0
+          },
+          "stale": {
+            "n": 162,
+            "before": 56,
+            "after": 55,
+            "gain": 0,
+            "loss": 1
+          },
+          "changed": {
+            "n": 20,
+            "before": 4,
+            "after": 4,
+            "gain": 0,
+            "loss": 0
+          },
+          "phone_3": {
+            "n": 157,
+            "before": 53,
+            "after": 53,
+            "gain": 0,
+            "loss": 0
+          },
+          "phone_4": {
+            "n": 157,
+            "before": 80,
+            "after": 79,
+            "gain": 0,
+            "loss": 1
+          },
+          "route_1": {
+            "n": 132,
+            "before": 62,
+            "after": 62,
+            "gain": 0,
+            "loss": 0
+          },
+          "route_2": {
+            "n": 126,
+            "before": 24,
+            "after": 24,
+            "gain": 0,
+            "loss": 0
+          },
+          "route_4": {
+            "n": 56,
+            "before": 47,
+            "after": 46,
+            "gain": 0,
+            "loss": 1
+          }
+        },
+        "tempered": {
+          "all": {
+            "n": 314,
+            "before": 133,
+            "after": 131,
+            "gain": 2,
+            "loss": 4
+          },
+          "recent": {
+            "n": 125,
+            "before": 68,
+            "after": 68,
+            "gain": 0,
+            "loss": 0
+          },
+          "mid": {
+            "n": 27,
+            "before": 9,
+            "after": 10,
+            "gain": 1,
+            "loss": 0
+          },
+          "stale": {
+            "n": 162,
+            "before": 56,
+            "after": 53,
+            "gain": 1,
+            "loss": 4
+          },
+          "changed": {
+            "n": 20,
+            "before": 4,
+            "after": 4,
+            "gain": 0,
+            "loss": 0
+          },
+          "phone_3": {
+            "n": 157,
+            "before": 53,
+            "after": 52,
+            "gain": 1,
+            "loss": 2
+          },
+          "phone_4": {
+            "n": 157,
+            "before": 80,
+            "after": 79,
+            "gain": 1,
+            "loss": 2
+          },
+          "route_1": {
+            "n": 132,
+            "before": 62,
+            "after": 60,
+            "gain": 1,
+            "loss": 3
+          },
+          "route_2": {
+            "n": 126,
+            "before": 24,
+            "after": 25,
+            "gain": 1,
+            "loss": 0
+          },
+          "route_4": {
+            "n": 56,
+            "before": 47,
+            "after": 46,
+            "gain": 0,
+            "loss": 1
+          }
+        },
+        "limited": {
+          "all": {
+            "n": 314,
+            "before": 133,
+            "after": 130,
+            "gain": 1,
+            "loss": 4
+          },
+          "recent": {
+            "n": 125,
+            "before": 68,
+            "after": 68,
+            "gain": 0,
+            "loss": 0
+          },
+          "mid": {
+            "n": 27,
+            "before": 9,
+            "after": 9,
+            "gain": 0,
+            "loss": 0
+          },
+          "stale": {
+            "n": 162,
+            "before": 56,
+            "after": 53,
+            "gain": 1,
+            "loss": 4
+          },
+          "changed": {
+            "n": 20,
+            "before": 4,
+            "after": 4,
+            "gain": 0,
+            "loss": 0
+          },
+          "phone_3": {
+            "n": 157,
+            "before": 53,
+            "after": 51,
+            "gain": 0,
+            "loss": 2
+          },
+          "phone_4": {
+            "n": 157,
+            "before": 80,
+            "after": 79,
+            "gain": 1,
+            "loss": 2
+          },
+          "route_1": {
+            "n": 132,
+            "before": 62,
+            "after": 59,
+            "gain": 0,
+            "loss": 3
+          },
+          "route_2": {
+            "n": 126,
+            "before": 24,
+            "after": 25,
+            "gain": 1,
+            "loss": 0
+          },
+          "route_4": {
+            "n": 56,
+            "before": 47,
+            "after": 46,
+            "gain": 0,
+            "loss": 1
+          }
+        }
+      }
+    }
+  }
+}
