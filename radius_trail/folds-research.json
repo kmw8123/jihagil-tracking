@@ -1,0 +1,175 @@
+{
+  "source": {
+    "PLAN.md": "816f5798eff86dcc0729d0993934ab94c9c33163e2dd76cacf78c510b637410e",
+    "folds.py": "16ee9e2fd1e3037cf8ffe24628e3e0575416c9ac002a89de9dc41dd7d6517fee",
+    "peaks.py": "eaca4d0a4a86c8ea617e538cb60d6d0bb5e556a038e99f81b14f50f83b72a067",
+    "__init__.py": "4d4bb421e6e57f085661c79e2bcf46ce74a28dc8ff746b3a4f1f1617f8873dbb",
+    "../signal_match/gate.py": "2e6e9db1c99ca90d6d63127a9abe3e42ec2925cc0bf9c25ff73b3c7759f30c12",
+    "../signal_match/score.py": "81213f5d13d324a77b3e5a1bab183e2efd61b125cef14f9a3c3fb12fce1d03cd",
+    "../wall_field/control.py": "6a6f3b27e2163b9abb6bc7deab2ea74405d90d58ecc72cebb90222614a26b1a8",
+    "../field_timing/proxy.py": "d9008e9d940abcdd83d7ec8d99ec2653ece866286caaaaed8d96c5a9b604263a",
+    "../aihub71420/advantage_data.py": "c9166f7b9e34294dbc0300530d6368102451e18e80945351bd49e4459255ce0b",
+    "../motion_radius/PLAN.md": "7ef6c50a6743cceb5987832760d17a1e80268398fcc9d60da0473b1346ce4cb2",
+    "../motion_radius/__init__.py": "2a728e6a6670115f39069fa14e80c992fcfc1d05b3c7d288f2dad2b3325c786c",
+    "../motion_radius/learn.py": "e96e88c7144358e41fc88b8c8795c13d026a3bc378fae22d63537f25f94531e5",
+    "../motion_radius/../station_radius/network.py": "3c13828e13dd9f8d629c3233af699b23542f7650ce3373967d2c07ef3823958b",
+    "../motion_radius/../sequence_match/samples.py": "fdc3de4b703950e3a3a6ae656d21438c13e64a193afd6daa045d127f8d582cc1",
+    "../motion_radius/../signal_sequence/history.py": "0f9409b88bf91e9511aba9bf56b6e567853b1f9ed7b8df194f11b4cb0e149124",
+    "../motion_radius/../signal_sequence/prepare.py": "db6d567e3a57c270d36675032a6a31d9c8d198e0dec9f08d353fb37751c4506f",
+    "../motion_radius/../slot_signal/extract.py": "cfb71dce35334118ec37f7c4143ca8ca46aa1932c0a587afef60782eac42e05f"
+  },
+  "epochs": 24,
+  "mode": "research",
+  "sites": {
+    "2018": [
+      {
+        "ref": 9,
+        "used": 9,
+        "frames": 4758,
+        "classes": 255,
+        "weights": "fb2eb765479fc93ec1b42b04d55f2810bec3f081e275709058640a620dcea9bc",
+        "query": {
+          "walks": 13,
+          "frames": 6812,
+          "missing": 0,
+          "marks": 148
+        },
+        "manifest": "0ac409b93ddf91e6b5b64bd67165a725eb0b21161bcebfd2700b53f40d6b0ac8"
+      },
+      {
+        "ref": 13,
+        "used": 13,
+        "frames": 5278,
+        "classes": 295,
+        "weights": "8d25d968625581bb53d440ed0f4f953fadabcee319f819a69bc8abbb3d5ee421",
+        "query": {
+          "walks": 9,
+          "frames": 5574,
+          "missing": 0,
+          "marks": 151
+        },
+        "manifest": "5eaa451eb0cc60a1238cf839d3835e4dad141831783dff77ec91c6486c0cffad"
+      }
+    ],
+    "2019": [
+      {
+        "ref": 24,
+        "used": 24,
+        "frames": 8540,
+        "classes": 389,
+        "weights": "fdfd0bcfb56465896dc9a4687534531736c1ad3b038ad0b0a03c7c697a2939da",
+        "query": {
+          "walks": 26,
+          "frames": 12657,
+          "missing": 0,
+          "marks": 222
+        },
+        "manifest": "a972127d3e822b382825305b2406dba61ad6335fe922799ac9a18a889fb765fe"
+      },
+      {
+        "ref": 26,
+        "used": 26,
+        "frames": 7069,
+        "classes": 335,
+        "weights": "88526f2952f42d0b33fccf3d08a2c8ea0348e6f24d9c86354f4efa5d192d4847",
+        "query": {
+          "walks": 24,
+          "frames": 14430,
+          "missing": 0,
+          "marks": 256
+        },
+        "manifest": "a76a90ec115e5843fc1b9bab42f4d9c9f69dcd6ccbe4b3158a50eff712c1ff88"
+      }
+    ],
+    "2020": [
+      {
+        "ref": 39,
+        "used": 39,
+        "frames": 9067,
+        "classes": 231,
+        "weights": "907ea0aed11702da4fc250a7455988009fb99fff54afceb3e640e8b913e1cf37",
+        "query": {
+          "walks": 39,
+          "frames": 12483,
+          "missing": 0,
+          "marks": 653
+        },
+        "manifest": "c8427ff5c8cdcacc7ff9659e77d3f531cc4c2e0bb4f49aa6ca2065640dc0bece"
+      },
+      {
+        "ref": 39,
+        "used": 39,
+        "frames": 10525,
+        "classes": 259,
+        "weights": "8fc6624972894e5dfafe06669366ddd3da8ad28418ad7f9393cbc90ebb48453c",
+        "query": {
+          "walks": 39,
+          "frames": 10936,
+          "missing": 0,
+          "marks": 577
+        },
+        "manifest": "c3eaf82ad786c19986eba1019cd6ed4c882bc2e1412ef6afdc198f637bdf7f04"
+      }
+    ],
+    "2022": [
+      {
+        "ref": 46,
+        "used": 46,
+        "frames": 9950,
+        "classes": 257,
+        "weights": "9a8be18a277787a55e68e36a5d42fe5f7b1a7aff9de154693f5ace1af9a3c043",
+        "query": {
+          "walks": 43,
+          "frames": 20991,
+          "missing": 3,
+          "marks": 599
+        },
+        "manifest": "2cfb350a3a86dfffd4e82009bd957827f730452b19e457afc748b32495f887fb"
+      },
+      {
+        "ref": 43,
+        "used": 43,
+        "frames": 10964,
+        "classes": 358,
+        "weights": "0bb2548a1122d4c7e43ca1c7d57f8af55543d6f0b29b8019c4ce08f988fde336",
+        "query": {
+          "walks": 46,
+          "frames": 21424,
+          "missing": 0,
+          "marks": 650
+        },
+        "manifest": "7b7dc8ce0403c081bc5647da1b8509d270cc431c8ee88782ed46b95d3d3a3b18"
+      }
+    ],
+    "2025": [
+      {
+        "ref": 36,
+        "used": 36,
+        "frames": 8415,
+        "classes": 420,
+        "weights": "27da3e5c0b163b509234f66b9d114fffe72048cb200b18e5406d06476c79f9f6",
+        "query": {
+          "walks": 36,
+          "frames": 16774,
+          "missing": 0,
+          "marks": 384
+        },
+        "manifest": "43e028405bcdae3f65080a9788ec20ad3fce860d339fb27c951edee949fb4c59"
+      },
+      {
+        "ref": 36,
+        "used": 36,
+        "frames": 6330,
+        "classes": 259,
+        "weights": "3e75979465b2aa144770015ed5f61100ea787c19f3a6c14870ecec19f97a4e14",
+        "query": {
+          "walks": 36,
+          "frames": 16940,
+          "missing": 1,
+          "marks": 392
+        },
+        "manifest": "ea164b549f3d4eae585ceea72c630eb00a4daa4f757ef13b878366bc69e2a8cd"
+      }
+    ]
+  }
+}
