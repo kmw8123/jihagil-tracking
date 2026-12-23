@@ -1,0 +1,745 @@
+{
+  "source": {
+    "__init__.py": "09cde8d0d9f3c017573bdb5dd3da30a22adcae4e5e1f48b5a999420dca82b764",
+    "PLAN.md": "6799c382d1520bd1b36a2a32e931bda62efbda3c514fefd1cd8acf51ab5435c3",
+    "replay.py": "1afd1b450bcf93e8e29363e55f62f7505dbde02c519d69b232b83e1960f4420a",
+    "../radio_shadow/streams.py": "426bb594b8edf120bb990d895e5d5e14d23e10d7839ccd6d1f0f7b794e001282",
+    "../cross_support/metrics.json": "d73b6ff3df1fdb72dcbdb4f25cf18b69f545b2bc09f75c732f4ba0dc77e34496",
+    "../route_transfer/field.py": "2ba7bbb3c89f94bcf17fa1cf53ff7016e29df0fe456b56f9532d9a9752dc5a15",
+    "../route_transfer/infer.py": "d7b52e3556eaba526dc082c72b69c798ca98e8cb7134c2cada3a86abd049cb7c",
+    "../route_transfer/online.py": "f65c851bf83933da702de2f5f018985ca8b2fb118c52c426145f5bf02dae7356",
+    "../route_transfer/online_check.py": "8acd911fb793b2844027019e699999fa25467add27d90281a97c87003b774929",
+    "../route_transfer/training.json": "a53f33bbb49974c08695e52f913a0d9fd10b83c729cd6e9d7e35675058cb7ae4",
+    "../sequence_match/samples.py": "fdc3de4b703950e3a3a6ae656d21438c13e64a193afd6daa045d127f8d582cc1",
+    "../signal_sequence/prepare.py": "db6d567e3a57c270d36675032a6a31d9c8d198e0dec9f08d353fb37751c4506f",
+    "../signal_sequence/history.py": "0f9409b88bf91e9511aba9bf56b6e567853b1f9ed7b8df194f11b4cb0e149124",
+    "../slot_signal/extract.py": "cfb71dce35334118ec37f7c4143ca8ca46aa1932c0a587afef60782eac42e05f",
+    "screens.json": "530d957d28afa056884e43cc37c81e0c7b138c8125b0f53eb78ddbcb491da49a",
+    "score.py": "4f4f9230d83aa6067c778c0e50d7ded5d1696152d44aea82f61009a632237dad",
+    "../pressure_pair/evaluate.py": "ce6eb02c6a41fc231585bdc9aa856190018dfe8d8ecf7d7371b74e43f3e8deba",
+    "../route_transfer/evaluate.py": "127da2172b139b71baefe97336972128e7e99c657ec0132876618ea18ed1a5ea",
+    "../tracking/evaluate.py": "0e4d599bcac5b8396f377098c5946921a82ced1992c0300feb52f66f4fa132b0",
+    "../tracking/train.py": "0cdef8d77cd4b0b02454a6a922f5adc7303e572fb14978473e60f7108797b8da",
+    "../paired/score.py": "58054b6d325fc98cee123f148eb183b5610ee43a344458c3224ff2be73245140",
+    "../recorder_channels/evaluate.py": "db06bf09bea91534ed55601cc32a9e6c9a41a638ab39cd1b5eb5dedcac95c0bf",
+    "scores.json": "37e60be48b82dffd46f88b472ead686cd197f36adb90819c57a5bfd268a10e3d",
+    "floors.py": "ecab63b0ea19761db18dcba3ecb8738ac35ef78ae590e8aa60400174224cdee1",
+    "../segment_motion/prepare.py": "9838427e9e761080443d9593bca8bf3aa9560dff63c2b27eebe53692911fff9a",
+    "../segment_motion/streams.json": "41280998f29a5a689543e7cf06a214898ffd6db90ddeed0f7ddef06c040cd071",
+    "../history_rank/metrics.json": "5bcae028286f11b9cc0348bb03605a182e3c674d3e716b78c9eaa63d8f9d50e5"
+  },
+  "groups": {
+    "all": {
+      "walks": 63,
+      "routes": 25,
+      "scores": {
+        "none_none": {
+          "n": 691,
+          "floor": 673,
+          "p3": 537,
+          "p5": 584,
+          "xy": 89,
+          "miss": 0,
+          "route_pct": 88.5663
+        },
+        "sparse_sparse": {
+          "n": 691,
+          "floor": 674,
+          "p3": 548,
+          "p5": 600,
+          "xy": 74,
+          "miss": 0,
+          "route_pct": 89.9222
+        },
+        "none_full": {
+          "n": 691,
+          "floor": 673,
+          "p3": 546,
+          "p5": 584,
+          "xy": 89,
+          "miss": 0,
+          "route_pct": 88.9032
+        },
+        "full_full": {
+          "n": 691,
+          "floor": 684,
+          "p3": 594,
+          "p5": 655,
+          "xy": 29,
+          "miss": 0,
+          "route_pct": 95.636
+        },
+        "research": {
+          "n": 691,
+          "floor": 685,
+          "p3": 596,
+          "p5": 658,
+          "xy": 27,
+          "miss": 0,
+          "route_pct": 96.2555
+        }
+      },
+      "cells": {
+        "both": 671,
+        "both_gain": 63,
+        "both_loss": 4,
+        "recovered": 13,
+        "recovered_gain": 13,
+        "recovered_loss": 0,
+        "lost": 2,
+        "lost_gain": 0,
+        "lost_loss": 1,
+        "neither": 5,
+        "neither_gain": 0,
+        "neither_loss": 0
+      },
+      "paired": {
+        "3": {
+          "gain": 72,
+          "loss": 24,
+          "better_routes": 14,
+          "worse_routes": 3,
+          "delta_pp": 6.9465,
+          "resample_pp": [
+            2.7459,
+            11.1653
+          ]
+        },
+        "5": {
+          "gain": 76,
+          "loss": 5,
+          "better_routes": 11,
+          "worse_routes": 0,
+          "delta_pp": 10.275,
+          "resample_pp": [
+            5.1037,
+            15.2104
+          ]
+        }
+      }
+    },
+    "single": {
+      "walks": 26,
+      "routes": 14,
+      "scores": {
+        "none_none": {
+          "n": 216,
+          "floor": 216,
+          "p3": 189,
+          "p5": 200,
+          "xy": 16,
+          "miss": 0,
+          "route_pct": 92.6407
+        },
+        "sparse_sparse": {
+          "n": 216,
+          "floor": 216,
+          "p3": 191,
+          "p5": 201,
+          "xy": 15,
+          "miss": 0,
+          "route_pct": 92.6948
+        },
+        "none_full": {
+          "n": 216,
+          "floor": 216,
+          "p3": 193,
+          "p5": 200,
+          "xy": 16,
+          "miss": 0,
+          "route_pct": 92.7822
+        },
+        "full_full": {
+          "n": 216,
+          "floor": 216,
+          "p3": 198,
+          "p5": 210,
+          "xy": 6,
+          "miss": 0,
+          "route_pct": 96.9697
+        },
+        "research": {
+          "n": 216,
+          "floor": 216,
+          "p3": 198,
+          "p5": 211,
+          "xy": 5,
+          "miss": 0,
+          "route_pct": 97.7633
+        }
+      },
+      "cells": {
+        "both": 216,
+        "both_gain": 12,
+        "both_loss": 2,
+        "recovered": 0,
+        "recovered_gain": 0,
+        "recovered_loss": 0,
+        "lost": 0,
+        "lost_gain": 0,
+        "lost_loss": 0,
+        "neither": 0,
+        "neither_gain": 0,
+        "neither_loss": 0
+      },
+      "paired": {
+        "3": {
+          "gain": 10,
+          "loss": 5,
+          "better_routes": 5,
+          "worse_routes": 3,
+          "delta_pp": 2.3148,
+          "resample_pp": [
+            -1.1364,
+            6.2507
+          ]
+        },
+        "5": {
+          "gain": 12,
+          "loss": 2,
+          "better_routes": 4,
+          "worse_routes": 0,
+          "delta_pp": 4.6296,
+          "resample_pp": [
+            0.8928,
+            9.6156
+          ]
+        }
+      }
+    },
+    "2018": {
+      "walks": 15,
+      "routes": 8,
+      "scores": {
+        "none_none": {
+          "n": 177,
+          "floor": 177,
+          "p3": 151,
+          "p5": 160,
+          "xy": 17,
+          "miss": 0,
+          "route_pct": 87.3382
+        },
+        "sparse_sparse": {
+          "n": 177,
+          "floor": 177,
+          "p3": 150,
+          "p5": 159,
+          "xy": 18,
+          "miss": 0,
+          "route_pct": 86.6951
+        },
+        "none_full": {
+          "n": 177,
+          "floor": 177,
+          "p3": 153,
+          "p5": 160,
+          "xy": 17,
+          "miss": 0,
+          "route_pct": 87.5859
+        },
+        "full_full": {
+          "n": 177,
+          "floor": 177,
+          "p3": 158,
+          "p5": 168,
+          "xy": 9,
+          "miss": 0,
+          "route_pct": 93.5251
+        },
+        "research": {
+          "n": 177,
+          "floor": 177,
+          "p3": 159,
+          "p5": 170,
+          "xy": 7,
+          "miss": 0,
+          "route_pct": 95.3046
+        }
+      },
+      "cells": {
+        "both": 177,
+        "both_gain": 11,
+        "both_loss": 3,
+        "recovered": 0,
+        "recovered_gain": 0,
+        "recovered_loss": 0,
+        "lost": 0,
+        "lost_gain": 0,
+        "lost_loss": 0,
+        "neither": 0,
+        "neither_gain": 0,
+        "neither_loss": 0
+      },
+      "paired": {
+        "3": {
+          "gain": 10,
+          "loss": 5,
+          "better_routes": 5,
+          "worse_routes": 2,
+          "delta_pp": 2.8249,
+          "resample_pp": [
+            -0.625,
+            8.0
+          ]
+        },
+        "5": {
+          "gain": 11,
+          "loss": 3,
+          "better_routes": 3,
+          "worse_routes": 0,
+          "delta_pp": 4.5198,
+          "resample_pp": [
+            0.0,
+            11.3208
+          ]
+        }
+      }
+    },
+    "multi": {
+      "walks": 37,
+      "routes": 11,
+      "scores": {
+        "none_none": {
+          "n": 475,
+          "floor": 457,
+          "p3": 348,
+          "p5": 384,
+          "xy": 73,
+          "miss": 0,
+          "route_pct": 83.3807
+        },
+        "sparse_sparse": {
+          "n": 475,
+          "floor": 458,
+          "p3": 357,
+          "p5": 399,
+          "xy": 59,
+          "miss": 0,
+          "route_pct": 86.3934
+        },
+        "none_full": {
+          "n": 475,
+          "floor": 457,
+          "p3": 353,
+          "p5": 384,
+          "xy": 73,
+          "miss": 0,
+          "route_pct": 83.9664
+        },
+        "full_full": {
+          "n": 475,
+          "floor": 468,
+          "p3": 396,
+          "p5": 445,
+          "xy": 23,
+          "miss": 0,
+          "route_pct": 93.9386
+        },
+        "research": {
+          "n": 475,
+          "floor": 469,
+          "p3": 398,
+          "p5": 447,
+          "xy": 22,
+          "miss": 0,
+          "route_pct": 94.3363
+        }
+      },
+      "cells": {
+        "both": 455,
+        "both_gain": 51,
+        "both_loss": 2,
+        "recovered": 13,
+        "recovered_gain": 13,
+        "recovered_loss": 0,
+        "lost": 2,
+        "lost_gain": 0,
+        "lost_loss": 1,
+        "neither": 5,
+        "neither_gain": 0,
+        "neither_loss": 0
+      },
+      "paired": {
+        "3": {
+          "gain": 62,
+          "loss": 19,
+          "better_routes": 9,
+          "worse_routes": 0,
+          "delta_pp": 9.0526,
+          "resample_pp": [
+            3.6482,
+            14.7705
+          ]
+        },
+        "5": {
+          "gain": 64,
+          "loss": 3,
+          "better_routes": 7,
+          "worse_routes": 0,
+          "delta_pp": 12.8421,
+          "resample_pp": [
+            6.5855,
+            19.0792
+          ]
+        }
+      }
+    },
+    "2019": {
+      "walks": 9,
+      "routes": 5,
+      "scores": {
+        "none_none": {
+          "n": 83,
+          "floor": 83,
+          "p3": 68,
+          "p5": 73,
+          "xy": 10,
+          "miss": 0,
+          "route_pct": 90.2323
+        },
+        "sparse_sparse": {
+          "n": 83,
+          "floor": 83,
+          "p3": 70,
+          "p5": 75,
+          "xy": 8,
+          "miss": 0,
+          "route_pct": 92.4545
+        },
+        "none_full": {
+          "n": 83,
+          "floor": 83,
+          "p3": 70,
+          "p5": 73,
+          "xy": 10,
+          "miss": 0,
+          "route_pct": 90.2323
+        },
+        "full_full": {
+          "n": 83,
+          "floor": 83,
+          "p3": 76,
+          "p5": 81,
+          "xy": 2,
+          "miss": 0,
+          "route_pct": 98.0909
+        },
+        "research": {
+          "n": 83,
+          "floor": 83,
+          "p3": 76,
+          "p5": 81,
+          "xy": 2,
+          "miss": 0,
+          "route_pct": 98.0909
+        }
+      },
+      "cells": {
+        "both": 83,
+        "both_gain": 8,
+        "both_loss": 0,
+        "recovered": 0,
+        "recovered_gain": 0,
+        "recovered_loss": 0,
+        "lost": 0,
+        "lost_gain": 0,
+        "lost_loss": 0,
+        "neither": 0,
+        "neither_gain": 0,
+        "neither_loss": 0
+      },
+      "paired": {
+        "3": {
+          "gain": 8,
+          "loss": 2,
+          "better_routes": 3,
+          "worse_routes": 1,
+          "delta_pp": 7.2289,
+          "resample_pp": [
+            -1.3333,
+            12.2449
+          ]
+        },
+        "5": {
+          "gain": 8,
+          "loss": 0,
+          "better_routes": 3,
+          "worse_routes": 0,
+          "delta_pp": 9.6386,
+          "resample_pp": [
+            2.7397,
+            15.3846
+          ]
+        }
+      }
+    },
+    "2020": {
+      "walks": 13,
+      "routes": 8,
+      "scores": {
+        "none_none": {
+          "n": 99,
+          "floor": 98,
+          "p3": 87,
+          "p5": 93,
+          "xy": 5,
+          "miss": 0,
+          "route_pct": 95.2991
+        },
+        "sparse_sparse": {
+          "n": 99,
+          "floor": 98,
+          "p3": 92,
+          "p5": 94,
+          "xy": 4,
+          "miss": 0,
+          "route_pct": 96.1806
+        },
+        "none_full": {
+          "n": 99,
+          "floor": 98,
+          "p3": 89,
+          "p5": 94,
+          "xy": 4,
+          "miss": 0,
+          "route_pct": 96.2607
+        },
+        "full_full": {
+          "n": 99,
+          "floor": 98,
+          "p3": 92,
+          "p5": 95,
+          "xy": 3,
+          "miss": 0,
+          "route_pct": 97.2222
+        },
+        "research": {
+          "n": 99,
+          "floor": 98,
+          "p3": 92,
+          "p5": 95,
+          "xy": 3,
+          "miss": 0,
+          "route_pct": 97.2222
+        }
+      },
+      "cells": {
+        "both": 98,
+        "both_gain": 1,
+        "both_loss": 0,
+        "recovered": 0,
+        "recovered_gain": 0,
+        "recovered_loss": 0,
+        "lost": 0,
+        "lost_gain": 0,
+        "lost_loss": 0,
+        "neither": 1,
+        "neither_gain": 0,
+        "neither_loss": 0
+      },
+      "paired": {
+        "3": {
+          "gain": 3,
+          "loss": 0,
+          "better_routes": 2,
+          "worse_routes": 0,
+          "delta_pp": 3.0303,
+          "resample_pp": [
+            0.0,
+            7.0796
+          ]
+        },
+        "5": {
+          "gain": 1,
+          "loss": 0,
+          "better_routes": 1,
+          "worse_routes": 0,
+          "delta_pp": 1.0101,
+          "resample_pp": [
+            0.0,
+            3.1579
+          ]
+        }
+      }
+    },
+    "2022": {
+      "walks": 24,
+      "routes": 3,
+      "scores": {
+        "none_none": {
+          "n": 288,
+          "floor": 271,
+          "p3": 200,
+          "p5": 224,
+          "xy": 47,
+          "miss": 0,
+          "route_pct": 74.8747
+        },
+        "sparse_sparse": {
+          "n": 288,
+          "floor": 272,
+          "p3": 204,
+          "p5": 234,
+          "xy": 38,
+          "miss": 0,
+          "route_pct": 78.8045
+        },
+        "none_full": {
+          "n": 288,
+          "floor": 271,
+          "p3": 203,
+          "p5": 223,
+          "xy": 48,
+          "miss": 0,
+          "route_pct": 74.4581
+        },
+        "full_full": {
+          "n": 288,
+          "floor": 282,
+          "p3": 229,
+          "p5": 268,
+          "xy": 14,
+          "miss": 0,
+          "route_pct": 92.2467
+        },
+        "research": {
+          "n": 288,
+          "floor": 283,
+          "p3": 230,
+          "p5": 269,
+          "xy": 14,
+          "miss": 0,
+          "route_pct": 92.6634
+        }
+      },
+      "cells": {
+        "both": 269,
+        "both_gain": 33,
+        "both_loss": 0,
+        "recovered": 13,
+        "recovered_gain": 13,
+        "recovered_loss": 0,
+        "lost": 2,
+        "lost_gain": 0,
+        "lost_loss": 1,
+        "neither": 4,
+        "neither_gain": 0,
+        "neither_loss": 0
+      },
+      "paired": {
+        "3": {
+          "gain": 40,
+          "loss": 14,
+          "better_routes": 3,
+          "worse_routes": 0,
+          "delta_pp": 9.0278,
+          "resample_pp": [
+            0.7353,
+            16.6667
+          ]
+        },
+        "5": {
+          "gain": 46,
+          "loss": 1,
+          "better_routes": 3,
+          "worse_routes": 0,
+          "delta_pp": 15.625,
+          "resample_pp": [
+            8.0882,
+            27.7778
+          ]
+        }
+      }
+    },
+    "2025": {
+      "walks": 2,
+      "routes": 1,
+      "scores": {
+        "none_none": {
+          "n": 44,
+          "floor": 44,
+          "p3": 31,
+          "p5": 34,
+          "xy": 10,
+          "miss": 0,
+          "route_pct": 77.2727
+        },
+        "sparse_sparse": {
+          "n": 44,
+          "floor": 44,
+          "p3": 32,
+          "p5": 38,
+          "xy": 6,
+          "miss": 0,
+          "route_pct": 86.3636
+        },
+        "none_full": {
+          "n": 44,
+          "floor": 44,
+          "p3": 31,
+          "p5": 34,
+          "xy": 10,
+          "miss": 0,
+          "route_pct": 77.2727
+        },
+        "full_full": {
+          "n": 44,
+          "floor": 44,
+          "p3": 39,
+          "p5": 43,
+          "xy": 1,
+          "miss": 0,
+          "route_pct": 97.7273
+        },
+        "research": {
+          "n": 44,
+          "floor": 44,
+          "p3": 39,
+          "p5": 43,
+          "xy": 1,
+          "miss": 0,
+          "route_pct": 97.7273
+        }
+      },
+      "cells": {
+        "both": 44,
+        "both_gain": 10,
+        "both_loss": 1,
+        "recovered": 0,
+        "recovered_gain": 0,
+        "recovered_loss": 0,
+        "lost": 0,
+        "lost_gain": 0,
+        "lost_loss": 0,
+        "neither": 0,
+        "neither_gain": 0,
+        "neither_loss": 0
+      },
+      "paired": {
+        "3": {
+          "gain": 11,
+          "loss": 3,
+          "better_routes": 1,
+          "worse_routes": 0,
+          "delta_pp": 18.1818,
+          "resample_pp": [
+            18.1818,
+            18.1818
+          ]
+        },
+        "5": {
+          "gain": 10,
+          "loss": 1,
+          "better_routes": 1,
+          "worse_routes": 0,
+          "delta_pp": 20.4545,
+          "resample_pp": [
+            20.4545,
+            20.4545
+          ]
+        }
+      }
+    }
+  }
+}
