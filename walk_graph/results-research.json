@@ -1,0 +1,982 @@
+{
+  "source": {
+    "PLAN.md": "f5cb1ac5d6f2f0475eae57c0f7811eda122ae7861ebfa48b95a216ec12fbc3f9",
+    "__init__.py": "07d2811b612404ffb8213c1f49b46bfb529a3fb8be7a5eaa570d9b9b7f1895bf",
+    "learn.py": "4b0545930769aa153c286fb8982bde617fc51d8c8f44b4ca51db5316b242eb36",
+    "../sequence_match/samples.py": "fdc3de4b703950e3a3a6ae656d21438c13e64a193afd6daa045d127f8d582cc1",
+    "../route_transfer/site17.py": "5dd9f69612cb09cd57acd6c371447925861adb74485cb6143415ba001f6878d5",
+    "../signal_sequence/prepare.py": "db6d567e3a57c270d36675032a6a31d9c8d198e0dec9f08d353fb37751c4506f",
+    "../motion_radius/learn.py": "e96e88c7144358e41fc88b8c8795c13d026a3bc378fae22d63537f25f94531e5",
+    "../moving_grid/external.json": "81508c47016254c6736ff4eb71b42ac032490edef6537d66b0e63ee7a198a5c6",
+    "../motion_radius/fit-phone.json": "d22541415e32ee59c71ea355e4fb5ddb956147621c50a7afdd17faa7ab088333",
+    "filter.py": "94f8520d2c1dbc67f528b5defd00c24d7384a3919c5a68a8e103083ce247abcd",
+    "predict.py": "16a24e1828a613bed52ac486bd612db780bcf20d910ff56bb5adf5fa966bb111",
+    "fit.json": "a5dcb229c4b706d820b20cb2fa5ee6f2273598ee1372ba6d628285b9b75f0fd1",
+    "../moving_grid/after-research.json": "376b20d11c9f37516f9b63adce9c5fa7ad94de8217037e3a55806b7c9b476d9c",
+    "../moving_grid/PLAN.md": "218b26ef79e58343fa6da4ff63958b8ef90ecc48d18e971aa06f9f0279bba113",
+    "../moving_grid/__init__.py": "c2a704871dff8197595c30ff6753d19136ea348459e0a0050c728a679a98bbb3",
+    "../moving_grid/field.py": "bdbdfa31b1366b2404cc596ae8021b0520e3baa44bfe65911d0cdf37254ce778",
+    "../moving_grid/generate.py": "98c183742132cea62a8aa7c582a10fcac77029aaad18891aef5722b118ce1121",
+    "../moving_grid/../radius_trail/folds-research.json": "7be701f18b1df0cc4a10d7aaa34e4ff140773e3bf3c40c59af9be2c0e2975c25",
+    "../moving_grid/../radius_trail/cache-research.json": "1329d3e86f22a5210ea369d61942b63716d55509df8f0b410c58866f348317a4",
+    "../moving_grid/../motion_radius/fit-research.json": "a45540926f4576f8cc0eef254099a0664a4789fcf208afa0c076924f8763a65f",
+    "../moving_grid/../radius_trail/PLAN.md": "816f5798eff86dcc0729d0993934ab94c9c33163e2dd76cacf78c510b637410e",
+    "../moving_grid/../radius_trail/folds.py": "16ee9e2fd1e3037cf8ffe24628e3e0575416c9ac002a89de9dc41dd7d6517fee",
+    "../moving_grid/../radius_trail/peaks.py": "eaca4d0a4a86c8ea617e538cb60d6d0bb5e556a038e99f81b14f50f83b72a067",
+    "../moving_grid/../radius_trail/__init__.py": "4d4bb421e6e57f085661c79e2bcf46ce74a28dc8ff746b3a4f1f1617f8873dbb",
+    "../moving_grid/../radius_trail/../signal_match/gate.py": "2e6e9db1c99ca90d6d63127a9abe3e42ec2925cc0bf9c25ff73b3c7759f30c12",
+    "../moving_grid/../radius_trail/../signal_match/score.py": "81213f5d13d324a77b3e5a1bab183e2efd61b125cef14f9a3c3fb12fce1d03cd",
+    "../moving_grid/../radius_trail/../wall_field/control.py": "6a6f3b27e2163b9abb6bc7deab2ea74405d90d58ecc72cebb90222614a26b1a8",
+    "../moving_grid/../radius_trail/../field_timing/proxy.py": "d9008e9d940abcdd83d7ec8d99ec2653ece866286caaaaed8d96c5a9b604263a",
+    "../moving_grid/../radius_trail/../aihub71420/advantage_data.py": "c9166f7b9e34294dbc0300530d6368102451e18e80945351bd49e4459255ce0b",
+    "../moving_grid/../radius_trail/../motion_radius/PLAN.md": "7ef6c50a6743cceb5987832760d17a1e80268398fcc9d60da0473b1346ce4cb2",
+    "../moving_grid/../radius_trail/../motion_radius/__init__.py": "2a728e6a6670115f39069fa14e80c992fcfc1d05b3c7d288f2dad2b3325c786c",
+    "../moving_grid/../radius_trail/../motion_radius/learn.py": "e96e88c7144358e41fc88b8c8795c13d026a3bc378fae22d63537f25f94531e5",
+    "../moving_grid/../radius_trail/../motion_radius/../station_radius/network.py": "3c13828e13dd9f8d629c3233af699b23542f7650ce3373967d2c07ef3823958b",
+    "../moving_grid/../radius_trail/../motion_radius/../sequence_match/samples.py": "fdc3de4b703950e3a3a6ae656d21438c13e64a193afd6daa045d127f8d582cc1",
+    "../moving_grid/../radius_trail/../motion_radius/../signal_sequence/history.py": "0f9409b88bf91e9511aba9bf56b6e567853b1f9ed7b8df194f11b4cb0e149124",
+    "../moving_grid/../radius_trail/../motion_radius/../signal_sequence/prepare.py": "db6d567e3a57c270d36675032a6a31d9c8d198e0dec9f08d353fb37751c4506f",
+    "../moving_grid/../radius_trail/../motion_radius/../slot_signal/extract.py": "cfb71dce35334118ec37f7c4143ca8ca46aa1932c0a587afef60782eac42e05f",
+    "../moving_grid/../radius_trail/cache.py": "b40a654fafc06efe145b8b6626fdde55b3696ad99adf7f68dbe5ac42003c23ea",
+    "../moving_grid/../radius_trail/../motion_radius/results-research.json": "6563e165f3daae6a95cfc197b0c4a31150a70506c510c1015e71568401bf9588",
+    "../moving_grid/../radius_trail/../motion_radius/evaluate.py": "a17bd5a41dcd339d403d9155caff337071a9acced205401ebb68436c82142fcc",
+    "../moving_grid/../radius_trail/../motion_radius/predict.py": "52f9092cb2c13f41718b2d1d90e514559c5cc596ed524faaaa0b77c9f370117f",
+    "../moving_grid/../radius_trail/../motion_radius/fit-research.json": "a45540926f4576f8cc0eef254099a0664a4789fcf208afa0c076924f8763a65f",
+    "../moving_grid/../radius_trail/../motion_radius/../route_transfer/combined.py": "88cfe2013e402fdfe468f54ab9a390b4a49b7d0701a051df0f51d16e0fc4d650",
+    "../moving_grid/../radius_trail/../motion_radius/../route_transfer/combined.json": "6977f8c9aaaad224b2e4965cc913188e6d26642658f4f338b52743616314cbab",
+    "../moving_grid/../radius_trail/../motion_radius/../route_transfer/online_check.py": "8acd911fb793b2844027019e699999fa25467add27d90281a97c87003b774929",
+    "../moving_grid/../radius_trail/../motion_radius/../route_transfer/online.py": "f65c851bf83933da702de2f5f018985ca8b2fb118c52c426145f5bf02dae7356",
+    "../moving_grid/../radius_trail/../motion_radius/../route_transfer/evaluate.py": "127da2172b139b71baefe97336972128e7e99c657ec0132876618ea18ed1a5ea",
+    "../moving_grid/../radius_trail/../motion_radius/../route_transfer/handoff.py": "16dd1153dbfdfd90374c271a69c210e2f2fd7925c1b57e5656b0dafb80fb6a5a",
+    "../moving_grid/../radius_trail/../motion_radius/../tracking/evaluate.py": "0e4d599bcac5b8396f377098c5946921a82ced1992c0300feb52f66f4fa132b0",
+    "../moving_grid/../radius_trail/../motion_radius/../paired/score.py": "58054b6d325fc98cee123f148eb183b5610ee43a344458c3224ff2be73245140",
+    "../moving_grid/../radius_trail/../motion_radius/../recorder_channels/evaluate.py": "db06bf09bea91534ed55601cc32a9e6c9a41a638ab39cd1b5eb5dedcac95c0bf",
+    "../moving_grid/train.py": "36e3ccc2549aa375658c21e1b9714d41c4aeaa7e434b29a5972d80971949fa64",
+    "../moving_grid/decision.py": "7d5494c8a8f99e394358803e01ac36433c1912a0b1efea6c2f1e3f867c2b1cf7",
+    "../moving_grid/CHOICE.md": "ff8a598b78b3dfec7f471d976714ed263138629423c51add577353d6a02fb580",
+    "../moving_grid/train-research.json": "b9f2f2162f4d1c0d32872e8220073829d55f4f54ab618592071153a3cace1b89",
+    "../moving_grid/evaluate.py": "aa91a4431c4dcdd6d8b05b69078aa63755f3704e6e9c5f286bb65b8564678c91",
+    "../moving_grid/fit-research.json": "1270f0a4b6d7db00be1fe1f3c3d4a30b392132bf335f18b11cfc51c40eab8540",
+    "../moving_grid/validation-research.json": "bcab91f3bfd60491338c034785d192570615d155c50ed01aface19eec408c553",
+    "../moving_grid/../radius_trail/evaluate.py": "9de6b8b11a0f2d7bf97a3e7f6b681c6d917245477321e46361ae55c0c278a825",
+    "../moving_grid/../radius_trail/results-research.json": "c4790cacdd5231a4ad6ffff57651843e80b9606b383cde0d22a492d65e272786",
+    "../moving_grid/../radius_trail/follow-research.json": "cb0e552911cd27b829fbc6db8afc1c770a13f4742016297602d5eb5cda328cda",
+    "../moving_grid/../route_transfer/online.py": "f65c851bf83933da702de2f5f018985ca8b2fb118c52c426145f5bf02dae7356",
+    "../moving_grid/../paired/score.py": "58054b6d325fc98cee123f148eb183b5610ee43a344458c3224ff2be73245140",
+    "../moving_grid/../tracking/evaluate.py": "0e4d599bcac5b8396f377098c5946921a82ced1992c0300feb52f66f4fa132b0",
+    "../moving_grid/../recorder_channels/evaluate.py": "db06bf09bea91534ed55601cc32a9e6c9a41a638ab39cd1b5eb5dedcac95c0bf",
+    "../moving_grid/after.py": "88aaae2d7c0476d0026d05ba001c1b3325bdc6ba863b5db0b96f92a68421cd04",
+    "../moving_grid/recover.py": "839199bd088c3a177d47fe7cd1ee22696be0b37dee82ee99edd4d87df1dcb2a1",
+    "../moving_grid/RECOVERY.md": "dfa115cac6fe454dc153a1d6a80dfa8872dd52b8489debb1081fc3a3b8d05923",
+    "../moving_grid/results-research.json": "8c0b45a3c13a9cee58895a6c9f59bd4a1782c32531216bc0bf394f0456569bcd",
+    "evaluate.py": "d1eaae56bb854c1fd9904f64ab53849ce8239100c8ae30baabbb128c448418e8",
+    "stream-research.json": "c147bcb517d0e986abe8dd828dd0bcdd5676191afbc1aaa8a0a11eea90d5164a",
+    "../recorder_channels/evaluate.py": "db06bf09bea91534ed55601cc32a9e6c9a41a638ab39cd1b5eb5dedcac95c0bf",
+    "../tracking/evaluate.py": "0e4d599bcac5b8396f377098c5946921a82ced1992c0300feb52f66f4fa132b0",
+    "../paired/score.py": "58054b6d325fc98cee123f148eb183b5610ee43a344458c3224ff2be73245140",
+    "../route_transfer/evaluate.py": "127da2172b139b71baefe97336972128e7e99c657ec0132876618ea18ed1a5ea"
+  },
+  "values": {
+    "near": {
+      "scores": {
+        "references": 691,
+        "joint": 630,
+        "joint_pct": 91.17,
+        "joint_3m_pct": 81.91,
+        "floor_pct": 99.13,
+        "horizontal_5m_pct": 91.17,
+        "no_fix": 0,
+        "level_changes": 98,
+        "changes_joint": 85,
+        "median_m": 1.412,
+        "p90_m": 4.391,
+        "pass5": 630,
+        "wrong_xy_only": 55,
+        "wrong_floor_only": 0,
+        "wrong_both": 6,
+        "missing": 0,
+        "floor_count": 685,
+        "xy_count": 630,
+        "pass3": 566
+      },
+      "subsets": {
+        "change": {
+          "n": 98,
+          "hit": 85,
+          "near": 68,
+          "floor": 95,
+          "gain": 0,
+          "loss": 8
+        },
+        "negative": {
+          "n": 20,
+          "hit": 16,
+          "near": 14,
+          "floor": 20,
+          "gain": 0,
+          "loss": 2
+        },
+        "single": {
+          "n": 216,
+          "hit": 208,
+          "near": 200,
+          "floor": 216,
+          "gain": 1,
+          "loss": 3
+        },
+        "multi": {
+          "n": 475,
+          "hit": 422,
+          "near": 366,
+          "floor": 469,
+          "gain": 0,
+          "loss": 25
+        },
+        "2018": {
+          "n": 177,
+          "hit": 165,
+          "near": 157,
+          "floor": 177,
+          "gain": 1,
+          "loss": 5
+        },
+        "2019": {
+          "n": 83,
+          "hit": 78,
+          "near": 77,
+          "floor": 83,
+          "gain": 0,
+          "loss": 3
+        },
+        "2020": {
+          "n": 99,
+          "hit": 95,
+          "near": 89,
+          "floor": 98,
+          "gain": 0,
+          "loss": 0
+        },
+        "2022": {
+          "n": 288,
+          "hit": 253,
+          "near": 213,
+          "floor": 283,
+          "gain": 0,
+          "loss": 16
+        },
+        "2025": {
+          "n": 44,
+          "hit": 39,
+          "near": 30,
+          "floor": 44,
+          "gain": 0,
+          "loss": 4
+        },
+        "hand_protocol": {
+          "n": 260,
+          "hit": 243,
+          "near": 234,
+          "floor": 260,
+          "gain": 1,
+          "loss": 8
+        }
+      },
+      "paired": {
+        "3": {
+          "gain": 19,
+          "loss": 49,
+          "better_routes": 3,
+          "worse_routes": 8,
+          "delta_pp": -4.3415,
+          "resample_pp": [
+            -8.042,
+            -0.7473
+          ]
+        },
+        "5": {
+          "gain": 1,
+          "loss": 28,
+          "better_routes": 1,
+          "worse_routes": 9,
+          "delta_pp": -3.9074,
+          "resample_pp": [
+            -6.2417,
+            -1.6193
+          ]
+        }
+      }
+    },
+    "graph": {
+      "scores": {
+        "references": 691,
+        "joint": 633,
+        "joint_pct": 91.61,
+        "joint_3m_pct": 82.49,
+        "floor_pct": 99.13,
+        "horizontal_5m_pct": 91.61,
+        "no_fix": 0,
+        "level_changes": 98,
+        "changes_joint": 85,
+        "median_m": 1.404,
+        "p90_m": 4.449,
+        "pass5": 633,
+        "wrong_xy_only": 52,
+        "wrong_floor_only": 0,
+        "wrong_both": 6,
+        "missing": 0,
+        "floor_count": 685,
+        "xy_count": 633,
+        "pass3": 570
+      },
+      "subsets": {
+        "change": {
+          "n": 98,
+          "hit": 85,
+          "near": 70,
+          "floor": 95,
+          "gain": 0,
+          "loss": 8
+        },
+        "negative": {
+          "n": 20,
+          "hit": 16,
+          "near": 14,
+          "floor": 20,
+          "gain": 0,
+          "loss": 2
+        },
+        "single": {
+          "n": 216,
+          "hit": 209,
+          "near": 198,
+          "floor": 216,
+          "gain": 1,
+          "loss": 2
+        },
+        "multi": {
+          "n": 475,
+          "hit": 424,
+          "near": 372,
+          "floor": 469,
+          "gain": 0,
+          "loss": 23
+        },
+        "2018": {
+          "n": 177,
+          "hit": 166,
+          "near": 157,
+          "floor": 177,
+          "gain": 1,
+          "loss": 4
+        },
+        "2019": {
+          "n": 83,
+          "hit": 78,
+          "near": 76,
+          "floor": 83,
+          "gain": 0,
+          "loss": 3
+        },
+        "2020": {
+          "n": 99,
+          "hit": 94,
+          "near": 89,
+          "floor": 98,
+          "gain": 0,
+          "loss": 1
+        },
+        "2022": {
+          "n": 288,
+          "hit": 256,
+          "near": 214,
+          "floor": 283,
+          "gain": 0,
+          "loss": 13
+        },
+        "2025": {
+          "n": 44,
+          "hit": 39,
+          "near": 34,
+          "floor": 44,
+          "gain": 0,
+          "loss": 4
+        },
+        "hand_protocol": {
+          "n": 260,
+          "hit": 244,
+          "near": 233,
+          "floor": 260,
+          "gain": 1,
+          "loss": 7
+        }
+      },
+      "paired": {
+        "3": {
+          "gain": 18,
+          "loss": 44,
+          "better_routes": 3,
+          "worse_routes": 8,
+          "delta_pp": -3.7627,
+          "resample_pp": [
+            -6.9465,
+            -0.731
+          ]
+        },
+        "5": {
+          "gain": 1,
+          "loss": 25,
+          "better_routes": 1,
+          "worse_routes": 9,
+          "delta_pp": -3.4732,
+          "resample_pp": [
+            -5.3209,
+            -1.5464
+          ]
+        }
+      }
+    },
+    "raw_near": {
+      "scores": {
+        "references": 691,
+        "joint": 578,
+        "joint_pct": 83.65,
+        "joint_3m_pct": 70.91,
+        "floor_pct": 99.13,
+        "horizontal_5m_pct": 83.79,
+        "no_fix": 0,
+        "level_changes": 98,
+        "changes_joint": 70,
+        "median_m": 1.777,
+        "p90_m": 6.829,
+        "pass5": 578,
+        "wrong_xy_only": 107,
+        "wrong_floor_only": 1,
+        "wrong_both": 5,
+        "missing": 0,
+        "floor_count": 685,
+        "xy_count": 579,
+        "pass3": 490
+      },
+      "subsets": {
+        "change": {
+          "n": 98,
+          "hit": 70,
+          "near": 45,
+          "floor": 95,
+          "gain": 1,
+          "loss": 24
+        },
+        "negative": {
+          "n": 20,
+          "hit": 12,
+          "near": 11,
+          "floor": 20,
+          "gain": 0,
+          "loss": 6
+        },
+        "single": {
+          "n": 216,
+          "hit": 204,
+          "near": 190,
+          "floor": 216,
+          "gain": 2,
+          "loss": 8
+        },
+        "multi": {
+          "n": 475,
+          "hit": 374,
+          "near": 300,
+          "floor": 469,
+          "gain": 5,
+          "loss": 78
+        },
+        "2018": {
+          "n": 177,
+          "hit": 159,
+          "near": 149,
+          "floor": 177,
+          "gain": 2,
+          "loss": 12
+        },
+        "2019": {
+          "n": 83,
+          "hit": 77,
+          "near": 69,
+          "floor": 83,
+          "gain": 0,
+          "loss": 4
+        },
+        "2020": {
+          "n": 99,
+          "hit": 93,
+          "near": 80,
+          "floor": 98,
+          "gain": 2,
+          "loss": 4
+        },
+        "2022": {
+          "n": 288,
+          "hit": 217,
+          "near": 164,
+          "floor": 283,
+          "gain": 2,
+          "loss": 54
+        },
+        "2025": {
+          "n": 44,
+          "hit": 32,
+          "near": 28,
+          "floor": 44,
+          "gain": 1,
+          "loss": 12
+        },
+        "hand_protocol": {
+          "n": 260,
+          "hit": 236,
+          "near": 218,
+          "floor": 260,
+          "gain": 2,
+          "loss": 16
+        }
+      },
+      "paired": {
+        "3": {
+          "gain": 28,
+          "loss": 134,
+          "better_routes": 4,
+          "worse_routes": 16,
+          "delta_pp": -15.3401,
+          "resample_pp": [
+            -22.5681,
+            -7.7901
+          ]
+        },
+        "5": {
+          "gain": 7,
+          "loss": 86,
+          "better_routes": 1,
+          "worse_routes": 14,
+          "delta_pp": -11.4327,
+          "resample_pp": [
+            -17.5703,
+            -5.1246
+          ]
+        }
+      }
+    },
+    "raw_graph": {
+      "scores": {
+        "references": 691,
+        "joint": 586,
+        "joint_pct": 84.8,
+        "joint_3m_pct": 71.64,
+        "floor_pct": 99.13,
+        "horizontal_5m_pct": 84.95,
+        "no_fix": 0,
+        "level_changes": 98,
+        "changes_joint": 73,
+        "median_m": 1.694,
+        "p90_m": 6.458,
+        "pass5": 586,
+        "wrong_xy_only": 99,
+        "wrong_floor_only": 1,
+        "wrong_both": 5,
+        "missing": 0,
+        "floor_count": 685,
+        "xy_count": 587,
+        "pass3": 495
+      },
+      "subsets": {
+        "change": {
+          "n": 98,
+          "hit": 73,
+          "near": 51,
+          "floor": 95,
+          "gain": 1,
+          "loss": 21
+        },
+        "negative": {
+          "n": 20,
+          "hit": 12,
+          "near": 11,
+          "floor": 20,
+          "gain": 0,
+          "loss": 6
+        },
+        "single": {
+          "n": 216,
+          "hit": 204,
+          "near": 189,
+          "floor": 216,
+          "gain": 2,
+          "loss": 8
+        },
+        "multi": {
+          "n": 475,
+          "hit": 382,
+          "near": 306,
+          "floor": 469,
+          "gain": 5,
+          "loss": 70
+        },
+        "2018": {
+          "n": 177,
+          "hit": 159,
+          "near": 150,
+          "floor": 177,
+          "gain": 2,
+          "loss": 12
+        },
+        "2019": {
+          "n": 83,
+          "hit": 77,
+          "near": 71,
+          "floor": 83,
+          "gain": 0,
+          "loss": 4
+        },
+        "2020": {
+          "n": 99,
+          "hit": 93,
+          "near": 78,
+          "floor": 98,
+          "gain": 2,
+          "loss": 4
+        },
+        "2022": {
+          "n": 288,
+          "hit": 220,
+          "near": 167,
+          "floor": 283,
+          "gain": 2,
+          "loss": 51
+        },
+        "2025": {
+          "n": 44,
+          "hit": 37,
+          "near": 29,
+          "floor": 44,
+          "gain": 1,
+          "loss": 7
+        },
+        "hand_protocol": {
+          "n": 260,
+          "hit": 236,
+          "near": 221,
+          "floor": 260,
+          "gain": 2,
+          "loss": 16
+        }
+      },
+      "paired": {
+        "3": {
+          "gain": 28,
+          "loss": 129,
+          "better_routes": 5,
+          "worse_routes": 18,
+          "delta_pp": -14.6165,
+          "resample_pp": [
+            -21.8944,
+            -7.0804
+          ]
+        },
+        "5": {
+          "gain": 7,
+          "loss": 78,
+          "better_routes": 1,
+          "worse_routes": 13,
+          "delta_pp": -10.275,
+          "resample_pp": [
+            -15.9898,
+            -4.6793
+          ]
+        }
+      }
+    },
+    "prior": {
+      "scores": {
+        "references": 691,
+        "joint": 657,
+        "joint_pct": 95.08,
+        "joint_3m_pct": 86.25,
+        "floor_pct": 99.13,
+        "horizontal_5m_pct": 95.22,
+        "no_fix": 0,
+        "level_changes": 98,
+        "changes_joint": 93,
+        "median_m": 1.3,
+        "p90_m": 3.565,
+        "pass5": 657,
+        "wrong_xy_only": 28,
+        "wrong_floor_only": 1,
+        "wrong_both": 5,
+        "missing": 0,
+        "floor_count": 685,
+        "xy_count": 658,
+        "pass3": 596
+      },
+      "subsets": {
+        "change": {
+          "n": 98,
+          "hit": 93,
+          "near": 78,
+          "floor": 95,
+          "gain": 0,
+          "loss": 0
+        },
+        "negative": {
+          "n": 20,
+          "hit": 18,
+          "near": 17,
+          "floor": 20,
+          "gain": 0,
+          "loss": 0
+        },
+        "single": {
+          "n": 216,
+          "hit": 210,
+          "near": 198,
+          "floor": 216,
+          "gain": 0,
+          "loss": 0
+        },
+        "multi": {
+          "n": 475,
+          "hit": 447,
+          "near": 398,
+          "floor": 469,
+          "gain": 0,
+          "loss": 0
+        },
+        "2018": {
+          "n": 177,
+          "hit": 169,
+          "near": 159,
+          "floor": 177,
+          "gain": 0,
+          "loss": 0
+        },
+        "2019": {
+          "n": 83,
+          "hit": 81,
+          "near": 76,
+          "floor": 83,
+          "gain": 0,
+          "loss": 0
+        },
+        "2020": {
+          "n": 99,
+          "hit": 95,
+          "near": 92,
+          "floor": 98,
+          "gain": 0,
+          "loss": 0
+        },
+        "2022": {
+          "n": 288,
+          "hit": 269,
+          "near": 230,
+          "floor": 283,
+          "gain": 0,
+          "loss": 0
+        },
+        "2025": {
+          "n": 44,
+          "hit": 43,
+          "near": 39,
+          "floor": 44,
+          "gain": 0,
+          "loss": 0
+        },
+        "hand_protocol": {
+          "n": 260,
+          "hit": 250,
+          "near": 235,
+          "floor": 260,
+          "gain": 0,
+          "loss": 0
+        }
+      },
+      "paired": {
+        "3": {
+          "gain": 0,
+          "loss": 0,
+          "better_routes": 0,
+          "worse_routes": 0,
+          "delta_pp": 0.0,
+          "resample_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "5": {
+          "gain": 0,
+          "loss": 0,
+          "better_routes": 0,
+          "worse_routes": 0,
+          "delta_pp": 0.0,
+          "resample_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "support": {
+      "scores": {
+        "references": 691,
+        "joint": 641,
+        "joint_pct": 92.76,
+        "joint_3m_pct": 79.59,
+        "floor_pct": 99.13,
+        "horizontal_5m_pct": 93.05,
+        "no_fix": 0,
+        "level_changes": 98,
+        "changes_joint": 87,
+        "median_m": 1.724,
+        "p90_m": 4.146,
+        "pass5": 641,
+        "wrong_xy_only": 44,
+        "wrong_floor_only": 2,
+        "wrong_both": 4,
+        "missing": 0,
+        "floor_count": 685,
+        "xy_count": 643,
+        "pass3": 550
+      },
+      "subsets": {
+        "change": {
+          "n": 98,
+          "hit": 87,
+          "near": 66,
+          "floor": 95,
+          "gain": 0,
+          "loss": 6
+        },
+        "negative": {
+          "n": 20,
+          "hit": 18,
+          "near": 16,
+          "floor": 20,
+          "gain": 0,
+          "loss": 0
+        },
+        "single": {
+          "n": 216,
+          "hit": 210,
+          "near": 195,
+          "floor": 216,
+          "gain": 1,
+          "loss": 1
+        },
+        "multi": {
+          "n": 475,
+          "hit": 431,
+          "near": 355,
+          "floor": 469,
+          "gain": 0,
+          "loss": 16
+        },
+        "2018": {
+          "n": 177,
+          "hit": 169,
+          "near": 155,
+          "floor": 177,
+          "gain": 1,
+          "loss": 1
+        },
+        "2019": {
+          "n": 83,
+          "hit": 78,
+          "near": 74,
+          "floor": 83,
+          "gain": 0,
+          "loss": 3
+        },
+        "2020": {
+          "n": 99,
+          "hit": 95,
+          "near": 85,
+          "floor": 98,
+          "gain": 0,
+          "loss": 0
+        },
+        "2022": {
+          "n": 288,
+          "hit": 258,
+          "near": 207,
+          "floor": 283,
+          "gain": 0,
+          "loss": 11
+        },
+        "2025": {
+          "n": 44,
+          "hit": 41,
+          "near": 29,
+          "floor": 44,
+          "gain": 0,
+          "loss": 2
+        },
+        "hand_protocol": {
+          "n": 260,
+          "hit": 247,
+          "near": 229,
+          "floor": 260,
+          "gain": 1,
+          "loss": 4
+        }
+      },
+      "paired": {
+        "3": {
+          "gain": 15,
+          "loss": 61,
+          "better_routes": 1,
+          "worse_routes": 11,
+          "delta_pp": -6.657,
+          "resample_pp": [
+            -9.9592,
+            -3.3331
+          ]
+        },
+        "5": {
+          "gain": 1,
+          "loss": 17,
+          "better_routes": 1,
+          "worse_routes": 7,
+          "delta_pp": -2.3155,
+          "resample_pp": [
+            -3.9568,
+            -0.7299
+          ]
+        }
+      }
+    }
+  },
+  "stats": {
+    "near": {
+      "ticks": 56533,
+      "reverse": 482,
+      "reverse_2s": 2416,
+      "missing": 0
+    },
+    "graph": {
+      "ticks": 56533,
+      "reverse": 483,
+      "reverse_2s": 2447,
+      "missing": 0
+    },
+    "prior": {
+      "ticks": 56533,
+      "reverse": 380,
+      "reverse_2s": 2151,
+      "missing": 0
+    },
+    "support": {
+      "ticks": 56533,
+      "reverse": 392,
+      "reverse_2s": 1791,
+      "missing": 0
+    }
+  },
+  "paired": {
+    "near-graph": {
+      "3": {
+        "gain": 9,
+        "loss": 5,
+        "better_routes": 4,
+        "worse_routes": 3,
+        "delta_pp": 0.5789,
+        "resample_pp": [
+          -0.6581,
+          1.8913
+        ]
+      },
+      "5": {
+        "gain": 6,
+        "loss": 3,
+        "better_routes": 3,
+        "worse_routes": 1,
+        "delta_pp": 0.4342,
+        "resample_pp": [
+          -0.2618,
+          1.1439
+        ]
+      }
+    },
+    "raw_near-raw_graph": {
+      "3": {
+        "gain": 14,
+        "loss": 9,
+        "better_routes": 7,
+        "worse_routes": 3,
+        "delta_pp": 0.7236,
+        "resample_pp": [
+          -0.3691,
+          1.455
+        ]
+      },
+      "5": {
+        "gain": 12,
+        "loss": 4,
+        "better_routes": 4,
+        "worse_routes": 1,
+        "delta_pp": 1.1577,
+        "resample_pp": [
+          0.0,
+          2.8701
+        ]
+      }
+    },
+    "support-graph": {
+      "3": {
+        "gain": 48,
+        "loss": 28,
+        "better_routes": 9,
+        "worse_routes": 2,
+        "delta_pp": 2.8944,
+        "resample_pp": [
+          0.0,
+          5.3893
+        ]
+      },
+      "5": {
+        "gain": 4,
+        "loss": 12,
+        "better_routes": 0,
+        "worse_routes": 5,
+        "delta_pp": -1.1577,
+        "resample_pp": [
+          -2.2222,
+          -0.3466
+        ]
+      }
+    },
+    "raw_graph-graph": {
+      "3": {
+        "gain": 91,
+        "loss": 16,
+        "better_routes": 18,
+        "worse_routes": 4,
+        "delta_pp": 10.8538,
+        "resample_pp": [
+          5.8291,
+          15.2837
+        ]
+      },
+      "5": {
+        "gain": 54,
+        "loss": 7,
+        "better_routes": 10,
+        "worse_routes": 1,
+        "delta_pp": 6.8017,
+        "resample_pp": [
+          2.5903,
+          11.1301
+        ]
+      }
+    }
+  },
+  "mode": "research",
+  "walks": 63,
+  "routes": 25
+}

@@ -1,0 +1,169 @@
+{
+  "source": {
+    "python": {
+      "__init__.py": "8c477b4c16be0fe08bc2aebdf823c502ddcebe4fce59c6bd01045b516f7919d1",
+      "graph.py": "546a9ea1bf2b801777bca9baefed4f5471134b790fe2df0c6b9789164ae62ced",
+      "assets.py": "5156e6597574e8ae5ccca4f9a445476dac93c3d843879fbffc496eb6c5e999e9",
+      "check.py": "97c5b8bc6ae9c154a3e9afd04ff0d76b144503b5a1107c9967632986fab6f1cb",
+      "../stationmap/adapter.py": "5037e1bb8a16ec93cbb557979979834b60e5e34b0ac778fa59028bc388bad603",
+      "../stationmap/projection.py": "78e22e26d36c942d178efaabe36bc1ab0e65dc4f21dc4d2afc442b636229a9fe",
+      "../station_stream/check.py": "0a0c3a0e4ca7882252f46f6698de209d93762dc7ac1e2038d830ee66085e45c6"
+    },
+    "app": {
+      "src/domain/georeference.ts": "82ea19ed4a651823c47f1280decfb8d4826731abbffebf9adbcc46c3acad4cb9",
+      "src/domain/stationGeo.ts": "b85c876adca3f9f47743edeb30e9d8b0c982a06e58db6a2ab3b89597d576d6cd",
+      "src/domain/stationGeo.test.ts": "c2c16860e24bbc9dea4053988f6d7858e49d718127b6a43b7cdd64e8396d645d",
+      "public/position-lab-map.json": "25940d82ff3dbdd619511fcf853265d2210010e402cd1d0b9b17b46e3709d264",
+      "public/models/gangnam-facility-access.json": "97ae7e46b12af2d344c17ea719ab60abc1a603ca8168aaee3a12d5bcd84a2ff4",
+      "src/data/stationSlopeStairs.json": "7a369f6a1c446723cbc90e49a250b5e24beb4eb23feddb0c68bf7346525d9c25",
+      "public/models/gangnam-isometric-catalog.json": "d2e5c69d44b3b601501ffb70fff36a11e863e4432277b7d47dd691d12de074ae",
+      "src/data/ddp.json": "08122c9b9d0206dc50f39cdc5a127190796dd42d2561117f194a646ef6d891bf",
+      "src/data/wangsimni.json": "67083a19eb14404a8444d566b387d8ab38fba5abe8594d4c5e21494fe6164df4"
+    }
+  },
+  "sites": {
+    "gangnam": {
+      "nodes": 69,
+      "levels": 5,
+      "groups": {
+        "walk": {
+          "lines": 2050,
+          "registered": 1332,
+          "shorter_budget_blocked": 1332,
+          "ambiguous": 718
+        },
+        "elevator": {
+          "lines": 32,
+          "ends_on_walk": 58,
+          "both_on_walk": 26,
+          "registered": 28,
+          "shorter_budget_blocked": 28,
+          "ambiguous": 4
+        },
+        "stairs": {
+          "lines": 26,
+          "ends_on_walk": 8,
+          "both_on_walk": 4,
+          "ambiguous": 4,
+          "registered": 22,
+          "shorter_budget_blocked": 22
+        },
+        "escalator": {
+          "lines": 44,
+          "ends_on_walk": 11,
+          "both_on_walk": 5,
+          "registered": 44,
+          "shorter_budget_blocked": 44
+        },
+        "gate": {
+          "lines": 10,
+          "ends_on_walk": 0,
+          "both_on_walk": 0,
+          "registered": 10,
+          "shorter_budget_blocked": 10
+        },
+        "join": {
+          "lines": 63
+        }
+      },
+      "wrong_level_zero_budget": {
+        "off_network": 20256,
+        "over_budget": 38,
+        "ambiguous": 2
+      }
+    },
+    "ddp": {
+      "nodes": 118,
+      "levels": 6,
+      "groups": {
+        "stairs": {
+          "lines": 23,
+          "ends_on_walk": 45,
+          "both_on_walk": 22,
+          "registered": 23,
+          "shorter_budget_blocked": 23
+        },
+        "escalator": {
+          "lines": 7,
+          "ends_on_walk": 13,
+          "both_on_walk": 6,
+          "registered": 7,
+          "shorter_budget_blocked": 7
+        },
+        "walk": {
+          "lines": 106,
+          "registered": 106,
+          "shorter_budget_blocked": 106
+        },
+        "elevator": {
+          "lines": 6,
+          "ends_on_walk": 12,
+          "both_on_walk": 6,
+          "registered": 6,
+          "shorter_budget_blocked": 6
+        },
+        "gate": {
+          "lines": 5,
+          "ends_on_walk": 10,
+          "both_on_walk": 5,
+          "registered": 5,
+          "shorter_budget_blocked": 5
+        }
+      },
+      "wrong_level_zero_budget": {
+        "off_network": 749,
+        "over_budget": 6
+      }
+    },
+    "wangsimni": {
+      "nodes": 173,
+      "levels": 6,
+      "groups": {
+        "walk": {
+          "lines": 159,
+          "registered": 159,
+          "shorter_budget_blocked": 159
+        },
+        "elevator": {
+          "lines": 12,
+          "ends_on_walk": 24,
+          "both_on_walk": 12,
+          "registered": 12,
+          "shorter_budget_blocked": 12
+        },
+        "stairs": {
+          "lines": 24,
+          "ends_on_walk": 48,
+          "both_on_walk": 24,
+          "registered": 24,
+          "shorter_budget_blocked": 24
+        },
+        "escalator": {
+          "lines": 9,
+          "ends_on_walk": 18,
+          "both_on_walk": 9,
+          "registered": 9,
+          "shorter_budget_blocked": 9
+        },
+        "gate": {
+          "lines": 7,
+          "ends_on_walk": 14,
+          "both_on_walk": 7,
+          "registered": 7,
+          "shorter_budget_blocked": 7
+        },
+        "grade": {
+          "lines": 1,
+          "ends_on_walk": 2,
+          "both_on_walk": 1,
+          "registered": 1,
+          "shorter_budget_blocked": 1
+        }
+      },
+      "wrong_level_zero_budget": {
+        "off_network": 1121,
+        "over_budget": 24
+      }
+    }
+  }
+}
