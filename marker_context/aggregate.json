@@ -1,0 +1,607 @@
+{
+  "source": {
+    "PLAN.md": "8e9456c62adf8557963f0be70a5f44ebd8b13a25a2cb1eb18266b24b00ec5a21",
+    "__init__.py": "ec7c55de7231870c867109bd427249631684764da49dcdbf8005e7ded54bd0a7",
+    "audit.py": "6dbb5c3502d0b60645b2107e33e2bc78cd4300cde8650faee41194dd185807d6",
+    "context.py": "68170dbfe0ab3be0c5ca74f873b14551059650c30af2a14e4a627c4834cc2d2e",
+    "../reception_path/floors.py": "ecab63b0ea19761db18dcba3ecb8738ac35ef78ae590e8aa60400174224cdee1",
+    "../reception_path/floors.json": "135ff64b9d51515810014ec3799e05529adb1b597ddfabcbe0e57fbc55c28b28",
+    "../reception_path/replay.py": "1afd1b450bcf93e8e29363e55f62f7505dbde02c519d69b232b83e1960f4420a",
+    "../reception_path/score.py": "4f4f9230d83aa6067c778c0e50d7ded5d1696152d44aea82f61009a632237dad",
+    "../segment_motion/prepare.py": "9838427e9e761080443d9593bca8bf3aa9560dff63c2b27eebe53692911fff9a",
+    "../segment_motion/streams.json": "41280998f29a5a689543e7cf06a214898ffd6db90ddeed0f7ddef06c040cd071",
+    "../route_transfer/evaluate.py": "127da2172b139b71baefe97336972128e7e99c657ec0132876618ea18ed1a5ea",
+    "../pressure_pair/evaluate.py": "ce6eb02c6a41fc231585bdc9aa856190018dfe8d8ecf7d7371b74e43f3e8deba",
+    "../recorder_channels/evaluate.py": "db06bf09bea91534ed55601cc32a9e6c9a41a638ab39cd1b5eb5dedcac95c0bf",
+    "../tracking/evaluate.py": "0e4d599bcac5b8396f377098c5946921a82ced1992c0300feb52f66f4fa132b0",
+    "../tracking/train.py": "0cdef8d77cd4b0b02454a6a922f5adc7303e572fb14978473e60f7108797b8da"
+  },
+  "groups": {
+    "all": {
+      "walks": 63,
+      "routes": 25,
+      "n": 691,
+      "p3": 596,
+      "hit": 658,
+      "xy": 27,
+      "level": 6
+    },
+    "multi": {
+      "walks": 37,
+      "routes": 11,
+      "n": 475,
+      "p3": 398,
+      "hit": 447,
+      "xy": 22,
+      "level": 6
+    },
+    "single": {
+      "walks": 26,
+      "routes": 14,
+      "n": 216,
+      "p3": 198,
+      "hit": 211,
+      "xy": 5,
+      "level": 0
+    },
+    "2018": {
+      "walks": 15,
+      "routes": 8,
+      "n": 177,
+      "p3": 159,
+      "hit": 170,
+      "xy": 7,
+      "level": 0
+    },
+    "2019": {
+      "walks": 9,
+      "routes": 5,
+      "n": 83,
+      "p3": 76,
+      "hit": 81,
+      "xy": 2,
+      "level": 0
+    },
+    "2020": {
+      "walks": 13,
+      "routes": 8,
+      "n": 99,
+      "p3": 92,
+      "hit": 95,
+      "xy": 3,
+      "level": 1
+    },
+    "2022": {
+      "walks": 24,
+      "routes": 3,
+      "n": 288,
+      "p3": 230,
+      "hit": 269,
+      "xy": 14,
+      "level": 5
+    },
+    "2025": {
+      "walks": 2,
+      "routes": 1,
+      "n": 44,
+      "p3": 39,
+      "hit": 43,
+      "xy": 1,
+      "level": 0
+    }
+  },
+  "by_site": {
+    "2018": {
+      "walks": 4,
+      "routes": 2,
+      "n": 62,
+      "p3": 59,
+      "hit": 60,
+      "xy": 2,
+      "level": 0
+    },
+    "2019": {
+      "walks": 4,
+      "routes": 2,
+      "n": 42,
+      "p3": 37,
+      "hit": 40,
+      "xy": 2,
+      "level": 0
+    },
+    "2020": {
+      "walks": 3,
+      "routes": 3,
+      "n": 39,
+      "p3": 33,
+      "hit": 35,
+      "xy": 3,
+      "level": 1
+    },
+    "2022": {
+      "walks": 24,
+      "routes": 3,
+      "n": 288,
+      "p3": 230,
+      "hit": 269,
+      "xy": 14,
+      "level": 5
+    },
+    "2025": {
+      "walks": 2,
+      "routes": 1,
+      "n": 44,
+      "p3": 39,
+      "hit": 43,
+      "xy": 1,
+      "level": 0
+    }
+  },
+  "phases": {
+    "before": {
+      "walks": 37,
+      "routes": 11,
+      "n": 73,
+      "p3": 62,
+      "hit": 70,
+      "xy": 3,
+      "level": 0,
+      "previous": {
+        "start": 0,
+        "hit": 3,
+        "xy": 0,
+        "level": 0
+      },
+      "following": {
+        "hit": 3,
+        "xy": 0,
+        "level": 0,
+        "end": 0
+      },
+      "cross": {
+        "start": {
+          "hit": 0,
+          "xy": 0,
+          "level": 0,
+          "end": 0
+        },
+        "hit": {
+          "hit": 3,
+          "xy": 0,
+          "level": 0,
+          "end": 0
+        },
+        "xy": {
+          "hit": 0,
+          "xy": 0,
+          "level": 0,
+          "end": 0
+        },
+        "level": {
+          "hit": 0,
+          "xy": 0,
+          "level": 0,
+          "end": 0
+        }
+      },
+      "next_hit": {
+        "one": 3,
+        "two": 0,
+        "later": 0,
+        "not_observed": 0
+      },
+      "lag": {
+        "up_to_10s": 0,
+        "over_10_to_30s": 1,
+        "over_30s": 2
+      },
+      "median_lag_s": null,
+      "range_m": {
+        "5_to_7": 0,
+        "7_to_15": 2,
+        "above_15": 1
+      }
+    },
+    "changed": {
+      "walks": 37,
+      "routes": 11,
+      "n": 98,
+      "p3": 78,
+      "hit": 93,
+      "xy": 2,
+      "level": 3,
+      "previous": {
+        "start": 0,
+        "hit": 2,
+        "xy": 0,
+        "level": 0
+      },
+      "following": {
+        "hit": 1,
+        "xy": 0,
+        "level": 0,
+        "end": 1
+      },
+      "cross": {
+        "start": {
+          "hit": 0,
+          "xy": 0,
+          "level": 0,
+          "end": 0
+        },
+        "hit": {
+          "hit": 1,
+          "xy": 0,
+          "level": 0,
+          "end": 1
+        },
+        "xy": {
+          "hit": 0,
+          "xy": 0,
+          "level": 0,
+          "end": 0
+        },
+        "level": {
+          "hit": 0,
+          "xy": 0,
+          "level": 0,
+          "end": 0
+        }
+      },
+      "next_hit": {
+        "one": 1,
+        "two": 0,
+        "later": 0,
+        "not_observed": 1
+      },
+      "lag": {
+        "up_to_10s": 0,
+        "over_10_to_30s": 1,
+        "over_30s": 0
+      },
+      "median_lag_s": null,
+      "range_m": {
+        "5_to_7": 1,
+        "7_to_15": 0,
+        "above_15": 1
+      }
+    },
+    "following": {
+      "walks": 37,
+      "routes": 11,
+      "n": 69,
+      "p3": 61,
+      "hit": 64,
+      "xy": 4,
+      "level": 1,
+      "previous": {
+        "start": 0,
+        "hit": 4,
+        "xy": 0,
+        "level": 0
+      },
+      "following": {
+        "hit": 4,
+        "xy": 0,
+        "level": 0,
+        "end": 0
+      },
+      "cross": {
+        "start": {
+          "hit": 0,
+          "xy": 0,
+          "level": 0,
+          "end": 0
+        },
+        "hit": {
+          "hit": 4,
+          "xy": 0,
+          "level": 0,
+          "end": 0
+        },
+        "xy": {
+          "hit": 0,
+          "xy": 0,
+          "level": 0,
+          "end": 0
+        },
+        "level": {
+          "hit": 0,
+          "xy": 0,
+          "level": 0,
+          "end": 0
+        }
+      },
+      "next_hit": {
+        "one": 4,
+        "two": 0,
+        "later": 0,
+        "not_observed": 0
+      },
+      "lag": {
+        "up_to_10s": 2,
+        "over_10_to_30s": 0,
+        "over_30s": 2
+      },
+      "median_lag_s": null,
+      "range_m": {
+        "5_to_7": 0,
+        "7_to_15": 3,
+        "above_15": 1
+      }
+    },
+    "between": {
+      "walks": 9,
+      "routes": 2,
+      "n": 12,
+      "p3": 9,
+      "hit": 9,
+      "xy": 2,
+      "level": 1,
+      "previous": {
+        "start": 0,
+        "hit": 1,
+        "xy": 0,
+        "level": 1
+      },
+      "following": {
+        "hit": 2,
+        "xy": 0,
+        "level": 0,
+        "end": 0
+      },
+      "cross": {
+        "start": {
+          "hit": 0,
+          "xy": 0,
+          "level": 0,
+          "end": 0
+        },
+        "hit": {
+          "hit": 1,
+          "xy": 0,
+          "level": 0,
+          "end": 0
+        },
+        "xy": {
+          "hit": 0,
+          "xy": 0,
+          "level": 0,
+          "end": 0
+        },
+        "level": {
+          "hit": 1,
+          "xy": 0,
+          "level": 0,
+          "end": 0
+        }
+      },
+      "next_hit": {
+        "one": 2,
+        "two": 0,
+        "later": 0,
+        "not_observed": 0
+      },
+      "lag": {
+        "up_to_10s": 0,
+        "over_10_to_30s": 1,
+        "over_30s": 1
+      },
+      "median_lag_s": null,
+      "range_m": {
+        "5_to_7": 0,
+        "7_to_15": 1,
+        "above_15": 1
+      }
+    },
+    "other": {
+      "walks": 37,
+      "routes": 11,
+      "n": 223,
+      "p3": 188,
+      "hit": 211,
+      "xy": 11,
+      "level": 1,
+      "previous": {
+        "start": 1,
+        "hit": 8,
+        "xy": 2,
+        "level": 0
+      },
+      "following": {
+        "hit": 7,
+        "xy": 2,
+        "level": 0,
+        "end": 2
+      },
+      "cross": {
+        "start": {
+          "hit": 1,
+          "xy": 0,
+          "level": 0,
+          "end": 0
+        },
+        "hit": {
+          "hit": 5,
+          "xy": 1,
+          "level": 0,
+          "end": 2
+        },
+        "xy": {
+          "hit": 1,
+          "xy": 1,
+          "level": 0,
+          "end": 0
+        },
+        "level": {
+          "hit": 0,
+          "xy": 0,
+          "level": 0,
+          "end": 0
+        }
+      },
+      "next_hit": {
+        "one": 7,
+        "two": 1,
+        "later": 1,
+        "not_observed": 2
+      },
+      "lag": {
+        "up_to_10s": 0,
+        "over_10_to_30s": 5,
+        "over_30s": 4
+      },
+      "median_lag_s": 27.0,
+      "range_m": {
+        "5_to_7": 2,
+        "7_to_15": 6,
+        "above_15": 3
+      }
+    }
+  },
+  "previous_change_overlap": 11,
+  "sequence": {
+    "previous": {
+      "start": 1,
+      "hit": 18,
+      "xy": 2,
+      "level": 1
+    },
+    "following": {
+      "hit": 17,
+      "xy": 2,
+      "level": 0,
+      "end": 3
+    },
+    "cross": {
+      "start": {
+        "hit": 1,
+        "xy": 0,
+        "level": 0,
+        "end": 0
+      },
+      "hit": {
+        "hit": 14,
+        "xy": 1,
+        "level": 0,
+        "end": 3
+      },
+      "xy": {
+        "hit": 1,
+        "xy": 1,
+        "level": 0,
+        "end": 0
+      },
+      "level": {
+        "hit": 1,
+        "xy": 0,
+        "level": 0,
+        "end": 0
+      }
+    },
+    "next_hit": {
+      "one": 17,
+      "two": 1,
+      "later": 1,
+      "not_observed": 3
+    },
+    "lag": {
+      "up_to_10s": 2,
+      "over_10_to_30s": 8,
+      "over_30s": 9
+    },
+    "median_lag_s": 27.2,
+    "range_m": {
+      "5_to_7": 3,
+      "7_to_15": 12,
+      "above_15": 7
+    }
+  },
+  "episodes": {
+    "n": 20,
+    "recovered": 17,
+    "mixed_level": 1,
+    "xy": 22,
+    "lengths": {
+      "one": 18,
+      "two": 1,
+      "longer": 1
+    }
+  },
+  "concentration": {
+    "walk": {
+      "units": 37,
+      "failed_units": 14,
+      "errors": 22,
+      "top1": 4,
+      "top3": 10,
+      "comparable_units": 0,
+      "comparable_marks": 0,
+      "comparable_errors": 0,
+      "repeated_units": 0,
+      "repeated_errors": 0
+    },
+    "route": {
+      "units": 11,
+      "failed_units": 8,
+      "errors": 22,
+      "top1": 8,
+      "top3": 15,
+      "comparable_units": 8,
+      "comparable_marks": 436,
+      "comparable_errors": 19,
+      "repeated_units": 3,
+      "repeated_errors": 12
+    },
+    "place": {
+      "units": 115,
+      "failed_units": 19,
+      "errors": 22,
+      "top1": 3,
+      "top3": 6,
+      "comparable_units": 90,
+      "comparable_marks": 440,
+      "comparable_errors": 19,
+      "repeated_units": 2,
+      "repeated_errors": 5
+    },
+    "slot": {
+      "units": 152,
+      "failed_units": 19,
+      "errors": 22,
+      "top1": 3,
+      "top3": 6,
+      "comparable_units": 109,
+      "comparable_marks": 432,
+      "comparable_errors": 19,
+      "repeated_units": 2,
+      "repeated_errors": 5
+    },
+    "edge": {
+      "units": 184,
+      "failed_units": 19,
+      "errors": 22,
+      "top1": 3,
+      "top3": 6,
+      "comparable_units": 107,
+      "comparable_marks": 398,
+      "comparable_errors": 18,
+      "repeated_units": 2,
+      "repeated_errors": 5
+    }
+  },
+  "direction": {
+    "errors": 22,
+    "ambiguous": 0,
+    "no_peer": 3,
+    "same_comparable": 17,
+    "same_repeated": 5,
+    "opposite_comparable": 3,
+    "opposite_repeated": 0,
+    "both_comparable": 1,
+    "same_within_both": 0,
+    "opposite_within_both": 0,
+    "both_repeated": 0,
+    "any_repeated": 5
+  }
+}
