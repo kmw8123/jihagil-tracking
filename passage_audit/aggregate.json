@@ -1,0 +1,652 @@
+{
+  "source": {
+    "PLAN.md": "adcdc591bbd27e680eb23936582369f16a63e2e1789256af130e271221ba1f76",
+    "__init__.py": "642a630da1ea3fb69147b3d9d8fd809bd644fb3592be0445499713ece4ba324d",
+    "geometry.py": "f4b34feb1f40b09a0b4f0b65185bf5a7e5b42c2e109a10f69a96dc744cf3096d",
+    "audit.py": "e6b9d84612ab73bde26530bf1ecd08964ba2b53060ff919fd5b18e53a08c8634",
+    "../arc_match/transfer.py": "bde46fbdbdad92c9b99024f64257dc612ee8e12372735a61a715123132f7fee2",
+    "../arc_match/transfer.json": "6dff09bc9d730baed88216cd0da6cd3f96d622732212d03af63fbdfbc5af0615",
+    "../station_passages/graph.py": "546a9ea1bf2b801777bca9baefed4f5471134b790fe2df0c6b9789164ae62ced",
+    "../station_candidates/local.py": "e0404b1da180a345c2bf327cefc0e983db3a8e37e88859e899fcc38b9d70536e",
+    "../station_candidates/aggregate.json": "9b9b73a9628a0276ca4ccbfe2c07ec1591f3daca4bde561ee6ed7013042a66bf",
+    "../station_candidates/audit.py": "7240c93b454c3f85a4f07f7a1e3b9a7a7a76a07a8910420226a0914ad1293e85",
+    "../signal_sequence/prepare.py": "db6d567e3a57c270d36675032a6a31d9c8d198e0dec9f08d353fb37751c4506f"
+  },
+  "sites": {
+    "gangnam": {
+      "replay": {
+        "counts": {
+          "directions": 1926,
+          "ticks": 19865,
+          "commands": 6575,
+          "used": 603,
+          "short": 628
+        },
+        "terminal": {
+          "ambiguous": 598,
+          "no_support": 348,
+          "complete": 308,
+          "turn": 44
+        },
+        "donors": 254,
+        "walks": 93,
+        "repeat": 1044,
+        "all": {
+          "n": 1298,
+          "median": [
+            1.687,
+            1.507
+          ],
+          "p90": [
+            3.066,
+            2.632
+          ],
+          "3": {
+            "raw": 1114,
+            "mapped": 1224,
+            "gain": 111,
+            "loss": 1
+          },
+          "5": {
+            "raw": 1277,
+            "mapped": 1277,
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "complete": {
+          "n": 308,
+          "median": [
+            1.507,
+            0.76
+          ],
+          "p90": [
+            3.496,
+            1.96
+          ],
+          "3": {
+            "raw": 246,
+            "mapped": 308,
+            "gain": 62,
+            "loss": 0
+          },
+          "5": {
+            "raw": 308,
+            "mapped": 308,
+            "gain": 0,
+            "loss": 0
+          }
+        }
+      },
+      "all": {
+        "n": 598,
+        "full": {
+          "shape": {
+            "noncollinear": 539,
+            "collinear": 59
+          },
+          "height": {
+            "same": 597,
+            "within_5cm": 1
+          },
+          "source": {
+            "ordinary": 585,
+            "approach+ordinary": 13
+          },
+          "matches": {
+            "2": 464,
+            "4": 27,
+            "6": 8,
+            "3": 70,
+            "5": 21,
+            "8": 1,
+            "7": 7
+          },
+          "native": {
+            "noncollinear": 458,
+            "collinear": 127,
+            "incomplete": 13
+          },
+          "angle": {
+            "up_to_0.001": 513,
+            "up_to_1e-06": 85
+          },
+          "repeat": {
+            "False": 592,
+            "True": 6
+          },
+          "nonwalk": {
+            "False": 598
+          },
+          "node": {
+            "False": 598
+          },
+          "shape_source": {
+            "noncollinear / ordinary": 530,
+            "collinear / ordinary": 55,
+            "collinear / approach+ordinary": 4,
+            "noncollinear / approach+ordinary": 9
+          },
+          "shape_native": {
+            "noncollinear / noncollinear": 435,
+            "noncollinear / collinear": 95,
+            "collinear / collinear": 32,
+            "collinear / noncollinear": 23,
+            "collinear / incomplete": 4,
+            "noncollinear / incomplete": 9
+          }
+        },
+        "walk": {
+          "shape": {
+            "noncollinear": 476,
+            "collinear": 59,
+            "unique": 63
+          },
+          "height": {
+            "same": 597,
+            "within_5cm": 1
+          },
+          "source": {
+            "ordinary": 585,
+            "approach+ordinary": 13
+          },
+          "matches": {
+            "2": 415,
+            "4": 23,
+            "6": 9,
+            "3": 62,
+            "1": 63,
+            "5": 19,
+            "7": 7
+          },
+          "native": {
+            "noncollinear": 406,
+            "collinear": 116,
+            "no_pair": 63,
+            "incomplete": 13
+          },
+          "angle": {
+            "up_to_0.001": 450,
+            "up_to_1e-06": 85,
+            "no_pair": 63
+          },
+          "repeat": {
+            "False": 592,
+            "True": 6
+          },
+          "nonwalk": {
+            "False": 598
+          },
+          "node": {
+            "False": 598
+          },
+          "shape_source": {
+            "noncollinear / ordinary": 466,
+            "collinear / ordinary": 56,
+            "unique / ordinary": 63,
+            "noncollinear / approach+ordinary": 10,
+            "collinear / approach+ordinary": 3
+          },
+          "shape_native": {
+            "noncollinear / noncollinear": 382,
+            "noncollinear / collinear": 84,
+            "collinear / collinear": 32,
+            "collinear / noncollinear": 24,
+            "unique / no_pair": 63,
+            "noncollinear / incomplete": 10,
+            "collinear / incomplete": 3
+          }
+        },
+        "overlap": {
+          "both": 535,
+          "full_only": 63
+        },
+        "ingress": {
+          "unique": 243,
+          "no_prior": 355
+        },
+        "steps": {
+          "11": 13,
+          "6": 16,
+          "5": 30,
+          "13": 7,
+          "0": 355,
+          "15": 9,
+          "7": 15,
+          "4": 17,
+          "1": 27,
+          "8": 19,
+          "2": 27,
+          "3": 17,
+          "16": 4,
+          "10": 7,
+          "14": 4,
+          "12": 10,
+          "17": 4,
+          "9": 17
+        },
+        "walk_agrees": 251,
+        "all_agree": 39,
+        "all_proven": 38,
+        "native_1mm": 82,
+        "proof_by_source": {
+          "ordinary": 38
+        },
+        "proof_by_shape": {
+          "collinear": 38
+        },
+        "ingress_by_shape": {
+          "noncollinear": 213,
+          "unique": 28,
+          "collinear": 2
+        }
+      },
+      "initial": {
+        "n": 355,
+        "full": {
+          "shape": {
+            "noncollinear": 299,
+            "collinear": 56
+          },
+          "height": {
+            "same": 354,
+            "within_5cm": 1
+          },
+          "source": {
+            "ordinary": 349,
+            "approach+ordinary": 6
+          },
+          "matches": {
+            "4": 27,
+            "2": 237,
+            "6": 6,
+            "3": 58,
+            "5": 21,
+            "8": 1,
+            "7": 5
+          },
+          "native": {
+            "collinear": 104,
+            "noncollinear": 245,
+            "incomplete": 6
+          },
+          "angle": {
+            "up_to_0.001": 278,
+            "up_to_1e-06": 77
+          },
+          "repeat": {
+            "False": 352,
+            "True": 3
+          },
+          "nonwalk": {
+            "False": 355
+          },
+          "node": {
+            "False": 355
+          },
+          "shape_source": {
+            "noncollinear / ordinary": 295,
+            "collinear / ordinary": 54,
+            "collinear / approach+ordinary": 2,
+            "noncollinear / approach+ordinary": 4
+          },
+          "shape_native": {
+            "noncollinear / collinear": 72,
+            "noncollinear / noncollinear": 223,
+            "collinear / collinear": 32,
+            "collinear / noncollinear": 22,
+            "collinear / incomplete": 2,
+            "noncollinear / incomplete": 4
+          }
+        },
+        "walk": {
+          "shape": {
+            "noncollinear": 263,
+            "collinear": 57,
+            "unique": 35
+          },
+          "height": {
+            "same": 354,
+            "within_5cm": 1
+          },
+          "source": {
+            "ordinary": 349,
+            "approach+ordinary": 6
+          },
+          "matches": {
+            "4": 23,
+            "2": 214,
+            "6": 7,
+            "3": 52,
+            "1": 35,
+            "5": 19,
+            "7": 5
+          },
+          "native": {
+            "collinear": 97,
+            "noncollinear": 217,
+            "no_pair": 35,
+            "incomplete": 6
+          },
+          "angle": {
+            "up_to_0.001": 243,
+            "up_to_1e-06": 77,
+            "no_pair": 35
+          },
+          "repeat": {
+            "False": 352,
+            "True": 3
+          },
+          "nonwalk": {
+            "False": 355
+          },
+          "node": {
+            "False": 355
+          },
+          "shape_source": {
+            "noncollinear / ordinary": 259,
+            "collinear / ordinary": 55,
+            "unique / ordinary": 35,
+            "noncollinear / approach+ordinary": 4,
+            "collinear / approach+ordinary": 2
+          },
+          "shape_native": {
+            "noncollinear / collinear": 65,
+            "noncollinear / noncollinear": 194,
+            "collinear / collinear": 32,
+            "collinear / noncollinear": 23,
+            "unique / no_pair": 35,
+            "noncollinear / incomplete": 4,
+            "collinear / incomplete": 2
+          }
+        },
+        "overlap": {
+          "both": 320,
+          "full_only": 35
+        },
+        "ingress": {
+          "no_prior": 355
+        },
+        "steps": {
+          "0": 355
+        },
+        "walk_agrees": 156,
+        "all_agree": 38,
+        "all_proven": 37,
+        "native_1mm": 64,
+        "proof_by_source": {
+          "ordinary": 37
+        },
+        "proof_by_shape": {
+          "collinear": 37
+        },
+        "ingress_by_shape": {}
+      },
+      "later": {
+        "n": 243,
+        "full": {
+          "shape": {
+            "noncollinear": 240,
+            "collinear": 3
+          },
+          "height": {
+            "same": 243
+          },
+          "source": {
+            "ordinary": 236,
+            "approach+ordinary": 7
+          },
+          "matches": {
+            "2": 227,
+            "3": 12,
+            "6": 2,
+            "7": 2
+          },
+          "native": {
+            "noncollinear": 213,
+            "collinear": 23,
+            "incomplete": 7
+          },
+          "angle": {
+            "up_to_0.001": 235,
+            "up_to_1e-06": 8
+          },
+          "repeat": {
+            "False": 240,
+            "True": 3
+          },
+          "nonwalk": {
+            "False": 243
+          },
+          "node": {
+            "False": 243
+          },
+          "shape_source": {
+            "noncollinear / ordinary": 235,
+            "noncollinear / approach+ordinary": 5,
+            "collinear / ordinary": 1,
+            "collinear / approach+ordinary": 2
+          },
+          "shape_native": {
+            "noncollinear / noncollinear": 212,
+            "noncollinear / collinear": 23,
+            "noncollinear / incomplete": 5,
+            "collinear / noncollinear": 1,
+            "collinear / incomplete": 2
+          }
+        },
+        "walk": {
+          "shape": {
+            "noncollinear": 213,
+            "unique": 28,
+            "collinear": 2
+          },
+          "height": {
+            "same": 243
+          },
+          "source": {
+            "ordinary": 236,
+            "approach+ordinary": 7
+          },
+          "matches": {
+            "2": 201,
+            "1": 28,
+            "3": 10,
+            "6": 2,
+            "7": 2
+          },
+          "native": {
+            "noncollinear": 189,
+            "collinear": 19,
+            "no_pair": 28,
+            "incomplete": 7
+          },
+          "angle": {
+            "up_to_0.001": 207,
+            "no_pair": 28,
+            "up_to_1e-06": 8
+          },
+          "repeat": {
+            "False": 240,
+            "True": 3
+          },
+          "nonwalk": {
+            "False": 243
+          },
+          "node": {
+            "False": 243
+          },
+          "shape_source": {
+            "noncollinear / ordinary": 207,
+            "unique / ordinary": 28,
+            "noncollinear / approach+ordinary": 6,
+            "collinear / ordinary": 1,
+            "collinear / approach+ordinary": 1
+          },
+          "shape_native": {
+            "noncollinear / noncollinear": 188,
+            "noncollinear / collinear": 19,
+            "unique / no_pair": 28,
+            "noncollinear / incomplete": 6,
+            "collinear / noncollinear": 1,
+            "collinear / incomplete": 1
+          }
+        },
+        "overlap": {
+          "both": 215,
+          "full_only": 28
+        },
+        "ingress": {
+          "unique": 243
+        },
+        "steps": {
+          "11": 13,
+          "6": 16,
+          "5": 30,
+          "13": 7,
+          "15": 9,
+          "7": 15,
+          "4": 17,
+          "1": 27,
+          "8": 19,
+          "2": 27,
+          "3": 17,
+          "16": 4,
+          "10": 7,
+          "14": 4,
+          "12": 10,
+          "17": 4,
+          "9": 17
+        },
+        "walk_agrees": 95,
+        "all_agree": 1,
+        "all_proven": 1,
+        "native_1mm": 18,
+        "proof_by_source": {
+          "ordinary": 1
+        },
+        "proof_by_shape": {
+          "collinear": 1
+        },
+        "ingress_by_shape": {
+          "noncollinear": 213,
+          "unique": 28,
+          "collinear": 2
+        }
+      }
+    },
+    "ddp": {
+      "replay": {
+        "counts": {
+          "directions": 212,
+          "ticks": 6722,
+          "commands": 4314,
+          "used": 131,
+          "short": 22
+        },
+        "terminal": {
+          "complete": 107,
+          "turn": 22,
+          "no_support": 61
+        },
+        "donors": 135,
+        "walks": 83,
+        "repeat": 55,
+        "all": {
+          "n": 190,
+          "median": [
+            3.091,
+            1.647
+          ],
+          "p90": [
+            9.567,
+            6.253
+          ],
+          "3": {
+            "raw": 91,
+            "mapped": 131,
+            "gain": 40,
+            "loss": 0
+          },
+          "5": {
+            "raw": 141,
+            "mapped": 165,
+            "gain": 26,
+            "loss": 2
+          }
+        },
+        "complete": {
+          "n": 107,
+          "median": [
+            2.691,
+            1.014
+          ],
+          "p90": [
+            9.523,
+            3.967
+          ],
+          "3": {
+            "raw": 54,
+            "mapped": 90,
+            "gain": 36,
+            "loss": 0
+          },
+          "5": {
+            "raw": 79,
+            "mapped": 103,
+            "gain": 24,
+            "loss": 0
+          }
+        }
+      },
+      "all": {
+        "n": 0,
+        "full": {},
+        "walk": {},
+        "overlap": {},
+        "ingress": {},
+        "steps": {},
+        "walk_agrees": 0,
+        "all_agree": 0,
+        "all_proven": 0,
+        "native_1mm": 0,
+        "proof_by_source": {},
+        "proof_by_shape": {},
+        "ingress_by_shape": {}
+      },
+      "initial": {
+        "n": 0,
+        "full": {},
+        "walk": {},
+        "overlap": {},
+        "ingress": {},
+        "steps": {},
+        "walk_agrees": 0,
+        "all_agree": 0,
+        "all_proven": 0,
+        "native_1mm": 0,
+        "proof_by_source": {},
+        "proof_by_shape": {},
+        "ingress_by_shape": {}
+      },
+      "later": {
+        "n": 0,
+        "full": {},
+        "walk": {},
+        "overlap": {},
+        "ingress": {},
+        "steps": {},
+        "walk_agrees": 0,
+        "all_agree": 0,
+        "all_proven": 0,
+        "native_1mm": 0,
+        "proof_by_source": {},
+        "proof_by_shape": {},
+        "ingress_by_shape": {}
+      }
+    }
+  },
+  "pool": 1805,
+  "unique": 355,
+  "walks": 132
+}

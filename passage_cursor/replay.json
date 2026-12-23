@@ -1,0 +1,1310 @@
+{
+  "source": {
+    "PLAN.md": "489caac09dbf2e4f30b940838b4c1db83c5a610f99994191e107c8b375884a7e",
+    "__init__.py": "3e1cab62731d55440fb1865c5bcdc72559af2f2019086ece48e3c201d05fc7ef",
+    "motion.py": "ce5b2fb05b53ed2ede86054566696837a4b244c6176547b815d361d77c860cd3",
+    "replay.py": "664865698eb82a26151b154a7a531af89c4e591d73b71870fbb241d90a88fe14",
+    "../station_candidates/local.py": "e0404b1da180a345c2bf327cefc0e983db3a8e37e88859e899fcc38b9d70536e",
+    "../station_candidates/audit.py": "7240c93b454c3f85a4f07f7a1e3b9a7a7a76a07a8910420226a0914ad1293e85",
+    "../station_candidates/aggregate.json": "9b9b73a9628a0276ca4ccbfe2c07ec1591f3daca4bde561ee6ed7013042a66bf",
+    "../station_passages/graph.py": "546a9ea1bf2b801777bca9baefed4f5471134b790fe2df0c6b9789164ae62ced",
+    "../arc_match/transfer.py": "bde46fbdbdad92c9b99024f64257dc612ee8e12372735a61a715123132f7fee2",
+    "../arc_match/transfer.json": "6dff09bc9d730baed88216cd0da6cd3f96d622732212d03af63fbdfbc5af0615",
+    "../signal_sequence/prepare.py": "db6d567e3a57c270d36675032a6a31d9c8d198e0dec9f08d353fb37751c4506f"
+  },
+  "primary": "both",
+  "unique": 355,
+  "sites": {
+    "gangnam": {
+      "groups": {
+        "all": {
+          "old": {
+            "terminal": {
+              "ambiguous": 598,
+              "no_support": 348,
+              "complete": 308,
+              "turn": 44
+            },
+            "commands": 6575,
+            "used": 603,
+            "retained": 308,
+            "new_complete": 0,
+            "lost_complete": 0,
+            "scores": {
+              "n": 1298,
+              "median": [
+                1.507,
+                1.507
+              ],
+              "p90": [
+                2.632,
+                2.632
+              ],
+              "3": {
+                "raw": 1224,
+                "mapped": 1224,
+                "gain": 0,
+                "loss": 0
+              },
+              "5": {
+                "raw": 1277,
+                "mapped": 1277,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          },
+          "strict": {
+            "terminal": {
+              "ambiguous": 601,
+              "no_support": 348,
+              "complete": 305,
+              "turn": 44
+            },
+            "commands": 6572,
+            "used": 603,
+            "retained": 305,
+            "new_complete": 0,
+            "lost_complete": 3,
+            "scores": {
+              "n": 1298,
+              "median": [
+                1.507,
+                1.507
+              ],
+              "p90": [
+                2.632,
+                2.632
+              ],
+              "3": {
+                "raw": 1224,
+                "mapped": 1224,
+                "gain": 0,
+                "loss": 0
+              },
+              "5": {
+                "raw": 1277,
+                "mapped": 1277,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          },
+          "memory": {
+            "terminal": {
+              "complete": 514,
+              "turn": 71,
+              "no_support": 351,
+              "ambiguous": 361,
+              "fork": 1
+            },
+            "commands": 8882,
+            "used": 603,
+            "retained": 305,
+            "new_complete": 209,
+            "lost_complete": 3,
+            "scores": {
+              "n": 1298,
+              "median": [
+                1.507,
+                1.47
+              ],
+              "p90": [
+                2.632,
+                2.51
+              ],
+              "3": {
+                "raw": 1224,
+                "mapped": 1229,
+                "gain": 5,
+                "loss": 0
+              },
+              "5": {
+                "raw": 1277,
+                "mapped": 1277,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          },
+          "common": {
+            "terminal": {
+              "ambiguous": 370,
+              "disagree": 75,
+              "no_support": 439,
+              "complete": 364,
+              "turn": 50
+            },
+            "commands": 7611,
+            "used": 727,
+            "retained": 308,
+            "new_complete": 56,
+            "lost_complete": 0,
+            "scores": {
+              "n": 1298,
+              "median": [
+                1.507,
+                1.492
+              ],
+              "p90": [
+                2.632,
+                2.577
+              ],
+              "3": {
+                "raw": 1224,
+                "mapped": 1229,
+                "gain": 10,
+                "loss": 5
+              },
+              "5": {
+                "raw": 1277,
+                "mapped": 1277,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          },
+          "both": {
+            "terminal": {
+              "complete": 568,
+              "turn": 76,
+              "no_support": 438,
+              "ambiguous": 140,
+              "disagree": 75,
+              "fork": 1
+            },
+            "commands": 9839,
+            "used": 727,
+            "retained": 308,
+            "new_complete": 260,
+            "lost_complete": 0,
+            "scores": {
+              "n": 1298,
+              "median": [
+                1.507,
+                1.431
+              ],
+              "p90": [
+                2.632,
+                2.386
+              ],
+              "3": {
+                "raw": 1224,
+                "mapped": 1232,
+                "gain": 13,
+                "loss": 5
+              },
+              "5": {
+                "raw": 1277,
+                "mapped": 1277,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          }
+        },
+        "later": {
+          "old": {
+            "terminal": {
+              "ambiguous": 243
+            },
+            "commands": 1603,
+            "used": 243,
+            "retained": 0,
+            "new_complete": 0,
+            "lost_complete": 0,
+            "scores": {
+              "n": 243,
+              "median": [
+                1.244,
+                1.244
+              ],
+              "p90": [
+                2.751,
+                2.751
+              ],
+              "3": {
+                "raw": 237,
+                "mapped": 237,
+                "gain": 0,
+                "loss": 0
+              },
+              "5": {
+                "raw": 242,
+                "mapped": 242,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          },
+          "strict": {
+            "terminal": {
+              "ambiguous": 243
+            },
+            "commands": 1603,
+            "used": 243,
+            "retained": 0,
+            "new_complete": 0,
+            "lost_complete": 0,
+            "scores": {
+              "n": 243,
+              "median": [
+                1.244,
+                1.244
+              ],
+              "p90": [
+                2.751,
+                2.751
+              ],
+              "3": {
+                "raw": 237,
+                "mapped": 237,
+                "gain": 0,
+                "loss": 0
+              },
+              "5": {
+                "raw": 242,
+                "mapped": 242,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          },
+          "memory": {
+            "terminal": {
+              "complete": 209,
+              "turn": 27,
+              "ambiguous": 3,
+              "fork": 1,
+              "no_support": 3
+            },
+            "commands": 3913,
+            "used": 243,
+            "retained": 0,
+            "new_complete": 209,
+            "lost_complete": 0,
+            "scores": {
+              "n": 243,
+              "median": [
+                1.244,
+                0.828
+              ],
+              "p90": [
+                2.751,
+                1.96
+              ],
+              "3": {
+                "raw": 237,
+                "mapped": 242,
+                "gain": 5,
+                "loss": 0
+              },
+              "5": {
+                "raw": 242,
+                "mapped": 242,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          },
+          "common": {
+            "terminal": {
+              "ambiguous": 211,
+              "disagree": 11,
+              "complete": 18,
+              "no_support": 2,
+              "turn": 1
+            },
+            "commands": 1777,
+            "used": 243,
+            "retained": 0,
+            "new_complete": 18,
+            "lost_complete": 0,
+            "scores": {
+              "n": 243,
+              "median": [
+                1.244,
+                1.215
+              ],
+              "p90": [
+                2.751,
+                2.689
+              ],
+              "3": {
+                "raw": 237,
+                "mapped": 239,
+                "gain": 2,
+                "loss": 0
+              },
+              "5": {
+                "raw": 242,
+                "mapped": 242,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          },
+          "both": {
+            "terminal": {
+              "complete": 211,
+              "turn": 27,
+              "disagree": 1,
+              "fork": 1,
+              "no_support": 3
+            },
+            "commands": 3917,
+            "used": 243,
+            "retained": 0,
+            "new_complete": 211,
+            "lost_complete": 0,
+            "scores": {
+              "n": 243,
+              "median": [
+                1.244,
+                0.828
+              ],
+              "p90": [
+                2.751,
+                1.96
+              ],
+              "3": {
+                "raw": 237,
+                "mapped": 242,
+                "gain": 5,
+                "loss": 0
+              },
+              "5": {
+                "raw": 242,
+                "mapped": 242,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          }
+        },
+        "ambiguous": {
+          "old": {
+            "terminal": {
+              "ambiguous": 598
+            },
+            "commands": 1603,
+            "used": 243,
+            "retained": 0,
+            "new_complete": 0,
+            "lost_complete": 0,
+            "scores": {
+              "n": 598,
+              "median": [
+                1.507,
+                1.507
+              ],
+              "p90": [
+                2.926,
+                2.926
+              ],
+              "3": {
+                "raw": 552,
+                "mapped": 552,
+                "gain": 0,
+                "loss": 0
+              },
+              "5": {
+                "raw": 590,
+                "mapped": 590,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          },
+          "strict": {
+            "terminal": {
+              "ambiguous": 598
+            },
+            "commands": 1603,
+            "used": 243,
+            "retained": 0,
+            "new_complete": 0,
+            "lost_complete": 0,
+            "scores": {
+              "n": 598,
+              "median": [
+                1.507,
+                1.507
+              ],
+              "p90": [
+                2.926,
+                2.926
+              ],
+              "3": {
+                "raw": 552,
+                "mapped": 552,
+                "gain": 0,
+                "loss": 0
+              },
+              "5": {
+                "raw": 590,
+                "mapped": 590,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          },
+          "memory": {
+            "terminal": {
+              "complete": 209,
+              "turn": 27,
+              "ambiguous": 358,
+              "fork": 1,
+              "no_support": 3
+            },
+            "commands": 3913,
+            "used": 243,
+            "retained": 0,
+            "new_complete": 209,
+            "lost_complete": 0,
+            "scores": {
+              "n": 598,
+              "median": [
+                1.507,
+                1.42
+              ],
+              "p90": [
+                2.926,
+                2.632
+              ],
+              "3": {
+                "raw": 552,
+                "mapped": 557,
+                "gain": 5,
+                "loss": 0
+              },
+              "5": {
+                "raw": 590,
+                "mapped": 590,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          },
+          "common": {
+            "terminal": {
+              "ambiguous": 370,
+              "disagree": 75,
+              "no_support": 91,
+              "complete": 56,
+              "turn": 6
+            },
+            "commands": 2639,
+            "used": 367,
+            "retained": 0,
+            "new_complete": 56,
+            "lost_complete": 0,
+            "scores": {
+              "n": 598,
+              "median": [
+                1.507,
+                1.435
+              ],
+              "p90": [
+                2.926,
+                2.818
+              ],
+              "3": {
+                "raw": 552,
+                "mapped": 557,
+                "gain": 10,
+                "loss": 5
+              },
+              "5": {
+                "raw": 590,
+                "mapped": 590,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          },
+          "both": {
+            "terminal": {
+              "complete": 260,
+              "turn": 32,
+              "no_support": 90,
+              "ambiguous": 140,
+              "disagree": 75,
+              "fork": 1
+            },
+            "commands": 4867,
+            "used": 367,
+            "retained": 0,
+            "new_complete": 260,
+            "lost_complete": 0,
+            "scores": {
+              "n": 598,
+              "median": [
+                1.507,
+                1.286
+              ],
+              "p90": [
+                2.926,
+                2.528
+              ],
+              "3": {
+                "raw": 552,
+                "mapped": 560,
+                "gain": 13,
+                "loss": 5
+              },
+              "5": {
+                "raw": 590,
+                "mapped": 590,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          }
+        },
+        "other": {
+          "old": {
+            "terminal": {
+              "no_support": 348,
+              "complete": 308,
+              "turn": 44
+            },
+            "commands": 4972,
+            "used": 360,
+            "retained": 308,
+            "new_complete": 0,
+            "lost_complete": 0,
+            "scores": {
+              "n": 700,
+              "median": [
+                1.515,
+                1.515
+              ],
+              "p90": [
+                2.186,
+                2.186
+              ],
+              "3": {
+                "raw": 672,
+                "mapped": 672,
+                "gain": 0,
+                "loss": 0
+              },
+              "5": {
+                "raw": 687,
+                "mapped": 687,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          },
+          "strict": {
+            "terminal": {
+              "no_support": 348,
+              "complete": 305,
+              "turn": 44,
+              "ambiguous": 3
+            },
+            "commands": 4969,
+            "used": 360,
+            "retained": 305,
+            "new_complete": 0,
+            "lost_complete": 3,
+            "scores": {
+              "n": 700,
+              "median": [
+                1.515,
+                1.515
+              ],
+              "p90": [
+                2.186,
+                2.186
+              ],
+              "3": {
+                "raw": 672,
+                "mapped": 672,
+                "gain": 0,
+                "loss": 0
+              },
+              "5": {
+                "raw": 687,
+                "mapped": 687,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          },
+          "memory": {
+            "terminal": {
+              "no_support": 348,
+              "complete": 305,
+              "turn": 44,
+              "ambiguous": 3
+            },
+            "commands": 4969,
+            "used": 360,
+            "retained": 305,
+            "new_complete": 0,
+            "lost_complete": 3,
+            "scores": {
+              "n": 700,
+              "median": [
+                1.515,
+                1.515
+              ],
+              "p90": [
+                2.186,
+                2.186
+              ],
+              "3": {
+                "raw": 672,
+                "mapped": 672,
+                "gain": 0,
+                "loss": 0
+              },
+              "5": {
+                "raw": 687,
+                "mapped": 687,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          },
+          "common": {
+            "terminal": {
+              "no_support": 348,
+              "complete": 308,
+              "turn": 44
+            },
+            "commands": 4972,
+            "used": 360,
+            "retained": 308,
+            "new_complete": 0,
+            "lost_complete": 0,
+            "scores": {
+              "n": 700,
+              "median": [
+                1.515,
+                1.515
+              ],
+              "p90": [
+                2.186,
+                2.186
+              ],
+              "3": {
+                "raw": 672,
+                "mapped": 672,
+                "gain": 0,
+                "loss": 0
+              },
+              "5": {
+                "raw": 687,
+                "mapped": 687,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          },
+          "both": {
+            "terminal": {
+              "no_support": 348,
+              "complete": 308,
+              "turn": 44
+            },
+            "commands": 4972,
+            "used": 360,
+            "retained": 308,
+            "new_complete": 0,
+            "lost_complete": 0,
+            "scores": {
+              "n": 700,
+              "median": [
+                1.515,
+                1.515
+              ],
+              "p90": [
+                2.186,
+                2.186
+              ],
+              "3": {
+                "raw": 672,
+                "mapped": 672,
+                "gain": 0,
+                "loss": 0
+              },
+              "5": {
+                "raw": 687,
+                "mapped": 687,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          }
+        },
+        "initial": {
+          "old": {
+            "terminal": {
+              "ambiguous": 355
+            },
+            "commands": 0,
+            "used": 0,
+            "retained": 0,
+            "new_complete": 0,
+            "lost_complete": 0,
+            "scores": {
+              "n": 355,
+              "median": [
+                1.595,
+                1.595
+              ],
+              "p90": [
+                3.066,
+                3.066
+              ],
+              "3": {
+                "raw": 315,
+                "mapped": 315,
+                "gain": 0,
+                "loss": 0
+              },
+              "5": {
+                "raw": 348,
+                "mapped": 348,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          },
+          "strict": {
+            "terminal": {
+              "ambiguous": 355
+            },
+            "commands": 0,
+            "used": 0,
+            "retained": 0,
+            "new_complete": 0,
+            "lost_complete": 0,
+            "scores": {
+              "n": 355,
+              "median": [
+                1.595,
+                1.595
+              ],
+              "p90": [
+                3.066,
+                3.066
+              ],
+              "3": {
+                "raw": 315,
+                "mapped": 315,
+                "gain": 0,
+                "loss": 0
+              },
+              "5": {
+                "raw": 348,
+                "mapped": 348,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          },
+          "memory": {
+            "terminal": {
+              "ambiguous": 355
+            },
+            "commands": 0,
+            "used": 0,
+            "retained": 0,
+            "new_complete": 0,
+            "lost_complete": 0,
+            "scores": {
+              "n": 355,
+              "median": [
+                1.595,
+                1.595
+              ],
+              "p90": [
+                3.066,
+                3.066
+              ],
+              "3": {
+                "raw": 315,
+                "mapped": 315,
+                "gain": 0,
+                "loss": 0
+              },
+              "5": {
+                "raw": 348,
+                "mapped": 348,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          },
+          "common": {
+            "terminal": {
+              "no_support": 89,
+              "ambiguous": 159,
+              "disagree": 64,
+              "turn": 5,
+              "complete": 38
+            },
+            "commands": 862,
+            "used": 124,
+            "retained": 0,
+            "new_complete": 38,
+            "lost_complete": 0,
+            "scores": {
+              "n": 355,
+              "median": [
+                1.595,
+                1.507
+              ],
+              "p90": [
+                3.066,
+                3.042
+              ],
+              "3": {
+                "raw": 315,
+                "mapped": 318,
+                "gain": 8,
+                "loss": 5
+              },
+              "5": {
+                "raw": 348,
+                "mapped": 348,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          },
+          "both": {
+            "terminal": {
+              "no_support": 87,
+              "ambiguous": 140,
+              "disagree": 74,
+              "complete": 49,
+              "turn": 5
+            },
+            "commands": 950,
+            "used": 124,
+            "retained": 0,
+            "new_complete": 49,
+            "lost_complete": 0,
+            "scores": {
+              "n": 355,
+              "median": [
+                1.595,
+                1.507
+              ],
+              "p90": [
+                3.066,
+                3.042
+              ],
+              "3": {
+                "raw": 315,
+                "mapped": 318,
+                "gain": 8,
+                "loss": 5
+              },
+              "5": {
+                "raw": 348,
+                "mapped": 348,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          }
+        }
+      },
+      "boundaries": {
+        "facility_edges": 102,
+        "facility_attempts": 204,
+        "facility_other_options": 0,
+        "gate_edges": 36,
+        "gate_attempts": 72,
+        "gate_other_options": 0,
+        "gate_midpoints": 36
+      },
+      "donors": 254,
+      "prefix": 1298
+    },
+    "ddp": {
+      "groups": {
+        "all": {
+          "old": {
+            "terminal": {
+              "complete": 107,
+              "turn": 22,
+              "no_support": 61
+            },
+            "commands": 4314,
+            "used": 131,
+            "retained": 107,
+            "new_complete": 0,
+            "lost_complete": 0,
+            "scores": {
+              "n": 190,
+              "median": [
+                1.647,
+                1.647
+              ],
+              "p90": [
+                6.253,
+                6.253
+              ],
+              "3": {
+                "raw": 131,
+                "mapped": 131,
+                "gain": 0,
+                "loss": 0
+              },
+              "5": {
+                "raw": 165,
+                "mapped": 165,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          },
+          "strict": {
+            "terminal": {
+              "complete": 106,
+              "turn": 22,
+              "no_support": 60,
+              "boundary": 2
+            },
+            "commands": 4313,
+            "used": 131,
+            "retained": 106,
+            "new_complete": 0,
+            "lost_complete": 1,
+            "scores": {
+              "n": 190,
+              "median": [
+                1.647,
+                1.647
+              ],
+              "p90": [
+                6.253,
+                6.253
+              ],
+              "3": {
+                "raw": 131,
+                "mapped": 131,
+                "gain": 0,
+                "loss": 0
+              },
+              "5": {
+                "raw": 165,
+                "mapped": 165,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          },
+          "memory": {
+            "terminal": {
+              "complete": 106,
+              "turn": 22,
+              "no_support": 60,
+              "boundary": 2
+            },
+            "commands": 4313,
+            "used": 131,
+            "retained": 106,
+            "new_complete": 0,
+            "lost_complete": 1,
+            "scores": {
+              "n": 190,
+              "median": [
+                1.647,
+                1.647
+              ],
+              "p90": [
+                6.253,
+                6.253
+              ],
+              "3": {
+                "raw": 131,
+                "mapped": 131,
+                "gain": 0,
+                "loss": 0
+              },
+              "5": {
+                "raw": 165,
+                "mapped": 165,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          },
+          "common": {
+            "terminal": {
+              "complete": 106,
+              "turn": 22,
+              "no_support": 60,
+              "boundary": 2
+            },
+            "commands": 4313,
+            "used": 131,
+            "retained": 106,
+            "new_complete": 0,
+            "lost_complete": 1,
+            "scores": {
+              "n": 190,
+              "median": [
+                1.647,
+                1.647
+              ],
+              "p90": [
+                6.253,
+                6.253
+              ],
+              "3": {
+                "raw": 131,
+                "mapped": 131,
+                "gain": 0,
+                "loss": 0
+              },
+              "5": {
+                "raw": 165,
+                "mapped": 165,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          },
+          "both": {
+            "terminal": {
+              "complete": 106,
+              "turn": 22,
+              "no_support": 60,
+              "boundary": 2
+            },
+            "commands": 4313,
+            "used": 131,
+            "retained": 106,
+            "new_complete": 0,
+            "lost_complete": 1,
+            "scores": {
+              "n": 190,
+              "median": [
+                1.647,
+                1.647
+              ],
+              "p90": [
+                6.253,
+                6.253
+              ],
+              "3": {
+                "raw": 131,
+                "mapped": 131,
+                "gain": 0,
+                "loss": 0
+              },
+              "5": {
+                "raw": 165,
+                "mapped": 165,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          }
+        },
+        "other": {
+          "old": {
+            "terminal": {
+              "complete": 107,
+              "turn": 22,
+              "no_support": 61
+            },
+            "commands": 4314,
+            "used": 131,
+            "retained": 107,
+            "new_complete": 0,
+            "lost_complete": 0,
+            "scores": {
+              "n": 190,
+              "median": [
+                1.647,
+                1.647
+              ],
+              "p90": [
+                6.253,
+                6.253
+              ],
+              "3": {
+                "raw": 131,
+                "mapped": 131,
+                "gain": 0,
+                "loss": 0
+              },
+              "5": {
+                "raw": 165,
+                "mapped": 165,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          },
+          "strict": {
+            "terminal": {
+              "complete": 106,
+              "turn": 22,
+              "no_support": 60,
+              "boundary": 2
+            },
+            "commands": 4313,
+            "used": 131,
+            "retained": 106,
+            "new_complete": 0,
+            "lost_complete": 1,
+            "scores": {
+              "n": 190,
+              "median": [
+                1.647,
+                1.647
+              ],
+              "p90": [
+                6.253,
+                6.253
+              ],
+              "3": {
+                "raw": 131,
+                "mapped": 131,
+                "gain": 0,
+                "loss": 0
+              },
+              "5": {
+                "raw": 165,
+                "mapped": 165,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          },
+          "memory": {
+            "terminal": {
+              "complete": 106,
+              "turn": 22,
+              "no_support": 60,
+              "boundary": 2
+            },
+            "commands": 4313,
+            "used": 131,
+            "retained": 106,
+            "new_complete": 0,
+            "lost_complete": 1,
+            "scores": {
+              "n": 190,
+              "median": [
+                1.647,
+                1.647
+              ],
+              "p90": [
+                6.253,
+                6.253
+              ],
+              "3": {
+                "raw": 131,
+                "mapped": 131,
+                "gain": 0,
+                "loss": 0
+              },
+              "5": {
+                "raw": 165,
+                "mapped": 165,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          },
+          "common": {
+            "terminal": {
+              "complete": 106,
+              "turn": 22,
+              "no_support": 60,
+              "boundary": 2
+            },
+            "commands": 4313,
+            "used": 131,
+            "retained": 106,
+            "new_complete": 0,
+            "lost_complete": 1,
+            "scores": {
+              "n": 190,
+              "median": [
+                1.647,
+                1.647
+              ],
+              "p90": [
+                6.253,
+                6.253
+              ],
+              "3": {
+                "raw": 131,
+                "mapped": 131,
+                "gain": 0,
+                "loss": 0
+              },
+              "5": {
+                "raw": 165,
+                "mapped": 165,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          },
+          "both": {
+            "terminal": {
+              "complete": 106,
+              "turn": 22,
+              "no_support": 60,
+              "boundary": 2
+            },
+            "commands": 4313,
+            "used": 131,
+            "retained": 106,
+            "new_complete": 0,
+            "lost_complete": 1,
+            "scores": {
+              "n": 190,
+              "median": [
+                1.647,
+                1.647
+              ],
+              "p90": [
+                6.253,
+                6.253
+              ],
+              "3": {
+                "raw": 131,
+                "mapped": 131,
+                "gain": 0,
+                "loss": 0
+              },
+              "5": {
+                "raw": 165,
+                "mapped": 165,
+                "gain": 0,
+                "loss": 0
+              }
+            }
+          }
+        }
+      },
+      "boundaries": {
+        "facility_edges": 36,
+        "facility_attempts": 72,
+        "facility_other_options": 37,
+        "gate_edges": 5,
+        "gate_attempts": 10,
+        "gate_other_options": 0,
+        "gate_midpoints": 5
+      },
+      "donors": 135,
+      "prefix": 190
+    }
+  }
+}
