@@ -1,0 +1,69 @@
+{
+  "source": {
+    "PLAN.md": "d0bda0dae3345880b7164769ba1dbe536eaa1221e1505544f4c9adfe4797c6e5",
+    "__init__.py": "0c569ed9ec162289a7202a6b41694240b60d92ea566d58b6b2b7029dbdb29da2",
+    "network.py": "3c13828e13dd9f8d629c3233af699b23542f7650ce3373967d2c07ef3823958b",
+    "fit.py": "98a764429da4a434077db112e37e4d4008ca9c792a76b01b32201f6caadfd033",
+    "../aihub71420/split.py": "dcca5a779e41c9da8dfdcf9e61e594bfc5b9bdd5f7958b15d24a0c32dcaf5939",
+    "../aihub71420/model.py": "98785d7ca5af99990b21fcff5a237159e2e64c4bd94b2c2d383cc7550a31cb22",
+    "../aihub71420/regions.py": "ccb26f3685dec6e5d20c6d7614c4cc2eeeab9492fdbd29ecb2e605b376b86395",
+    "../aihub71420/station_metrics.json": "eaa4a263e068283d0a76b1ef7206debaab26f12d5cbbbcbf6d6499e6ce34c23f"
+  },
+  "split": {
+    "train": 137833,
+    "val": 24237,
+    "test": 39078,
+    "drop_train": 0,
+    "drop_val": 0,
+    "slots": 384,
+    "used": 134265,
+    "basis": 130,
+    "points": 894
+  },
+  "validation": {
+    "plain3": {
+      "zone": 15940,
+      "3m": 10496,
+      "5m": 14101,
+      "n": 24237,
+      "missing": 312
+    },
+    "plain7": {
+      "zone": 15294,
+      "3m": 9502,
+      "5m": 12975,
+      "n": 24237,
+      "missing": 312
+    },
+    "plain14": {
+      "zone": 15328,
+      "3m": 10179,
+      "5m": 13585,
+      "n": 24237,
+      "missing": 312
+    },
+    "noise3": {
+      "zone": 13286,
+      "3m": 9369,
+      "5m": 12437,
+      "n": 24237,
+      "missing": 312
+    },
+    "noise7": {
+      "zone": 11887,
+      "3m": 8991,
+      "5m": 11363,
+      "n": 24237,
+      "missing": 312
+    },
+    "noise14": {
+      "zone": 12712,
+      "3m": 9531,
+      "5m": 12103,
+      "n": 24237,
+      "missing": 312
+    }
+  },
+  "choice": "plain3",
+  "weights": "bf3f07e02b8315f1c65fdd2e713ecadaf83c157a8c8af835bba6fd448d843919"
+}

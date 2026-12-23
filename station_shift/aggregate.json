@@ -1,0 +1,587 @@
+{
+  "source": {
+    "diagnose.py": "71c0a16ee22b79de2fd1cd9a69e924e38d488e7835e366e044135443b745014b",
+    "../station_radius/assess.py": "2517978308d3e58177c51df27f7d43210e80b8c4407f36a56b4e9cf8f6d62d98",
+    "../station_radius/fit.py": "98a764429da4a434077db112e37e4d4008ca9c792a76b01b32201f6caadfd033",
+    "../station_radius/network.py": "3c13828e13dd9f8d629c3233af699b23542f7650ce3373967d2c07ef3823958b",
+    "../station_radius/ddp-comparison.json": "82d20a71a3bc36b5ba41bed6ca73894a78f0e67d9f00cb97d1e4eb680dcd0388",
+    "../station_radius/gangnam-comparison.json": "d642fb34ded46d07849836a130b68fa81870e3f6ff009a2d1b4c37b73de6bc40",
+    "../aihub71420/station_metrics.json": "eaa4a263e068283d0a76b1ef7206debaab26f12d5cbbbcbf6d6499e6ce34c23f"
+  },
+  "sites": {
+    "gangnam": {
+      "groups": {
+        "day": {
+          "zone_absent": {
+            "n": 0,
+            "before": {
+              "missing": 0,
+              "wrong_zone": 0,
+              "far": 0,
+              "hit": 0,
+              "near": 0
+            },
+            "after": {
+              "missing": 0,
+              "wrong_zone": 0,
+              "far": 0,
+              "hit": 0,
+              "near": 0
+            },
+            "gained": 0,
+            "lost": 0
+          },
+          "beyond_5m": {
+            "n": 0,
+            "before": {
+              "missing": 0,
+              "wrong_zone": 0,
+              "far": 0,
+              "hit": 0,
+              "near": 0
+            },
+            "after": {
+              "missing": 0,
+              "wrong_zone": 0,
+              "far": 0,
+              "hit": 0,
+              "near": 0
+            },
+            "gained": 0,
+            "lost": 0
+          },
+          "within_5m": {
+            "n": 0,
+            "before": {
+              "missing": 0,
+              "wrong_zone": 0,
+              "far": 0,
+              "hit": 0,
+              "near": 0
+            },
+            "after": {
+              "missing": 0,
+              "wrong_zone": 0,
+              "far": 0,
+              "hit": 0,
+              "near": 0
+            },
+            "gained": 0,
+            "lost": 0
+          },
+          "exact": {
+            "n": 39078,
+            "before": {
+              "missing": 221,
+              "wrong_zone": 22930,
+              "far": 1098,
+              "hit": 14829,
+              "near": 9654
+            },
+            "after": {
+              "missing": 220,
+              "wrong_zone": 15724,
+              "far": 1525,
+              "hit": 21609,
+              "near": 15531
+            },
+            "gained": 8428,
+            "lost": 1648
+          },
+          "all": {
+            "n": 39078,
+            "before": {
+              "missing": 221,
+              "wrong_zone": 22930,
+              "far": 1098,
+              "hit": 14829,
+              "near": 9654
+            },
+            "after": {
+              "missing": 220,
+              "wrong_zone": 15724,
+              "far": 1525,
+              "hit": 21609,
+              "near": 15531
+            },
+            "gained": 8428,
+            "lost": 1648
+          }
+        },
+        "device": {
+          "zone_absent": {
+            "n": 0,
+            "before": {
+              "missing": 0,
+              "wrong_zone": 0,
+              "far": 0,
+              "hit": 0,
+              "near": 0
+            },
+            "after": {
+              "missing": 0,
+              "wrong_zone": 0,
+              "far": 0,
+              "hit": 0,
+              "near": 0
+            },
+            "gained": 0,
+            "lost": 0
+          },
+          "beyond_5m": {
+            "n": 0,
+            "before": {
+              "missing": 0,
+              "wrong_zone": 0,
+              "far": 0,
+              "hit": 0,
+              "near": 0
+            },
+            "after": {
+              "missing": 0,
+              "wrong_zone": 0,
+              "far": 0,
+              "hit": 0,
+              "near": 0
+            },
+            "gained": 0,
+            "lost": 0
+          },
+          "within_5m": {
+            "n": 0,
+            "before": {
+              "missing": 0,
+              "wrong_zone": 0,
+              "far": 0,
+              "hit": 0,
+              "near": 0
+            },
+            "after": {
+              "missing": 0,
+              "wrong_zone": 0,
+              "far": 0,
+              "hit": 0,
+              "near": 0
+            },
+            "gained": 0,
+            "lost": 0
+          },
+          "exact": {
+            "n": 21310,
+            "before": {
+              "missing": 62,
+              "wrong_zone": 17928,
+              "far": 805,
+              "hit": 2515,
+              "near": 1723
+            },
+            "after": {
+              "missing": 62,
+              "wrong_zone": 16232,
+              "far": 489,
+              "hit": 4527,
+              "near": 3186
+            },
+            "gained": 2591,
+            "lost": 579
+          },
+          "all": {
+            "n": 21310,
+            "before": {
+              "missing": 62,
+              "wrong_zone": 17928,
+              "far": 805,
+              "hit": 2515,
+              "near": 1723
+            },
+            "after": {
+              "missing": 62,
+              "wrong_zone": 16232,
+              "far": 489,
+              "hit": 4527,
+              "near": 3186
+            },
+            "gained": 2591,
+            "lost": 579
+          }
+        }
+      },
+      "matched": {
+        "common_test_points": {
+          "points": 318,
+          "day": {
+            "scans": 16250,
+            "old_5m_pct": 43.43014,
+            "new_5m_pct": 61.95151,
+            "new_zone_pct": 66.79692
+          },
+          "device": {
+            "scans": 21310,
+            "old_5m_pct": 21.13444,
+            "new_5m_pct": 29.38993,
+            "new_zone_pct": 31.41989
+          }
+        },
+        "common_test_and_train_points": {
+          "points": 318,
+          "day": {
+            "scans": 16250,
+            "old_5m_pct": 43.43014,
+            "new_5m_pct": 61.95151,
+            "new_zone_pct": 66.79692
+          },
+          "device": {
+            "scans": 21310,
+            "old_5m_pct": 21.13444,
+            "new_5m_pct": 29.38993,
+            "new_zone_pct": 31.41989
+          }
+        },
+        "same_point_training_radio": {
+          "points": 318,
+          "day": {
+            "scans": 16250,
+            "valid": 16060,
+            "mean_cosine": 0.805046
+          },
+          "device": {
+            "scans": 21310,
+            "valid": 21248,
+            "mean_cosine": 0.75545
+          },
+          "lower_in_device": 122
+        },
+        "shared_test_scans": {
+          "all_shared": 12442,
+          "exact_in_both": 12442,
+          "points": 247,
+          "day": {
+            "n": 12442,
+            "before": {
+              "missing": 56,
+              "wrong_zone": 9989,
+              "far": 252,
+              "hit": 2145,
+              "near": 1714
+            },
+            "after": {
+              "missing": 56,
+              "wrong_zone": 5261,
+              "far": 752,
+              "hit": 6373,
+              "near": 4297
+            },
+            "gained": 4533,
+            "lost": 305
+          },
+          "device": {
+            "n": 12442,
+            "before": {
+              "missing": 56,
+              "wrong_zone": 10417,
+              "far": 306,
+              "hit": 1663,
+              "near": 1309
+            },
+            "after": {
+              "missing": 56,
+              "wrong_zone": 8546,
+              "far": 370,
+              "hit": 3470,
+              "near": 2606
+            },
+            "gained": 2027,
+            "lost": 220
+          }
+        }
+      }
+    },
+    "ddp": {
+      "groups": {
+        "day": {
+          "zone_absent": {
+            "n": 0,
+            "before": {
+              "missing": 0,
+              "wrong_zone": 0,
+              "far": 0,
+              "hit": 0,
+              "near": 0
+            },
+            "after": {
+              "missing": 0,
+              "wrong_zone": 0,
+              "far": 0,
+              "hit": 0,
+              "near": 0
+            },
+            "gained": 0,
+            "lost": 0
+          },
+          "beyond_5m": {
+            "n": 0,
+            "before": {
+              "missing": 0,
+              "wrong_zone": 0,
+              "far": 0,
+              "hit": 0,
+              "near": 0
+            },
+            "after": {
+              "missing": 0,
+              "wrong_zone": 0,
+              "far": 0,
+              "hit": 0,
+              "near": 0
+            },
+            "gained": 0,
+            "lost": 0
+          },
+          "within_5m": {
+            "n": 0,
+            "before": {
+              "missing": 0,
+              "wrong_zone": 0,
+              "far": 0,
+              "hit": 0,
+              "near": 0
+            },
+            "after": {
+              "missing": 0,
+              "wrong_zone": 0,
+              "far": 0,
+              "hit": 0,
+              "near": 0
+            },
+            "gained": 0,
+            "lost": 0
+          },
+          "exact": {
+            "n": 55169,
+            "before": {
+              "missing": 947,
+              "wrong_zone": 29720,
+              "far": 8549,
+              "hit": 15953,
+              "near": 8051
+            },
+            "after": {
+              "missing": 947,
+              "wrong_zone": 26037,
+              "far": 7109,
+              "hit": 21076,
+              "near": 11942
+            },
+            "gained": 7225,
+            "lost": 2102
+          },
+          "all": {
+            "n": 55169,
+            "before": {
+              "missing": 947,
+              "wrong_zone": 29720,
+              "far": 8549,
+              "hit": 15953,
+              "near": 8051
+            },
+            "after": {
+              "missing": 947,
+              "wrong_zone": 26037,
+              "far": 7109,
+              "hit": 21076,
+              "near": 11942
+            },
+            "gained": 7225,
+            "lost": 2102
+          }
+        },
+        "device": {
+          "zone_absent": {
+            "n": 22678,
+            "before": {
+              "missing": 886,
+              "wrong_zone": 21792,
+              "far": 0,
+              "hit": 0,
+              "near": 0
+            },
+            "after": {
+              "missing": 886,
+              "wrong_zone": 21792,
+              "far": 0,
+              "hit": 0,
+              "near": 0
+            },
+            "gained": 0,
+            "lost": 0
+          },
+          "beyond_5m": {
+            "n": 10124,
+            "before": {
+              "missing": 18,
+              "wrong_zone": 10100,
+              "far": 6,
+              "hit": 0,
+              "near": 0
+            },
+            "after": {
+              "missing": 18,
+              "wrong_zone": 9889,
+              "far": 217,
+              "hit": 0,
+              "near": 0
+            },
+            "gained": 0,
+            "lost": 0
+          },
+          "within_5m": {
+            "n": 32543,
+            "before": {
+              "missing": 51,
+              "wrong_zone": 20770,
+              "far": 1027,
+              "hit": 10695,
+              "near": 5558
+            },
+            "after": {
+              "missing": 51,
+              "wrong_zone": 20935,
+              "far": 4634,
+              "hit": 6923,
+              "near": 2548
+            },
+            "gained": 632,
+            "lost": 4404
+          },
+          "exact": {
+            "n": 33234,
+            "before": {
+              "missing": 24,
+              "wrong_zone": 28840,
+              "far": 519,
+              "hit": 3851,
+              "near": 2076
+            },
+            "after": {
+              "missing": 24,
+              "wrong_zone": 29576,
+              "far": 243,
+              "hit": 3391,
+              "near": 2254
+            },
+            "gained": 409,
+            "lost": 869
+          },
+          "all": {
+            "n": 98579,
+            "before": {
+              "missing": 979,
+              "wrong_zone": 81502,
+              "far": 1552,
+              "hit": 14546,
+              "near": 7634
+            },
+            "after": {
+              "missing": 979,
+              "wrong_zone": 82192,
+              "far": 5094,
+              "hit": 10314,
+              "near": 4802
+            },
+            "gained": 1041,
+            "lost": 5273
+          }
+        }
+      },
+      "matched": {
+        "common_test_points": {
+          "points": 346,
+          "day": {
+            "scans": 38069,
+            "old_5m_pct": 43.84576,
+            "new_5m_pct": 57.1018,
+            "new_zone_pct": 79.81085
+          },
+          "device": {
+            "scans": 46380,
+            "old_5m_pct": 14.7538,
+            "new_5m_pct": 12.81528,
+            "new_zone_pct": 13.84159
+          }
+        },
+        "common_test_and_train_points": {
+          "points": 284,
+          "day": {
+            "scans": 27509,
+            "old_5m_pct": 50.48302,
+            "new_5m_pct": 64.82006,
+            "new_zone_pct": 87.2054
+          },
+          "device": {
+            "scans": 32738,
+            "old_5m_pct": 17.9747,
+            "new_5m_pct": 15.61298,
+            "new_zone_pct": 16.86334
+          }
+        },
+        "same_point_training_radio": {
+          "points": 284,
+          "day": {
+            "scans": 27509,
+            "valid": 27451,
+            "mean_cosine": 0.879642
+          },
+          "device": {
+            "scans": 32738,
+            "valid": 32718,
+            "mean_cosine": 0.774154
+          },
+          "lower_in_device": 282
+        },
+        "shared_test_scans": {
+          "all_shared": 21104,
+          "exact_in_both": 10544,
+          "points": 197,
+          "day": {
+            "n": 10544,
+            "before": {
+              "missing": 12,
+              "wrong_zone": 3448,
+              "far": 2715,
+              "hit": 4369,
+              "near": 2377
+            },
+            "after": {
+              "missing": 12,
+              "wrong_zone": 2145,
+              "far": 2182,
+              "hit": 6205,
+              "near": 3689
+            },
+            "gained": 2604,
+            "lost": 768
+          },
+          "device": {
+            "n": 10544,
+            "before": {
+              "missing": 12,
+              "wrong_zone": 6553,
+              "far": 408,
+              "hit": 3571,
+              "near": 1881
+            },
+            "after": {
+              "missing": 12,
+              "wrong_zone": 7287,
+              "far": 193,
+              "hit": 3052,
+              "near": 2010
+            },
+            "gained": 277,
+            "lost": 796
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "source": {
+    "audit.py": "424bafd81063f2432ca8424da6a1b33107782cb4f21c01c98e3cefed468b81ea",
+    "station_metrics.json": "eaa4a263e068283d0a76b1ef7206debaab26f12d5cbbbcbf6d6499e6ce34c23f",
+    "model.py": "98785d7ca5af99990b21fcff5a237159e2e64c4bd94b2c2d383cc7550a31cb22",
+    "split.py": "dcca5a779e41c9da8dfdcf9e61e594bfc5b9bdd5f7958b15d24a0c32dcaf5939",
+    "regions.py": "ccb26f3685dec6e5d20c6d7614c4cc2eeeab9492fdbd29ecb2e605b376b86395"
+  },
+  "day": {
+    "gangnam": {
+      "train": 137833,
+      "valid_train": 134265,
+      "fit": 40000,
+      "slots": 256,
+      "raw_duplicates_removed": [
+        0,
+        0
+      ],
+      "test_days": 3,
+      "test_points": 704,
+      "comparisons": {
+        "train_val": {
+          "n": 24237,
+          "invalid": 312,
+          "valid": 23925,
+          "reference_rows": 137833,
+          "same_feature": 0,
+          "same_point_possible": 0,
+          "same_zone_only_possible_without_point": 0,
+          "other_zone_required": 0,
+          "unseen_features": 23925,
+          "distinct_matching_features": 0,
+          "all_rows_matching_including_invalid": 0
+        },
+        "fit_val": {
+          "n": 24237,
+          "invalid": 312,
+          "valid": 23925,
+          "reference_rows": 40000,
+          "same_feature": 0,
+          "same_point_possible": 0,
+          "same_zone_only_possible_without_point": 0,
+          "other_zone_required": 0,
+          "unseen_features": 23925,
+          "distinct_matching_features": 0,
+          "all_rows_matching_including_invalid": 0
+        },
+        "train_test": {
+          "n": 39078,
+          "invalid": 221,
+          "valid": 38857,
+          "reference_rows": 137833,
+          "same_feature": 0,
+          "same_point_possible": 0,
+          "same_zone_only_possible_without_point": 0,
+          "other_zone_required": 0,
+          "unseen_features": 38857,
+          "distinct_matching_features": 0,
+          "all_rows_matching_including_invalid": 0
+        },
+        "fit_test": {
+          "n": 39078,
+          "invalid": 221,
+          "valid": 38857,
+          "reference_rows": 40000,
+          "same_feature": 0,
+          "same_point_possible": 0,
+          "same_zone_only_possible_without_point": 0,
+          "other_zone_required": 0,
+          "unseen_features": 38857,
+          "distinct_matching_features": 0,
+          "all_rows_matching_including_invalid": 0
+        },
+        "val_test": {
+          "n": 39078,
+          "invalid": 221,
+          "valid": 38857,
+          "reference_rows": 24237,
+          "same_feature": 0,
+          "same_point_possible": 0,
+          "same_zone_only_possible_without_point": 0,
+          "other_zone_required": 0,
+          "unseen_features": 38857,
+          "distinct_matching_features": 0,
+          "all_rows_matching_including_invalid": 2
+        }
+      },
+      "test": {
+        "n": 39078,
+        "valid": 38857,
+        "unresolved": 221,
+        "unsupported_valid": 0,
+        "valid_keys": 38836,
+        "valid_repeated_rows": 42,
+        "valid_excess_rows": 21,
+        "valid_multi_point_rows": 4,
+        "valid_multi_zone_keys": 0,
+        "valid_multi_zone_rows": 0,
+        "eligible_zone_conflict_loss": 0,
+        "upper_hits": {
+          "zone": 38857,
+          "5m": 38857,
+          "3m": 38857
+        },
+        "observed_hits": {
+          "zone": 15927,
+          "3m": 9654,
+          "5m": 14829
+        }
+      }
+    },
+    "ddp": {
+      "train": 149636,
+      "valid_train": 149425,
+      "fit": 40000,
+      "slots": 256,
+      "raw_duplicates_removed": [
+        0,
+        0
+      ],
+      "test_days": 4,
+      "test_points": 473,
+      "comparisons": {
+        "train_val": {
+          "n": 19520,
+          "invalid": 40,
+          "valid": 19480,
+          "reference_rows": 149636,
+          "same_feature": 0,
+          "same_point_possible": 0,
+          "same_zone_only_possible_without_point": 0,
+          "other_zone_required": 0,
+          "unseen_features": 19480,
+          "distinct_matching_features": 0,
+          "all_rows_matching_including_invalid": 0
+        },
+        "fit_val": {
+          "n": 19520,
+          "invalid": 40,
+          "valid": 19480,
+          "reference_rows": 40000,
+          "same_feature": 0,
+          "same_point_possible": 0,
+          "same_zone_only_possible_without_point": 0,
+          "other_zone_required": 0,
+          "unseen_features": 19480,
+          "distinct_matching_features": 0,
+          "all_rows_matching_including_invalid": 0
+        },
+        "train_test": {
+          "n": 55169,
+          "invalid": 947,
+          "valid": 54222,
+          "reference_rows": 149636,
+          "same_feature": 0,
+          "same_point_possible": 0,
+          "same_zone_only_possible_without_point": 0,
+          "other_zone_required": 0,
+          "unseen_features": 54222,
+          "distinct_matching_features": 0,
+          "all_rows_matching_including_invalid": 5
+        },
+        "fit_test": {
+          "n": 55169,
+          "invalid": 947,
+          "valid": 54222,
+          "reference_rows": 40000,
+          "same_feature": 0,
+          "same_point_possible": 0,
+          "same_zone_only_possible_without_point": 0,
+          "other_zone_required": 0,
+          "unseen_features": 54222,
+          "distinct_matching_features": 0,
+          "all_rows_matching_including_invalid": 0
+        },
+        "val_test": {
+          "n": 55169,
+          "invalid": 947,
+          "valid": 54222,
+          "reference_rows": 19520,
+          "same_feature": 0,
+          "same_point_possible": 0,
+          "same_zone_only_possible_without_point": 0,
+          "other_zone_required": 0,
+          "unseen_features": 54222,
+          "distinct_matching_features": 0,
+          "all_rows_matching_including_invalid": 0
+        }
+      },
+      "test": {
+        "n": 55169,
+        "valid": 54222,
+        "unresolved": 947,
+        "unsupported_valid": 0,
+        "valid_keys": 54171,
+        "valid_repeated_rows": 102,
+        "valid_excess_rows": 51,
+        "valid_multi_point_rows": 16,
+        "valid_multi_zone_keys": 0,
+        "valid_multi_zone_rows": 0,
+        "eligible_zone_conflict_loss": 0,
+        "upper_hits": {
+          "zone": 54222,
+          "5m": 54222,
+          "3m": 54222
+        },
+        "observed_hits": {
+          "zone": 24502,
+          "3m": 8051,
+          "5m": 15953
+        }
+      }
+    }
+  }
+}

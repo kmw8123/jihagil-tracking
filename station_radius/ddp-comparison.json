@@ -1,0 +1,564 @@
+{
+  "source": {
+    "PLAN.md": "d0bda0dae3345880b7164769ba1dbe536eaa1221e1505544f4c9adfe4797c6e5",
+    "__init__.py": "0c569ed9ec162289a7202a6b41694240b60d92ea566d58b6b2b7029dbdb29da2",
+    "network.py": "3c13828e13dd9f8d629c3233af699b23542f7650ce3373967d2c07ef3823958b",
+    "fit.py": "98a764429da4a434077db112e37e4d4008ca9c792a76b01b32201f6caadfd033",
+    "../aihub71420/split.py": "dcca5a779e41c9da8dfdcf9e61e594bfc5b9bdd5f7958b15d24a0c32dcaf5939",
+    "../aihub71420/model.py": "98785d7ca5af99990b21fcff5a237159e2e64c4bd94b2c2d383cc7550a31cb22",
+    "../aihub71420/regions.py": "ccb26f3685dec6e5d20c6d7614c4cc2eeeab9492fdbd29ecb2e605b376b86395",
+    "../aihub71420/station_metrics.json": "eaa4a263e068283d0a76b1ef7206debaab26f12d5cbbbcbf6d6499e6ce34c23f",
+    "assess.py": "2517978308d3e58177c51df27f7d43210e80b8c4407f36a56b4e9cf8f6d62d98",
+    "ddp-day.json": "322c37d1c5c304c18decc1a4cdd7f9ee3a9f101f485951fd9fd9a7df77282117",
+    "ddp-space.json": "a042f09a5efb7e3707fcc2fedbceaf91f5d9707b6b1f24b58b9dc2a593443def",
+    "ddp-device.json": "16db204c8ed54f1008edba9e8715301e925619edadd05c9c270e70ced8685dfd"
+  },
+  "studies": {
+    "day": {
+      "table": {
+        "all": {
+          "n": 55169,
+          "before": {
+            "missing": 947,
+            "wrong_zone": 29720,
+            "far": 8549,
+            "hit": 15953,
+            "near": 8051
+          },
+          "after": {
+            "missing": 947,
+            "wrong_zone": 26037,
+            "far": 7109,
+            "hit": 21076,
+            "near": 11942
+          },
+          "gained": 7225,
+          "lost": 2102
+        },
+        "too_few": {
+          "n": 947,
+          "before": {
+            "missing": 947,
+            "wrong_zone": 0,
+            "far": 0,
+            "hit": 0,
+            "near": 0
+          },
+          "after": {
+            "missing": 947,
+            "wrong_zone": 0,
+            "far": 0,
+            "hit": 0,
+            "near": 0
+          },
+          "gained": 0,
+          "lost": 0
+        },
+        "few": {
+          "n": 9,
+          "before": {
+            "missing": 0,
+            "wrong_zone": 2,
+            "far": 2,
+            "hit": 5,
+            "near": 5
+          },
+          "after": {
+            "missing": 0,
+            "wrong_zone": 2,
+            "far": 3,
+            "hit": 4,
+            "near": 1
+          },
+          "gained": 2,
+          "lost": 3
+        },
+        "some": {
+          "n": 4837,
+          "before": {
+            "missing": 0,
+            "wrong_zone": 1305,
+            "far": 1585,
+            "hit": 1947,
+            "near": 1188
+          },
+          "after": {
+            "missing": 0,
+            "wrong_zone": 1102,
+            "far": 1212,
+            "hit": 2523,
+            "near": 1464
+          },
+          "gained": 981,
+          "lost": 405
+        },
+        "many": {
+          "n": 49376,
+          "before": {
+            "missing": 0,
+            "wrong_zone": 28413,
+            "far": 6962,
+            "hit": 14001,
+            "near": 6858
+          },
+          "after": {
+            "missing": 0,
+            "wrong_zone": 24933,
+            "far": 5894,
+            "hit": 18549,
+            "near": 10477
+          },
+          "gained": 6242,
+          "lost": 1694
+        },
+        "high": {
+          "n": 38307,
+          "before": {
+            "missing": 0,
+            "wrong_zone": 16840,
+            "far": 7209,
+            "hit": 14258,
+            "near": 7126
+          },
+          "after": {
+            "missing": 0,
+            "wrong_zone": 15137,
+            "far": 5375,
+            "hit": 17795,
+            "near": 9996
+          },
+          "gained": 5109,
+          "lost": 1572
+        },
+        "rest": {
+          "n": 15915,
+          "before": {
+            "missing": 0,
+            "wrong_zone": 12880,
+            "far": 1340,
+            "hit": 1695,
+            "near": 925
+          },
+          "after": {
+            "missing": 0,
+            "wrong_zone": 10900,
+            "far": 1734,
+            "hit": 3281,
+            "near": 1946
+          },
+          "gained": 2116,
+          "lost": 530
+        },
+        "seen": {
+          "n": 55169,
+          "before": {
+            "missing": 947,
+            "wrong_zone": 29720,
+            "far": 8549,
+            "hit": 15953,
+            "near": 8051
+          },
+          "after": {
+            "missing": 947,
+            "wrong_zone": 26037,
+            "far": 7109,
+            "hit": 21076,
+            "near": 11942
+          },
+          "gained": 7225,
+          "lost": 2102
+        },
+        "unseen": {
+          "n": 0,
+          "before": {
+            "missing": 0,
+            "wrong_zone": 0,
+            "far": 0,
+            "hit": 0,
+            "near": 0
+          },
+          "after": {
+            "missing": 0,
+            "wrong_zone": 0,
+            "far": 0,
+            "hit": 0,
+            "near": 0
+          },
+          "gained": 0,
+          "lost": 0
+        },
+        "region_candidates": {
+          "1": 27840,
+          "2": 35742,
+          "3": 42499
+        }
+      },
+      "checks": 96,
+      "p95_ms": 0.85962
+    },
+    "space": {
+      "table": {
+        "all": {
+          "n": 11048,
+          "before": {
+            "missing": 191,
+            "wrong_zone": 5602,
+            "far": 2073,
+            "hit": 3182,
+            "near": 1785
+          },
+          "after": {
+            "missing": 191,
+            "wrong_zone": 4941,
+            "far": 1712,
+            "hit": 4204,
+            "near": 2431
+          },
+          "gained": 1587,
+          "lost": 565
+        },
+        "too_few": {
+          "n": 191,
+          "before": {
+            "missing": 191,
+            "wrong_zone": 0,
+            "far": 0,
+            "hit": 0,
+            "near": 0
+          },
+          "after": {
+            "missing": 191,
+            "wrong_zone": 0,
+            "far": 0,
+            "hit": 0,
+            "near": 0
+          },
+          "gained": 0,
+          "lost": 0
+        },
+        "few": {
+          "n": 4,
+          "before": {
+            "missing": 0,
+            "wrong_zone": 1,
+            "far": 1,
+            "hit": 2,
+            "near": 1
+          },
+          "after": {
+            "missing": 0,
+            "wrong_zone": 1,
+            "far": 2,
+            "hit": 1,
+            "near": 1
+          },
+          "gained": 1,
+          "lost": 2
+        },
+        "some": {
+          "n": 1081,
+          "before": {
+            "missing": 0,
+            "wrong_zone": 302,
+            "far": 293,
+            "hit": 486,
+            "near": 258
+          },
+          "after": {
+            "missing": 0,
+            "wrong_zone": 240,
+            "far": 256,
+            "hit": 585,
+            "near": 383
+          },
+          "gained": 258,
+          "lost": 159
+        },
+        "many": {
+          "n": 9772,
+          "before": {
+            "missing": 0,
+            "wrong_zone": 5299,
+            "far": 1779,
+            "hit": 2694,
+            "near": 1526
+          },
+          "after": {
+            "missing": 0,
+            "wrong_zone": 4700,
+            "far": 1454,
+            "hit": 3618,
+            "near": 2047
+          },
+          "gained": 1328,
+          "lost": 404
+        },
+        "high": {
+          "n": 8372,
+          "before": {
+            "missing": 0,
+            "wrong_zone": 3675,
+            "far": 1779,
+            "hit": 2918,
+            "near": 1623
+          },
+          "after": {
+            "missing": 0,
+            "wrong_zone": 3226,
+            "far": 1396,
+            "hit": 3750,
+            "near": 2157
+          },
+          "gained": 1273,
+          "lost": 441
+        },
+        "rest": {
+          "n": 2485,
+          "before": {
+            "missing": 0,
+            "wrong_zone": 1927,
+            "far": 294,
+            "hit": 264,
+            "near": 162
+          },
+          "after": {
+            "missing": 0,
+            "wrong_zone": 1715,
+            "far": 316,
+            "hit": 454,
+            "near": 274
+          },
+          "gained": 314,
+          "lost": 124
+        },
+        "seen": {
+          "n": 11048,
+          "before": {
+            "missing": 191,
+            "wrong_zone": 5602,
+            "far": 2073,
+            "hit": 3182,
+            "near": 1785
+          },
+          "after": {
+            "missing": 191,
+            "wrong_zone": 4941,
+            "far": 1712,
+            "hit": 4204,
+            "near": 2431
+          },
+          "gained": 1587,
+          "lost": 565
+        },
+        "unseen": {
+          "n": 0,
+          "before": {
+            "missing": 0,
+            "wrong_zone": 0,
+            "far": 0,
+            "hit": 0,
+            "near": 0
+          },
+          "after": {
+            "missing": 0,
+            "wrong_zone": 0,
+            "far": 0,
+            "hit": 0,
+            "near": 0
+          },
+          "gained": 0,
+          "lost": 0
+        },
+        "region_candidates": {
+          "1": 5921,
+          "2": 7404,
+          "3": 8572
+        }
+      },
+      "checks": 96,
+      "p95_ms": 0.90122
+    },
+    "device": {
+      "table": {
+        "all": {
+          "n": 98579,
+          "before": {
+            "missing": 979,
+            "wrong_zone": 81502,
+            "far": 1552,
+            "hit": 14546,
+            "near": 7634
+          },
+          "after": {
+            "missing": 979,
+            "wrong_zone": 82192,
+            "far": 5094,
+            "hit": 10314,
+            "near": 4802
+          },
+          "gained": 1041,
+          "lost": 5273
+        },
+        "too_few": {
+          "n": 979,
+          "before": {
+            "missing": 979,
+            "wrong_zone": 0,
+            "far": 0,
+            "hit": 0,
+            "near": 0
+          },
+          "after": {
+            "missing": 979,
+            "wrong_zone": 0,
+            "far": 0,
+            "hit": 0,
+            "near": 0
+          },
+          "gained": 0,
+          "lost": 0
+        },
+        "few": {
+          "n": 285,
+          "before": {
+            "missing": 0,
+            "wrong_zone": 227,
+            "far": 17,
+            "hit": 41,
+            "near": 25
+          },
+          "after": {
+            "missing": 0,
+            "wrong_zone": 201,
+            "far": 13,
+            "hit": 71,
+            "near": 37
+          },
+          "gained": 60,
+          "lost": 30
+        },
+        "some": {
+          "n": 21470,
+          "before": {
+            "missing": 0,
+            "wrong_zone": 20123,
+            "far": 171,
+            "hit": 1176,
+            "near": 457
+          },
+          "after": {
+            "missing": 0,
+            "wrong_zone": 20392,
+            "far": 592,
+            "hit": 486,
+            "near": 97
+          },
+          "gained": 18,
+          "lost": 708
+        },
+        "many": {
+          "n": 75845,
+          "before": {
+            "missing": 0,
+            "wrong_zone": 61152,
+            "far": 1364,
+            "hit": 13329,
+            "near": 7152
+          },
+          "after": {
+            "missing": 0,
+            "wrong_zone": 61599,
+            "far": 4489,
+            "hit": 9757,
+            "near": 4668
+          },
+          "gained": 963,
+          "lost": 4535
+        },
+        "high": {
+          "n": 74183,
+          "before": {
+            "missing": 0,
+            "wrong_zone": 61425,
+            "far": 1175,
+            "hit": 11583,
+            "near": 6144
+          },
+          "after": {
+            "missing": 0,
+            "wrong_zone": 61662,
+            "far": 4366,
+            "hit": 8155,
+            "near": 3688
+          },
+          "gained": 456,
+          "lost": 3884
+        },
+        "rest": {
+          "n": 23417,
+          "before": {
+            "missing": 0,
+            "wrong_zone": 20077,
+            "far": 377,
+            "hit": 2963,
+            "near": 1490
+          },
+          "after": {
+            "missing": 0,
+            "wrong_zone": 20530,
+            "far": 728,
+            "hit": 2159,
+            "near": 1114
+          },
+          "gained": 585,
+          "lost": 1389
+        },
+        "seen": {
+          "n": 75901,
+          "before": {
+            "missing": 93,
+            "wrong_zone": 59710,
+            "far": 1552,
+            "hit": 14546,
+            "near": 7634
+          },
+          "after": {
+            "missing": 93,
+            "wrong_zone": 60400,
+            "far": 5094,
+            "hit": 10314,
+            "near": 4802
+          },
+          "gained": 1041,
+          "lost": 5273
+        },
+        "unseen": {
+          "n": 22678,
+          "before": {
+            "missing": 886,
+            "wrong_zone": 21792,
+            "far": 0,
+            "hit": 0,
+            "near": 0
+          },
+          "after": {
+            "missing": 886,
+            "wrong_zone": 21792,
+            "far": 0,
+            "hit": 0,
+            "near": 0
+          },
+          "gained": 0,
+          "lost": 0
+        },
+        "region_candidates": {
+          "1": 15355,
+          "2": 46715,
+          "3": 53301
+        }
+      },
+      "checks": 96,
+      "p95_ms": 1.06118
+    }
+  }
+}
