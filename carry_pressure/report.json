@@ -1,0 +1,2810 @@
+{
+  "source": {
+    "__init__.py": "e87664f7f3fe311ffff5b40f75602e03e8a8db28cbca60aa8112f5b3000eee45",
+    "PLAN.md": "8756ae1d7b2e9d7da84ee56178313ba218340f2baa39e2bf81419c40a3e18ee6",
+    "experiment.py": "473b01ff6c7301f790f9d31e27551680f7934df28641e68895fa33ad88f0e492",
+    "../vertical_modes/prepare.py": "95c9e648708d29a0f2936b514a680fb41ccf44b27d7bca1fa883642cdd20f731"
+  },
+  "inputs": {
+    "train": "4d4b0c43a15af411763decf9f3293921b5b8b4ae2a4c9a0c884f18adaaedac39",
+    "validation": "0c28f38db37a1df41d04b45b604cfb5c45dae38841b56f370c248c0fdc25367a",
+    "manifest": "e67174cf0891990408743f46a883b2380545fb6fd8659741c416aa92c96425e7"
+  },
+  "sklearn": "1.8.0",
+  "numpy": "2.5.1",
+  "labels": [
+    "Other",
+    "Upstairs",
+    "Downstairs",
+    "ElevatorUp",
+    "ElevatorDown"
+  ],
+  "models": {
+    "base": {
+      "rows": 1489,
+      "features": 36,
+      "trees": 128,
+      "weights_sha256": "8f010a56c7983a21f8be7153183af64a81489e219a731c5d91a3d7fbbdb95f96"
+    },
+    "twins": {
+      "rows": 2978,
+      "features": 36,
+      "trees": 128,
+      "weights_sha256": "c049f85a23800511232306ed7035ae0d682c4158ac0a1b6ae2b9eff882bbd624"
+    },
+    "augmented": {
+      "rows": 2978,
+      "features": 36,
+      "trees": 128,
+      "weights_sha256": "00d4d1fbba7a2b2ddb8bdb397e8882d89f6f72c979982fc64cd498cac8b527f1"
+    },
+    "inertial": {
+      "rows": 1489,
+      "features": 24,
+      "trees": 128,
+      "weights_sha256": "12dd2ec2b703c50c888274be62519f033580628ed01768e4aa04fe09980b459e"
+    }
+  },
+  "groups": {
+    "all": {
+      "people": 21,
+      "n": 943,
+      "scores": {
+        "base": {
+          "full": {
+            "confusion": [
+              [
+                435,
+                19,
+                43,
+                0,
+                0,
+                0
+              ],
+              [
+                94,
+                66,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                29,
+                3,
+                129,
+                0,
+                0,
+                0
+              ],
+              [
+                35,
+                0,
+                0,
+                26,
+                0,
+                0
+              ],
+              [
+                48,
+                0,
+                0,
+                0,
+                16,
+                0
+              ]
+            ],
+            "correct": [
+              237,
+              446
+            ],
+            "false_alarm": [
+              62,
+              497
+            ],
+            "other": {
+              "Walking": [
+                19,
+                249
+              ],
+              "Running": [
+                3,
+                41
+              ],
+              "RampUp": [
+                10,
+                48
+              ],
+              "RampDown": [
+                29,
+                46
+              ],
+              "Sitting": [
+                0,
+                48
+              ],
+              "Standing": [
+                1,
+                44
+              ],
+              "LyingDown": [
+                0,
+                21
+              ]
+            }
+          },
+          "masked": {
+            "confusion": [
+              [
+                316,
+                18,
+                163,
+                0,
+                0,
+                0
+              ],
+              [
+                113,
+                24,
+                23,
+                0,
+                0,
+                0
+              ],
+              [
+                35,
+                4,
+                122,
+                0,
+                0,
+                0
+              ],
+              [
+                61,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                64,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "correct": [
+              146,
+              446
+            ],
+            "false_alarm": [
+              181,
+              497
+            ],
+            "other": {
+              "Walking": [
+                123,
+                249
+              ],
+              "Running": [
+                10,
+                41
+              ],
+              "RampUp": [
+                12,
+                48
+              ],
+              "RampDown": [
+                34,
+                46
+              ],
+              "Sitting": [
+                1,
+                48
+              ],
+              "Standing": [
+                1,
+                44
+              ],
+              "LyingDown": [
+                0,
+                21
+              ]
+            }
+          }
+        },
+        "twins": {
+          "full": {
+            "confusion": [
+              [
+                443,
+                17,
+                37,
+                0,
+                0,
+                0
+              ],
+              [
+                97,
+                63,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                29,
+                5,
+                127,
+                0,
+                0,
+                0
+              ],
+              [
+                35,
+                0,
+                0,
+                26,
+                0,
+                0
+              ],
+              [
+                47,
+                0,
+                0,
+                0,
+                17,
+                0
+              ]
+            ],
+            "correct": [
+              233,
+              446
+            ],
+            "false_alarm": [
+              54,
+              497
+            ],
+            "other": {
+              "Walking": [
+                17,
+                249
+              ],
+              "Running": [
+                3,
+                41
+              ],
+              "RampUp": [
+                10,
+                48
+              ],
+              "RampDown": [
+                23,
+                46
+              ],
+              "Sitting": [
+                0,
+                48
+              ],
+              "Standing": [
+                1,
+                44
+              ],
+              "LyingDown": [
+                0,
+                21
+              ]
+            }
+          },
+          "masked": {
+            "confusion": [
+              [
+                343,
+                23,
+                131,
+                0,
+                0,
+                0
+              ],
+              [
+                117,
+                20,
+                23,
+                0,
+                0,
+                0
+              ],
+              [
+                35,
+                5,
+                121,
+                0,
+                0,
+                0
+              ],
+              [
+                61,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                64,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "correct": [
+              141,
+              446
+            ],
+            "false_alarm": [
+              154,
+              497
+            ],
+            "other": {
+              "Walking": [
+                101,
+                249
+              ],
+              "Running": [
+                13,
+                41
+              ],
+              "RampUp": [
+                12,
+                48
+              ],
+              "RampDown": [
+                26,
+                46
+              ],
+              "Sitting": [
+                1,
+                48
+              ],
+              "Standing": [
+                1,
+                44
+              ],
+              "LyingDown": [
+                0,
+                21
+              ]
+            }
+          }
+        },
+        "augmented": {
+          "full": {
+            "confusion": [
+              [
+                449,
+                19,
+                22,
+                0,
+                7,
+                0
+              ],
+              [
+                68,
+                90,
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                56,
+                6,
+                99,
+                0,
+                0,
+                0
+              ],
+              [
+                6,
+                0,
+                0,
+                35,
+                20,
+                0
+              ],
+              [
+                16,
+                0,
+                0,
+                11,
+                37,
+                0
+              ]
+            ],
+            "correct": [
+              261,
+              446
+            ],
+            "false_alarm": [
+              48,
+              497
+            ],
+            "other": {
+              "Walking": [
+                10,
+                249
+              ],
+              "Running": [
+                1,
+                41
+              ],
+              "RampUp": [
+                19,
+                48
+              ],
+              "RampDown": [
+                9,
+                46
+              ],
+              "Sitting": [
+                1,
+                48
+              ],
+              "Standing": [
+                8,
+                44
+              ],
+              "LyingDown": [
+                0,
+                21
+              ]
+            }
+          },
+          "masked": {
+            "confusion": [
+              [
+                430,
+                27,
+                33,
+                0,
+                7,
+                0
+              ],
+              [
+                78,
+                63,
+                19,
+                0,
+                0,
+                0
+              ],
+              [
+                67,
+                15,
+                79,
+                0,
+                0,
+                0
+              ],
+              [
+                13,
+                0,
+                0,
+                18,
+                30,
+                0
+              ],
+              [
+                11,
+                0,
+                0,
+                12,
+                41,
+                0
+              ]
+            ],
+            "correct": [
+              201,
+              446
+            ],
+            "false_alarm": [
+              67,
+              497
+            ],
+            "other": {
+              "Walking": [
+                29,
+                249
+              ],
+              "Running": [
+                1,
+                41
+              ],
+              "RampUp": [
+                19,
+                48
+              ],
+              "RampDown": [
+                9,
+                46
+              ],
+              "Sitting": [
+                1,
+                48
+              ],
+              "Standing": [
+                8,
+                44
+              ],
+              "LyingDown": [
+                0,
+                21
+              ]
+            }
+          }
+        },
+        "inertial": {
+          "full": {
+            "confusion": [
+              [
+                427,
+                31,
+                28,
+                2,
+                9,
+                0
+              ],
+              [
+                82,
+                54,
+                23,
+                1,
+                0,
+                0
+              ],
+              [
+                72,
+                16,
+                73,
+                0,
+                0,
+                0
+              ],
+              [
+                9,
+                0,
+                0,
+                18,
+                34,
+                0
+              ],
+              [
+                9,
+                0,
+                0,
+                11,
+                44,
+                0
+              ]
+            ],
+            "correct": [
+              189,
+              446
+            ],
+            "false_alarm": [
+              70,
+              497
+            ],
+            "other": {
+              "Walking": [
+                25,
+                249
+              ],
+              "Running": [
+                2,
+                41
+              ],
+              "RampUp": [
+                20,
+                48
+              ],
+              "RampDown": [
+                10,
+                46
+              ],
+              "Sitting": [
+                2,
+                48
+              ],
+              "Standing": [
+                10,
+                44
+              ],
+              "LyingDown": [
+                1,
+                21
+              ]
+            }
+          },
+          "masked": {
+            "confusion": [
+              [
+                427,
+                31,
+                28,
+                2,
+                9,
+                0
+              ],
+              [
+                82,
+                54,
+                23,
+                1,
+                0,
+                0
+              ],
+              [
+                72,
+                16,
+                73,
+                0,
+                0,
+                0
+              ],
+              [
+                9,
+                0,
+                0,
+                18,
+                34,
+                0
+              ],
+              [
+                9,
+                0,
+                0,
+                11,
+                44,
+                0
+              ]
+            ],
+            "correct": [
+              189,
+              446
+            ],
+            "false_alarm": [
+              70,
+              497
+            ],
+            "other": {
+              "Walking": [
+                25,
+                249
+              ],
+              "Running": [
+                2,
+                41
+              ],
+              "RampUp": [
+                20,
+                48
+              ],
+              "RampDown": [
+                10,
+                46
+              ],
+              "Sitting": [
+                2,
+                48
+              ],
+              "Standing": [
+                10,
+                44
+              ],
+              "LyingDown": [
+                1,
+                21
+              ]
+            }
+          }
+        }
+      },
+      "full_to_masked": {
+        "base": {
+          "correct": {
+            "n": 446,
+            "gain": 0,
+            "lost": 91,
+            "people": 12,
+            "delta_pp": -20.4036,
+            "interval_pp": [
+              -55.1764,
+              -5.5247
+            ]
+          },
+          "false_alarm": {
+            "n": 497,
+            "gain": 127,
+            "lost": 8,
+            "people": 21,
+            "delta_pp": 23.9437,
+            "interval_pp": [
+              3.2098,
+              48.6625
+            ]
+          }
+        },
+        "twins": {
+          "correct": {
+            "n": 446,
+            "gain": 0,
+            "lost": 92,
+            "people": 12,
+            "delta_pp": -20.6278,
+            "interval_pp": [
+              -54.6509,
+              -4.7613
+            ]
+          },
+          "false_alarm": {
+            "n": 497,
+            "gain": 109,
+            "lost": 9,
+            "people": 21,
+            "delta_pp": 20.1207,
+            "interval_pp": [
+              2.574,
+              39.3138
+            ]
+          }
+        },
+        "augmented": {
+          "correct": {
+            "n": 446,
+            "gain": 7,
+            "lost": 67,
+            "people": 12,
+            "delta_pp": -13.4529,
+            "interval_pp": [
+              -33.3333,
+              -5.3251
+            ]
+          },
+          "false_alarm": {
+            "n": 497,
+            "gain": 25,
+            "lost": 6,
+            "people": 21,
+            "delta_pp": 3.8229,
+            "interval_pp": [
+              0.7874,
+              8.2645
+            ]
+          }
+        },
+        "inertial": {
+          "correct": {
+            "n": 446,
+            "gain": 0,
+            "lost": 0,
+            "people": 12,
+            "delta_pp": 0.0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_alarm": {
+            "n": 497,
+            "gain": 0,
+            "lost": 0,
+            "people": 21,
+            "delta_pp": 0.0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "twins_augmented": {
+          "full": {
+            "correct": {
+              "n": 446,
+              "gain": 65,
+              "lost": 37,
+              "people": 12,
+              "delta_pp": 6.278,
+              "interval_pp": [
+                -19.2547,
+                14.6404
+              ]
+            },
+            "false_alarm": {
+              "n": 497,
+              "gain": 27,
+              "lost": 33,
+              "people": 21,
+              "delta_pp": -1.2072,
+              "interval_pp": [
+                -3.2261,
+                0.1573
+              ]
+            }
+          },
+          "masked": {
+            "correct": {
+              "n": 446,
+              "gain": 111,
+              "lost": 51,
+              "people": 12,
+              "delta_pp": 13.4529,
+              "interval_pp": [
+                -20.9154,
+                22.5491
+              ]
+            },
+            "false_alarm": {
+              "n": 497,
+              "gain": 38,
+              "lost": 125,
+              "people": 21,
+              "delta_pp": -17.505,
+              "interval_pp": [
+                -33.2806,
+                -1.7934
+              ]
+            }
+          }
+        },
+        "base_augmented": {
+          "full": {
+            "correct": {
+              "n": 446,
+              "gain": 62,
+              "lost": 38,
+              "people": 12,
+              "delta_pp": 5.3812,
+              "interval_pp": [
+                -20.4969,
+                13.6366
+              ]
+            },
+            "false_alarm": {
+              "n": 497,
+              "gain": 23,
+              "lost": 37,
+              "people": 21,
+              "delta_pp": -2.8169,
+              "interval_pp": [
+                -4.918,
+                -0.3687
+              ]
+            }
+          },
+          "masked": {
+            "correct": {
+              "n": 446,
+              "gain": 107,
+              "lost": 52,
+              "people": 12,
+              "delta_pp": 12.3318,
+              "interval_pp": [
+                -21.3049,
+                22.0495
+              ]
+            },
+            "false_alarm": {
+              "n": 497,
+              "gain": 33,
+              "lost": 147,
+              "people": 21,
+              "delta_pp": -22.9376,
+              "interval_pp": [
+                -42.1805,
+                -5.5858
+              ]
+            }
+          }
+        },
+        "inertial_augmented": {
+          "full": {
+            "correct": {
+              "n": 446,
+              "gain": 88,
+              "lost": 16,
+              "people": 12,
+              "delta_pp": 16.1435,
+              "interval_pp": [
+                7.6328,
+                35.9133
+              ]
+            },
+            "false_alarm": {
+              "n": 497,
+              "gain": 9,
+              "lost": 31,
+              "people": 21,
+              "delta_pp": -4.4266,
+              "interval_pp": [
+                -7.1029,
+                -2.1226
+              ]
+            }
+          },
+          "masked": {
+            "correct": {
+              "n": 446,
+              "gain": 23,
+              "lost": 11,
+              "people": 12,
+              "delta_pp": 2.6906,
+              "interval_pp": [
+                -0.4808,
+                5.7692
+              ]
+            },
+            "false_alarm": {
+              "n": 497,
+              "gain": 10,
+              "lost": 13,
+              "people": 21,
+              "delta_pp": -0.6036,
+              "interval_pp": [
+                -2.75,
+                1.6951
+              ]
+            }
+          }
+        }
+      }
+    },
+    "available": {
+      "people": 17,
+      "n": 443,
+      "scores": {
+        "base": {
+          "full": {
+            "confusion": [
+              [
+                279,
+                7,
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                45,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                47,
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                0,
+                26,
+                0,
+                0
+              ],
+              [
+                14,
+                0,
+                0,
+                0,
+                16,
+                0
+              ]
+            ],
+            "correct": [
+              134,
+              153
+            ],
+            "false_alarm": [
+              11,
+              290
+            ],
+            "other": {
+              "Walking": [
+                0,
+                198
+              ],
+              "Running": [
+                0,
+                20
+              ],
+              "RampUp": [
+                7,
+                17
+              ],
+              "RampDown": [
+                4,
+                16
+              ],
+              "Sitting": [
+                0,
+                20
+              ],
+              "Standing": [
+                0,
+                15
+              ],
+              "LyingDown": [
+                0,
+                4
+              ]
+            }
+          },
+          "masked": {
+            "confusion": [
+              [
+                160,
+                6,
+                124,
+                0,
+                0,
+                0
+              ],
+              [
+                20,
+                3,
+                23,
+                0,
+                0,
+                0
+              ],
+              [
+                7,
+                1,
+                40,
+                0,
+                0,
+                0
+              ],
+              [
+                29,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                30,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "correct": [
+              43,
+              153
+            ],
+            "false_alarm": [
+              130,
+              290
+            ],
+            "other": {
+              "Walking": [
+                104,
+                198
+              ],
+              "Running": [
+                7,
+                20
+              ],
+              "RampUp": [
+                9,
+                17
+              ],
+              "RampDown": [
+                9,
+                16
+              ],
+              "Sitting": [
+                1,
+                20
+              ],
+              "Standing": [
+                0,
+                15
+              ],
+              "LyingDown": [
+                0,
+                4
+              ]
+            }
+          }
+        },
+        "twins": {
+          "full": {
+            "confusion": [
+              [
+                279,
+                7,
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                45,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                48,
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                0,
+                26,
+                0,
+                0
+              ],
+              [
+                13,
+                0,
+                0,
+                0,
+                17,
+                0
+              ]
+            ],
+            "correct": [
+              136,
+              153
+            ],
+            "false_alarm": [
+              11,
+              290
+            ],
+            "other": {
+              "Walking": [
+                0,
+                198
+              ],
+              "Running": [
+                0,
+                20
+              ],
+              "RampUp": [
+                7,
+                17
+              ],
+              "RampDown": [
+                4,
+                16
+              ],
+              "Sitting": [
+                0,
+                20
+              ],
+              "Standing": [
+                0,
+                15
+              ],
+              "LyingDown": [
+                0,
+                4
+              ]
+            }
+          },
+          "masked": {
+            "confusion": [
+              [
+                179,
+                13,
+                98,
+                0,
+                0,
+                0
+              ],
+              [
+                21,
+                2,
+                23,
+                0,
+                0,
+                0
+              ],
+              [
+                6,
+                0,
+                42,
+                0,
+                0,
+                0
+              ],
+              [
+                29,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                30,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "correct": [
+              44,
+              153
+            ],
+            "false_alarm": [
+              111,
+              290
+            ],
+            "other": {
+              "Walking": [
+                84,
+                198
+              ],
+              "Running": [
+                10,
+                20
+              ],
+              "RampUp": [
+                9,
+                17
+              ],
+              "RampDown": [
+                7,
+                16
+              ],
+              "Sitting": [
+                1,
+                20
+              ],
+              "Standing": [
+                0,
+                15
+              ],
+              "LyingDown": [
+                0,
+                4
+              ]
+            }
+          }
+        },
+        "augmented": {
+          "full": {
+            "confusion": [
+              [
+                281,
+                6,
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                46,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                47,
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                0,
+                26,
+                0,
+                0
+              ],
+              [
+                13,
+                0,
+                0,
+                0,
+                17,
+                0
+              ]
+            ],
+            "correct": [
+              136,
+              153
+            ],
+            "false_alarm": [
+              9,
+              290
+            ],
+            "other": {
+              "Walking": [
+                0,
+                198
+              ],
+              "Running": [
+                0,
+                20
+              ],
+              "RampUp": [
+                6,
+                17
+              ],
+              "RampDown": [
+                3,
+                16
+              ],
+              "Sitting": [
+                0,
+                20
+              ],
+              "Standing": [
+                0,
+                15
+              ],
+              "LyingDown": [
+                0,
+                4
+              ]
+            }
+          },
+          "masked": {
+            "confusion": [
+              [
+                262,
+                14,
+                14,
+                0,
+                0,
+                0
+              ],
+              [
+                10,
+                19,
+                17,
+                0,
+                0,
+                0
+              ],
+              [
+                12,
+                9,
+                27,
+                0,
+                0,
+                0
+              ],
+              [
+                10,
+                0,
+                0,
+                9,
+                10,
+                0
+              ],
+              [
+                8,
+                0,
+                0,
+                1,
+                21,
+                0
+              ]
+            ],
+            "correct": [
+              76,
+              153
+            ],
+            "false_alarm": [
+              28,
+              290
+            ],
+            "other": {
+              "Walking": [
+                19,
+                198
+              ],
+              "Running": [
+                0,
+                20
+              ],
+              "RampUp": [
+                6,
+                17
+              ],
+              "RampDown": [
+                3,
+                16
+              ],
+              "Sitting": [
+                0,
+                20
+              ],
+              "Standing": [
+                0,
+                15
+              ],
+              "LyingDown": [
+                0,
+                4
+              ]
+            }
+          }
+        },
+        "inertial": {
+          "full": {
+            "confusion": [
+              [
+                264,
+                13,
+                12,
+                0,
+                1,
+                0
+              ],
+              [
+                11,
+                16,
+                19,
+                0,
+                0,
+                0
+              ],
+              [
+                17,
+                10,
+                21,
+                0,
+                0,
+                0
+              ],
+              [
+                7,
+                0,
+                0,
+                9,
+                13,
+                0
+              ],
+              [
+                8,
+                0,
+                0,
+                1,
+                21,
+                0
+              ]
+            ],
+            "correct": [
+              67,
+              153
+            ],
+            "false_alarm": [
+              26,
+              290
+            ],
+            "other": {
+              "Walking": [
+                15,
+                198
+              ],
+              "Running": [
+                0,
+                20
+              ],
+              "RampUp": [
+                6,
+                17
+              ],
+              "RampDown": [
+                4,
+                16
+              ],
+              "Sitting": [
+                0,
+                20
+              ],
+              "Standing": [
+                1,
+                15
+              ],
+              "LyingDown": [
+                0,
+                4
+              ]
+            }
+          },
+          "masked": {
+            "confusion": [
+              [
+                264,
+                13,
+                12,
+                0,
+                1,
+                0
+              ],
+              [
+                11,
+                16,
+                19,
+                0,
+                0,
+                0
+              ],
+              [
+                17,
+                10,
+                21,
+                0,
+                0,
+                0
+              ],
+              [
+                7,
+                0,
+                0,
+                9,
+                13,
+                0
+              ],
+              [
+                8,
+                0,
+                0,
+                1,
+                21,
+                0
+              ]
+            ],
+            "correct": [
+              67,
+              153
+            ],
+            "false_alarm": [
+              26,
+              290
+            ],
+            "other": {
+              "Walking": [
+                15,
+                198
+              ],
+              "Running": [
+                0,
+                20
+              ],
+              "RampUp": [
+                6,
+                17
+              ],
+              "RampDown": [
+                4,
+                16
+              ],
+              "Sitting": [
+                0,
+                20
+              ],
+              "Standing": [
+                1,
+                15
+              ],
+              "LyingDown": [
+                0,
+                4
+              ]
+            }
+          }
+        }
+      },
+      "full_to_masked": {
+        "base": {
+          "correct": {
+            "n": 153,
+            "gain": 0,
+            "lost": 91,
+            "people": 8,
+            "delta_pp": -59.4771,
+            "interval_pp": [
+              -72.3696,
+              -47.1905
+            ]
+          },
+          "false_alarm": {
+            "n": 290,
+            "gain": 127,
+            "lost": 8,
+            "people": 17,
+            "delta_pp": 41.0345,
+            "interval_pp": [
+              9.355,
+              63.0784
+            ]
+          }
+        },
+        "twins": {
+          "correct": {
+            "n": 153,
+            "gain": 0,
+            "lost": 92,
+            "people": 8,
+            "delta_pp": -60.1307,
+            "interval_pp": [
+              -70.0,
+              -45.0
+            ]
+          },
+          "false_alarm": {
+            "n": 290,
+            "gain": 109,
+            "lost": 9,
+            "people": 17,
+            "delta_pp": 34.4828,
+            "interval_pp": [
+              7.4609,
+              50.4275
+            ]
+          }
+        },
+        "augmented": {
+          "correct": {
+            "n": 153,
+            "gain": 7,
+            "lost": 67,
+            "people": 8,
+            "delta_pp": -39.2157,
+            "interval_pp": [
+              -66.6667,
+              -35.6481
+            ]
+          },
+          "false_alarm": {
+            "n": 290,
+            "gain": 25,
+            "lost": 6,
+            "people": 17,
+            "delta_pp": 6.5517,
+            "interval_pp": [
+              1.8433,
+              11.135
+            ]
+          }
+        },
+        "inertial": {
+          "correct": {
+            "n": 153,
+            "gain": 0,
+            "lost": 0,
+            "people": 8,
+            "delta_pp": 0.0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_alarm": {
+            "n": 290,
+            "gain": 0,
+            "lost": 0,
+            "people": 17,
+            "delta_pp": 0.0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "twins_augmented": {
+          "full": {
+            "correct": {
+              "n": 153,
+              "gain": 1,
+              "lost": 1,
+              "people": 8,
+              "delta_pp": 0.0,
+              "interval_pp": [
+                0.0,
+                0.0
+              ]
+            },
+            "false_alarm": {
+              "n": 290,
+              "gain": 0,
+              "lost": 2,
+              "people": 17,
+              "delta_pp": -0.6897,
+              "interval_pp": [
+                -2.8172,
+                0.0
+              ]
+            }
+          },
+          "masked": {
+            "correct": {
+              "n": 153,
+              "gain": 47,
+              "lost": 15,
+              "people": 8,
+              "delta_pp": 20.915,
+              "interval_pp": [
+                -21.0526,
+                31.7647
+              ]
+            },
+            "false_alarm": {
+              "n": 290,
+              "gain": 11,
+              "lost": 94,
+              "people": 17,
+              "delta_pp": -28.6207,
+              "interval_pp": [
+                -39.8938,
+                -6.7299
+              ]
+            }
+          }
+        },
+        "base_augmented": {
+          "full": {
+            "correct": {
+              "n": 153,
+              "gain": 2,
+              "lost": 0,
+              "people": 8,
+              "delta_pp": 1.3072,
+              "interval_pp": [
+                0.0,
+                2.6549
+              ]
+            },
+            "false_alarm": {
+              "n": 290,
+              "gain": 0,
+              "lost": 2,
+              "people": 17,
+              "delta_pp": -0.6897,
+              "interval_pp": [
+                -2.8172,
+                0.0
+              ]
+            }
+          },
+          "masked": {
+            "correct": {
+              "n": 153,
+              "gain": 47,
+              "lost": 14,
+              "people": 8,
+              "delta_pp": 21.5686,
+              "interval_pp": [
+                -14.2857,
+                33.3372
+              ]
+            },
+            "false_alarm": {
+              "n": 290,
+              "gain": 10,
+              "lost": 112,
+              "people": 17,
+              "delta_pp": -35.1724,
+              "interval_pp": [
+                -52.2337,
+                -9.0909
+              ]
+            }
+          }
+        },
+        "inertial_augmented": {
+          "full": {
+            "correct": {
+              "n": 153,
+              "gain": 75,
+              "lost": 6,
+              "people": 8,
+              "delta_pp": 45.098,
+              "interval_pp": [
+                37.6471,
+                66.6667
+              ]
+            },
+            "false_alarm": {
+              "n": 290,
+              "gain": 5,
+              "lost": 22,
+              "people": 17,
+              "delta_pp": -5.8621,
+              "interval_pp": [
+                -8.8342,
+                -2.3176
+              ]
+            }
+          },
+          "masked": {
+            "correct": {
+              "n": 153,
+              "gain": 10,
+              "lost": 1,
+              "people": 8,
+              "delta_pp": 5.8824,
+              "interval_pp": [
+                0.0,
+                11.9469
+              ]
+            },
+            "false_alarm": {
+              "n": 290,
+              "gain": 6,
+              "lost": 4,
+              "people": 17,
+              "delta_pp": 0.6897,
+              "interval_pp": [
+                -2.5381,
+                3.4789
+              ]
+            }
+          }
+        }
+      }
+    },
+    "absent": {
+      "people": 11,
+      "n": 500,
+      "scores": {
+        "base": {
+          "full": {
+            "confusion": [
+              [
+                156,
+                12,
+                39,
+                0,
+                0,
+                0
+              ],
+              [
+                93,
+                21,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                28,
+                3,
+                82,
+                0,
+                0,
+                0
+              ],
+              [
+                32,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                34,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "correct": [
+              103,
+              293
+            ],
+            "false_alarm": [
+              51,
+              207
+            ],
+            "other": {
+              "Walking": [
+                19,
+                51
+              ],
+              "Running": [
+                3,
+                21
+              ],
+              "RampUp": [
+                3,
+                31
+              ],
+              "RampDown": [
+                25,
+                30
+              ],
+              "Sitting": [
+                0,
+                28
+              ],
+              "Standing": [
+                1,
+                29
+              ],
+              "LyingDown": [
+                0,
+                17
+              ]
+            }
+          },
+          "masked": {
+            "confusion": [
+              [
+                156,
+                12,
+                39,
+                0,
+                0,
+                0
+              ],
+              [
+                93,
+                21,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                28,
+                3,
+                82,
+                0,
+                0,
+                0
+              ],
+              [
+                32,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                34,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "correct": [
+              103,
+              293
+            ],
+            "false_alarm": [
+              51,
+              207
+            ],
+            "other": {
+              "Walking": [
+                19,
+                51
+              ],
+              "Running": [
+                3,
+                21
+              ],
+              "RampUp": [
+                3,
+                31
+              ],
+              "RampDown": [
+                25,
+                30
+              ],
+              "Sitting": [
+                0,
+                28
+              ],
+              "Standing": [
+                1,
+                29
+              ],
+              "LyingDown": [
+                0,
+                17
+              ]
+            }
+          }
+        },
+        "twins": {
+          "full": {
+            "confusion": [
+              [
+                164,
+                10,
+                33,
+                0,
+                0,
+                0
+              ],
+              [
+                96,
+                18,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                29,
+                5,
+                79,
+                0,
+                0,
+                0
+              ],
+              [
+                32,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                34,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "correct": [
+              97,
+              293
+            ],
+            "false_alarm": [
+              43,
+              207
+            ],
+            "other": {
+              "Walking": [
+                17,
+                51
+              ],
+              "Running": [
+                3,
+                21
+              ],
+              "RampUp": [
+                3,
+                31
+              ],
+              "RampDown": [
+                19,
+                30
+              ],
+              "Sitting": [
+                0,
+                28
+              ],
+              "Standing": [
+                1,
+                29
+              ],
+              "LyingDown": [
+                0,
+                17
+              ]
+            }
+          },
+          "masked": {
+            "confusion": [
+              [
+                164,
+                10,
+                33,
+                0,
+                0,
+                0
+              ],
+              [
+                96,
+                18,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                29,
+                5,
+                79,
+                0,
+                0,
+                0
+              ],
+              [
+                32,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                34,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "correct": [
+              97,
+              293
+            ],
+            "false_alarm": [
+              43,
+              207
+            ],
+            "other": {
+              "Walking": [
+                17,
+                51
+              ],
+              "Running": [
+                3,
+                21
+              ],
+              "RampUp": [
+                3,
+                31
+              ],
+              "RampDown": [
+                19,
+                30
+              ],
+              "Sitting": [
+                0,
+                28
+              ],
+              "Standing": [
+                1,
+                29
+              ],
+              "LyingDown": [
+                0,
+                17
+              ]
+            }
+          }
+        },
+        "augmented": {
+          "full": {
+            "confusion": [
+              [
+                168,
+                13,
+                19,
+                0,
+                7,
+                0
+              ],
+              [
+                68,
+                44,
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                55,
+                6,
+                52,
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                0,
+                9,
+                20,
+                0
+              ],
+              [
+                3,
+                0,
+                0,
+                11,
+                20,
+                0
+              ]
+            ],
+            "correct": [
+              125,
+              293
+            ],
+            "false_alarm": [
+              39,
+              207
+            ],
+            "other": {
+              "Walking": [
+                10,
+                51
+              ],
+              "Running": [
+                1,
+                21
+              ],
+              "RampUp": [
+                13,
+                31
+              ],
+              "RampDown": [
+                6,
+                30
+              ],
+              "Sitting": [
+                1,
+                28
+              ],
+              "Standing": [
+                8,
+                29
+              ],
+              "LyingDown": [
+                0,
+                17
+              ]
+            }
+          },
+          "masked": {
+            "confusion": [
+              [
+                168,
+                13,
+                19,
+                0,
+                7,
+                0
+              ],
+              [
+                68,
+                44,
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                55,
+                6,
+                52,
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                0,
+                9,
+                20,
+                0
+              ],
+              [
+                3,
+                0,
+                0,
+                11,
+                20,
+                0
+              ]
+            ],
+            "correct": [
+              125,
+              293
+            ],
+            "false_alarm": [
+              39,
+              207
+            ],
+            "other": {
+              "Walking": [
+                10,
+                51
+              ],
+              "Running": [
+                1,
+                21
+              ],
+              "RampUp": [
+                13,
+                31
+              ],
+              "RampDown": [
+                6,
+                30
+              ],
+              "Sitting": [
+                1,
+                28
+              ],
+              "Standing": [
+                8,
+                29
+              ],
+              "LyingDown": [
+                0,
+                17
+              ]
+            }
+          }
+        },
+        "inertial": {
+          "full": {
+            "confusion": [
+              [
+                163,
+                18,
+                16,
+                2,
+                8,
+                0
+              ],
+              [
+                71,
+                38,
+                4,
+                1,
+                0,
+                0
+              ],
+              [
+                55,
+                6,
+                52,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0,
+                9,
+                21,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                10,
+                23,
+                0
+              ]
+            ],
+            "correct": [
+              122,
+              293
+            ],
+            "false_alarm": [
+              44,
+              207
+            ],
+            "other": {
+              "Walking": [
+                10,
+                51
+              ],
+              "Running": [
+                2,
+                21
+              ],
+              "RampUp": [
+                14,
+                31
+              ],
+              "RampDown": [
+                6,
+                30
+              ],
+              "Sitting": [
+                2,
+                28
+              ],
+              "Standing": [
+                9,
+                29
+              ],
+              "LyingDown": [
+                1,
+                17
+              ]
+            }
+          },
+          "masked": {
+            "confusion": [
+              [
+                163,
+                18,
+                16,
+                2,
+                8,
+                0
+              ],
+              [
+                71,
+                38,
+                4,
+                1,
+                0,
+                0
+              ],
+              [
+                55,
+                6,
+                52,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0,
+                9,
+                21,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                10,
+                23,
+                0
+              ]
+            ],
+            "correct": [
+              122,
+              293
+            ],
+            "false_alarm": [
+              44,
+              207
+            ],
+            "other": {
+              "Walking": [
+                10,
+                51
+              ],
+              "Running": [
+                2,
+                21
+              ],
+              "RampUp": [
+                14,
+                31
+              ],
+              "RampDown": [
+                6,
+                30
+              ],
+              "Sitting": [
+                2,
+                28
+              ],
+              "Standing": [
+                9,
+                29
+              ],
+              "LyingDown": [
+                1,
+                17
+              ]
+            }
+          }
+        }
+      },
+      "full_to_masked": {
+        "base": {
+          "correct": {
+            "n": 293,
+            "gain": 0,
+            "lost": 0,
+            "people": 5,
+            "delta_pp": 0.0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_alarm": {
+            "n": 207,
+            "gain": 0,
+            "lost": 0,
+            "people": 11,
+            "delta_pp": 0.0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "twins": {
+          "correct": {
+            "n": 293,
+            "gain": 0,
+            "lost": 0,
+            "people": 5,
+            "delta_pp": 0.0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_alarm": {
+            "n": 207,
+            "gain": 0,
+            "lost": 0,
+            "people": 11,
+            "delta_pp": 0.0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "augmented": {
+          "correct": {
+            "n": 293,
+            "gain": 0,
+            "lost": 0,
+            "people": 5,
+            "delta_pp": 0.0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_alarm": {
+            "n": 207,
+            "gain": 0,
+            "lost": 0,
+            "people": 11,
+            "delta_pp": 0.0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "inertial": {
+          "correct": {
+            "n": 293,
+            "gain": 0,
+            "lost": 0,
+            "people": 5,
+            "delta_pp": 0.0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "false_alarm": {
+            "n": 207,
+            "gain": 0,
+            "lost": 0,
+            "people": 11,
+            "delta_pp": 0.0,
+            "interval_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "twins_augmented": {
+          "full": {
+            "correct": {
+              "n": 293,
+              "gain": 64,
+              "lost": 36,
+              "people": 5,
+              "delta_pp": 9.5563,
+              "interval_pp": [
+                -23.4286,
+                21.1024
+              ]
+            },
+            "false_alarm": {
+              "n": 207,
+              "gain": 27,
+              "lost": 31,
+              "people": 11,
+              "delta_pp": -1.9324,
+              "interval_pp": [
+                -14.1515,
+                1.8519
+              ]
+            }
+          },
+          "masked": {
+            "correct": {
+              "n": 293,
+              "gain": 64,
+              "lost": 36,
+              "people": 5,
+              "delta_pp": 9.5563,
+              "interval_pp": [
+                -23.4286,
+                21.1024
+              ]
+            },
+            "false_alarm": {
+              "n": 207,
+              "gain": 27,
+              "lost": 31,
+              "people": 11,
+              "delta_pp": -1.9324,
+              "interval_pp": [
+                -14.1515,
+                1.8519
+              ]
+            }
+          }
+        },
+        "base_augmented": {
+          "full": {
+            "correct": {
+              "n": 293,
+              "gain": 60,
+              "lost": 38,
+              "people": 5,
+              "delta_pp": 7.5085,
+              "interval_pp": [
+                -25.1429,
+                18.7402
+              ]
+            },
+            "false_alarm": {
+              "n": 207,
+              "gain": 23,
+              "lost": 35,
+              "people": 11,
+              "delta_pp": -5.7971,
+              "interval_pp": [
+                -13.1877,
+                -1.0
+              ]
+            }
+          },
+          "masked": {
+            "correct": {
+              "n": 293,
+              "gain": 60,
+              "lost": 38,
+              "people": 5,
+              "delta_pp": 7.5085,
+              "interval_pp": [
+                -25.1429,
+                18.7402
+              ]
+            },
+            "false_alarm": {
+              "n": 207,
+              "gain": 23,
+              "lost": 35,
+              "people": 11,
+              "delta_pp": -5.7971,
+              "interval_pp": [
+                -13.1877,
+                -1.0
+              ]
+            }
+          }
+        },
+        "inertial_augmented": {
+          "full": {
+            "correct": {
+              "n": 293,
+              "gain": 13,
+              "lost": 10,
+              "people": 5,
+              "delta_pp": 1.0239,
+              "interval_pp": [
+                -0.8772,
+                11.1111
+              ]
+            },
+            "false_alarm": {
+              "n": 207,
+              "gain": 4,
+              "lost": 9,
+              "people": 11,
+              "delta_pp": -2.4155,
+              "interval_pp": [
+                -3.8251,
+                0.0
+              ]
+            }
+          },
+          "masked": {
+            "correct": {
+              "n": 293,
+              "gain": 13,
+              "lost": 10,
+              "people": 5,
+              "delta_pp": 1.0239,
+              "interval_pp": [
+                -0.8772,
+                11.1111
+              ]
+            },
+            "false_alarm": {
+              "n": 207,
+              "gain": 4,
+              "lost": 9,
+              "people": 11,
+              "delta_pp": -2.4155,
+              "interval_pp": [
+                -3.8251,
+                0.0
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
