@@ -1,0 +1,248 @@
+{
+  "source": {
+    "carry_chord/__init__.py": "fc2259909d9ec2fb893d17d99cabce547e860010e5835adae0e0af760669e99c",
+    "carry_chord/PLAN.md": "096f623a30e3240d32b058e81e285b7d428dd8a7dd0119e47f95d355e2a54df9",
+    "carry_chord/model.py": "b452b9e414305198190df177aa5dab0f144aa137381e42821f5c9bd6edf5cdc7",
+    "carry_chord/experiment.py": "439e51491fe0511dc7e00293f35ed8b42744ca26c07a7b3882825e720640ba22",
+    "carry_vector/experiment.py": "a0de401d17b09ddb160b686fc7ce5e2da1dccb988cf57453101bc1e51d97dd9a",
+    "carry_vector/metrics.json": "1f0bf2d5c5f82166691c38517db79b7996c4626bf8325b5886c22cfc05c069fa",
+    "carry_evidence/running.py": "605c3de38518950b3b0ab3830de986438163d42ac2c0aab6bf8801722e393c6a",
+    "carry_evidence/manifest.json": "32be4149d93e549047b349c344e3dc7fd509dca46ce6b1fde580bab524beb0bd",
+    "carry_distance/model.py": "58c97883f33734d2d4fbd73c634bfc333d65efdd3b65367ef81c787998c03191",
+    "carry_distance/history.py": "a86883de9f3f7113d986d38c950477aa794b58a1c1d2bea628a1045034285c04",
+    "field_turn/inertial.py": "7f31fd5fbfad169e6ce8b6e61fc719e16586ab40259218ac8cb0222a6efd4e6c",
+    "tracking/motion.py": "c46b8d7cc28d6cf370f110a27b7022b18c7a0d3421fb0daf782624d27eedb311"
+  },
+  "model_sha256": "b31df99e18990970378473541aaa3a4b61524dcdc5d119c395b9af80d78be62d",
+  "training": {
+    "seconds": 222,
+    "windows": [
+      97,
+      84,
+      91,
+      75
+    ],
+    "width": 11,
+    "penalty": 0.01
+  },
+  "development": {
+    "pocket": {
+      "3": {
+        "n": 31,
+        "excluded": 5,
+        "shift_n": 31,
+        "chord_m": 3.92466,
+        "sum_1s_m": 5.3819,
+        "better": 21,
+        "worse": 10,
+        "tie": 0,
+        "scores": {
+          "corrected": {
+            "mae_m": 0.40317,
+            "bias_m": -0.00053,
+            "p90_m": 0.72764,
+            "shift_mae_m": [
+              0.41684,
+              0.40317,
+              0.39902
+            ]
+          },
+          "speed": {
+            "mae_m": 0.44727,
+            "bias_m": -0.18056,
+            "p90_m": 0.75074,
+            "shift_mae_m": [
+              0.4581,
+              0.44727,
+              0.43867
+            ]
+          },
+          "rotate": {
+            "mae_m": 0.38222,
+            "bias_m": 0.18504,
+            "p90_m": 0.84309,
+            "shift_mae_m": [
+              0.39965,
+              0.38222,
+              0.37379
+            ]
+          },
+          "distance_sum": {
+            "mae_m": 1.1807,
+            "bias_m": 1.1807,
+            "p90_m": 2.15002,
+            "shift_mae_m": [
+              1.18972,
+              1.1807,
+              1.17525
+            ]
+          }
+        }
+      },
+      "5": {
+        "n": 17,
+        "excluded": 5,
+        "shift_n": 17,
+        "chord_m": 3.06073,
+        "sum_1s_m": 8.88568,
+        "better": 12,
+        "worse": 5,
+        "tie": 0,
+        "scores": {
+          "corrected": {
+            "mae_m": 0.44632,
+            "bias_m": -0.16314,
+            "p90_m": 0.73626,
+            "shift_mae_m": [
+              0.46055,
+              0.44632,
+              0.43321
+            ]
+          },
+          "speed": {
+            "mae_m": 0.54267,
+            "bias_m": -0.26464,
+            "p90_m": 1.01456,
+            "shift_mae_m": [
+              0.55368,
+              0.54267,
+              0.53092
+            ]
+          },
+          "rotate": {
+            "mae_m": 0.53262,
+            "bias_m": 0.02085,
+            "p90_m": 0.86835,
+            "shift_mae_m": [
+              0.53754,
+              0.53262,
+              0.52628
+            ]
+          },
+          "distance_sum": {
+            "mae_m": 5.45029,
+            "bias_m": 5.45029,
+            "p90_m": 6.66846,
+            "shift_mae_m": [
+              5.44385,
+              5.45029,
+              5.45552
+            ]
+          }
+        }
+      }
+    },
+    "hand": {
+      "3": {
+        "n": 24,
+        "excluded": 15,
+        "shift_n": 24,
+        "chord_m": 3.88131,
+        "sum_1s_m": 4.91548,
+        "better": 9,
+        "worse": 15,
+        "tie": 0,
+        "scores": {
+          "corrected": {
+            "mae_m": 0.36538,
+            "bias_m": 0.32161,
+            "p90_m": 0.78107,
+            "shift_mae_m": [
+              0.36245,
+              0.36538,
+              0.36268
+            ]
+          },
+          "speed": {
+            "mae_m": 0.3067,
+            "bias_m": 0.23549,
+            "p90_m": 0.56043,
+            "shift_mae_m": [
+              0.31033,
+              0.3067,
+              0.30672
+            ]
+          },
+          "rotate": {
+            "mae_m": 0.48903,
+            "bias_m": 0.47788,
+            "p90_m": 0.8301,
+            "shift_mae_m": [
+              0.48211,
+              0.48903,
+              0.49305
+            ]
+          },
+          "distance_sum": {
+            "mae_m": 1.42345,
+            "bias_m": 1.42345,
+            "p90_m": 2.26365,
+            "shift_mae_m": [
+              1.41836,
+              1.42345,
+              1.42498
+            ]
+          }
+        }
+      },
+      "5": {
+        "n": 10,
+        "excluded": 13,
+        "shift_n": 10,
+        "chord_m": 3.9691,
+        "sum_1s_m": 8.31296,
+        "better": 5,
+        "worse": 5,
+        "tie": 0,
+        "scores": {
+          "corrected": {
+            "mae_m": 0.46492,
+            "bias_m": 0.2641,
+            "p90_m": 1.29806,
+            "shift_mae_m": [
+              0.46116,
+              0.46492,
+              0.46454
+            ]
+          },
+          "speed": {
+            "mae_m": 0.51059,
+            "bias_m": 0.35875,
+            "p90_m": 1.27849,
+            "shift_mae_m": [
+              0.50917,
+              0.51059,
+              0.50399
+            ]
+          },
+          "rotate": {
+            "mae_m": 0.67431,
+            "bias_m": 0.6215,
+            "p90_m": 1.48367,
+            "shift_mae_m": [
+              0.67516,
+              0.67431,
+              0.66049
+            ]
+          },
+          "distance_sum": {
+            "mae_m": 4.8949,
+            "bias_m": 4.8949,
+            "p90_m": 5.69565,
+            "shift_mae_m": [
+              4.88577,
+              4.8949,
+              4.89191
+            ]
+          }
+        }
+      }
+    }
+  },
+  "macro_mae_m": {
+    "speed": 0.45181,
+    "rotate": 0.51954,
+    "distance_sum": 3.23733,
+    "corrected": 0.41995
+  }
+}
