@@ -1,0 +1,105 @@
+{
+  "source": {
+    "PLAN.md": "7410bba7277526ce9bc8950f0c66f88524dba73e141b2111e59f3f4e95951b95",
+    "__init__.py": "b8e7996c8022e18566eafc109e94829d5538cd797147754dc710f0c72c7ff30d",
+    "audit.py": "7240c93b454c3f85a4f07f7a1e3b9a7a7a76a07a8910420226a0914ad1293e85",
+    "local.py": "e0404b1da180a345c2bf327cefc0e983db3a8e37e88859e899fcc38b9d70536e",
+    "proof.mjs": "51cb8a78a6ddc419f4ff9fdef171310565cac999283109818cbe62f2d972b60a",
+    "../station_passages/pc.mjs": "f78c8b40e913763fae3c028129184ad3f6bcdc2e70f9e226a78d2b0047adc271",
+    "../station_passages/graph.py": "546a9ea1bf2b801777bca9baefed4f5471134b790fe2df0c6b9789164ae62ced",
+    "../station_passages/assets.py": "4b07c1b51d00d35c92704cf531912dde9641e39c19837f0434a3560829edb9fc",
+    "../station_context/links.py": "cf3b847f5e7bf4ead750c47fa11567683b6cc4242c6c2333f888007806b75f2a",
+    "../station_passages/report.json": "660ccb2454214f0d8c0e5f4721ad2c1fd570f3f69b75bae1ed60ee0058e805f9",
+    "../stationmap/projection.py": "78e22e26d36c942d178efaabe36bc1ab0e65dc4f21dc4d2afc442b636229a9fe",
+    "../stationmap/adapter.py": "5037e1bb8a16ec93cbb557979979834b60e5e34b0ac778fa59028bc388bad603",
+    "../station_stream/check.py": "0a0c3a0e4ca7882252f46f6698de209d93762dc7ac1e2038d830ee66085e45c6"
+  },
+  "app": {
+    "pc_files": 35,
+    "pc_hash": "81d1731c5ce29e122c4abcdc4b09c01fdfb6fc4d7397f7221c5b95920491963a",
+    "interchange": "8306c2713485673e010c4a203e6a80fc39a3366984dca12a82f540ba265cdc76",
+    "map_hash": "63f45369e9e7459844bde561575cf43027c48715d32af9e43d2ff295bf6ff081"
+  },
+  "sites": {
+    "ddp": {
+      "plain_walks": 106,
+      "excluded_fare": 0,
+      "both": 106,
+      "one": 0,
+      "neither": 0,
+      "approaches": 0,
+      "cross_level_links": 72,
+      "tests": {
+        "directions": 212,
+        "locations": 212,
+        "proposed": 212,
+        "reproduced": 212
+      },
+      "boundaries": {
+        "facility_edges": 36,
+        "facility_attempts": 72,
+        "facility_other_options": 37,
+        "gate_edges": 5,
+        "gate_attempts": 10,
+        "gate_other_options": 0,
+        "gate_midpoints": 5
+      }
+    },
+    "gangnam": {
+      "plain_walks": 1928,
+      "excluded_fare": 122,
+      "both": 645,
+      "one": 492,
+      "neither": 791,
+      "approaches": 144,
+      "cross_level_links": 96,
+      "tests": {
+        "directions": 1926,
+        "locations": 1749,
+        "proposed": 1342,
+        "reproduced": 1342,
+        "ambiguous": 407,
+        "short": 177
+      },
+      "boundaries": {
+        "facility_edges": 102,
+        "facility_attempts": 204,
+        "facility_other_options": 0,
+        "gate_edges": 36,
+        "gate_attempts": 72,
+        "gate_other_options": 0,
+        "gate_midpoints": 36
+      }
+    }
+  },
+  "gangnam_failed_directions": {
+    "neither": {
+      "move_offset_blocked": {
+        "n": 1429,
+        "finer": 38,
+        "inset_tests": 1429,
+        "inset": 66
+      },
+      "reset_blocked": {
+        "n": 153,
+        "finer": 0,
+        "inset_tests": 153,
+        "inset": 11
+      }
+    },
+    "one": {
+      "move_offset_blocked": {
+        "n": 489,
+        "finer": 9,
+        "inset_tests": 489,
+        "inset": 45
+      },
+      "reset_blocked": {
+        "n": 3,
+        "finer": 0,
+        "inset_tests": 3,
+        "inset": 2
+      }
+    }
+  }
+}

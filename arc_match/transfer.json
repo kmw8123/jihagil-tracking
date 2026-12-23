@@ -1,0 +1,142 @@
+{
+  "source": {
+    "TRANSFER.md": "69d6c9c596fab81087df80c4fcebf38fd81b98259f792d69c66377b9babdcc78",
+    "transfer.py": "bde46fbdbdad92c9b99024f64257dc612ee8e12372735a61a715123132f7fee2",
+    "../station_candidates/aggregate.json": "9b9b73a9628a0276ca4ccbfe2c07ec1591f3daca4bde561ee6ed7013042a66bf",
+    "../station_candidates/local.py": "e0404b1da180a345c2bf327cefc0e983db3a8e37e88859e899fcc38b9d70536e",
+    "../station_candidates/audit.py": "7240c93b454c3f85a4f07f7a1e3b9a7a7a76a07a8910420226a0914ad1293e85",
+    "../signal_sequence/prepare.py": "db6d567e3a57c270d36675032a6a31d9c8d198e0dec9f08d353fb37751c4506f"
+  },
+  "pool": 1805,
+  "unique": 355,
+  "walks": 132,
+  "sites": {
+    "gangnam": {
+      "counts": {
+        "directions": 1926,
+        "ticks": 19865,
+        "commands": 6575,
+        "used": 603,
+        "short": 628
+      },
+      "terminal": {
+        "ambiguous": 598,
+        "no_support": 348,
+        "complete": 308,
+        "turn": 44
+      },
+      "donors": 254,
+      "walks": 93,
+      "repeat": 1044,
+      "all": {
+        "n": 1298,
+        "median": [
+          1.687,
+          1.507
+        ],
+        "p90": [
+          3.066,
+          2.632
+        ],
+        "3": {
+          "raw": 1114,
+          "mapped": 1224,
+          "gain": 111,
+          "loss": 1
+        },
+        "5": {
+          "raw": 1277,
+          "mapped": 1277,
+          "gain": 0,
+          "loss": 0
+        }
+      },
+      "complete": {
+        "n": 308,
+        "median": [
+          1.507,
+          0.76
+        ],
+        "p90": [
+          3.496,
+          1.96
+        ],
+        "3": {
+          "raw": 246,
+          "mapped": 308,
+          "gain": 62,
+          "loss": 0
+        },
+        "5": {
+          "raw": 308,
+          "mapped": 308,
+          "gain": 0,
+          "loss": 0
+        }
+      }
+    },
+    "ddp": {
+      "counts": {
+        "directions": 212,
+        "ticks": 6722,
+        "commands": 4314,
+        "used": 131,
+        "short": 22
+      },
+      "terminal": {
+        "complete": 107,
+        "turn": 22,
+        "no_support": 61
+      },
+      "donors": 135,
+      "walks": 83,
+      "repeat": 55,
+      "all": {
+        "n": 190,
+        "median": [
+          3.091,
+          1.647
+        ],
+        "p90": [
+          9.567,
+          6.253
+        ],
+        "3": {
+          "raw": 91,
+          "mapped": 131,
+          "gain": 40,
+          "loss": 0
+        },
+        "5": {
+          "raw": 141,
+          "mapped": 165,
+          "gain": 26,
+          "loss": 2
+        }
+      },
+      "complete": {
+        "n": 107,
+        "median": [
+          2.691,
+          1.014
+        ],
+        "p90": [
+          9.523,
+          3.967
+        ],
+        "3": {
+          "raw": 54,
+          "mapped": 90,
+          "gain": 36,
+          "loss": 0
+        },
+        "5": {
+          "raw": 79,
+          "mapped": 103,
+          "gain": 24,
+          "loss": 0
+        }
+      }
+    }
+  }
+}
