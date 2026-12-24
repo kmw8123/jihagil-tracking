@@ -1,0 +1,81 @@
+{
+  "source": {
+    "fixed.py": "b6cc58897e97000861696a94ba42a29f6c77bf04c4d4ff175eee4ba5d9504484",
+    "../moving_grid/schedules.py": "5d35d5c477875e79be23d2c79e503f459cfa12a359c842329cdd7f1ecc41d0c7",
+    "../moving_grid/receiver.py": "e9d689d6d56b9ab0712a66fdd14a2b63d163b3cfd8999cdcf4b16c5af9b0eecf",
+    "../moving_grid/receiver.json": "54d9c624bff61c5ebb399988e543a48cace811b14808894239abcd62f7eff97c",
+    "../moving_grid/generate.py": "98c183742132cea62a8aa7c582a10fcac77029aaad18891aef5722b118ce1121",
+    "../moving_grid/field.py": "bdbdfa31b1366b2404cc596ae8021b0520e3baa44bfe65911d0cdf37254ce778",
+    "../moving_grid/decision.py": "7d5494c8a8f99e394358803e01ac36433c1912a0b1efea6c2f1e3f867c2b1cf7",
+    "../route_transfer/infer.py": "d7b52e3556eaba526dc082c72b69c798ca98e8cb7134c2cada3a86abd049cb7c",
+    "../route_transfer/online.py": "f65c851bf83933da702de2f5f018985ca8b2fb118c52c426145f5bf02dae7356",
+    "../motion_radius/learn.py": "e96e88c7144358e41fc88b8c8795c13d026a3bc378fae22d63537f25f94531e5",
+    "../station_radius/network.py": "3c13828e13dd9f8d629c3233af699b23542f7650ce3373967d2c07ef3823958b",
+    "../signal_sequence/history.py": "0f9409b88bf91e9511aba9bf56b6e567853b1f9ed7b8df194f11b4cb0e149124",
+    "../signal_sequence/prepare.py": "db6d567e3a57c270d36675032a6a31d9c8d198e0dec9f08d353fb37751c4506f",
+    "../radius_trail/cache.py": "b40a654fafc06efe145b8b6626fdde55b3696ad99adf7f68dbe5ac42003c23ea",
+    "../radius_trail/cache-phone.json": "c32d1a2c4898fc09cbb30a9b6fb4faf5064e9234b52c932a81672b3a03866e92"
+  },
+  "index": "7b49ee40061e82dff3aaba64b70bb2793a4696b4c883a09454fefd7bceb186be",
+  "modes": [
+    "off",
+    "sparse",
+    "full",
+    "dropout"
+  ],
+  "walks": 63,
+  "ticks": 56533,
+  "prefix_checks": 252,
+  "prefix_peak_m": {
+    "off": 5.879562422705931e-06,
+    "sparse": 4.5671372532751775e-06,
+    "full": 4.718201864761795e-06,
+    "dropout": 6.069346909498563e-06
+  },
+  "counts": {
+    "off": {
+      "walks": 63,
+      "ticks": 56533,
+      "ticks_with_reception": 0,
+      "wifi": 0,
+      "ble": 0,
+      "times": 0,
+      "wifi_ticks": 0,
+      "ble_ticks": 0,
+      "both_ticks": 0
+    },
+    "sparse": {
+      "walks": 63,
+      "ticks": 56533,
+      "ticks_with_reception": 898,
+      "wifi": 25040,
+      "ble": 0,
+      "times": 898,
+      "wifi_ticks": 898,
+      "ble_ticks": 0,
+      "both_ticks": 0
+    },
+    "full": {
+      "walks": 63,
+      "ticks": 56533,
+      "ticks_with_reception": 9709,
+      "wifi": 218332,
+      "ble": 3257,
+      "times": 11368,
+      "wifi_ticks": 8082,
+      "ble_ticks": 1944,
+      "both_ticks": 317
+    },
+    "dropout": {
+      "walks": 63,
+      "ticks": 56533,
+      "ticks_with_reception": 3970,
+      "wifi": 90996,
+      "ble": 1138,
+      "times": 4514,
+      "wifi_ticks": 3367,
+      "ble_ticks": 712,
+      "both_ticks": 109
+    }
+  }
+}
