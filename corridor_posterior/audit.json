@@ -1,0 +1,1859 @@
+{
+  "source": {
+    "PLAN.md": "2251a8d99d19e22f4452096d84d3af8c4f77ca4cec8dc0c5d60091ce3b7083e3",
+    "__init__.py": "4f82be8ec64ca2a68ba54748c02d34eea1dcf16170727a403577b521cfbe6a04",
+    "inputs.py": "8f82daef574c4a47c18e458ed2ba101c75da72c880b4f3b6fd025a8070611a79",
+    "../yaw_anchor/motion.py": "c9fcecc1f4dadac3778036f77b66d21da5cca1e190e800e20858e1a042fa1a09",
+    "../yaw_anchor/motion.json": "dc51c46d73c7d8ceec54d59c43ddb9bee0c14a32a9a13247fd17161f74c11340",
+    "../yaw_anchor/verify.py": "aef31ff16fdd5480824d4a33de3747d952fc7fa6659699c1acacd4173787c2f1",
+    "../floor_atlas/conditional.py": "e50d04bb82804d8865cfeb5a4c2c25571c15fe071118835131e42b435e706270",
+    "../segment_motion/evaluation.py": "24fe09ec88b9c7847b52bc529258a0cbd32f8d693436c2965527288898848dba",
+    "../radio_gate/prepare.py": "3234c48d32cccc8589710f7b65c96a75dad53cc17f32587a962ef9b2bb1c4f05",
+    "../reception_path/replay.py": "1afd1b450bcf93e8e29363e55f62f7505dbde02c519d69b232b83e1960f4420a",
+    "../route_transfer/inputs.json": "2c0f7b62a8e9b123ad9db7073a7d505bdf321ad39655b45feeeec5375106705e",
+    "../route_transfer/infer.py": "d7b52e3556eaba526dc082c72b69c798ca98e8cb7134c2cada3a86abd049cb7c",
+    "../moving_grid/after.py": "88aaae2d7c0476d0026d05ba001c1b3325bdc6ba863b5db0b96f92a68421cd04",
+    "../moving_grid/recover.py": "839199bd088c3a177d47fe7cd1ee22696be0b37dee82ee99edd4d87df1dcb2a1",
+    "../moving_grid/external.json": "81508c47016254c6736ff4eb71b42ac032490edef6537d66b0e63ee7a198a5c6",
+    "../moving_grid/external.py": "cbbae2ef46a34fea01023c4cf79b914918f89ab5df4824f2477af28d4691e333",
+    "inputs.json": "7888d0eb10ea970040611960ab553c35fe03eae33ac287e06b8e13b80b25c0d6",
+    "audit.py": "f291c1924962afefb42dc4db755c3832e367386d43121af54ae3524cca3772fa",
+    "../tracking/train.py": "0cdef8d77cd4b0b02454a6a922f5adc7303e572fb14978473e60f7108797b8da",
+    "../tracking/evaluate.py": "0e4d599bcac5b8396f377098c5946921a82ced1992c0300feb52f66f4fa132b0",
+    "../history_rank/diagnose.py": "2b3c4cfd38e01235ce6e6c42e6c5e0aa7d97cf997965d9052d5f052fcb5d62f4",
+    "../route_transfer/evaluate.py": "127da2172b139b71baefe97336972128e7e99c657ec0132876618ea18ed1a5ea"
+  },
+  "groups": {
+    "research": {
+      "all": {
+        "summary": {
+          "walks": 63,
+          "points": 691,
+          "floor": 686,
+          "pass5": 661,
+          "pass3": 598,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 0,
+          "top_now": 13,
+          "top8": 15,
+          "top20": 17,
+          "latest": 18,
+          "eight": 21,
+          "twenty": 23,
+          "persistent": 16,
+          "best": 13,
+          "unavailable": 2,
+          "other": 5,
+          "recent": 3,
+          "older": 2
+        },
+        "correct": {
+          "no_input": 4,
+          "top_now": 546,
+          "top8": 617,
+          "top20": 631,
+          "latest": 634,
+          "eight": 648,
+          "twenty": 649,
+          "persistent": 632,
+          "best": 546,
+          "other": 88,
+          "recent": 14,
+          "unavailable": 12,
+          "older": 1
+        },
+        "motion": {
+          "misses": 25,
+          "after_change": 2,
+          "dropout": 2,
+          "near": 6,
+          "far": 9,
+          "lag": 6,
+          "side": 9,
+          "lead": 4,
+          "turn": 4,
+          "unknown": 2
+        }
+      },
+      "single": {
+        "summary": {
+          "walks": 26,
+          "points": 216,
+          "floor": 216,
+          "pass5": 211,
+          "pass3": 198,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 0,
+          "top_now": 1,
+          "top8": 1,
+          "top20": 3,
+          "latest": 2,
+          "eight": 3,
+          "twenty": 4,
+          "persistent": 1,
+          "best": 1,
+          "unavailable": 1,
+          "other": 1,
+          "recent": 1,
+          "older": 1
+        },
+        "correct": {
+          "no_input": 0,
+          "top_now": 194,
+          "top8": 207,
+          "top20": 210,
+          "latest": 209,
+          "eight": 211,
+          "twenty": 211,
+          "persistent": 210,
+          "best": 194,
+          "other": 15,
+          "recent": 2
+        },
+        "motion": {
+          "misses": 5,
+          "after_change": 0,
+          "dropout": 0,
+          "near": 3,
+          "far": 1,
+          "lag": 1,
+          "side": 4
+        }
+      },
+      "2018": {
+        "summary": {
+          "walks": 15,
+          "points": 177,
+          "floor": 177,
+          "pass5": 170,
+          "pass3": 159,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 0,
+          "top_now": 3,
+          "top8": 3,
+          "top20": 5,
+          "latest": 4,
+          "eight": 5,
+          "twenty": 6,
+          "persistent": 3,
+          "best": 3,
+          "unavailable": 1,
+          "other": 1,
+          "recent": 1,
+          "older": 1
+        },
+        "correct": {
+          "no_input": 0,
+          "top_now": 147,
+          "top8": 163,
+          "top20": 168,
+          "latest": 164,
+          "eight": 167,
+          "twenty": 168,
+          "persistent": 167,
+          "best": 147,
+          "other": 17,
+          "recent": 3,
+          "unavailable": 2,
+          "older": 1
+        },
+        "motion": {
+          "misses": 7,
+          "after_change": 0,
+          "dropout": 0,
+          "near": 3,
+          "far": 1,
+          "lag": 3,
+          "side": 4
+        }
+      },
+      "multi": {
+        "summary": {
+          "walks": 37,
+          "points": 475,
+          "floor": 470,
+          "pass5": 450,
+          "pass3": 400,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 0,
+          "top_now": 12,
+          "top8": 14,
+          "top20": 14,
+          "latest": 16,
+          "eight": 18,
+          "twenty": 19,
+          "persistent": 15,
+          "best": 12,
+          "unavailable": 1,
+          "other": 4,
+          "older": 1,
+          "recent": 2
+        },
+        "correct": {
+          "no_input": 4,
+          "top_now": 352,
+          "top8": 410,
+          "top20": 421,
+          "latest": 425,
+          "eight": 437,
+          "twenty": 438,
+          "persistent": 422,
+          "best": 352,
+          "other": 73,
+          "recent": 12,
+          "unavailable": 12,
+          "older": 1
+        },
+        "motion": {
+          "misses": 20,
+          "after_change": 2,
+          "dropout": 2,
+          "near": 3,
+          "far": 8,
+          "lag": 5,
+          "lead": 4,
+          "side": 5,
+          "turn": 4,
+          "unknown": 2
+        }
+      },
+      "2019": {
+        "summary": {
+          "walks": 9,
+          "points": 83,
+          "floor": 83,
+          "pass5": 81,
+          "pass3": 76,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 0,
+          "top_now": 0,
+          "top8": 0,
+          "top20": 0,
+          "latest": 1,
+          "eight": 1,
+          "twenty": 1,
+          "persistent": 1,
+          "unavailable": 1,
+          "other": 1
+        },
+        "correct": {
+          "no_input": 0,
+          "top_now": 70,
+          "top8": 77,
+          "top20": 77,
+          "latest": 76,
+          "eight": 78,
+          "twenty": 78,
+          "persistent": 77,
+          "best": 70,
+          "other": 6,
+          "unavailable": 3,
+          "recent": 2
+        },
+        "motion": {
+          "misses": 2,
+          "after_change": 0,
+          "dropout": 0,
+          "near": 0,
+          "far": 2,
+          "lead": 1,
+          "lag": 1
+        }
+      },
+      "2020": {
+        "summary": {
+          "walks": 13,
+          "points": 99,
+          "floor": 98,
+          "pass5": 95,
+          "pass3": 92,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 0,
+          "top_now": 2,
+          "top8": 3,
+          "top20": 3,
+          "latest": 3,
+          "eight": 3,
+          "twenty": 3,
+          "persistent": 2,
+          "other": 1,
+          "best": 2
+        },
+        "correct": {
+          "no_input": 1,
+          "top_now": 87,
+          "top8": 93,
+          "top20": 93,
+          "latest": 94,
+          "eight": 94,
+          "twenty": 94,
+          "persistent": 90,
+          "best": 87,
+          "other": 7,
+          "unavailable": 1
+        },
+        "motion": {
+          "misses": 3,
+          "after_change": 1,
+          "dropout": 0,
+          "near": 0,
+          "far": 2,
+          "side": 1,
+          "turn": 1,
+          "lead": 1
+        }
+      },
+      "2022": {
+        "summary": {
+          "walks": 24,
+          "points": 288,
+          "floor": 284,
+          "pass5": 272,
+          "pass3": 232,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 0,
+          "top_now": 7,
+          "top8": 8,
+          "top20": 8,
+          "latest": 9,
+          "eight": 11,
+          "twenty": 12,
+          "persistent": 9,
+          "best": 7,
+          "other": 2,
+          "older": 1,
+          "recent": 2
+        },
+        "correct": {
+          "no_input": 3,
+          "top_now": 218,
+          "top8": 248,
+          "top20": 254,
+          "latest": 261,
+          "eight": 266,
+          "twenty": 266,
+          "persistent": 257,
+          "best": 218,
+          "other": 43,
+          "unavailable": 6,
+          "recent": 5
+        },
+        "motion": {
+          "misses": 12,
+          "after_change": 1,
+          "dropout": 2,
+          "near": 3,
+          "far": 3,
+          "lag": 2,
+          "turn": 3,
+          "lead": 2,
+          "side": 3,
+          "unknown": 2
+        }
+      },
+      "2025": {
+        "summary": {
+          "walks": 2,
+          "points": 44,
+          "floor": 44,
+          "pass5": 43,
+          "pass3": 39,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 0,
+          "top_now": 1,
+          "top8": 1,
+          "top20": 1,
+          "latest": 1,
+          "eight": 1,
+          "twenty": 1,
+          "persistent": 1,
+          "best": 1
+        },
+        "correct": {
+          "no_input": 0,
+          "top_now": 24,
+          "top8": 36,
+          "top20": 39,
+          "latest": 39,
+          "eight": 43,
+          "twenty": 43,
+          "persistent": 41,
+          "best": 24,
+          "other": 15,
+          "recent": 4
+        },
+        "motion": {
+          "misses": 1,
+          "after_change": 0,
+          "dropout": 0,
+          "near": 0,
+          "far": 1,
+          "side": 1
+        }
+      }
+    },
+    "none": {
+      "all": {
+        "summary": {
+          "walks": 63,
+          "points": 691,
+          "floor": 676,
+          "pass5": 592,
+          "pass3": 543,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 4,
+          "top_now": 30,
+          "top8": 44,
+          "top20": 49,
+          "latest": 49,
+          "eight": 60,
+          "twenty": 64,
+          "persistent": 48,
+          "best": 30,
+          "other": 19,
+          "unavailable": 20,
+          "recent": 11,
+          "older": 4
+        },
+        "correct": {
+          "no_input": 10,
+          "top_now": 399,
+          "top8": 488,
+          "top20": 519,
+          "latest": 505,
+          "eight": 547,
+          "twenty": 555,
+          "persistent": 516,
+          "other": 106,
+          "best": 399,
+          "unavailable": 37,
+          "recent": 42,
+          "older": 8
+        },
+        "motion": {
+          "misses": 84,
+          "after_change": 11,
+          "dropout": 2,
+          "near": 8,
+          "far": 41,
+          "lag": 24,
+          "side": 27,
+          "lead": 14,
+          "turn": 14,
+          "unknown": 4,
+          "curve": 1
+        }
+      },
+      "single": {
+        "summary": {
+          "walks": 26,
+          "points": 216,
+          "floor": 216,
+          "pass5": 200,
+          "pass3": 189,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 0,
+          "top_now": 6,
+          "top8": 8,
+          "top20": 10,
+          "latest": 8,
+          "eight": 12,
+          "twenty": 14,
+          "persistent": 9,
+          "best": 6,
+          "other": 2,
+          "unavailable": 2,
+          "recent": 4,
+          "older": 2
+        },
+        "correct": {
+          "no_input": 0,
+          "top_now": 158,
+          "top8": 176,
+          "top20": 185,
+          "latest": 190,
+          "eight": 196,
+          "twenty": 198,
+          "persistent": 188,
+          "other": 32,
+          "best": 158,
+          "unavailable": 2,
+          "recent": 6,
+          "older": 2
+        },
+        "motion": {
+          "misses": 16,
+          "after_change": 0,
+          "dropout": 0,
+          "near": 3,
+          "far": 5,
+          "lag": 7,
+          "side": 7,
+          "lead": 2
+        }
+      },
+      "2018": {
+        "summary": {
+          "walks": 15,
+          "points": 177,
+          "floor": 177,
+          "pass5": 160,
+          "pass3": 151,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 0,
+          "top_now": 4,
+          "top8": 7,
+          "top20": 10,
+          "latest": 8,
+          "eight": 12,
+          "twenty": 15,
+          "persistent": 9,
+          "best": 4,
+          "other": 4,
+          "unavailable": 2,
+          "recent": 4,
+          "older": 3
+        },
+        "correct": {
+          "no_input": 0,
+          "top_now": 120,
+          "top8": 140,
+          "top20": 148,
+          "latest": 145,
+          "eight": 152,
+          "twenty": 156,
+          "persistent": 147,
+          "other": 25,
+          "best": 120,
+          "unavailable": 4,
+          "recent": 7,
+          "older": 4
+        },
+        "motion": {
+          "misses": 17,
+          "after_change": 0,
+          "dropout": 0,
+          "near": 3,
+          "far": 4,
+          "lag": 8,
+          "side": 7,
+          "lead": 2
+        }
+      },
+      "multi": {
+        "summary": {
+          "walks": 37,
+          "points": 475,
+          "floor": 460,
+          "pass5": 392,
+          "pass3": 354,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 4,
+          "top_now": 24,
+          "top8": 36,
+          "top20": 39,
+          "latest": 41,
+          "eight": 48,
+          "twenty": 50,
+          "persistent": 39,
+          "other": 17,
+          "older": 2,
+          "best": 24,
+          "unavailable": 18,
+          "recent": 7
+        },
+        "correct": {
+          "no_input": 10,
+          "top_now": 241,
+          "top8": 312,
+          "top20": 334,
+          "latest": 315,
+          "eight": 351,
+          "twenty": 357,
+          "persistent": 328,
+          "best": 241,
+          "other": 74,
+          "recent": 36,
+          "older": 6,
+          "unavailable": 35
+        },
+        "motion": {
+          "misses": 68,
+          "after_change": 11,
+          "dropout": 2,
+          "near": 5,
+          "far": 36,
+          "side": 20,
+          "lag": 17,
+          "turn": 14,
+          "lead": 12,
+          "unknown": 4,
+          "curve": 1
+        }
+      },
+      "2019": {
+        "summary": {
+          "walks": 9,
+          "points": 83,
+          "floor": 83,
+          "pass5": 73,
+          "pass3": 68,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 0,
+          "top_now": 6,
+          "top8": 6,
+          "top20": 6,
+          "latest": 6,
+          "eight": 6,
+          "twenty": 6,
+          "persistent": 5,
+          "best": 6,
+          "unavailable": 4
+        },
+        "correct": {
+          "no_input": 0,
+          "top_now": 53,
+          "top8": 64,
+          "top20": 64,
+          "latest": 66,
+          "eight": 70,
+          "twenty": 70,
+          "persistent": 67,
+          "best": 53,
+          "recent": 4,
+          "other": 13,
+          "unavailable": 3
+        },
+        "motion": {
+          "misses": 10,
+          "after_change": 2,
+          "dropout": 0,
+          "near": 1,
+          "far": 7,
+          "turn": 3,
+          "lead": 2,
+          "side": 4,
+          "lag": 1
+        }
+      },
+      "2020": {
+        "summary": {
+          "walks": 13,
+          "points": 99,
+          "floor": 98,
+          "pass5": 93,
+          "pass3": 87,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 0,
+          "top_now": 3,
+          "top8": 3,
+          "top20": 3,
+          "latest": 4,
+          "eight": 5,
+          "twenty": 5,
+          "persistent": 3,
+          "best": 3,
+          "other": 1,
+          "recent": 1
+        },
+        "correct": {
+          "no_input": 1,
+          "top_now": 71,
+          "top8": 83,
+          "top20": 87,
+          "latest": 86,
+          "eight": 91,
+          "twenty": 91,
+          "persistent": 85,
+          "best": 71,
+          "other": 15,
+          "recent": 5,
+          "unavailable": 2
+        },
+        "motion": {
+          "misses": 5,
+          "after_change": 1,
+          "dropout": 0,
+          "near": 1,
+          "far": 4,
+          "side": 2,
+          "lag": 1,
+          "turn": 1,
+          "lead": 1
+        }
+      },
+      "2022": {
+        "summary": {
+          "walks": 24,
+          "points": 288,
+          "floor": 274,
+          "pass5": 232,
+          "pass3": 206,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 4,
+          "top_now": 16,
+          "top8": 25,
+          "top20": 27,
+          "latest": 27,
+          "eight": 30,
+          "twenty": 30,
+          "persistent": 28,
+          "unavailable": 12,
+          "best": 16,
+          "other": 11,
+          "recent": 3
+        },
+        "correct": {
+          "no_input": 9,
+          "top_now": 143,
+          "top8": 186,
+          "top20": 202,
+          "latest": 189,
+          "eight": 209,
+          "twenty": 212,
+          "persistent": 197,
+          "best": 143,
+          "other": 46,
+          "older": 3,
+          "unavailable": 20,
+          "recent": 20
+        },
+        "motion": {
+          "misses": 42,
+          "after_change": 8,
+          "dropout": 2,
+          "near": 2,
+          "far": 21,
+          "lead": 7,
+          "turn": 8,
+          "lag": 11,
+          "side": 11,
+          "unknown": 4,
+          "curve": 1
+        }
+      },
+      "2025": {
+        "summary": {
+          "walks": 2,
+          "points": 44,
+          "floor": 44,
+          "pass5": 34,
+          "pass3": 31,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 0,
+          "top_now": 1,
+          "top8": 3,
+          "top20": 3,
+          "latest": 4,
+          "eight": 7,
+          "twenty": 8,
+          "persistent": 3,
+          "best": 1,
+          "recent": 3,
+          "other": 3,
+          "older": 1,
+          "unavailable": 2
+        },
+        "correct": {
+          "no_input": 0,
+          "top_now": 12,
+          "top8": 15,
+          "top20": 18,
+          "latest": 19,
+          "eight": 25,
+          "twenty": 26,
+          "persistent": 20,
+          "other": 7,
+          "best": 12,
+          "recent": 6,
+          "unavailable": 8,
+          "older": 1
+        },
+        "motion": {
+          "misses": 10,
+          "after_change": 0,
+          "dropout": 0,
+          "near": 1,
+          "far": 5,
+          "lag": 3,
+          "turn": 2,
+          "side": 3,
+          "lead": 2
+        }
+      }
+    },
+    "sparse": {
+      "all": {
+        "summary": {
+          "walks": 63,
+          "points": 691,
+          "floor": 677,
+          "pass5": 605,
+          "pass3": 552,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 3,
+          "top_now": 29,
+          "top8": 42,
+          "top20": 51,
+          "latest": 41,
+          "eight": 55,
+          "twenty": 59,
+          "persistent": 41,
+          "best": 29,
+          "other": 12,
+          "unavailable": 13,
+          "recent": 14,
+          "older": 4
+        },
+        "correct": {
+          "no_input": 3,
+          "top_now": 429,
+          "top8": 523,
+          "top20": 545,
+          "latest": 534,
+          "eight": 569,
+          "twenty": 576,
+          "persistent": 544,
+          "other": 105,
+          "best": 429,
+          "unavailable": 29,
+          "recent": 35,
+          "older": 7
+        },
+        "motion": {
+          "misses": 72,
+          "after_change": 10,
+          "dropout": 4,
+          "near": 16,
+          "far": 29,
+          "lag": 18,
+          "side": 24,
+          "lead": 12,
+          "turn": 12,
+          "unknown": 6
+        }
+      },
+      "single": {
+        "summary": {
+          "walks": 26,
+          "points": 216,
+          "floor": 216,
+          "pass5": 201,
+          "pass3": 191,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 0,
+          "top_now": 5,
+          "top8": 7,
+          "top20": 11,
+          "latest": 7,
+          "eight": 11,
+          "twenty": 13,
+          "persistent": 8,
+          "best": 5,
+          "other": 2,
+          "unavailable": 2,
+          "recent": 4,
+          "older": 2
+        },
+        "correct": {
+          "no_input": 0,
+          "top_now": 166,
+          "top8": 186,
+          "top20": 193,
+          "latest": 194,
+          "eight": 199,
+          "twenty": 200,
+          "persistent": 194,
+          "other": 28,
+          "best": 166,
+          "unavailable": 1,
+          "recent": 5,
+          "older": 1
+        },
+        "motion": {
+          "misses": 15,
+          "after_change": 0,
+          "dropout": 0,
+          "near": 5,
+          "far": 3,
+          "lag": 4,
+          "side": 7,
+          "lead": 4
+        }
+      },
+      "2018": {
+        "summary": {
+          "walks": 15,
+          "points": 177,
+          "floor": 177,
+          "pass5": 159,
+          "pass3": 150,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 0,
+          "top_now": 5,
+          "top8": 8,
+          "top20": 14,
+          "latest": 8,
+          "eight": 13,
+          "twenty": 16,
+          "persistent": 9,
+          "best": 5,
+          "other": 3,
+          "unavailable": 2,
+          "recent": 5,
+          "older": 3
+        },
+        "correct": {
+          "no_input": 0,
+          "top_now": 125,
+          "top8": 146,
+          "top20": 152,
+          "latest": 149,
+          "eight": 154,
+          "twenty": 156,
+          "persistent": 151,
+          "other": 24,
+          "best": 125,
+          "unavailable": 3,
+          "recent": 5,
+          "older": 2
+        },
+        "motion": {
+          "misses": 18,
+          "after_change": 0,
+          "dropout": 0,
+          "near": 5,
+          "far": 3,
+          "lag": 6,
+          "side": 9,
+          "lead": 3
+        }
+      },
+      "multi": {
+        "summary": {
+          "walks": 37,
+          "points": 475,
+          "floor": 461,
+          "pass5": 404,
+          "pass3": 361,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 3,
+          "top_now": 24,
+          "top8": 35,
+          "top20": 40,
+          "latest": 34,
+          "eight": 44,
+          "twenty": 46,
+          "persistent": 33,
+          "older": 2,
+          "other": 10,
+          "recent": 10,
+          "best": 24,
+          "unavailable": 11
+        },
+        "correct": {
+          "no_input": 3,
+          "top_now": 263,
+          "top8": 337,
+          "top20": 352,
+          "latest": 340,
+          "eight": 370,
+          "twenty": 376,
+          "persistent": 350,
+          "best": 263,
+          "other": 77,
+          "recent": 30,
+          "unavailable": 28,
+          "older": 6
+        },
+        "motion": {
+          "misses": 57,
+          "after_change": 10,
+          "dropout": 4,
+          "near": 11,
+          "far": 26,
+          "lag": 14,
+          "side": 17,
+          "turn": 12,
+          "lead": 8,
+          "unknown": 6
+        }
+      },
+      "2019": {
+        "summary": {
+          "walks": 9,
+          "points": 83,
+          "floor": 83,
+          "pass5": 75,
+          "pass3": 70,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 0,
+          "top_now": 5,
+          "top8": 5,
+          "top20": 5,
+          "latest": 5,
+          "eight": 5,
+          "twenty": 5,
+          "persistent": 3,
+          "best": 5,
+          "unavailable": 3
+        },
+        "correct": {
+          "no_input": 0,
+          "top_now": 60,
+          "top8": 70,
+          "top20": 70,
+          "latest": 69,
+          "eight": 73,
+          "twenty": 73,
+          "persistent": 71,
+          "best": 60,
+          "recent": 4,
+          "other": 9,
+          "unavailable": 2
+        },
+        "motion": {
+          "misses": 8,
+          "after_change": 2,
+          "dropout": 0,
+          "near": 1,
+          "far": 5,
+          "turn": 3,
+          "lead": 2,
+          "side": 2,
+          "lag": 1
+        }
+      },
+      "2020": {
+        "summary": {
+          "walks": 13,
+          "points": 99,
+          "floor": 98,
+          "pass5": 94,
+          "pass3": 92,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 0,
+          "top_now": 1,
+          "top8": 1,
+          "top20": 2,
+          "latest": 3,
+          "eight": 4,
+          "twenty": 4,
+          "persistent": 2,
+          "other": 2,
+          "recent": 1,
+          "best": 1
+        },
+        "correct": {
+          "no_input": 1,
+          "top_now": 74,
+          "top8": 86,
+          "top20": 89,
+          "latest": 91,
+          "eight": 92,
+          "twenty": 92,
+          "persistent": 87,
+          "best": 74,
+          "other": 17,
+          "recent": 1,
+          "unavailable": 2
+        },
+        "motion": {
+          "misses": 4,
+          "after_change": 1,
+          "dropout": 0,
+          "near": 1,
+          "far": 3,
+          "lead": 2,
+          "side": 1,
+          "turn": 1
+        }
+      },
+      "2022": {
+        "summary": {
+          "walks": 24,
+          "points": 288,
+          "floor": 275,
+          "pass5": 239,
+          "pass3": 208,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 3,
+          "top_now": 17,
+          "top8": 23,
+          "top20": 24,
+          "latest": 22,
+          "eight": 28,
+          "twenty": 28,
+          "persistent": 24,
+          "recent": 6,
+          "best": 17,
+          "other": 5,
+          "unavailable": 8
+        },
+        "correct": {
+          "no_input": 2,
+          "top_now": 157,
+          "top8": 201,
+          "top20": 212,
+          "latest": 202,
+          "eight": 219,
+          "twenty": 222,
+          "persistent": 212,
+          "best": 157,
+          "other": 45,
+          "recent": 17,
+          "unavailable": 17,
+          "older": 3
+        },
+        "motion": {
+          "misses": 36,
+          "after_change": 7,
+          "dropout": 4,
+          "near": 6,
+          "far": 18,
+          "lead": 5,
+          "turn": 6,
+          "lag": 9,
+          "side": 10,
+          "unknown": 6
+        }
+      },
+      "2025": {
+        "summary": {
+          "walks": 2,
+          "points": 44,
+          "floor": 44,
+          "pass5": 38,
+          "pass3": 32,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 0,
+          "top_now": 1,
+          "top8": 5,
+          "top20": 6,
+          "latest": 3,
+          "eight": 5,
+          "twenty": 6,
+          "persistent": 3,
+          "best": 1,
+          "recent": 2,
+          "other": 2,
+          "older": 1
+        },
+        "correct": {
+          "no_input": 0,
+          "top_now": 13,
+          "top8": 20,
+          "top20": 22,
+          "latest": 23,
+          "eight": 31,
+          "twenty": 33,
+          "persistent": 23,
+          "other": 10,
+          "best": 13,
+          "recent": 8,
+          "unavailable": 5,
+          "older": 2
+        },
+        "motion": {
+          "misses": 6,
+          "after_change": 0,
+          "dropout": 0,
+          "near": 3,
+          "far": 0,
+          "lag": 2,
+          "turn": 2,
+          "side": 2
+        }
+      }
+    },
+    "full": {
+      "all": {
+        "summary": {
+          "walks": 63,
+          "points": 691,
+          "floor": 685,
+          "pass5": 658,
+          "pass3": 596,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 0,
+          "top_now": 14,
+          "top8": 17,
+          "top20": 19,
+          "latest": 20,
+          "eight": 23,
+          "twenty": 25,
+          "persistent": 18,
+          "best": 14,
+          "other": 6,
+          "unavailable": 2,
+          "recent": 3,
+          "older": 2
+        },
+        "correct": {
+          "no_input": 3,
+          "top_now": 545,
+          "top8": 615,
+          "top20": 630,
+          "latest": 632,
+          "eight": 646,
+          "twenty": 647,
+          "persistent": 630,
+          "best": 545,
+          "other": 87,
+          "recent": 14,
+          "unavailable": 11,
+          "older": 1
+        },
+        "motion": {
+          "misses": 27,
+          "after_change": 2,
+          "dropout": 2,
+          "near": 8,
+          "far": 9,
+          "lag": 7,
+          "side": 10,
+          "lead": 4,
+          "turn": 4,
+          "unknown": 2
+        }
+      },
+      "single": {
+        "summary": {
+          "walks": 26,
+          "points": 216,
+          "floor": 216,
+          "pass5": 210,
+          "pass3": 198,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 0,
+          "top_now": 1,
+          "top8": 2,
+          "top20": 4,
+          "latest": 3,
+          "eight": 4,
+          "twenty": 5,
+          "persistent": 2,
+          "best": 1,
+          "other": 2,
+          "unavailable": 1,
+          "recent": 1,
+          "older": 1
+        },
+        "correct": {
+          "no_input": 0,
+          "top_now": 194,
+          "top8": 206,
+          "top20": 209,
+          "latest": 208,
+          "eight": 210,
+          "twenty": 210,
+          "persistent": 209,
+          "best": 194,
+          "other": 14,
+          "recent": 2
+        },
+        "motion": {
+          "misses": 6,
+          "after_change": 0,
+          "dropout": 0,
+          "near": 4,
+          "far": 1,
+          "lag": 2,
+          "side": 4
+        }
+      },
+      "2018": {
+        "summary": {
+          "walks": 15,
+          "points": 177,
+          "floor": 177,
+          "pass5": 168,
+          "pass3": 158,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 0,
+          "top_now": 4,
+          "top8": 5,
+          "top20": 7,
+          "latest": 6,
+          "eight": 7,
+          "twenty": 8,
+          "persistent": 5,
+          "best": 4,
+          "other": 2,
+          "unavailable": 1,
+          "recent": 1,
+          "older": 1
+        },
+        "correct": {
+          "no_input": 0,
+          "top_now": 146,
+          "top8": 161,
+          "top20": 166,
+          "latest": 162,
+          "eight": 165,
+          "twenty": 166,
+          "persistent": 165,
+          "best": 146,
+          "other": 16,
+          "recent": 3,
+          "unavailable": 2,
+          "older": 1
+        },
+        "motion": {
+          "misses": 9,
+          "after_change": 0,
+          "dropout": 0,
+          "near": 5,
+          "far": 1,
+          "lag": 4,
+          "side": 5
+        }
+      },
+      "multi": {
+        "summary": {
+          "walks": 37,
+          "points": 475,
+          "floor": 469,
+          "pass5": 448,
+          "pass3": 398,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 0,
+          "top_now": 13,
+          "top8": 15,
+          "top20": 15,
+          "latest": 17,
+          "eight": 19,
+          "twenty": 20,
+          "persistent": 16,
+          "best": 13,
+          "unavailable": 1,
+          "other": 4,
+          "older": 1,
+          "recent": 2
+        },
+        "correct": {
+          "no_input": 3,
+          "top_now": 351,
+          "top8": 409,
+          "top20": 421,
+          "latest": 424,
+          "eight": 436,
+          "twenty": 437,
+          "persistent": 421,
+          "best": 351,
+          "other": 73,
+          "recent": 12,
+          "unavailable": 11,
+          "older": 1
+        },
+        "motion": {
+          "misses": 21,
+          "after_change": 2,
+          "dropout": 2,
+          "near": 4,
+          "far": 8,
+          "lag": 5,
+          "side": 6,
+          "lead": 4,
+          "turn": 4,
+          "unknown": 2
+        }
+      },
+      "2019": {
+        "summary": {
+          "walks": 9,
+          "points": 83,
+          "floor": 83,
+          "pass5": 81,
+          "pass3": 76,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 0,
+          "top_now": 0,
+          "top8": 0,
+          "top20": 0,
+          "latest": 1,
+          "eight": 1,
+          "twenty": 1,
+          "persistent": 1,
+          "unavailable": 1,
+          "other": 1
+        },
+        "correct": {
+          "no_input": 0,
+          "top_now": 70,
+          "top8": 77,
+          "top20": 77,
+          "latest": 76,
+          "eight": 78,
+          "twenty": 78,
+          "persistent": 77,
+          "best": 70,
+          "other": 6,
+          "unavailable": 3,
+          "recent": 2
+        },
+        "motion": {
+          "misses": 2,
+          "after_change": 0,
+          "dropout": 0,
+          "near": 0,
+          "far": 2,
+          "lead": 1,
+          "lag": 1
+        }
+      },
+      "2020": {
+        "summary": {
+          "walks": 13,
+          "points": 99,
+          "floor": 98,
+          "pass5": 95,
+          "pass3": 92,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 0,
+          "top_now": 2,
+          "top8": 3,
+          "top20": 3,
+          "latest": 3,
+          "eight": 3,
+          "twenty": 3,
+          "persistent": 2,
+          "other": 1,
+          "best": 2
+        },
+        "correct": {
+          "no_input": 1,
+          "top_now": 87,
+          "top8": 93,
+          "top20": 93,
+          "latest": 94,
+          "eight": 94,
+          "twenty": 94,
+          "persistent": 90,
+          "best": 87,
+          "other": 7,
+          "unavailable": 1
+        },
+        "motion": {
+          "misses": 3,
+          "after_change": 1,
+          "dropout": 0,
+          "near": 0,
+          "far": 2,
+          "side": 1,
+          "turn": 1,
+          "lead": 1
+        }
+      },
+      "2022": {
+        "summary": {
+          "walks": 24,
+          "points": 288,
+          "floor": 283,
+          "pass5": 271,
+          "pass3": 231,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 0,
+          "top_now": 7,
+          "top8": 8,
+          "top20": 8,
+          "latest": 9,
+          "eight": 11,
+          "twenty": 12,
+          "persistent": 9,
+          "best": 7,
+          "other": 2,
+          "older": 1,
+          "recent": 2
+        },
+        "correct": {
+          "no_input": 2,
+          "top_now": 218,
+          "top8": 248,
+          "top20": 255,
+          "latest": 261,
+          "eight": 266,
+          "twenty": 266,
+          "persistent": 257,
+          "best": 218,
+          "other": 43,
+          "unavailable": 5,
+          "recent": 5
+        },
+        "motion": {
+          "misses": 12,
+          "after_change": 1,
+          "dropout": 2,
+          "near": 3,
+          "far": 3,
+          "lag": 2,
+          "turn": 3,
+          "lead": 2,
+          "side": 3,
+          "unknown": 2
+        }
+      },
+      "2025": {
+        "summary": {
+          "walks": 2,
+          "points": 44,
+          "floor": 44,
+          "pass5": 43,
+          "pass3": 39,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 0,
+          "top_now": 1,
+          "top8": 1,
+          "top20": 1,
+          "latest": 1,
+          "eight": 1,
+          "twenty": 1,
+          "persistent": 1,
+          "best": 1
+        },
+        "correct": {
+          "no_input": 0,
+          "top_now": 24,
+          "top8": 36,
+          "top20": 39,
+          "latest": 39,
+          "eight": 43,
+          "twenty": 43,
+          "persistent": 41,
+          "best": 24,
+          "other": 15,
+          "recent": 4
+        },
+        "motion": {
+          "misses": 1,
+          "after_change": 0,
+          "dropout": 0,
+          "near": 0,
+          "far": 1,
+          "side": 1
+        }
+      }
+    },
+    "external": {
+      "all": {
+        "summary": {
+          "walks": 9,
+          "points": 607,
+          "floor": 535,
+          "pass5": 349,
+          "pass3": 240,
+          "missing": 2
+        },
+        "misses": {
+          "no_input": 2,
+          "top_now": 65,
+          "top8": 103,
+          "top20": 125,
+          "latest": 138,
+          "eight": 161,
+          "twenty": 173,
+          "persistent": 137,
+          "other": 73,
+          "recent": 23,
+          "best": 65,
+          "unavailable": 13,
+          "older": 12
+        },
+        "correct": {
+          "no_input": 0,
+          "top_now": 239,
+          "top8": 315,
+          "top20": 327,
+          "latest": 331,
+          "eight": 343,
+          "twenty": 347,
+          "persistent": 329,
+          "other": 92,
+          "best": 239,
+          "recent": 12,
+          "older": 4,
+          "unavailable": 2
+        },
+        "motion": {
+          "misses": 186,
+          "after_change": 6,
+          "dropout": 0,
+          "near": 58,
+          "far": 53,
+          "side": 72,
+          "lead": 36,
+          "lag": 34,
+          "turn": 37,
+          "unknown": 2,
+          "curve": 5
+        }
+      },
+      "single": {
+        "summary": {
+          "walks": 3,
+          "points": 222,
+          "floor": 222,
+          "pass5": 111,
+          "pass3": 69,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 0,
+          "top_now": 21,
+          "top8": 46,
+          "top20": 64,
+          "latest": 67,
+          "eight": 90,
+          "twenty": 101,
+          "persistent": 75,
+          "other": 46,
+          "recent": 23,
+          "best": 21,
+          "unavailable": 10,
+          "older": 11
+        },
+        "correct": {
+          "no_input": 0,
+          "top_now": 50,
+          "top8": 85,
+          "top20": 94,
+          "latest": 94,
+          "eight": 105,
+          "twenty": 109,
+          "persistent": 97,
+          "other": 44,
+          "best": 50,
+          "recent": 11,
+          "older": 4,
+          "unavailable": 2
+        },
+        "motion": {
+          "misses": 111,
+          "after_change": 0,
+          "dropout": 0,
+          "near": 28,
+          "far": 42,
+          "side": 46,
+          "lead": 23,
+          "lag": 24,
+          "turn": 18
+        }
+      },
+      "reversed": {
+        "summary": {
+          "walks": 3,
+          "points": 222,
+          "floor": 222,
+          "pass5": 111,
+          "pass3": 69,
+          "missing": 0
+        },
+        "misses": {
+          "no_input": 0,
+          "top_now": 21,
+          "top8": 46,
+          "top20": 64,
+          "latest": 67,
+          "eight": 90,
+          "twenty": 101,
+          "persistent": 75,
+          "other": 46,
+          "recent": 23,
+          "best": 21,
+          "unavailable": 10,
+          "older": 11
+        },
+        "correct": {
+          "no_input": 0,
+          "top_now": 50,
+          "top8": 85,
+          "top20": 94,
+          "latest": 94,
+          "eight": 105,
+          "twenty": 109,
+          "persistent": 97,
+          "other": 44,
+          "best": 50,
+          "recent": 11,
+          "older": 4,
+          "unavailable": 2
+        },
+        "motion": {
+          "misses": 111,
+          "after_change": 0,
+          "dropout": 0,
+          "near": 28,
+          "far": 42,
+          "side": 46,
+          "lead": 23,
+          "lag": 24,
+          "turn": 18
+        }
+      },
+      "multi": {
+        "summary": {
+          "walks": 6,
+          "points": 385,
+          "floor": 313,
+          "pass5": 238,
+          "pass3": 171,
+          "missing": 2
+        },
+        "misses": {
+          "no_input": 2,
+          "top_now": 44,
+          "top8": 57,
+          "top20": 61,
+          "latest": 71,
+          "eight": 71,
+          "twenty": 72,
+          "persistent": 62,
+          "best": 44,
+          "other": 27,
+          "unavailable": 3,
+          "older": 1
+        },
+        "correct": {
+          "no_input": 0,
+          "top_now": 189,
+          "top8": 230,
+          "top20": 233,
+          "latest": 237,
+          "eight": 238,
+          "twenty": 238,
+          "persistent": 232,
+          "other": 48,
+          "best": 189,
+          "recent": 1
+        },
+        "motion": {
+          "misses": 75,
+          "after_change": 6,
+          "dropout": 0,
+          "near": 30,
+          "far": 11,
+          "side": 26,
+          "lag": 10,
+          "lead": 13,
+          "turn": 19,
+          "unknown": 2,
+          "curve": 5
+        }
+      },
+      "other": {
+        "summary": {
+          "walks": 6,
+          "points": 385,
+          "floor": 313,
+          "pass5": 238,
+          "pass3": 171,
+          "missing": 2
+        },
+        "misses": {
+          "no_input": 2,
+          "top_now": 44,
+          "top8": 57,
+          "top20": 61,
+          "latest": 71,
+          "eight": 71,
+          "twenty": 72,
+          "persistent": 62,
+          "best": 44,
+          "other": 27,
+          "unavailable": 3,
+          "older": 1
+        },
+        "correct": {
+          "no_input": 0,
+          "top_now": 189,
+          "top8": 230,
+          "top20": 233,
+          "latest": 237,
+          "eight": 238,
+          "twenty": 238,
+          "persistent": 232,
+          "other": 48,
+          "best": 189,
+          "recent": 1
+        },
+        "motion": {
+          "misses": 75,
+          "after_change": 6,
+          "dropout": 0,
+          "near": 30,
+          "far": 11,
+          "side": 26,
+          "lag": 10,
+          "lead": 13,
+          "turn": 19,
+          "unknown": 2,
+          "curve": 5
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "source": {
+    "__init__.py": "9510b0e43c4eb1b9c17b210a8d961d69e22432e3110c3d694f234e9233423240",
+    "live.mjs": "8645b8cf78aeb9ae1a19834bf9312e9455d24ac874db5a08f5b09b92259dbdd5",
+    "check.mjs": "b1a90a94f9805b1e4e216ad0deea5937d105fdc4a1c7c322b78bc1c9785b0d29",
+    "parity.py": "8f238846636ec6f600dd2499012206c7be7268bf53373ab56bd1c28e52907023",
+    "../yaw_anchor/motion.py": "c9fcecc1f4dadac3778036f77b66d21da5cca1e190e800e20858e1a042fa1a09",
+    "../yaw_anchor/switch.py": "3e5b9904d1749bdaf22b94ba8ac40d8eaac8889fbd7f4318a80f1349fa7a1297",
+    "../yaw_anchor/motion.json": "dc51c46d73c7d8ceec54d59c43ddb9bee0c14a32a9a13247fd17161f74c11340",
+    "../yaw_anchor/switch.json": "f61b1f361e711b2f68297d0c471b665c4355172d006ee84f005e21167039a5b8",
+    "../yaw_anchor/freeze.py": "149c97979716e7bbc61ca74b03ee6c15d6f13d814c981baf95bed95a7f1dcbcb",
+    "../yaw_anchor/freeze.json": "a30042fa111b0e57454267377efe2115819ac9e4078a5d3dc67d95686abe787e",
+    "../floor_atlas/conditional.py": "e50d04bb82804d8865cfeb5a4c2c25571c15fe071118835131e42b435e706270",
+    "../floor_atlas/conditional.json": "541c8155ec14d51da656751c2a690a8dee845239a7bd6f5eeba92ee7b18e5a68"
+  },
+  "controls": {
+    "walks": 63,
+    "ticks": 56533,
+    "affected": 1,
+    "active": 875
+  },
+  "groups": {
+    "missing": {
+      "none": {
+        "replace": {
+          "max_abs_m": 7.105427357601002e-15,
+          "ticks": 56533,
+          "changes": 875,
+          "brakes": 0,
+          "direct": 861,
+          "within_two": 1162
+        },
+        "lowpass": {
+          "max_abs_m": 1.0048591735576161e-14,
+          "ticks": 56533,
+          "changes": 875,
+          "brakes": 0,
+          "direct": 837,
+          "within_two": 1139
+        },
+        "brake": {
+          "max_abs_m": 7.105427357601002e-15,
+          "ticks": 56533,
+          "changes": 875,
+          "brakes": 29,
+          "direct": 824,
+          "within_two": 1141
+        }
+      },
+      "sparse": {
+        "replace": {
+          "max_abs_m": 1.4210854715202004e-14,
+          "ticks": 56533,
+          "changes": 875,
+          "brakes": 0,
+          "direct": 971,
+          "within_two": 1338
+        },
+        "lowpass": {
+          "max_abs_m": 1.4210854715202004e-14,
+          "ticks": 56533,
+          "changes": 875,
+          "brakes": 0,
+          "direct": 951,
+          "within_two": 1319
+        },
+        "brake": {
+          "max_abs_m": 1.4210854715202004e-14,
+          "ticks": 56533,
+          "changes": 875,
+          "brakes": 21,
+          "direct": 942,
+          "within_two": 1322
+        }
+      },
+      "full": {
+        "replace": {
+          "max_abs_m": 7.105427357601002e-15,
+          "ticks": 56533,
+          "changes": 875,
+          "brakes": 0,
+          "direct": 1289,
+          "within_two": 1685
+        },
+        "lowpass": {
+          "max_abs_m": 3.552713678800501e-15,
+          "ticks": 56533,
+          "changes": 875,
+          "brakes": 0,
+          "direct": 1248,
+          "within_two": 1648
+        },
+        "brake": {
+          "max_abs_m": 7.105427357601002e-15,
+          "ticks": 56533,
+          "changes": 875,
+          "brakes": 65,
+          "direct": 1210,
+          "within_two": 1655
+        }
+      },
+      "research": {
+        "replace": {
+          "max_abs_m": 1.4210854715202004e-14,
+          "ticks": 56533,
+          "changes": 875,
+          "brakes": 0,
+          "direct": 1199,
+          "within_two": 1677
+        },
+        "lowpass": {
+          "max_abs_m": 1.4210854715202004e-14,
+          "ticks": 56533,
+          "changes": 875,
+          "brakes": 0,
+          "direct": 1158,
+          "within_two": 1640
+        },
+        "brake": {
+          "max_abs_m": 1.4210854715202004e-14,
+          "ticks": 56533,
+          "changes": 875,
+          "brakes": 65,
+          "direct": 1120,
+          "within_two": 1647
+        }
+      }
+    },
+    "stress": {
+      "gps": {
+        "replace": {
+          "max_abs_m": 4.0194366942304644e-14,
+          "ticks": 56533,
+          "changes": 56533,
+          "brakes": 0,
+          "direct": 3307,
+          "within_two": 3410
+        },
+        "lowpass": {
+          "max_abs_m": 3.351623381340333e-14,
+          "ticks": 56533,
+          "changes": 56533,
+          "brakes": 0,
+          "direct": 1393,
+          "within_two": 1570
+        },
+        "brake": {
+          "max_abs_m": 4.0194366942304644e-14,
+          "ticks": 56533,
+          "changes": 56533,
+          "brakes": 2519,
+          "direct": 0,
+          "within_two": 1651
+        }
+      },
+      "sparse": {
+        "replace": {
+          "max_abs_m": 4.5496934130773415e-14,
+          "ticks": 56533,
+          "changes": 56533,
+          "brakes": 0,
+          "direct": 2945,
+          "within_two": 3036
+        },
+        "lowpass": {
+          "max_abs_m": 3.552713678800501e-14,
+          "ticks": 56533,
+          "changes": 56533,
+          "brakes": 0,
+          "direct": 1202,
+          "within_two": 1384
+        },
+        "brake": {
+          "max_abs_m": 3.552713678800501e-14,
+          "ticks": 56533,
+          "changes": 56533,
+          "brakes": 2230,
+          "direct": 0,
+          "within_two": 1458
+        }
+      },
+      "radio": {
+        "replace": {
+          "max_abs_m": 2.864289338439558e-14,
+          "ticks": 56533,
+          "changes": 56533,
+          "brakes": 0,
+          "direct": 4309,
+          "within_two": 4481
+        },
+        "lowpass": {
+          "max_abs_m": 1.5888218580782548e-14,
+          "ticks": 56533,
+          "changes": 56533,
+          "brakes": 0,
+          "direct": 1862,
+          "within_two": 2264
+        },
+        "brake": {
+          "max_abs_m": 2.864289338439558e-14,
+          "ticks": 56533,
+          "changes": 56533,
+          "brakes": 3516,
+          "direct": 0,
+          "within_two": 2662
+        }
+      },
+      "combined": {
+        "replace": {
+          "max_abs_m": 2.842170943040401e-14,
+          "ticks": 56533,
+          "changes": 56533,
+          "brakes": 0,
+          "direct": 4741,
+          "within_two": 4965
+        },
+        "lowpass": {
+          "max_abs_m": 2.842170943040401e-14,
+          "ticks": 56533,
+          "changes": 56533,
+          "brakes": 0,
+          "direct": 1956,
+          "within_two": 2371
+        },
+        "brake": {
+          "max_abs_m": 2.876656200481457e-14,
+          "ticks": 56533,
+          "changes": 56533,
+          "brakes": 3819,
+          "direct": 0,
+          "within_two": 2801
+        }
+      }
+    }
+  },
+  "tolerance_m": 1e-08
+}

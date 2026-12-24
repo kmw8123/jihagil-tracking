@@ -1,0 +1,529 @@
+{
+  "source": {
+    "audit.py": "843c7d4c5a59563443a798a6e552943da5c38d34ff70296bcd4ced61b1e37909",
+    "../corridor_posterior/inputs.py": "8f82daef574c4a47c18e458ed2ba101c75da72c880b4f3b6fd025a8070611a79",
+    "../corridor_posterior/inputs.json": "7888d0eb10ea970040611960ab553c35fe03eae33ac287e06b8e13b80b25c0d6",
+    "../moving_grid/after.py": "88aaae2d7c0476d0026d05ba001c1b3325bdc6ba863b5db0b96f92a68421cd04",
+    "../moving_grid/recover.py": "839199bd088c3a177d47fe7cd1ee22696be0b37dee82ee99edd4d87df1dcb2a1",
+    "../moving_grid/after-external.json": "47af168a15d5fefbb3e01563dd77b0b02a74cd24238c31afd3c1b9c9ad5bfbca",
+    "../walk_graph/predict.py": "16a24e1828a613bed52ac486bd612db780bcf20d910ff56bb5adf5fa966bb111",
+    "../walk_graph/filter.py": "94f8520d2c1dbc67f528b5defd00c24d7384a3919c5a68a8e103083ce247abcd",
+    "../walk_graph/stream-external.json": "227c31df03ed205f998fe4fe6dc5342d21bbd83eaaf74e382263a177d808fa35",
+    "../walk_graph/evaluate.py": "d1eaae56bb854c1fd9904f64ab53849ce8239100c8ae30baabbb128c448418e8",
+    "../walk_graph/results-external.json": "d8d7e6838f69322d91e610c20b54fa8b03e5bd32c97c2810f5ad4f9adffbb916",
+    "../route_transfer/evaluate.py": "127da2172b139b71baefe97336972128e7e99c657ec0132876618ea18ed1a5ea",
+    "../tracking/evaluate.py": "0e4d599bcac5b8396f377098c5946921a82ced1992c0300feb52f66f4fa132b0",
+    "../tracking/train.py": "0cdef8d77cd4b0b02454a6a922f5adc7303e572fb14978473e60f7108797b8da",
+    "../paired/score.py": "58054b6d325fc98cee123f148eb183b5610ee43a344458c3224ff2be73245140"
+  },
+  "tick_levels": {
+    "screens": {
+      "n": 14739,
+      "same": 14726,
+      "different": 0,
+      "one_missing": 0,
+      "both_missing": 13
+    },
+    "pre_graph": {
+      "n": 14739,
+      "same": 14726,
+      "different": 0,
+      "one_missing": 0,
+      "both_missing": 13
+    },
+    "reference": {
+      "n": 14739,
+      "same": 14667,
+      "different": 59,
+      "one_missing": 0,
+      "both_missing": 13
+    }
+  },
+  "walks": 9,
+  "routes": 5,
+  "marker_levels": {
+    "n": 607,
+    "same": 605,
+    "different": 0,
+    "one_missing": 0,
+    "both_missing": 2
+  },
+  "groups": {
+    "all": {
+      "3": {
+        "n": 607,
+        "floor": 535,
+        "wrong": 70,
+        "missing": 2,
+        "hit_pair": {
+          "both": 220,
+          "only_base": 20,
+          "only_graph": 20,
+          "neither": 275,
+          "base": 240,
+          "graph": 240,
+          "either": 260
+        },
+        "wrong_pair": {
+          "both": 27,
+          "only_base": 1,
+          "only_graph": 2,
+          "neither": 40,
+          "base": 28,
+          "graph": 29,
+          "either": 30
+        },
+        "xy_pair": {
+          "both": 247,
+          "only_base": 21,
+          "only_graph": 22,
+          "neither": 315,
+          "base": 268,
+          "graph": 269,
+          "either": 290
+        }
+      },
+      "5": {
+        "n": 607,
+        "floor": 535,
+        "wrong": 70,
+        "missing": 2,
+        "hit_pair": {
+          "both": 325,
+          "only_base": 24,
+          "only_graph": 32,
+          "neither": 154,
+          "base": 349,
+          "graph": 357,
+          "either": 381
+        },
+        "wrong_pair": {
+          "both": 42,
+          "only_base": 0,
+          "only_graph": 3,
+          "neither": 25,
+          "base": 42,
+          "graph": 45,
+          "either": 45
+        },
+        "xy_pair": {
+          "both": 367,
+          "only_base": 24,
+          "only_graph": 35,
+          "neither": 179,
+          "base": 391,
+          "graph": 402,
+          "either": 426
+        }
+      }
+    },
+    "gyro": {
+      "3": {
+        "n": 369,
+        "floor": 345,
+        "wrong": 24,
+        "missing": 0,
+        "hit_pair": {
+          "both": 158,
+          "only_base": 16,
+          "only_graph": 10,
+          "neither": 161,
+          "base": 174,
+          "graph": 168,
+          "either": 184
+        },
+        "wrong_pair": {
+          "both": 21,
+          "only_base": 0,
+          "only_graph": 2,
+          "neither": 1,
+          "base": 21,
+          "graph": 23,
+          "either": 23
+        },
+        "xy_pair": {
+          "both": 179,
+          "only_base": 16,
+          "only_graph": 12,
+          "neither": 162,
+          "base": 195,
+          "graph": 191,
+          "either": 207
+        }
+      },
+      "5": {
+        "n": 369,
+        "floor": 345,
+        "wrong": 24,
+        "missing": 0,
+        "hit_pair": {
+          "both": 218,
+          "only_base": 22,
+          "only_graph": 18,
+          "neither": 87,
+          "base": 240,
+          "graph": 236,
+          "either": 258
+        },
+        "wrong_pair": {
+          "both": 24,
+          "only_base": 0,
+          "only_graph": 0,
+          "neither": 0,
+          "base": 24,
+          "graph": 24,
+          "either": 24
+        },
+        "xy_pair": {
+          "both": 242,
+          "only_base": 22,
+          "only_graph": 18,
+          "neither": 87,
+          "base": 264,
+          "graph": 260,
+          "either": 282
+        }
+      }
+    },
+    "no_gyro": {
+      "3": {
+        "n": 238,
+        "floor": 190,
+        "wrong": 46,
+        "missing": 2,
+        "hit_pair": {
+          "both": 62,
+          "only_base": 4,
+          "only_graph": 10,
+          "neither": 114,
+          "base": 66,
+          "graph": 72,
+          "either": 76
+        },
+        "wrong_pair": {
+          "both": 6,
+          "only_base": 1,
+          "only_graph": 0,
+          "neither": 39,
+          "base": 7,
+          "graph": 6,
+          "either": 7
+        },
+        "xy_pair": {
+          "both": 68,
+          "only_base": 5,
+          "only_graph": 10,
+          "neither": 153,
+          "base": 73,
+          "graph": 78,
+          "either": 83
+        }
+      },
+      "5": {
+        "n": 238,
+        "floor": 190,
+        "wrong": 46,
+        "missing": 2,
+        "hit_pair": {
+          "both": 107,
+          "only_base": 2,
+          "only_graph": 14,
+          "neither": 67,
+          "base": 109,
+          "graph": 121,
+          "either": 123
+        },
+        "wrong_pair": {
+          "both": 18,
+          "only_base": 0,
+          "only_graph": 3,
+          "neither": 25,
+          "base": 18,
+          "graph": 21,
+          "either": 21
+        },
+        "xy_pair": {
+          "both": 125,
+          "only_base": 2,
+          "only_graph": 17,
+          "neither": 92,
+          "base": 127,
+          "graph": 142,
+          "either": 144
+        }
+      }
+    },
+    "CAR": {
+      "3": {
+        "n": 222,
+        "floor": 222,
+        "wrong": 0,
+        "missing": 0,
+        "hit_pair": {
+          "both": 56,
+          "only_base": 13,
+          "only_graph": 3,
+          "neither": 150,
+          "base": 69,
+          "graph": 59,
+          "either": 72
+        },
+        "wrong_pair": {
+          "both": 0,
+          "only_base": 0,
+          "only_graph": 0,
+          "neither": 0,
+          "base": 0,
+          "graph": 0,
+          "either": 0
+        },
+        "xy_pair": {
+          "both": 56,
+          "only_base": 13,
+          "only_graph": 3,
+          "neither": 150,
+          "base": 69,
+          "graph": 59,
+          "either": 72
+        }
+      },
+      "5": {
+        "n": 222,
+        "floor": 222,
+        "wrong": 0,
+        "missing": 0,
+        "hit_pair": {
+          "both": 95,
+          "only_base": 16,
+          "only_graph": 12,
+          "neither": 99,
+          "base": 111,
+          "graph": 107,
+          "either": 123
+        },
+        "wrong_pair": {
+          "both": 0,
+          "only_base": 0,
+          "only_graph": 0,
+          "neither": 0,
+          "base": 0,
+          "graph": 0,
+          "either": 0
+        },
+        "xy_pair": {
+          "both": 95,
+          "only_base": 16,
+          "only_graph": 12,
+          "neither": 99,
+          "base": 111,
+          "graph": 107,
+          "either": 123
+        }
+      }
+    },
+    "other": {
+      "3": {
+        "n": 385,
+        "floor": 313,
+        "wrong": 70,
+        "missing": 2,
+        "hit_pair": {
+          "both": 164,
+          "only_base": 7,
+          "only_graph": 17,
+          "neither": 125,
+          "base": 171,
+          "graph": 181,
+          "either": 188
+        },
+        "wrong_pair": {
+          "both": 27,
+          "only_base": 1,
+          "only_graph": 2,
+          "neither": 40,
+          "base": 28,
+          "graph": 29,
+          "either": 30
+        },
+        "xy_pair": {
+          "both": 191,
+          "only_base": 8,
+          "only_graph": 19,
+          "neither": 165,
+          "base": 199,
+          "graph": 210,
+          "either": 218
+        }
+      },
+      "5": {
+        "n": 385,
+        "floor": 313,
+        "wrong": 70,
+        "missing": 2,
+        "hit_pair": {
+          "both": 230,
+          "only_base": 8,
+          "only_graph": 20,
+          "neither": 55,
+          "base": 238,
+          "graph": 250,
+          "either": 258
+        },
+        "wrong_pair": {
+          "both": 42,
+          "only_base": 0,
+          "only_graph": 3,
+          "neither": 25,
+          "base": 42,
+          "graph": 45,
+          "either": 45
+        },
+        "xy_pair": {
+          "both": 272,
+          "only_base": 8,
+          "only_graph": 23,
+          "neither": 80,
+          "base": 280,
+          "graph": 295,
+          "either": 303
+        }
+      }
+    },
+    "change": {
+      "3": {
+        "n": 39,
+        "floor": 17,
+        "wrong": 22,
+        "missing": 0,
+        "hit_pair": {
+          "both": 6,
+          "only_base": 2,
+          "only_graph": 0,
+          "neither": 9,
+          "base": 8,
+          "graph": 6,
+          "either": 8
+        },
+        "wrong_pair": {
+          "both": 11,
+          "only_base": 1,
+          "only_graph": 0,
+          "neither": 10,
+          "base": 12,
+          "graph": 11,
+          "either": 12
+        },
+        "xy_pair": {
+          "both": 17,
+          "only_base": 3,
+          "only_graph": 0,
+          "neither": 19,
+          "base": 20,
+          "graph": 17,
+          "either": 20
+        }
+      },
+      "5": {
+        "n": 39,
+        "floor": 17,
+        "wrong": 22,
+        "missing": 0,
+        "hit_pair": {
+          "both": 10,
+          "only_base": 1,
+          "only_graph": 0,
+          "neither": 6,
+          "base": 11,
+          "graph": 10,
+          "either": 11
+        },
+        "wrong_pair": {
+          "both": 16,
+          "only_base": 0,
+          "only_graph": 2,
+          "neither": 4,
+          "base": 16,
+          "graph": 18,
+          "either": 18
+        },
+        "xy_pair": {
+          "both": 26,
+          "only_base": 1,
+          "only_graph": 2,
+          "neither": 10,
+          "base": 27,
+          "graph": 28,
+          "either": 29
+        }
+      }
+    },
+    "stable": {
+      "3": {
+        "n": 568,
+        "floor": 518,
+        "wrong": 48,
+        "missing": 2,
+        "hit_pair": {
+          "both": 214,
+          "only_base": 18,
+          "only_graph": 20,
+          "neither": 266,
+          "base": 232,
+          "graph": 234,
+          "either": 252
+        },
+        "wrong_pair": {
+          "both": 16,
+          "only_base": 0,
+          "only_graph": 2,
+          "neither": 30,
+          "base": 16,
+          "graph": 18,
+          "either": 18
+        },
+        "xy_pair": {
+          "both": 230,
+          "only_base": 18,
+          "only_graph": 22,
+          "neither": 296,
+          "base": 248,
+          "graph": 252,
+          "either": 270
+        }
+      },
+      "5": {
+        "n": 568,
+        "floor": 518,
+        "wrong": 48,
+        "missing": 2,
+        "hit_pair": {
+          "both": 315,
+          "only_base": 23,
+          "only_graph": 32,
+          "neither": 148,
+          "base": 338,
+          "graph": 347,
+          "either": 370
+        },
+        "wrong_pair": {
+          "both": 26,
+          "only_base": 0,
+          "only_graph": 1,
+          "neither": 21,
+          "base": 26,
+          "graph": 27,
+          "either": 27
+        },
+        "xy_pair": {
+          "both": 341,
+          "only_base": 23,
+          "only_graph": 33,
+          "neither": 169,
+          "base": 364,
+          "graph": 374,
+          "either": 397
+        }
+      }
+    }
+  }
+}
