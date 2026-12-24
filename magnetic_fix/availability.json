@@ -1,0 +1,320 @@
+{
+  "source": {
+    "availability.py": "1fe0cd1212b44d904dbfc0d536a5c0b61e2ac01fec272f30cd2e4c23b0a94c75",
+    "../timing_guard/audit.json": "b41947d88ac322ea6c5b516bce0237df393fe40c13335b2b10941e2b2125cec9",
+    "../timing_guard/audit.py": "9be39ed82eb8874f8229a96db75673b6587126bab6258a1908a77f5f7b245624",
+    "../paired/score.py": "58054b6d325fc98cee123f148eb183b5610ee43a344458c3224ff2be73245140",
+    "../tracking/evaluate.py": "0e4d599bcac5b8396f377098c5946921a82ced1992c0300feb52f66f4fa132b0",
+    "../route_transfer/evaluate.py": "127da2172b139b71baefe97336972128e7e99c657ec0132876618ea18ed1a5ea",
+    "result-research.json": "5cb95aca80bf71144d18ca0cb856ff4cb41950f53891a6b72a4f8d64eb97e407",
+    "result-none.json": "e0bed112f5bc80b1f11393d321ed4f4c13b9271668fa2769bff18ab48797c180",
+    "result-sparse.json": "0a6839cf8375f4115ae630c5d11047b640d3726d009a4fcfd5450de62e3cd19a",
+    "result-full.json": "c56e5f389492d2b63b3998da06548828acc5997d724bfedc04d3b12e45ea0eca"
+  },
+  "counts": {
+    "walks": 63,
+    "marks": 691,
+    "ticks": 56533,
+    "no_heading": 886,
+    "no_pressure": 15101,
+    "no_start": 12
+  },
+  "parts": {
+    "research": {
+      "heading_present": {
+        "walks": 62,
+        "marks": 682,
+        "floor_error": 6,
+        "horizontal_error": 23,
+        "pass3": 595,
+        "pass5": 653,
+        "changed": 96
+      },
+      "heading_absent": {
+        "walks": 1,
+        "marks": 9,
+        "floor_error": 0,
+        "horizontal_error": 4,
+        "pass3": 1,
+        "pass5": 5,
+        "changed": 2
+      },
+      "pressure_present": {
+        "walks": 51,
+        "marks": 547,
+        "floor_error": 1,
+        "horizontal_error": 22,
+        "pass3": 483,
+        "pass5": 524,
+        "changed": 66
+      },
+      "pressure_absent": {
+        "walks": 12,
+        "marks": 144,
+        "floor_error": 5,
+        "horizontal_error": 5,
+        "pass3": 113,
+        "pass5": 134,
+        "changed": 32
+      },
+      "start_pressure_present": {
+        "walks": 51,
+        "marks": 547,
+        "floor_error": 1,
+        "horizontal_error": 22,
+        "pass3": 483,
+        "pass5": 524,
+        "changed": 66
+      },
+      "start_pressure_absent": {
+        "walks": 12,
+        "marks": 144,
+        "floor_error": 5,
+        "horizontal_error": 5,
+        "pass3": 113,
+        "pass5": 134,
+        "changed": 32
+      },
+      "gps_10s_present": {
+        "walks": 55,
+        "marks": 448,
+        "floor_error": 5,
+        "horizontal_error": 12,
+        "pass3": 390,
+        "pass5": 431,
+        "changed": 67
+      },
+      "gps_10s_absent": {
+        "walks": 41,
+        "marks": 243,
+        "floor_error": 1,
+        "horizontal_error": 15,
+        "pass3": 206,
+        "pass5": 227,
+        "changed": 31
+      }
+    },
+    "none": {
+      "heading_present": {
+        "walks": 62,
+        "marks": 682,
+        "floor_error": 18,
+        "horizontal_error": 80,
+        "pass3": 537,
+        "pass5": 584,
+        "changed": 96
+      },
+      "heading_absent": {
+        "walks": 1,
+        "marks": 9,
+        "floor_error": 0,
+        "horizontal_error": 9,
+        "pass3": 0,
+        "pass5": 0,
+        "changed": 2
+      },
+      "pressure_present": {
+        "walks": 51,
+        "marks": 547,
+        "floor_error": 1,
+        "horizontal_error": 65,
+        "pass3": 447,
+        "pass5": 481,
+        "changed": 66
+      },
+      "pressure_absent": {
+        "walks": 12,
+        "marks": 144,
+        "floor_error": 17,
+        "horizontal_error": 24,
+        "pass3": 90,
+        "pass5": 103,
+        "changed": 32
+      },
+      "start_pressure_present": {
+        "walks": 51,
+        "marks": 547,
+        "floor_error": 1,
+        "horizontal_error": 65,
+        "pass3": 447,
+        "pass5": 481,
+        "changed": 66
+      },
+      "start_pressure_absent": {
+        "walks": 12,
+        "marks": 144,
+        "floor_error": 17,
+        "horizontal_error": 24,
+        "pass3": 90,
+        "pass5": 103,
+        "changed": 32
+      },
+      "gps_10s_present": {
+        "walks": 55,
+        "marks": 448,
+        "floor_error": 17,
+        "horizontal_error": 51,
+        "pass3": 351,
+        "pass5": 380,
+        "changed": 67
+      },
+      "gps_10s_absent": {
+        "walks": 41,
+        "marks": 243,
+        "floor_error": 1,
+        "horizontal_error": 38,
+        "pass3": 186,
+        "pass5": 204,
+        "changed": 31
+      }
+    },
+    "sparse": {
+      "heading_present": {
+        "walks": 62,
+        "marks": 682,
+        "floor_error": 17,
+        "horizontal_error": 66,
+        "pass3": 548,
+        "pass5": 599,
+        "changed": 96
+      },
+      "heading_absent": {
+        "walks": 1,
+        "marks": 9,
+        "floor_error": 0,
+        "horizontal_error": 8,
+        "pass3": 0,
+        "pass5": 1,
+        "changed": 2
+      },
+      "pressure_present": {
+        "walks": 51,
+        "marks": 547,
+        "floor_error": 1,
+        "horizontal_error": 53,
+        "pass3": 459,
+        "pass5": 493,
+        "changed": 66
+      },
+      "pressure_absent": {
+        "walks": 12,
+        "marks": 144,
+        "floor_error": 16,
+        "horizontal_error": 21,
+        "pass3": 89,
+        "pass5": 107,
+        "changed": 32
+      },
+      "start_pressure_present": {
+        "walks": 51,
+        "marks": 547,
+        "floor_error": 1,
+        "horizontal_error": 53,
+        "pass3": 459,
+        "pass5": 493,
+        "changed": 66
+      },
+      "start_pressure_absent": {
+        "walks": 12,
+        "marks": 144,
+        "floor_error": 16,
+        "horizontal_error": 21,
+        "pass3": 89,
+        "pass5": 107,
+        "changed": 32
+      },
+      "gps_10s_present": {
+        "walks": 55,
+        "marks": 448,
+        "floor_error": 16,
+        "horizontal_error": 43,
+        "pass3": 356,
+        "pass5": 389,
+        "changed": 67
+      },
+      "gps_10s_absent": {
+        "walks": 41,
+        "marks": 243,
+        "floor_error": 1,
+        "horizontal_error": 31,
+        "pass3": 192,
+        "pass5": 211,
+        "changed": 31
+      }
+    },
+    "full": {
+      "heading_present": {
+        "walks": 62,
+        "marks": 682,
+        "floor_error": 7,
+        "horizontal_error": 25,
+        "pass3": 593,
+        "pass5": 650,
+        "changed": 96
+      },
+      "heading_absent": {
+        "walks": 1,
+        "marks": 9,
+        "floor_error": 0,
+        "horizontal_error": 4,
+        "pass3": 1,
+        "pass5": 5,
+        "changed": 2
+      },
+      "pressure_present": {
+        "walks": 51,
+        "marks": 547,
+        "floor_error": 1,
+        "horizontal_error": 24,
+        "pass3": 482,
+        "pass5": 522,
+        "changed": 66
+      },
+      "pressure_absent": {
+        "walks": 12,
+        "marks": 144,
+        "floor_error": 6,
+        "horizontal_error": 5,
+        "pass3": 112,
+        "pass5": 133,
+        "changed": 32
+      },
+      "start_pressure_present": {
+        "walks": 51,
+        "marks": 547,
+        "floor_error": 1,
+        "horizontal_error": 24,
+        "pass3": 482,
+        "pass5": 522,
+        "changed": 66
+      },
+      "start_pressure_absent": {
+        "walks": 12,
+        "marks": 144,
+        "floor_error": 6,
+        "horizontal_error": 5,
+        "pass3": 112,
+        "pass5": 133,
+        "changed": 32
+      },
+      "gps_10s_present": {
+        "walks": 55,
+        "marks": 448,
+        "floor_error": 6,
+        "horizontal_error": 12,
+        "pass3": 389,
+        "pass5": 430,
+        "changed": 67
+      },
+      "gps_10s_absent": {
+        "walks": 41,
+        "marks": 243,
+        "floor_error": 1,
+        "horizontal_error": 17,
+        "pass3": 205,
+        "pass5": 225,
+        "changed": 31
+      }
+    }
+  }
+}
