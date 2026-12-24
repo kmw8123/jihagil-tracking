@@ -1,0 +1,192 @@
+{
+  "synthetic_only": true,
+  "timing": {
+    "clean": {
+      "legacy_imu": 18,
+      "legacy_magnetic": 18,
+      "integrity": {
+        "accepted": true,
+        "magnetic": true,
+        "groups": {
+          "evaluate": 1
+        },
+        "reasons": [],
+        "counts": {
+          "duplicate_sessions": 0,
+          "duplicate_imu": 0,
+          "missing_imu": 0,
+          "ticks": 18,
+          "expired_acc": 0,
+          "expired_gyro": 0,
+          "receipt_imu_ticks": 18,
+          "fresh_imu_ticks": 18,
+          "under_rate_ticks": 0,
+          "late_imu_ticks": 0,
+          "insufficient_fresh_ticks": 0,
+          "protocol_imu_ticks": 18,
+          "expired_pressure": 0,
+          "expired_rotation": 0,
+          "expired_field_acc": 0,
+          "expired_magnetic": 0,
+          "receipt_pair_ticks": 18,
+          "fresh_pair_ticks": 18,
+          "sparse_field_ticks": 0
+        }
+      }
+    },
+    "delayed": {
+      "legacy_imu": 18,
+      "legacy_magnetic": 18,
+      "integrity": {
+        "accepted": false,
+        "magnetic": true,
+        "groups": {
+          "evaluate": 1
+        },
+        "reasons": [
+          "expired_acc",
+          "expired_field_acc",
+          "expired_gyro",
+          "expired_magnetic",
+          "insufficient_fresh_ticks",
+          "late_imu_ticks"
+        ],
+        "counts": {
+          "duplicate_sessions": 0,
+          "duplicate_imu": 0,
+          "missing_imu": 0,
+          "ticks": 18,
+          "expired_acc": 476,
+          "expired_gyro": 476,
+          "receipt_imu_ticks": 18,
+          "fresh_imu_ticks": 0,
+          "under_rate_ticks": 0,
+          "late_imu_ticks": 18,
+          "insufficient_fresh_ticks": 18,
+          "protocol_imu_ticks": 0,
+          "expired_pressure": 0,
+          "expired_rotation": 0,
+          "expired_field_acc": 180,
+          "expired_magnetic": 180,
+          "receipt_pair_ticks": 18,
+          "fresh_pair_ticks": 0,
+          "sparse_field_ticks": 0
+        }
+      }
+    },
+    "low_rate": {
+      "legacy_imu": 18,
+      "legacy_magnetic": 18,
+      "integrity": {
+        "accepted": false,
+        "magnetic": true,
+        "groups": {
+          "evaluate": 1
+        },
+        "reasons": [
+          "under_rate_ticks"
+        ],
+        "counts": {
+          "duplicate_sessions": 0,
+          "duplicate_imu": 0,
+          "missing_imu": 0,
+          "ticks": 18,
+          "expired_acc": 0,
+          "expired_gyro": 0,
+          "receipt_imu_ticks": 18,
+          "fresh_imu_ticks": 18,
+          "under_rate_ticks": 18,
+          "late_imu_ticks": 0,
+          "insufficient_fresh_ticks": 0,
+          "protocol_imu_ticks": 0,
+          "expired_pressure": 0,
+          "expired_rotation": 0,
+          "expired_field_acc": 0,
+          "expired_magnetic": 0,
+          "receipt_pair_ticks": 18,
+          "fresh_pair_ticks": 18,
+          "sparse_field_ticks": 0
+        }
+      }
+    },
+    "magnetic_only_delay": {
+      "legacy_imu": 18,
+      "legacy_magnetic": 18,
+      "integrity": {
+        "accepted": false,
+        "magnetic": true,
+        "groups": {
+          "evaluate": 1
+        },
+        "reasons": [
+          "expired_magnetic"
+        ],
+        "counts": {
+          "duplicate_sessions": 0,
+          "duplicate_imu": 0,
+          "missing_imu": 0,
+          "ticks": 18,
+          "expired_acc": 0,
+          "expired_gyro": 0,
+          "receipt_imu_ticks": 18,
+          "fresh_imu_ticks": 18,
+          "under_rate_ticks": 0,
+          "late_imu_ticks": 0,
+          "insufficient_fresh_ticks": 0,
+          "protocol_imu_ticks": 18,
+          "expired_pressure": 0,
+          "expired_rotation": 0,
+          "expired_field_acc": 0,
+          "expired_magnetic": 180,
+          "receipt_pair_ticks": 18,
+          "fresh_pair_ticks": 0,
+          "sparse_field_ticks": 0
+        }
+      }
+    }
+  },
+  "duplicate": {
+    "independent": {
+      "legacy_accepted": true,
+      "accepted": true,
+      "reasons": []
+    },
+    "renamed": {
+      "legacy_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "duplicate_imu"
+      ]
+    },
+    "changed_receipt": {
+      "legacy_accepted": true,
+      "accepted": false,
+      "reasons": [
+        "duplicate_imu"
+      ]
+    },
+    "changed_origin": {
+      "legacy_accepted": true,
+      "accepted": false,
+      "reasons": [
+        "duplicate_imu"
+      ]
+    }
+  },
+  "source": {
+    "__init__.py": "ccb2eeab1f0cf3eb5df22ff90749b305f180bdf512f39b949a91c552bfff5c47",
+    "audit.py": "76ca7d9272b09af8cdef8e705dc84771dfc9c444a732a053f4066ef545477b69",
+    "__main__.py": "83b8e63b74868c804b25d7f8d79ef4968746a4042f8ac62ead984850875068a9",
+    "reproduce.py": "8f2190b74ebd7510401cb1784be9c5122dbc78eb81ebbcb60b6a44799a2c7d6e",
+    "../tests/test_field_integrity.py": "24dee01468366ddd5ac3135f2c1e1ae442badc9ce0c5cf3e7df4d1bf78093e65",
+    "../recorder/recording.py": "600c749cb3527bdc24ba4f184cc7268f3647aa91876886bd995744a06d4583eb",
+    "../recorder/bridge.py": "dde1476c7cafa818a7058d716e0264681c2d9d2c60f5ec73837615f1027db2d1",
+    "../tracking/motion.py": "214e2933225dd4000bcd910ebb5092fc58520e4ffb584163b2edb3f434c25afe",
+    "../tracking/attitude.py": "03f1b19958a54d49655f61ea032259f10e44ccad44645ccf6547971d78766ed1",
+    "../compass/features.py": "d1474a28e379264fc773bf69b0bb4fcad19e23955a584e44c9419cab41758af3",
+    "../signal_match/features.py": "b2f16d7abd713f56c5c4927282ba9babafa4bd3bf8130420a30a8be1aa7006ed",
+    "../field_eval/score.py": "00f3acca2a1c343e55c01887f096d87f8e1fd54461d25c1ee3a41932c057bd35",
+    "../magnetic_visits/field.py": "97356748a9a481f390131c078c8b8de57224a59cf6687a10c09d4c027fb47c3b",
+    "../magnetic_visits/check_field.py": "e287810f04d8a36e24929dbfbf91fd17edd5bac8493a326c9cfaf143be1b7b76"
+  }
+}
