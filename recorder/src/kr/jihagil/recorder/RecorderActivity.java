@@ -25,7 +25,7 @@ import static kr.jihagil.recorder.SessionLog.*;
 public final class RecorderActivity extends Activity {
     private static final int INK=0xff123149, TEAL=0xff006f60, MUTED=0xff496078;
     private static final int BG=0xffedf5f6, SNOW=Color.WHITE, RED=0xffa83530;
-    private static final int ASK=407, SAVE=408;
+    private static final int ASK=407, SAVE=408, ASK_WIFI=409, SAVE_WIFI=410;
     private static final String[] CARRY_KO={"손에 들기","주머니","기타"};
     private static final String[] MOTION_KO={"걷기","뛰기","정지","계단","에스컬레이터","엘리베이터","기타"};
     private static final String[] KIND_KO={"일반 지점","출입구","개찰구","층간 진입","층간 도착","승강장","갈림길"};
@@ -40,7 +40,9 @@ public final class RecorderActivity extends Activity {
     private File dir;
     private TextView headline,timer,info,quality,pointStatus;
     private Spinner carry,motion,kind;
-    private CheckBox gps,rotation,magnetic,auto;
+    private CheckBox gps,rotation,magnetic,auto,wifi;
+    private boolean pendingWifi;
+    private Button exportWifi;
     private EditText point;
     private Button go,stop,marker,protect,export,discard;
     private LinearLayout config,live,complete,controls;
@@ -111,6 +113,8 @@ public final class RecorderActivity extends Activity {
         text(complete,"이 기기에만 저장됨",18,INK,true,0);
         text(complete,"내보낼 때 기기의 다운로드 폴더를 선택하세요. 위치와 이동 기록이 담겨 있습니다.",14,MUTED,false,7);
         export=button(complete,"기록 내보내기 (.zip)",TEAL,SNOW,v->chooseFile());
+        exportWifi=button(complete,"Wi-Fi 기록 따로 저장 (.zip)",INK,SNOW,v->chooseWifi());
+        exportWifi.setVisibility(View.GONE);
         discard=button(complete,"기기 안 기록 지우기",0xfff9eeee,RED,v->confirmDiscard());
 
         live=box(body);
@@ -149,6 +153,26 @@ public final class RecorderActivity extends Activity {
         magnetic.setSaveEnabled(false);
         magnetic.setChecked(false);
 
+        wifi=option(config,"Wi-Fi 신호도 기록하기 (선택)");
+        wifi.setSaveEnabled(false);wifi.setChecked(false);
+        wifi.setOnClickListener(v->{
+            if(!wifi.isChecked())return;
+            wifi.setChecked(false);
+            new AlertDialog.Builder(this).setTitle("이번 측정에 Wi-Fi를 사용할까요?")
+                .setMessage("실내 위치 추적 연구를 위해 주변 공유기 가명, 신호 세기, 주파수, 관측·수신 시각을 기록해요. 같은 설치에서 여러 경로를 연결할 수 있고 장소가 드러날 수 있어요.\n\n정확한 위치 권한이 필요해요. GPS는 별도로 선택하며 공유기 이름과 원래 주소는 저장하지 않아요. 기록은 이 기기에 남고 직접 지울 수 있어요. 저장한 ZIP은 별도로 삭제해야 해요.\n\n측정 시작 후 화면을 벗어나거나 종료하면 수집이 끝나요.")
+                .setNegativeButton("사용 안 함",null)
+                .setPositiveButton("동의하고 켜기",(dialog,which)->{
+                    if(!foreground||capture!=null||busy)return;
+                    if(hasLocation())wifi.setChecked(true);
+                    else{
+                        pendingWifi=true;
+                        requestPermissions(new String[]{Manifest.permission.ACCESS_COARSE_LOCATION,
+                            Manifest.permission.ACCESS_FINE_LOCATION},ASK_WIFI);
+                    }
+                }).show();
+        });
+        text(config,"Wi-Fi와 위치 기능을 켜세요. 신호가 30초 넘게 들어오지 않을 수도 있어요.",14,MUTED,false,1);
+
         controls=box(body);
         text(controls,"다음 기준점",18,INK,true,0);
         point=new EditText(this);point.setText("1");point.setHint("지점 번호");
@@ -170,6 +194,11 @@ public final class RecorderActivity extends Activity {
     }
     @Override public void onRequestPermissionsResult(int request,String[] permissions,int[] results){
         super.onRequestPermissionsResult(request,permissions,results);
+        if(request==ASK_WIFI&&pendingWifi){
+            pendingWifi=false;
+            wifi.setChecked(hasLocation()&&capture==null&&!busy);
+            if(!hasLocation())info.setText("정확한 위치 권한이 없어 Wi-Fi는 기록하지 않아요.");
+        }
         if(request==ASK){
             gps.setChecked(hasLocation());
             if(!hasLocation())info.setText("정확한 위치 권한이 없어 GPS를 제외합니다. 나머지 센서는 기록할 수 있어요.");
@@ -201,7 +230,9 @@ public final class RecorderActivity extends Activity {
         config.setVisibility(saved?View.GONE:View.VISIBLE);
         controls.setVisibility(saved?View.GONE:View.VISIBLE);
         complete.setVisibility(saved?View.VISIBLE:View.GONE);
-        gps.setEnabled(true);
+        exportWifi.setVisibility(View.GONE);
+        wifi.setEnabled(true);wifi.setChecked(false);pendingWifi=false;
+        gps.setEnabled(true);gps.setChecked(false);
         rotation.setEnabled(true);
         magnetic.setEnabled(true);
         magnetic.setChecked(false);
@@ -230,6 +261,20 @@ public final class RecorderActivity extends Activity {
                 if(s.getLong("rejected")>0)q.append(" · 제외 ").append(s.getLong("rejected"));
                 q.append("\n");
             }
+            File wi=new File(dir,WifiLog.META);
+            if(wi.isFile()&&new File(dir,WifiLog.DATA).isFile()){
+                try{
+                    JSONObject a=new JSONObject(new String(Files.readAllBytes(wi.toPath()),StandardCharsets.UTF_8));
+                    if(savedId.equals(a.getString("session"))){
+                        q.append("Wi-Fi   ").append(a.getLong("accepted")).append("건 · 요청 거절 ")
+                            .append(a.getLong("refused")).append("회");
+                        String state=a.getString("state");
+                        if(!state.equals("ON"))q.append(" · ").append(explain(state));
+                        q.append("\n기본 ZIP과 Wi-Fi ZIP을 모두 저장하세요.");
+                        exportWifi.setVisibility(View.VISIBLE);exportWifi.setEnabled(true);
+                    }
+                }catch(Exception invalid){q.append("Wi-Fi 기록을 읽을 수 없습니다.");}
+            }else if(new File(dir,WifiLog.DATA).exists())q.append("Wi-Fi 기록이 불완전해요.");
             quality.setText(q.toString().trim());export.setEnabled(true);
         }catch(Exception ex){
             headline.setText("손상된 기록");timer.setText("—");info.setText("파일을 완성하지 못했습니다.");
@@ -261,7 +306,8 @@ public final class RecorderActivity extends Activity {
         capture=new Capture(this,worker,log,()->main.post(()->stop(false)));
         marked=lastId=0;lastClick=-1000000000L;
         downKeyHeld=false;
-        capture.start(this,gps.isChecked());
+        capture.start(this,gps.isChecked(),wifi.isChecked());
+        wifi.setEnabled(false);
         go.setVisibility(View.GONE);live.setVisibility(View.VISIBLE);gps.setEnabled(false);
         rotation.setEnabled(false);
         magnetic.setEnabled(false);
@@ -288,6 +334,12 @@ public final class RecorderActivity extends Activity {
                 }
                 q.append("\n");
             }
+            if(capture.wifi!=null){
+                WifiLog w=capture.wifi.log;
+                q.append("Wi-Fi   ").append(w.accepted).append("건");
+                if(w.state!=WifiLog.State.ON)q.append(" · ").append(explain(w.state.name()));
+                if(w.refused>0)q.append(" · 요청 거절 ").append(w.refused).append("회");
+            }else if(capture.wifiUnavailable)q.append("Wi-Fi   사용 불가");
             quality.setText(q.toString().trim());
             marker.setText("기준점 "+point.getText()+" 표시");
             main.postDelayed(this,500);
@@ -327,22 +379,32 @@ public final class RecorderActivity extends Activity {
             if(!isDestroyed())renderIdle();
         }));
     }
-    private void chooseFile(){
+    private void chooseWifi(){
+        if(busy||capture!=null||savedId==null||!new File(dir,WifiLog.META).isFile())return;
+        new AlertDialog.Builder(this).setTitle("Wi-Fi 기록을 기기에 저장할까요?")
+            .setMessage("이동 경로를 알아낼 수 있는 파일입니다. 동기화하지 않는 기기 내부 폴더를 선택하세요.")
+            .setNegativeButton("취소",null).setPositiveButton("기기에 저장",(d,v)->chooseFile(true)).show();
+    }
+    private void chooseFile(){chooseFile(false);}
+    private void chooseFile(boolean radio){
         if(busy||capture!=null||!dir.exists()||savedId==null)return;
         Intent request=new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE)
-            .putExtra(Intent.EXTRA_TITLE,"jihagil-"+savedId+".zip").setType("application/zip");
-        try{startActivityForResult(request,SAVE);}
+            .putExtra(Intent.EXTRA_LOCAL_ONLY,true)
+            .putExtra(Intent.EXTRA_TITLE,(radio?"jihagil-wifi-":"jihagil-")+savedId+".zip").setType("application/zip");
+        try{startActivityForResult(request,radio?SAVE_WIFI:SAVE);}
         catch(ActivityNotFoundException ex){info.setText("저장 위치를 선택할 수 없습니다.");}
     }
     @Override protected void onActivityResult(int request,int code,Intent data){
         super.onActivityResult(request,code,data);
-        if(request!=SAVE||code!=RESULT_OK||busy||capture!=null||data==null||data.getData()==null)return;
+        final boolean radio=request==SAVE_WIFI;
+        if((request!=SAVE&&!radio)||code!=RESULT_OK||busy||capture!=null||data==null||data.getData()==null)return;
         final Uri uri=data.getData();
-        busy=true;export.setEnabled(false);discard.setEnabled(false);info.setText("ZIP 파일 저장 중…");
+        busy=true;exportWifi.setEnabled(false);export.setEnabled(false);discard.setEnabled(false);info.setText("ZIP 파일 저장 중…");
         worker.post(()->{
             String message;
             try{
-                SessionLog.export(dir,getContentResolver().openOutputStream(uri,"w"));
+                if(radio)WifiLog.export(dir,getContentResolver().openOutputStream(uri,"w"));
+                else SessionLog.export(dir,getContentResolver().openOutputStream(uri,"w"));
                 message="저장했습니다. 파일을 확인한 뒤 기기 안 기록을 지우면 다시 측정할 수 있어요.";
             }catch(IOException|RuntimeException ex){
                 message="내보내지 못했어요. 기기 안 기록은 남아 있습니다.";
@@ -350,7 +412,7 @@ public final class RecorderActivity extends Activity {
             final String result=message;
             main.post(()->{
                 if(isDestroyed())return;
-                busy=false;export.setEnabled(true);discard.setEnabled(true);info.setText(result);
+                busy=false;exportWifi.setEnabled(true);export.setEnabled(true);discard.setEnabled(true);info.setText(result);
             });
         });
     }
@@ -369,7 +431,9 @@ public final class RecorderActivity extends Activity {
     }
     @Override protected void onResume(){
         super.onResume();foreground=true;
-        if(capture==null&&!busy&&gps.isChecked()&&!hasLocation())gps.setChecked(false);
+        if(capture==null&&!busy&&!hasLocation()){
+            gps.setChecked(false);wifi.setChecked(false);
+        }
     }
     @Override protected void onPause(){
         foreground=false;stop(true);downKeyHeld=false;super.onPause();

@@ -214,6 +214,9 @@ final class SessionLog {
     static boolean discard(File dir){
         // This folder is fixed under getNoBackupFilesDir() in RecorderActivity.
         for(String stem:NAMES)new File(dir,stem+".csv").delete();
+        new File(dir,"wifi.csv").delete();
+        new File(dir,"wifi-meta.json").delete();
+        new File(dir,"wifi-meta.json.tmp").delete();
         new File(dir,"meta.tmp").delete();
         new File(dir,"meta.json").delete();
         return dir.delete()||!dir.exists();

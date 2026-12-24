@@ -1,0 +1,1839 @@
+{
+  "source": {
+    "geometry.py": "8688b8f82b8f8395c1ed8b6eb2ac0a38484c53fd3d795c9bdf0006b70d380e5a",
+    "audit.py": "67a51a4533d3a2e0aca33cadc312671f925347970f687648265cf783cbc85140",
+    "../stationmap/adapter.py": "5037e1bb8a16ec93cbb557979979834b60e5e34b0ac778fa59028bc388bad603",
+    "../stationmap/projection.py": "78e22e26d36c942d178efaabe36bc1ab0e65dc4f21dc4d2afc442b636229a9fe"
+  },
+  "app_source": {
+    "src/domain/georeference.ts": "82ea19ed4a651823c47f1280decfb8d4826731abbffebf9adbcc46c3acad4cb9",
+    "src/domain/stationGeo.ts": "b85c876adca3f9f47743edeb30e9d8b0c982a06e58db6a2ab3b89597d576d6cd",
+    "src/domain/stationGeo.test.ts": "c2c16860e24bbc9dea4053988f6d7858e49d718127b6a43b7cdd64e8396d645d",
+    "src/data/ddp.json": "08122c9b9d0206dc50f39cdc5a127190796dd42d2561117f194a646ef6d891bf",
+    "src/data/ddpFloors.json": "41df81d7a223fcb99fb4f80cb13deb787b97a1d318c7491b5cc4f60e65c74da3",
+    "research/station-expansion/ddp/graph-registration.json": "10c72b8541811fb121221215ff61f241099b78fd0e154225a3f81943020ba4b6",
+    "public/models/gangnam-isometric-catalog.json": "d2e5c69d44b3b601501ffb70fff36a11e863e4432277b7d47dd691d12de074ae",
+    "public/position-lab-map.json": "25940d82ff3dbdd619511fcf853265d2210010e402cd1d0b9b17b46e3709d264",
+    "public/models/gangnam-facility-access.json": "97ae7e46b12af2d344c17ea719ab60abc1a603ca8168aaee3a12d5bcd84a2ff4",
+    "src/data/stationSlopeStairs.json": "7a369f6a1c446723cbc90e49a250b5e24beb4eb23feddb0c68bf7346525d9c25"
+  },
+  "stations": {
+    "gangnam": {
+      "rows": 1705,
+      "no_level": 0,
+      "projection": {
+        "max_tm_m": 0.004482,
+        "controls": 1,
+        "max_control_m": 0.0
+      },
+      "binding_allowed": false,
+      "aihub": {
+        "regions": 11,
+        "points": 894,
+        "unique_pairs": 196,
+        "reused_rows": 860,
+        "training_scans": 137833,
+        "shared": 19,
+        "matching": {
+          "points": 894,
+          "above": 0,
+          "distinct": 0,
+          "mutual": 0,
+          "largest_group": 0
+        },
+        "binding_allowed": false
+      },
+      "changes": {
+        "total": 1705,
+        "missing": 0,
+        "le0": 1705,
+        "le1": 1705,
+        "le3": 1705,
+        "le5": 1705,
+        "p50": 0.0,
+        "p90": 0.0
+      },
+      "codes": {
+        "AB01": {
+          "source": {
+            "surface": {
+              "total": 630,
+              "missing": 0,
+              "le0": 483,
+              "le1": 563,
+              "le3": 611,
+              "le5": 615,
+              "p50": 0.0,
+              "p90": 1.111
+            },
+            "path": {
+              "total": 630,
+              "missing": 0,
+              "le0": 0,
+              "le1": 341,
+              "le3": 564,
+              "le5": 605,
+              "p50": 0.909,
+              "p90": 3.225
+            },
+            "alternate": {
+              "total": 630,
+              "missing": 0,
+              "le0": 604,
+              "le1": 609,
+              "le3": 616,
+              "le5": 618,
+              "p50": 0.0,
+              "p90": 0.0
+            },
+            "inside_vector": 477,
+            "raster_disagrees": 6,
+            "layer1": {
+              "only": 379,
+              "both": 184,
+              "elsewhere": 16,
+              "neither": 51,
+              "far_path": 222
+            },
+            "layer5": {
+              "only": 291,
+              "both": 324,
+              "elsewhere": 1,
+              "neither": 14,
+              "far_path": 10
+            }
+          },
+          "candidate": {
+            "surface": {
+              "total": 630,
+              "missing": 0,
+              "le0": 483,
+              "le1": 563,
+              "le3": 611,
+              "le5": 615,
+              "p50": 0.0,
+              "p90": 1.111
+            },
+            "path": {
+              "total": 630,
+              "missing": 0,
+              "le0": 0,
+              "le1": 341,
+              "le3": 564,
+              "le5": 605,
+              "p50": 0.909,
+              "p90": 3.225
+            },
+            "alternate": {
+              "total": 630,
+              "missing": 0,
+              "le0": 604,
+              "le1": 609,
+              "le3": 616,
+              "le5": 618,
+              "p50": 0.0,
+              "p90": 0.0
+            },
+            "inside_vector": 477,
+            "raster_disagrees": 6,
+            "layer1": {
+              "only": 379,
+              "both": 184,
+              "elsewhere": 16,
+              "neither": 51,
+              "far_path": 222
+            },
+            "layer5": {
+              "only": 291,
+              "both": 324,
+              "elsewhere": 1,
+              "neither": 14,
+              "far_path": 10
+            }
+          }
+        },
+        "AB02": {
+          "source": {
+            "surface": {
+              "total": 246,
+              "missing": 0,
+              "le0": 69,
+              "le1": 108,
+              "le3": 201,
+              "le5": 246,
+              "p50": 1.397,
+              "p90": 3.535
+            },
+            "path": {
+              "total": 246,
+              "missing": 0,
+              "le0": 0,
+              "le1": 10,
+              "le3": 53,
+              "le5": 70,
+              "p50": 8.038,
+              "p90": 48.589
+            },
+            "alternate": {
+              "total": 246,
+              "missing": 0,
+              "le0": 95,
+              "le1": 138,
+              "le3": 224,
+              "le5": 246,
+              "p50": 0.567,
+              "p90": 2.916
+            },
+            "inside_vector": 66,
+            "raster_disagrees": 3,
+            "layer1": {
+              "only": 48,
+              "both": 60,
+              "elsewhere": 90,
+              "neither": 48,
+              "far_path": 99
+            },
+            "layer5": {
+              "only": 56,
+              "both": 190,
+              "elsewhere": 0,
+              "neither": 0,
+              "far_path": 176
+            }
+          },
+          "candidate": {
+            "surface": {
+              "total": 246,
+              "missing": 0,
+              "le0": 69,
+              "le1": 108,
+              "le3": 201,
+              "le5": 246,
+              "p50": 1.397,
+              "p90": 3.535
+            },
+            "path": {
+              "total": 246,
+              "missing": 0,
+              "le0": 0,
+              "le1": 10,
+              "le3": 53,
+              "le5": 70,
+              "p50": 8.038,
+              "p90": 48.589
+            },
+            "alternate": {
+              "total": 246,
+              "missing": 0,
+              "le0": 95,
+              "le1": 138,
+              "le3": 224,
+              "le5": 246,
+              "p50": 0.567,
+              "p90": 2.916
+            },
+            "inside_vector": 66,
+            "raster_disagrees": 3,
+            "layer1": {
+              "only": 48,
+              "both": 60,
+              "elsewhere": 90,
+              "neither": 48,
+              "far_path": 99
+            },
+            "layer5": {
+              "only": 56,
+              "both": 190,
+              "elsewhere": 0,
+              "neither": 0,
+              "far_path": 176
+            }
+          }
+        },
+        "BB01": {
+          "source": {
+            "surface": {
+              "total": 290,
+              "missing": 0,
+              "le0": 176,
+              "le1": 196,
+              "le3": 246,
+              "le5": 277,
+              "p50": 0.0,
+              "p90": 4.208
+            },
+            "path": {
+              "total": 290,
+              "missing": 0,
+              "le0": 0,
+              "le1": 0,
+              "le3": 5,
+              "le5": 12,
+              "p50": 25.086,
+              "p90": 39.475
+            },
+            "alternate": {
+              "total": 290,
+              "missing": 0,
+              "le0": 246,
+              "le1": 255,
+              "le3": 277,
+              "le5": 280,
+              "p50": 0.0,
+              "p90": 1.64
+            },
+            "inside_vector": 175,
+            "raster_disagrees": 1,
+            "layer1": {
+              "only": 21,
+              "both": 175,
+              "elsewhere": 73,
+              "neither": 21,
+              "far_path": 196
+            },
+            "layer5": {
+              "only": 3,
+              "both": 274,
+              "elsewhere": 13,
+              "neither": 0,
+              "far_path": 265
+            }
+          },
+          "candidate": {
+            "surface": {
+              "total": 290,
+              "missing": 0,
+              "le0": 176,
+              "le1": 196,
+              "le3": 246,
+              "le5": 277,
+              "p50": 0.0,
+              "p90": 4.208
+            },
+            "path": {
+              "total": 290,
+              "missing": 0,
+              "le0": 0,
+              "le1": 0,
+              "le3": 5,
+              "le5": 12,
+              "p50": 25.086,
+              "p90": 39.475
+            },
+            "alternate": {
+              "total": 290,
+              "missing": 0,
+              "le0": 246,
+              "le1": 255,
+              "le3": 277,
+              "le5": 280,
+              "p50": 0.0,
+              "p90": 1.64
+            },
+            "inside_vector": 175,
+            "raster_disagrees": 1,
+            "layer1": {
+              "only": 21,
+              "both": 175,
+              "elsewhere": 73,
+              "neither": 21,
+              "far_path": 196
+            },
+            "layer5": {
+              "only": 3,
+              "both": 274,
+              "elsewhere": 13,
+              "neither": 0,
+              "far_path": 265
+            }
+          }
+        },
+        "BB03": {
+          "source": {
+            "surface": {
+              "total": 274,
+              "missing": 0,
+              "le0": 166,
+              "le1": 181,
+              "le3": 222,
+              "le5": 245,
+              "p50": 0.0,
+              "p90": 5.203
+            },
+            "path": {
+              "total": 274,
+              "missing": 0,
+              "le0": 0,
+              "le1": 74,
+              "le3": 113,
+              "le5": 144,
+              "p50": 4.425,
+              "p90": 13.229
+            },
+            "alternate": {
+              "total": 274,
+              "missing": 0,
+              "le0": 228,
+              "le1": 238,
+              "le3": 249,
+              "le5": 265,
+              "p50": 0.0,
+              "p90": 2.262
+            },
+            "inside_vector": 164,
+            "raster_disagrees": 2,
+            "layer1": {
+              "only": 11,
+              "both": 170,
+              "elsewhere": 67,
+              "neither": 26,
+              "far_path": 107
+            },
+            "layer5": {
+              "only": 2,
+              "both": 243,
+              "elsewhere": 28,
+              "neither": 1,
+              "far_path": 101
+            }
+          },
+          "candidate": {
+            "surface": {
+              "total": 274,
+              "missing": 0,
+              "le0": 166,
+              "le1": 181,
+              "le3": 222,
+              "le5": 245,
+              "p50": 0.0,
+              "p90": 5.203
+            },
+            "path": {
+              "total": 274,
+              "missing": 0,
+              "le0": 0,
+              "le1": 74,
+              "le3": 113,
+              "le5": 144,
+              "p50": 4.425,
+              "p90": 13.229
+            },
+            "alternate": {
+              "total": 274,
+              "missing": 0,
+              "le0": 228,
+              "le1": 238,
+              "le3": 249,
+              "le5": 265,
+              "p50": 0.0,
+              "p90": 2.262
+            },
+            "inside_vector": 164,
+            "raster_disagrees": 2,
+            "layer1": {
+              "only": 11,
+              "both": 170,
+              "elsewhere": 67,
+              "neither": 26,
+              "far_path": 107
+            },
+            "layer5": {
+              "only": 2,
+              "both": 243,
+              "elsewhere": 28,
+              "neither": 1,
+              "far_path": 101
+            }
+          }
+        },
+        "BB04": {
+          "source": {
+            "surface": {
+              "total": 265,
+              "missing": 0,
+              "le0": 46,
+              "le1": 86,
+              "le3": 156,
+              "le5": 241,
+              "p50": 2.096,
+              "p90": 4.88
+            },
+            "path": {
+              "total": 265,
+              "missing": 0,
+              "le0": 0,
+              "le1": 3,
+              "le3": 19,
+              "le5": 41,
+              "p50": 13.774,
+              "p90": 44.624
+            },
+            "alternate": {
+              "total": 265,
+              "missing": 0,
+              "le0": 83,
+              "le1": 119,
+              "le3": 205,
+              "le5": 258,
+              "p50": 1.331,
+              "p90": 3.717
+            },
+            "inside_vector": 44,
+            "raster_disagrees": 2,
+            "layer1": {
+              "only": 1,
+              "both": 85,
+              "elsewhere": 154,
+              "neither": 25,
+              "far_path": 84
+            },
+            "layer5": {
+              "only": 0,
+              "both": 241,
+              "elsewhere": 23,
+              "neither": 1,
+              "far_path": 201
+            }
+          },
+          "candidate": {
+            "surface": {
+              "total": 265,
+              "missing": 0,
+              "le0": 46,
+              "le1": 86,
+              "le3": 156,
+              "le5": 241,
+              "p50": 2.096,
+              "p90": 4.88
+            },
+            "path": {
+              "total": 265,
+              "missing": 0,
+              "le0": 0,
+              "le1": 3,
+              "le3": 19,
+              "le5": 41,
+              "p50": 13.774,
+              "p90": 44.624
+            },
+            "alternate": {
+              "total": 265,
+              "missing": 0,
+              "le0": 83,
+              "le1": 119,
+              "le3": 205,
+              "le5": 258,
+              "p50": 1.331,
+              "p90": 3.717
+            },
+            "inside_vector": 44,
+            "raster_disagrees": 2,
+            "layer1": {
+              "only": 1,
+              "both": 85,
+              "elsewhere": 154,
+              "neither": 25,
+              "far_path": 84
+            },
+            "layer5": {
+              "only": 0,
+              "both": 241,
+              "elsewhere": 23,
+              "neither": 1,
+              "far_path": 201
+            }
+          }
+        }
+      },
+      "source": {
+        "surface": {
+          "total": 1705,
+          "missing": 0,
+          "le0": 940,
+          "le1": 1134,
+          "le3": 1436,
+          "le5": 1624,
+          "p50": 0.0,
+          "p90": 3.764
+        },
+        "path": {
+          "total": 1705,
+          "missing": 0,
+          "le0": 0,
+          "le1": 428,
+          "le3": 754,
+          "le5": 872,
+          "p50": 4.469,
+          "p90": 34.141
+        },
+        "alternate": {
+          "total": 1705,
+          "missing": 0,
+          "le0": 1256,
+          "le1": 1359,
+          "le3": 1571,
+          "le5": 1667,
+          "p50": 0.0,
+          "p90": 2.578
+        },
+        "inside_vector": 926,
+        "raster_disagrees": 14,
+        "layer1": {
+          "only": 460,
+          "both": 674,
+          "elsewhere": 400,
+          "neither": 171,
+          "far_path": 708
+        },
+        "layer5": {
+          "only": 352,
+          "both": 1272,
+          "elsewhere": 65,
+          "neither": 16,
+          "far_path": 753
+        }
+      },
+      "candidate": {
+        "surface": {
+          "total": 1705,
+          "missing": 0,
+          "le0": 940,
+          "le1": 1134,
+          "le3": 1436,
+          "le5": 1624,
+          "p50": 0.0,
+          "p90": 3.764
+        },
+        "path": {
+          "total": 1705,
+          "missing": 0,
+          "le0": 0,
+          "le1": 428,
+          "le3": 754,
+          "le5": 872,
+          "p50": 4.469,
+          "p90": 34.141
+        },
+        "alternate": {
+          "total": 1705,
+          "missing": 0,
+          "le0": 1256,
+          "le1": 1359,
+          "le3": 1571,
+          "le5": 1667,
+          "p50": 0.0,
+          "p90": 2.578
+        },
+        "inside_vector": 926,
+        "raster_disagrees": 14,
+        "layer1": {
+          "only": 460,
+          "both": 674,
+          "elsewhere": 400,
+          "neither": 171,
+          "far_path": 708
+        },
+        "layer5": {
+          "only": 352,
+          "both": 1272,
+          "elsewhere": 65,
+          "neither": 16,
+          "far_path": 753
+        }
+      }
+    },
+    "ddp": {
+      "rows": 1032,
+      "no_level": 31,
+      "projection": {
+        "max_tm_m": 0.004468,
+        "controls": 3,
+        "max_control_m": 0.005582
+      },
+      "binding_allowed": false,
+      "aihub": {
+        "regions": 11,
+        "points": 997,
+        "unique_pairs": 249,
+        "reused_rows": 908,
+        "training_scans": 149636,
+        "shared": 107,
+        "matching": {
+          "points": 997,
+          "above": 711,
+          "distinct": 16,
+          "mutual": 7,
+          "largest_group": 221
+        },
+        "binding_allowed": false,
+        "first_eight": {
+          "points": 707,
+          "above": 706,
+          "distinct": 13,
+          "mutual": 5,
+          "largest_group": 221
+        }
+      },
+      "fit": {
+        "rotation_deg": 22.8773,
+        "midpoint_change_m": 53.495
+      },
+      "alternatives": {
+        "AB01": {
+          "shift_only": {
+            "total": 129,
+            "missing": 0,
+            "le0": 53,
+            "le1": 62,
+            "le3": 67,
+            "le5": 71,
+            "p50": 2.332,
+            "p90": 28.875
+          },
+          "candidate": {
+            "total": 129,
+            "missing": 0,
+            "le0": 119,
+            "le1": 121,
+            "le3": 128,
+            "le5": 129,
+            "p50": 0.0,
+            "p90": 0.0
+          },
+          "reverse": {
+            "total": 129,
+            "missing": 0,
+            "le0": 100,
+            "le1": 104,
+            "le3": 107,
+            "le5": 109,
+            "p50": 0.0,
+            "p90": 13.902
+          },
+          "opposed_over_5m": 127
+        },
+        "AB02": {
+          "shift_only": {
+            "total": 203,
+            "missing": 0,
+            "le0": 61,
+            "le1": 71,
+            "le3": 97,
+            "le5": 118,
+            "p50": 3.256,
+            "p90": 21.328
+          },
+          "candidate": {
+            "total": 203,
+            "missing": 0,
+            "le0": 177,
+            "le1": 201,
+            "le3": 202,
+            "le5": 203,
+            "p50": 0.0,
+            "p90": 0.211
+          },
+          "reverse": {
+            "total": 203,
+            "missing": 0,
+            "le0": 175,
+            "le1": 193,
+            "le3": 202,
+            "le5": 203,
+            "p50": 0.0,
+            "p90": 0.299
+          },
+          "opposed_over_5m": 203
+        }
+      },
+      "changes": {
+        "total": 1032,
+        "missing": 0,
+        "le0": 700,
+        "le1": 700,
+        "le3": 700,
+        "le5": 700,
+        "p50": 0.0,
+        "p90": 69.597
+      },
+      "codes": {
+        "AB01": {
+          "source": {
+            "surface": {
+              "total": 129,
+              "missing": 0,
+              "le0": 29,
+              "le1": 33,
+              "le3": 39,
+              "le5": 49,
+              "p50": 9.844,
+              "p90": 39.88
+            },
+            "path": {
+              "total": 129,
+              "missing": 0,
+              "le0": 0,
+              "le1": 6,
+              "le3": 17,
+              "le5": 25,
+              "p50": 18.184,
+              "p90": 47.142
+            },
+            "alternate": {
+              "total": 129,
+              "missing": 0,
+              "le0": 30,
+              "le1": 33,
+              "le3": 40,
+              "le5": 50,
+              "p50": 9.844,
+              "p90": 39.88
+            },
+            "inside_vector": 28,
+            "raster_disagrees": 1,
+            "layer1": {
+              "only": 15,
+              "both": 18,
+              "elsewhere": 0,
+              "neither": 96,
+              "far_path": 27
+            },
+            "layer5": {
+              "only": 14,
+              "both": 35,
+              "elsewhere": 0,
+              "neither": 80,
+              "far_path": 24
+            }
+          },
+          "candidate": {
+            "surface": {
+              "total": 129,
+              "missing": 0,
+              "le0": 119,
+              "le1": 121,
+              "le3": 128,
+              "le5": 129,
+              "p50": 0.0,
+              "p90": 0.0
+            },
+            "path": {
+              "total": 129,
+              "missing": 0,
+              "le0": 0,
+              "le1": 57,
+              "le3": 117,
+              "le5": 121,
+              "p50": 1.176,
+              "p90": 2.878
+            },
+            "alternate": {
+              "total": 129,
+              "missing": 0,
+              "le0": 122,
+              "le1": 124,
+              "le3": 129,
+              "le5": 129,
+              "p50": 0.0,
+              "p90": 0.0
+            },
+            "inside_vector": 119,
+            "raster_disagrees": 0,
+            "layer1": {
+              "only": 82,
+              "both": 39,
+              "elsewhere": 4,
+              "neither": 4,
+              "far_path": 64
+            },
+            "layer5": {
+              "only": 14,
+              "both": 115,
+              "elsewhere": 0,
+              "neither": 0,
+              "far_path": 8
+            }
+          }
+        },
+        "AB02": {
+          "source": {
+            "surface": {
+              "total": 203,
+              "missing": 0,
+              "le0": 27,
+              "le1": 30,
+              "le3": 36,
+              "le5": 45,
+              "p50": 20.066,
+              "p90": 40.568
+            },
+            "path": {
+              "total": 203,
+              "missing": 0,
+              "le0": 0,
+              "le1": 0,
+              "le3": 1,
+              "le5": 3,
+              "p50": 31.545,
+              "p90": 46.91
+            },
+            "alternate": {
+              "total": 203,
+              "missing": 0,
+              "le0": 27,
+              "le1": 30,
+              "le3": 36,
+              "le5": 45,
+              "p50": 19.864,
+              "p90": 39.722
+            },
+            "inside_vector": 27,
+            "raster_disagrees": 0,
+            "layer1": {
+              "only": 0,
+              "both": 30,
+              "elsewhere": 1,
+              "neither": 172,
+              "far_path": 30
+            },
+            "layer5": {
+              "only": 0,
+              "both": 45,
+              "elsewhere": 0,
+              "neither": 158,
+              "far_path": 42
+            }
+          },
+          "candidate": {
+            "surface": {
+              "total": 203,
+              "missing": 0,
+              "le0": 177,
+              "le1": 201,
+              "le3": 202,
+              "le5": 203,
+              "p50": 0.0,
+              "p90": 0.211
+            },
+            "path": {
+              "total": 203,
+              "missing": 0,
+              "le0": 0,
+              "le1": 1,
+              "le3": 12,
+              "le5": 111,
+              "p50": 4.437,
+              "p90": 35.168
+            },
+            "alternate": {
+              "total": 203,
+              "missing": 0,
+              "le0": 177,
+              "le1": 201,
+              "le3": 202,
+              "le5": 203,
+              "p50": 0.0,
+              "p90": 0.211
+            },
+            "inside_vector": 175,
+            "raster_disagrees": 2,
+            "layer1": {
+              "only": 1,
+              "both": 200,
+              "elsewhere": 1,
+              "neither": 1,
+              "far_path": 200
+            },
+            "layer5": {
+              "only": 0,
+              "both": 203,
+              "elsewhere": 0,
+              "neither": 0,
+              "far_path": 92
+            }
+          }
+        },
+        "BB01": {
+          "source": {
+            "surface": {
+              "total": 254,
+              "missing": 0,
+              "le0": 193,
+              "le1": 216,
+              "le3": 240,
+              "le5": 252,
+              "p50": 0.0,
+              "p90": 1.485
+            },
+            "path": {
+              "total": 254,
+              "missing": 0,
+              "le0": 0,
+              "le1": 45,
+              "le3": 123,
+              "le5": 172,
+              "p50": 3.228,
+              "p90": 8.91
+            },
+            "alternate": {
+              "total": 254,
+              "missing": 0,
+              "le0": 204,
+              "le1": 219,
+              "le3": 243,
+              "le5": 252,
+              "p50": 0.0,
+              "p90": 1.485
+            },
+            "inside_vector": 192,
+            "raster_disagrees": 1,
+            "layer1": {
+              "only": 19,
+              "both": 197,
+              "elsewhere": 18,
+              "neither": 20,
+              "far_path": 173
+            },
+            "layer5": {
+              "only": 1,
+              "both": 251,
+              "elsewhere": 1,
+              "neither": 1,
+              "far_path": 80
+            }
+          },
+          "candidate": {
+            "surface": {
+              "total": 254,
+              "missing": 0,
+              "le0": 193,
+              "le1": 216,
+              "le3": 240,
+              "le5": 252,
+              "p50": 0.0,
+              "p90": 1.485
+            },
+            "path": {
+              "total": 254,
+              "missing": 0,
+              "le0": 0,
+              "le1": 45,
+              "le3": 123,
+              "le5": 172,
+              "p50": 3.228,
+              "p90": 8.91
+            },
+            "alternate": {
+              "total": 254,
+              "missing": 0,
+              "le0": 204,
+              "le1": 219,
+              "le3": 243,
+              "le5": 252,
+              "p50": 0.0,
+              "p90": 1.485
+            },
+            "inside_vector": 192,
+            "raster_disagrees": 1,
+            "layer1": {
+              "only": 19,
+              "both": 197,
+              "elsewhere": 18,
+              "neither": 20,
+              "far_path": 173
+            },
+            "layer5": {
+              "only": 1,
+              "both": 251,
+              "elsewhere": 1,
+              "neither": 1,
+              "far_path": 80
+            }
+          }
+        },
+        "BB02": {
+          "source": {
+            "surface": {
+              "total": 83,
+              "missing": 0,
+              "le0": 57,
+              "le1": 65,
+              "le3": 76,
+              "le5": 76,
+              "p50": 0.0,
+              "p90": 2.261
+            },
+            "path": {
+              "total": 83,
+              "missing": 0,
+              "le0": 0,
+              "le1": 7,
+              "le3": 22,
+              "le5": 37,
+              "p50": 5.919,
+              "p90": 20.653
+            },
+            "alternate": {
+              "total": 83,
+              "missing": 0,
+              "le0": 57,
+              "le1": 65,
+              "le3": 76,
+              "le5": 76,
+              "p50": 0.0,
+              "p90": 2.261
+            },
+            "inside_vector": 55,
+            "raster_disagrees": 2,
+            "layer1": {
+              "only": 1,
+              "both": 64,
+              "elsewhere": 12,
+              "neither": 6,
+              "far_path": 58
+            },
+            "layer5": {
+              "only": 0,
+              "both": 76,
+              "elsewhere": 7,
+              "neither": 0,
+              "far_path": 39
+            }
+          },
+          "candidate": {
+            "surface": {
+              "total": 83,
+              "missing": 0,
+              "le0": 57,
+              "le1": 65,
+              "le3": 76,
+              "le5": 76,
+              "p50": 0.0,
+              "p90": 2.261
+            },
+            "path": {
+              "total": 83,
+              "missing": 0,
+              "le0": 0,
+              "le1": 7,
+              "le3": 22,
+              "le5": 37,
+              "p50": 5.919,
+              "p90": 20.653
+            },
+            "alternate": {
+              "total": 83,
+              "missing": 0,
+              "le0": 57,
+              "le1": 65,
+              "le3": 76,
+              "le5": 76,
+              "p50": 0.0,
+              "p90": 2.261
+            },
+            "inside_vector": 55,
+            "raster_disagrees": 2,
+            "layer1": {
+              "only": 1,
+              "both": 64,
+              "elsewhere": 12,
+              "neither": 6,
+              "far_path": 58
+            },
+            "layer5": {
+              "only": 0,
+              "both": 76,
+              "elsewhere": 7,
+              "neither": 0,
+              "far_path": 39
+            }
+          }
+        },
+        "BB03": {
+          "source": {
+            "surface": {
+              "total": 110,
+              "missing": 0,
+              "le0": 46,
+              "le1": 64,
+              "le3": 96,
+              "le5": 101,
+              "p50": 0.523,
+              "p90": 3.815
+            },
+            "path": {
+              "total": 110,
+              "missing": 0,
+              "le0": 0,
+              "le1": 7,
+              "le3": 25,
+              "le5": 48,
+              "p50": 5.727,
+              "p90": 16.031
+            },
+            "alternate": {
+              "total": 110,
+              "missing": 0,
+              "le0": 46,
+              "le1": 64,
+              "le3": 96,
+              "le5": 101,
+              "p50": 0.523,
+              "p90": 3.815
+            },
+            "inside_vector": 44,
+            "raster_disagrees": 2,
+            "layer1": {
+              "only": 2,
+              "both": 62,
+              "elsewhere": 26,
+              "neither": 20,
+              "far_path": 58
+            },
+            "layer5": {
+              "only": 3,
+              "both": 98,
+              "elsewhere": 5,
+              "neither": 4,
+              "far_path": 53
+            }
+          },
+          "candidate": {
+            "surface": {
+              "total": 110,
+              "missing": 0,
+              "le0": 46,
+              "le1": 64,
+              "le3": 96,
+              "le5": 101,
+              "p50": 0.523,
+              "p90": 3.815
+            },
+            "path": {
+              "total": 110,
+              "missing": 0,
+              "le0": 0,
+              "le1": 7,
+              "le3": 25,
+              "le5": 48,
+              "p50": 5.727,
+              "p90": 16.031
+            },
+            "alternate": {
+              "total": 110,
+              "missing": 0,
+              "le0": 46,
+              "le1": 64,
+              "le3": 96,
+              "le5": 101,
+              "p50": 0.523,
+              "p90": 3.815
+            },
+            "inside_vector": 44,
+            "raster_disagrees": 2,
+            "layer1": {
+              "only": 2,
+              "both": 62,
+              "elsewhere": 26,
+              "neither": 20,
+              "far_path": 58
+            },
+            "layer5": {
+              "only": 3,
+              "both": 98,
+              "elsewhere": 5,
+              "neither": 4,
+              "far_path": 53
+            }
+          }
+        },
+        "BF01": {
+          "source": {
+            "surface": {
+              "total": 31,
+              "missing": 31,
+              "le0": 0,
+              "le1": 0,
+              "le3": 0,
+              "le5": 0,
+              "p50": null,
+              "p90": null
+            },
+            "path": {
+              "total": 31,
+              "missing": 31,
+              "le0": 0,
+              "le1": 0,
+              "le3": 0,
+              "le5": 0,
+              "p50": null,
+              "p90": null
+            },
+            "alternate": {
+              "total": 31,
+              "missing": 31,
+              "le0": 0,
+              "le1": 0,
+              "le3": 0,
+              "le5": 0,
+              "p50": null,
+              "p90": null
+            },
+            "inside_vector": 0,
+            "raster_disagrees": 0,
+            "layer1": {
+              "only": 0,
+              "both": 0,
+              "elsewhere": 11,
+              "neither": 20,
+              "far_path": 0
+            },
+            "layer5": {
+              "only": 0,
+              "both": 0,
+              "elsewhere": 13,
+              "neither": 18,
+              "far_path": 0
+            }
+          },
+          "candidate": {
+            "surface": {
+              "total": 31,
+              "missing": 31,
+              "le0": 0,
+              "le1": 0,
+              "le3": 0,
+              "le5": 0,
+              "p50": null,
+              "p90": null
+            },
+            "path": {
+              "total": 31,
+              "missing": 31,
+              "le0": 0,
+              "le1": 0,
+              "le3": 0,
+              "le5": 0,
+              "p50": null,
+              "p90": null
+            },
+            "alternate": {
+              "total": 31,
+              "missing": 31,
+              "le0": 0,
+              "le1": 0,
+              "le3": 0,
+              "le5": 0,
+              "p50": null,
+              "p90": null
+            },
+            "inside_vector": 0,
+            "raster_disagrees": 0,
+            "layer1": {
+              "only": 0,
+              "both": 0,
+              "elsewhere": 11,
+              "neither": 20,
+              "far_path": 0
+            },
+            "layer5": {
+              "only": 0,
+              "both": 0,
+              "elsewhere": 13,
+              "neither": 18,
+              "far_path": 0
+            }
+          }
+        },
+        "CB01": {
+          "source": {
+            "surface": {
+              "total": 39,
+              "missing": 0,
+              "le0": 33,
+              "le1": 35,
+              "le3": 38,
+              "le5": 39,
+              "p50": 0.0,
+              "p90": 0.533
+            },
+            "path": {
+              "total": 39,
+              "missing": 0,
+              "le0": 0,
+              "le1": 2,
+              "le3": 5,
+              "le5": 6,
+              "p50": 11.434,
+              "p90": 18.015
+            },
+            "alternate": {
+              "total": 39,
+              "missing": 0,
+              "le0": 33,
+              "le1": 35,
+              "le3": 38,
+              "le5": 39,
+              "p50": 0.0,
+              "p90": 0.533
+            },
+            "inside_vector": 33,
+            "raster_disagrees": 0,
+            "layer1": {
+              "only": 0,
+              "both": 35,
+              "elsewhere": 0,
+              "neither": 4,
+              "far_path": 33
+            },
+            "layer5": {
+              "only": 0,
+              "both": 39,
+              "elsewhere": 0,
+              "neither": 0,
+              "far_path": 33
+            }
+          },
+          "candidate": {
+            "surface": {
+              "total": 39,
+              "missing": 0,
+              "le0": 33,
+              "le1": 35,
+              "le3": 38,
+              "le5": 39,
+              "p50": 0.0,
+              "p90": 0.533
+            },
+            "path": {
+              "total": 39,
+              "missing": 0,
+              "le0": 0,
+              "le1": 2,
+              "le3": 5,
+              "le5": 6,
+              "p50": 11.434,
+              "p90": 18.015
+            },
+            "alternate": {
+              "total": 39,
+              "missing": 0,
+              "le0": 33,
+              "le1": 35,
+              "le3": 38,
+              "le5": 39,
+              "p50": 0.0,
+              "p90": 0.533
+            },
+            "inside_vector": 33,
+            "raster_disagrees": 0,
+            "layer1": {
+              "only": 0,
+              "both": 35,
+              "elsewhere": 0,
+              "neither": 4,
+              "far_path": 33
+            },
+            "layer5": {
+              "only": 0,
+              "both": 39,
+              "elsewhere": 0,
+              "neither": 0,
+              "far_path": 33
+            }
+          }
+        },
+        "CB02": {
+          "source": {
+            "surface": {
+              "total": 46,
+              "missing": 0,
+              "le0": 29,
+              "le1": 42,
+              "le3": 46,
+              "le5": 46,
+              "p50": 0.0,
+              "p90": 0.995
+            },
+            "path": {
+              "total": 46,
+              "missing": 0,
+              "le0": 0,
+              "le1": 4,
+              "le3": 7,
+              "le5": 9,
+              "p50": 12.981,
+              "p90": 25.167
+            },
+            "alternate": {
+              "total": 46,
+              "missing": 0,
+              "le0": 29,
+              "le1": 42,
+              "le3": 46,
+              "le5": 46,
+              "p50": 0.0,
+              "p90": 0.995
+            },
+            "inside_vector": 29,
+            "raster_disagrees": 0,
+            "layer1": {
+              "only": 0,
+              "both": 42,
+              "elsewhere": 0,
+              "neither": 4,
+              "far_path": 38
+            },
+            "layer5": {
+              "only": 0,
+              "both": 46,
+              "elsewhere": 0,
+              "neither": 0,
+              "far_path": 37
+            }
+          },
+          "candidate": {
+            "surface": {
+              "total": 46,
+              "missing": 0,
+              "le0": 29,
+              "le1": 42,
+              "le3": 46,
+              "le5": 46,
+              "p50": 0.0,
+              "p90": 0.995
+            },
+            "path": {
+              "total": 46,
+              "missing": 0,
+              "le0": 0,
+              "le1": 4,
+              "le3": 7,
+              "le5": 9,
+              "p50": 12.981,
+              "p90": 25.167
+            },
+            "alternate": {
+              "total": 46,
+              "missing": 0,
+              "le0": 29,
+              "le1": 42,
+              "le3": 46,
+              "le5": 46,
+              "p50": 0.0,
+              "p90": 0.995
+            },
+            "inside_vector": 29,
+            "raster_disagrees": 0,
+            "layer1": {
+              "only": 0,
+              "both": 42,
+              "elsewhere": 0,
+              "neither": 4,
+              "far_path": 38
+            },
+            "layer5": {
+              "only": 0,
+              "both": 46,
+              "elsewhere": 0,
+              "neither": 0,
+              "far_path": 37
+            }
+          }
+        },
+        "CB04": {
+          "source": {
+            "surface": {
+              "total": 18,
+              "missing": 0,
+              "le0": 5,
+              "le1": 12,
+              "le3": 17,
+              "le5": 18,
+              "p50": 0.867,
+              "p90": 1.741
+            },
+            "path": {
+              "total": 18,
+              "missing": 0,
+              "le0": 0,
+              "le1": 0,
+              "le3": 0,
+              "le5": 4,
+              "p50": 9.746,
+              "p90": 11.053
+            },
+            "alternate": {
+              "total": 18,
+              "missing": 0,
+              "le0": 5,
+              "le1": 12,
+              "le3": 17,
+              "le5": 18,
+              "p50": 0.693,
+              "p90": 1.741
+            },
+            "inside_vector": 5,
+            "raster_disagrees": 0,
+            "layer1": {
+              "only": 0,
+              "both": 12,
+              "elsewhere": 1,
+              "neither": 5,
+              "far_path": 12
+            },
+            "layer5": {
+              "only": 0,
+              "both": 18,
+              "elsewhere": 0,
+              "neither": 0,
+              "far_path": 14
+            }
+          },
+          "candidate": {
+            "surface": {
+              "total": 18,
+              "missing": 0,
+              "le0": 5,
+              "le1": 12,
+              "le3": 17,
+              "le5": 18,
+              "p50": 0.867,
+              "p90": 1.741
+            },
+            "path": {
+              "total": 18,
+              "missing": 0,
+              "le0": 0,
+              "le1": 0,
+              "le3": 0,
+              "le5": 4,
+              "p50": 9.746,
+              "p90": 11.053
+            },
+            "alternate": {
+              "total": 18,
+              "missing": 0,
+              "le0": 5,
+              "le1": 12,
+              "le3": 17,
+              "le5": 18,
+              "p50": 0.693,
+              "p90": 1.741
+            },
+            "inside_vector": 5,
+            "raster_disagrees": 0,
+            "layer1": {
+              "only": 0,
+              "both": 12,
+              "elsewhere": 1,
+              "neither": 5,
+              "far_path": 12
+            },
+            "layer5": {
+              "only": 0,
+              "both": 18,
+              "elsewhere": 0,
+              "neither": 0,
+              "far_path": 14
+            }
+          }
+        },
+        "CB05": {
+          "source": {
+            "surface": {
+              "total": 119,
+              "missing": 0,
+              "le0": 49,
+              "le1": 72,
+              "le3": 115,
+              "le5": 119,
+              "p50": 0.483,
+              "p90": 2.402
+            },
+            "path": {
+              "total": 119,
+              "missing": 0,
+              "le0": 0,
+              "le1": 0,
+              "le3": 2,
+              "le5": 44,
+              "p50": 6.037,
+              "p90": 8.448
+            },
+            "alternate": {
+              "total": 119,
+              "missing": 0,
+              "le0": 62,
+              "le1": 80,
+              "le3": 115,
+              "le5": 119,
+              "p50": 0.0,
+              "p90": 2.402
+            },
+            "inside_vector": 48,
+            "raster_disagrees": 1,
+            "layer1": {
+              "only": 57,
+              "both": 15,
+              "elsewhere": 0,
+              "neither": 47,
+              "far_path": 72
+            },
+            "layer5": {
+              "only": 98,
+              "both": 21,
+              "elsewhere": 0,
+              "neither": 0,
+              "far_path": 75
+            }
+          },
+          "candidate": {
+            "surface": {
+              "total": 119,
+              "missing": 0,
+              "le0": 49,
+              "le1": 72,
+              "le3": 115,
+              "le5": 119,
+              "p50": 0.483,
+              "p90": 2.402
+            },
+            "path": {
+              "total": 119,
+              "missing": 0,
+              "le0": 0,
+              "le1": 0,
+              "le3": 2,
+              "le5": 44,
+              "p50": 6.037,
+              "p90": 8.448
+            },
+            "alternate": {
+              "total": 119,
+              "missing": 0,
+              "le0": 62,
+              "le1": 80,
+              "le3": 115,
+              "le5": 119,
+              "p50": 0.0,
+              "p90": 2.402
+            },
+            "inside_vector": 48,
+            "raster_disagrees": 1,
+            "layer1": {
+              "only": 57,
+              "both": 15,
+              "elsewhere": 0,
+              "neither": 47,
+              "far_path": 72
+            },
+            "layer5": {
+              "only": 98,
+              "both": 21,
+              "elsewhere": 0,
+              "neither": 0,
+              "far_path": 75
+            }
+          }
+        }
+      },
+      "source": {
+        "surface": {
+          "total": 1032,
+          "missing": 31,
+          "le0": 468,
+          "le1": 569,
+          "le3": 703,
+          "le5": 745,
+          "p50": 0.366,
+          "p90": 28.297
+        },
+        "path": {
+          "total": 1032,
+          "missing": 31,
+          "le0": 0,
+          "le1": 71,
+          "le3": 202,
+          "le5": 348,
+          "p50": 8.235,
+          "p90": 36.346
+        },
+        "alternate": {
+          "total": 1032,
+          "missing": 31,
+          "le0": 493,
+          "le1": 580,
+          "le3": 707,
+          "le5": 746,
+          "p50": 0.157,
+          "p90": 28.059
+        },
+        "inside_vector": 461,
+        "raster_disagrees": 7,
+        "layer1": {
+          "only": 94,
+          "both": 475,
+          "elsewhere": 69,
+          "neither": 394,
+          "far_path": 501
+        },
+        "layer5": {
+          "only": 116,
+          "both": 629,
+          "elsewhere": 26,
+          "neither": 261,
+          "far_path": 397
+        }
+      },
+      "candidate": {
+        "surface": {
+          "total": 1032,
+          "missing": 31,
+          "le0": 708,
+          "le1": 828,
+          "le3": 958,
+          "le5": 983,
+          "p50": 0.0,
+          "p90": 1.727
+        },
+        "path": {
+          "total": 1032,
+          "missing": 31,
+          "le0": 0,
+          "le1": 123,
+          "le3": 313,
+          "le5": 552,
+          "p50": 4.31,
+          "p90": 17.315
+        },
+        "alternate": {
+          "total": 1032,
+          "missing": 31,
+          "le0": 735,
+          "le1": 842,
+          "le3": 962,
+          "le5": 983,
+          "p50": 0.0,
+          "p90": 1.654
+        },
+        "inside_vector": 700,
+        "raster_disagrees": 8,
+        "layer1": {
+          "only": 162,
+          "both": 666,
+          "elsewhere": 73,
+          "neither": 131,
+          "far_path": 708
+        },
+        "layer5": {
+          "only": 116,
+          "both": 867,
+          "elsewhere": 26,
+          "neither": 23,
+          "far_path": 431
+        }
+      }
+    }
+  }
+}

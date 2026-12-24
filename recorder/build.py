@@ -16,8 +16,8 @@ BASE = Path(os.getenv("STATION_ANDROID_TOOLS", Path(os.environ.get("LOCALAPPDATA
 JDK = next((BASE / "java").glob("jdk-21*")) / "bin"
 TOOLS = BASE / "tools/android-16"
 JAR = BASE / "platform/android-36/android.jar"
-APK = "Jihagil-Recorder-1.2.0.apk"
-VERIFY = "verify-recorder-1.2.0.txt"
+APK = "Jihagil-Recorder-1.3.0.apk"
+VERIFY = "verify-recorder-1.3.0.txt"
 NAME = "kr.jihagil.recorder.RecorderActivity"
 
 
@@ -38,9 +38,11 @@ def check_logger(tmp, src, compile_args):
     tests = tmp / "tests"
     tests.mkdir()
     run(*compile_args, "-d", tests, src/"src/kr/jihagil/recorder/SessionLog.java",
+        src/"src/kr/jihagil/recorder/WifiLog.java",src/"tests/WifiLogTest.java",
         src/"tests/SessionLogTest.java", wd=tmp)
     java("-ea", "-cp", tests, "kr.jihagil.recorder.SessionLogTest", tmp, wd=tmp)
-    for name in ("check_archive.py", "check_magnetic.py"):
+    java("-ea", "-cp", tests, "kr.jihagil.recorder.WifiLogTest", tmp, wd=tmp)
+    for name in ("check_archive.py", "check_magnetic.py", "check_wifi.py"):
         run(sys.executable, "-B", "-X", "utf8", HERE/"tests"/name, tmp, wd=tmp)
 
 
@@ -80,7 +82,7 @@ def package(out):
         run(*compile_args, "-classpath", JAR, "-d", classes, *sorted((src/"src").rglob("*.java")), wd=tmp)
         aapt = TOOLS / "aapt2.exe"
         run(aapt, "compile", "--dir", src/"res", "-o", tmp/"resources.zip", wd=tmp)
-        run(aapt, "link", "-I", JAR, "--manifest", HERE/"AndroidManifest.xml", "-o", tmp/"app.apk",
+        run(aapt, "link", "-I", JAR, "--manifest", HERE/"wifi/AndroidManifest.xml", "-o", tmp/"app.apk",
             tmp/"resources.zip", wd=tmp)
         java("-cp", TOOLS/"lib/d8.jar", "com.android.tools.r8.D8", "--min-api", "26", "--release", "--lib",
              JAR, "--output", dex, *sorted(classes.rglob("*.class")), wd=tmp)
@@ -104,15 +106,19 @@ def package(out):
         info=run(aapt,"dump","badging",tmp/"signed.apk",capture=True,wd=tmp)
         assert NAME in info and re.search(r"(?:minSdkVersion|sdkVersion):'26'",info),info[:800]
         assert "targetSdkVersion:'36'" in info
-        assert "versionCode='10200'" in info and "versionName='1.2.0'" in info
+        assert "versionCode='10300'" in info and "versionName='1.3.0'" in info
         assert "uses-feature-not-required: name='android.hardware.sensor.compass'" in info,info
         assert set(re.findall(r"uses-permission: name='([^']+)'", info)) == {
-            "android.permission.ACCESS_COARSE_LOCATION", "android.permission.ACCESS_FINE_LOCATION"}
+            "android.permission.ACCESS_COARSE_LOCATION", "android.permission.ACCESS_FINE_LOCATION",
+            "android.permission.ACCESS_WIFI_STATE", "android.permission.CHANGE_WIFI_STATE"}
+        assert "uses-feature-not-required: name='android.hardware.wifi'" in info
         with zipfile.ZipFile(tmp/"signed.apk") as z:
             assert z.testzip() is None
             assert not any(n.startswith("assets/") or n.endswith((".p12",".pwd",".csv",".json")) for n in z.namelist())
             d=z.read("classes.dex")
             assert b"SessionLogTest" not in d and b"recorder/RecorderActivity" in d
+            assert b"WifiLogTest" not in d and b"WifiCapture" in d and b"AndroidKeyStore" in d
+            assert b"getScanResults" in d and b"startScan" in d
             assert b"magneticEnabled" in d and b"magnetic" in d
         out.mkdir(parents=True, exist_ok=True)
         apk=out/APK

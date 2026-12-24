@@ -20,6 +20,8 @@ final class Capture implements SensorEventListener, LocationListener {
     private final Runnable error;
     volatile boolean open,failed;
     long origin;
+    WifiCapture wifi;
+    boolean wifiUnavailable;
     Capture(Context context,Handler queue,SessionLog log,Runnable error){
         sensors=context.getSystemService(SensorManager.class);
         location=context.getSystemService(LocationManager.class);
@@ -28,7 +30,7 @@ final class Capture implements SensorEventListener, LocationListener {
     long now(){return SystemClock.elapsedRealtimeNanos()-origin;}
 
     @SuppressLint("MissingPermission")
-    void start(Context context,boolean recordGps){
+    void start(Context context,boolean recordGps,boolean recordWifi){
         origin=SystemClock.elapsedRealtimeNanos();
         open=true;
         listen(ACC,Sensor.TYPE_ACCELEROMETER);
@@ -36,6 +38,8 @@ final class Capture implements SensorEventListener, LocationListener {
         listen(BARO,Sensor.TYPE_PRESSURE);
         if(log.rotationEnabled)listen(ROT,Sensor.TYPE_ROTATION_VECTOR);
         if(log.magneticEnabled)listen(MAG,Sensor.TYPE_MAGNETIC_FIELD);
+        if(recordWifi)try{wifi=new WifiCapture(context,log,origin);}
+        catch(IOException|RuntimeException trouble){wifiUnavailable=true;}
         Stats g=log.stats[GPS];
         try{
             if(!recordGps)g.state=State.DISABLED;
@@ -116,13 +120,15 @@ final class Capture implements SensorEventListener, LocationListener {
     void stop(boolean background,Runnable done){
         if(!open)return;
         open=false;
+        if(wifi!=null)wifi.pause();
         final long end=now();
         if(sensors!=null)sensors.unregisterListener(this);
         if(location!=null)try{location.removeUpdates(this);}catch(RuntimeException ignored){}
-        queue.post(()->{
+        Runnable finish=()->queue.post(()->{
             try{log.finish(end,background,failed);}
             catch(IOException problem){failed=true;}
             done.run();
         });
+        if(wifi==null)finish.run();else wifi.stop(end,finish);
     }
 }
