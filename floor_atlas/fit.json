@@ -1,0 +1,304 @@
+{
+  "source": {
+    "PLAN.md": "bdc54c4f122299b0c898535acccd560eb70bea827889c56077b1c2077d73182e",
+    "__init__.py": "1598a45a58a02f8665a200ea072c2cebaa6a3c60ac3a04977c63cca5e20a087d",
+    "sensors.py": "5b5446c4812161d938a0bc3d6409a6fa8e6ea1754281ee42f98dae0fd60b4884",
+    "../timing_guard/audit.py": "9be39ed82eb8874f8229a96db75673b6587126bab6258a1908a77f5f7b245624",
+    "../tracking/motion.py": "214e2933225dd4000bcd910ebb5092fc58520e4ffb584163b2edb3f434c25afe",
+    "../tracking/attitude.py": "03f1b19958a54d49655f61ea032259f10e44ccad44645ccf6547971d78766ed1",
+    "../tracking/train.py": "0cdef8d77cd4b0b02454a6a922f5adc7303e572fb14978473e60f7108797b8da",
+    "../signal_match/train.py": "84b0d0138ead6a45ce25b040adefaa33e234caffc53e4f5330bfd2866388c061",
+    "../stride_field/records.py": "37d0707683bac485399e461f034196a405612b0e337b2afa8b05ce56b4594665",
+    "../floorflow/v3.py": "c0bee375cf4c43860cc2c2fe953ed1c20a40e8da9a7c9c611ba9e1a1aa0319fa",
+    "../floorflow/model.py": "00c5c180ce0e65ee8d951deff65a7260c11a0a74a4e5ab5dcd6369543fd0f46b",
+    "../floorflow/decision_v3.json": "580ffe3fe8d4b50140d355aaca30c1bcd5ff9d9767bfc17af65ac53b748cc099",
+    "../floorflow/teacher_v3.json": "06da781e4cbf6b6f8f927b41faccf24bbc1f32f1c9b2c737093458421dee437b",
+    "../floors/linear_2022.json": "8ae8537b8dd684ff4bdc0ba33ff69527d4b1dbb59d97e23088b2c10dc08c4ed1",
+    "../floors/model.py": "a7a312630c88842677b8679a7712319b15e44286bccb1de526f9b4720a0383e6",
+    "../models/ipin2025/speed.npz": "0202bd198a067bcbfb4b2892140f92a136e3c1c67b717b6a491052aaeb3ec3fc",
+    "../compass/features.py": "d1474a28e379264fc773bf69b0bb4fcad19e23955a584e44c9419cab41758af3",
+    "../vertical_stride/guard.py": "aa14282b2f4a2e4619a793d61d9622e0c39d27f5ef842ae5368b10f27e65bb5a",
+    "../vertical_stride/model.py": "982acb1e536d92b6550c25bb453b9af41ec02c57476970b2cf9f35826c727114",
+    "../vertical_stride/stream.py": "0724c988cfbc5ddf40816f10b5051062c6aaad39463e6635201c3c92031d2d42",
+    "../heading_drift/model.py": "2c1f99c1b8428fef3032c41ce99794b99977be0c37c28dfe8b99b31bb4f6716a",
+    "../step_vector/run.py": "bc900d0557745eab28555829a701d813df125c88a0c8c8e44410d3cef6478d06",
+    "inputs.json": "a904483fbc74be43644b2f8b89358ab9167bf5adbde10ccad6696187d97926f6",
+    "graph.py": "f79ff196f6da551eb8c7aaaed3bae206bd61f6d82c1b3050bfdeb5787bdb6949",
+    "replay.py": "01dd35f760edb81681a3f54f89e770087324a5224bd1cca38853990c9a04d5f8",
+    "../signal_match/score.py": "81213f5d13d324a77b3e5a1bab183e2efd61b125cef14f9a3c3fb12fce1d03cd",
+    "train.json": "63f6fba7462bc7ef62ae5b86a0edd0e319e3cec79fba49f8319caa82aba7cfab",
+    "fit.py": "61c7a294ecc00ac22089a2c96a3788a5ee62aa30c0d353e238bc5f2b4333a016",
+    "gate.py": "3f125fc35a4b9757ecd23ce38bca0af2f3721d9a2187cc23371193223d2c8979",
+    "../survey_mix/fit.py": "3c410b0f07fb6f97fac996e02ac02d939aff93aebb7c8376f0a82b369f0f19ab",
+    "../future_risk/trees.py": "6d2ad7468cf0462c1380dd7f135281fc540ff3fd38731f0963c6bfb3159dbfaa",
+    "weights.json": "390ded0f171d8069fb608c27fd1d94ffb50d33f9fb4b488b3ba166eb8fdc2334"
+  },
+  "sklearn": "1.8.0",
+  "sites": {
+    "2018": {
+      "walks": 22,
+      "points": 299,
+      "used": 299,
+      "rows": 897
+    },
+    "2019": {
+      "walks": 50,
+      "points": 478,
+      "used": 478,
+      "rows": 1434
+    },
+    "2020": {
+      "walks": 78,
+      "points": 1230,
+      "used": 1230,
+      "rows": 6150
+    },
+    "2022": {
+      "walks": 89,
+      "points": 1249,
+      "used": 1249,
+      "rows": 3747
+    },
+    "2025": {
+      "walks": 72,
+      "points": 776,
+      "used": 776,
+      "rows": 3880
+    }
+  },
+  "floor_checks": 20,
+  "total": {
+    "walks": 311,
+    "points": 4032,
+    "used": 4032,
+    "rows": 16108
+  },
+  "folds": {
+    "2018": {
+      "0.55": {
+        "points": 299,
+        "floor": 268,
+        "switches": 0,
+        "back10": 0
+      },
+      "0.7": {
+        "points": 299,
+        "floor": 268,
+        "switches": 0,
+        "back10": 0
+      },
+      "0.8": {
+        "points": 299,
+        "floor": 268,
+        "switches": 0,
+        "back10": 0
+      },
+      "0.9": {
+        "points": 299,
+        "floor": 268,
+        "switches": 0,
+        "back10": 0
+      },
+      "0.95": {
+        "points": 299,
+        "floor": 268,
+        "switches": 0,
+        "back10": 0
+      },
+      "1.01": {
+        "points": 299,
+        "floor": 268,
+        "switches": 0,
+        "back10": 0
+      }
+    },
+    "2019": {
+      "0.55": {
+        "points": 478,
+        "floor": 419,
+        "switches": 46,
+        "back10": 7
+      },
+      "0.7": {
+        "points": 478,
+        "floor": 418,
+        "switches": 36,
+        "back10": 0
+      },
+      "0.8": {
+        "points": 478,
+        "floor": 418,
+        "switches": 36,
+        "back10": 0
+      },
+      "0.9": {
+        "points": 478,
+        "floor": 418,
+        "switches": 36,
+        "back10": 0
+      },
+      "0.95": {
+        "points": 478,
+        "floor": 418,
+        "switches": 36,
+        "back10": 0
+      },
+      "1.01": {
+        "points": 478,
+        "floor": 418,
+        "switches": 36,
+        "back10": 0
+      }
+    },
+    "2020": {
+      "0.55": {
+        "points": 1230,
+        "floor": 1196,
+        "switches": 9,
+        "back10": 0
+      },
+      "0.7": {
+        "points": 1230,
+        "floor": 1197,
+        "switches": 8,
+        "back10": 0
+      },
+      "0.8": {
+        "points": 1230,
+        "floor": 1197,
+        "switches": 8,
+        "back10": 0
+      },
+      "0.9": {
+        "points": 1230,
+        "floor": 1197,
+        "switches": 8,
+        "back10": 0
+      },
+      "0.95": {
+        "points": 1230,
+        "floor": 1197,
+        "switches": 8,
+        "back10": 0
+      },
+      "1.01": {
+        "points": 1230,
+        "floor": 1197,
+        "switches": 8,
+        "back10": 0
+      }
+    },
+    "2022": {
+      "0.55": {
+        "points": 1249,
+        "floor": 1155,
+        "switches": 235,
+        "back10": 52
+      },
+      "0.7": {
+        "points": 1249,
+        "floor": 1147,
+        "switches": 155,
+        "back10": 6
+      },
+      "0.8": {
+        "points": 1249,
+        "floor": 1146,
+        "switches": 141,
+        "back10": 0
+      },
+      "0.9": {
+        "points": 1249,
+        "floor": 1145,
+        "switches": 141,
+        "back10": 0
+      },
+      "0.95": {
+        "points": 1249,
+        "floor": 1145,
+        "switches": 141,
+        "back10": 0
+      },
+      "1.01": {
+        "points": 1249,
+        "floor": 1145,
+        "switches": 141,
+        "back10": 0
+      }
+    },
+    "2025": {
+      "0.55": {
+        "points": 776,
+        "floor": 566,
+        "switches": 146,
+        "back10": 11
+      },
+      "0.7": {
+        "points": 776,
+        "floor": 566,
+        "switches": 121,
+        "back10": 1
+      },
+      "0.8": {
+        "points": 776,
+        "floor": 567,
+        "switches": 119,
+        "back10": 0
+      },
+      "0.9": {
+        "points": 776,
+        "floor": 567,
+        "switches": 119,
+        "back10": 0
+      },
+      "0.95": {
+        "points": 776,
+        "floor": 567,
+        "switches": 119,
+        "back10": 0
+      },
+      "1.01": {
+        "points": 776,
+        "floor": 567,
+        "switches": 119,
+        "back10": 0
+      }
+    }
+  },
+  "pooled": {
+    "0.55": {
+      "points": 4032,
+      "floor": 3604,
+      "switches": 436,
+      "back10": 70
+    },
+    "0.7": {
+      "points": 4032,
+      "floor": 3596,
+      "switches": 320,
+      "back10": 7
+    },
+    "0.8": {
+      "points": 4032,
+      "floor": 3596,
+      "switches": 304
+    },
+    "0.9": {
+      "points": 4032,
+      "floor": 3595,
+      "switches": 304
+    },
+    "0.95": {
+      "points": 4032,
+      "floor": 3595,
+      "switches": 304
+    },
+    "1.01": {
+      "points": 4032,
+      "floor": 3595,
+      "switches": 304
+    }
+  },
+  "cut": 0.8,
+  "max_error": 2.220446049250313e-16
+}

@@ -1,0 +1,74 @@
+{
+  "source": {
+    "attitude_gap/PLAN.md": "d3293bd08d51fdf7c43c010c91563a78bcfdd8b90a825dfe68d64c961e8e1eb4",
+    "attitude_gap/data.py": "fd5f36fd14e5b83a48272e8234d1e44847f1218b2a2749568bc383307c9c7396",
+    "attitude_gap/model.py": "dae0d5547a4835cbc7dff67057ae92aa6be623018b39d0b2180cdac36c8031c9",
+    "attitude_gap/run.py": "abcdc01086e89aed6fbe0f47417407e1e98143491c635394a731718ab431ec7f",
+    "models/ipin2025/speed.npz": "0202bd198a067bcbfb4b2892140f92a136e3c1c67b717b6a491052aaeb3ec3fc",
+    "tracking/train.py": "0cdef8d77cd4b0b02454a6a922f5adc7303e572fb14978473e60f7108797b8da",
+    "tracking/motion.py": "c46b8d7cc28d6cf370f110a27b7022b18c7a0d3421fb0daf782624d27eedb311",
+    "tracking/attitude.py": "3388612456141a49505872144b593c66818b19651593df3b2345222e0f4c5cd3",
+    "tracking/source.py": "a5d142b43f33be06ae9975d95d29420ce4c560ff7c1ee173f226bb9e4dd833f2",
+    "heldout_sources/ipin2018.py": "c265fd0ffa3ad856669b8789d2bd95182ce86a302f8c842e1264b4c77b624175",
+    "multifloor_heading/extract.py": "d2f4431bc46f6bb50b91853eae87a756278ffd9e24546f23f2bc5ee1d2196043",
+    "multifloor_heading/track.py": "b029f6e59a4f8d2ed803ee40eace261486d58db67e0406cf7346d7180bcddaa0",
+    "heading_drift/model.py": "2c1f99c1b8428fef3032c41ce99794b99977be0c37c28dfe8b99b31bb4f6716a",
+    "compass/features.py": "d1474a28e379264fc773bf69b0bb4fcad19e23955a584e44c9419cab41758af3",
+    "signal_match/extract.py": "950d00565a3236c997313b2d37cbb02b4e0c7d8e4d09effbedea33c35b0e44dd",
+    "signal_match/motion.py": "89331cb1f5d65a6dae83dd70181e4fdcc15e22591e8ca591aef3898d410b5c2e",
+    "signal_match/baseline.py": "e66d332e580fce423735272fe2481cc14c34a9bff714ba93a8705ab72be019d0",
+    "step_vector/run.py": "bc900d0557745eab28555829a701d813df125c88a0c8c8e44410d3cef6478d06",
+    "models/ipin2022/splits.json": "24212c9dd36ec2f81c434e5d988d6a875c95dee9fedaa07d3d0fa541a5b5a41e"
+  },
+  "train_inputs": "22bc262d89dd7db466c09b53cd93aee0f788268cfea9b9b0f73fb05c9e66ec5f",
+  "counts": {
+    "walks": 311,
+    "ticks": 139021,
+    "prefix": 5,
+    "empty": 4,
+    "raw_ahrs": 7301799,
+    "mag_empty": 4,
+    "pressure_empty": 42,
+    "inertial_ticks": 139017,
+    "usable_mag_ticks": 137104,
+    "direct_active": 137245,
+    "missing_ticks": 1776,
+    "empty_ticks": 1756,
+    "inactive_in_observed": 20,
+    "simultaneous_ticks": 1763,
+    "visible_with_inactive": 9,
+    "marks": 4032,
+    "in_fit": 270,
+    "segments": 2521,
+    "starts": 238
+  },
+  "missing": {
+    "checked": 4,
+    "AHRS_header": 4,
+    "AHRS_rows": 0,
+    "MAGN_header": 4,
+    "MAGN_rows": 0,
+    "PRES_header": 4,
+    "PRES_rows": 0,
+    "ACCE_header": 4,
+    "ACCE_rows": 113047,
+    "GYRO_header": 4,
+    "GYRO_rows": 113044,
+    "GNSS_header": 4,
+    "GNSS_rows": 1107
+  },
+  "coefs": [
+    [
+      0.13023982078779447,
+      0.04102004157278526
+    ],
+    [
+      0.3691096496134091,
+      -0.01582265948905768
+    ],
+    [
+      0.3829321148271407,
+      -0.07939588171701745
+    ]
+  ]
+}
