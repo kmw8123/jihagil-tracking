@@ -1,0 +1,1994 @@
+{
+  "source": {
+    "PLAN.md": "e4a092b6edf6de78f141f34b00341e50e348916f87479f44b525c2291cc83fce",
+    "__init__.py": "a2ec800208cfec9871bf437dc4a309e1b2d027529b9586ca3c44f6f17d9db2c8",
+    "replay.py": "bdfdf9d9724d38c30c931798ec6e89f3eaa2ccd024be0faa7986f159550ea3ee",
+    "study.py": "7dbf87aa27ea32c3c2bad2c0c2dcf552174bc4e22b644e5d0ae5a65cf9e7eb55",
+    "../level_trace/model.py": "e741582bb60e8a64134aa4c3973da90eee58cd3cc35f262fe35b6ecaf76ee36e",
+    "../level_trace/study.py": "539510214afc27bb368298a9f8550238487d9b1d79f6b86e0f9a32d6bebf9392",
+    "../level_trace/aggregate.json": "df7aedb52639cf19a9303c6dcda316f00d0c275dfadb8444be316615b64764ab",
+    "../survey_reverse/cross.py": "33eed8fc160ae27f094836ffe9f6fffec235892190e6292178fa11b382c6ecf1",
+    "../survey_reverse/cross-external.json": "00b9a1f9e7227d40fbc866e2796fa359d56044b5e16150e568223dc14a972c3f",
+    "../survey_reverse/fusion.py": "2ca1daa63c52315c03c4a2e3bae5012ab6371298ca0951355ac98c79b97f5db3",
+    "../survey_reverse/replay.py": "7c8259f56e17f197a944f832cb7392eb87cb39b977dedb8f59af1e149662280d",
+    "../survey_reverse/train.py": "1d189c0935a73b96bcabecce96ea4a50c0e0fab084eb84693d2935ab2da5d239",
+    "../survey_reverse/fit-external.json": "13182e306e7fa9fbf035cfc401404e02c158e2854589161c4f4a78a36ab0ee72",
+    "../survey_reverse/freeze-external.json": "b8d9943045bf5c0f478d2f13a77b651c8aacf8776181aa0c1f855603f853bd5c",
+    "../walk_graph/filter.py": "94f8520d2c1dbc67f528b5defd00c24d7384a3919c5a68a8e103083ce247abcd",
+    "../walk_graph/predict.py": "16a24e1828a613bed52ac486bd612db780bcf20d910ff56bb5adf5fa966bb111",
+    "../walk_graph/learn.py": "4b0545930769aa153c286fb8982bde617fc51d8c8f44b4ca51db5316b242eb36",
+    "../walk_graph/stream-external.json": "227c31df03ed205f998fe4fe6dc5342d21bbd83eaaf74e382263a177d808fa35",
+    "../moving_grid/generate.py": "98c183742132cea62a8aa7c582a10fcac77029aaad18891aef5722b118ce1121",
+    "../moving_grid/external.json": "81508c47016254c6736ff4eb71b42ac032490edef6537d66b0e63ee7a198a5c6",
+    "../motion_radius/learn.py": "e96e88c7144358e41fc88b8c8795c13d026a3bc378fae22d63537f25f94531e5",
+    "../station_radius/network.py": "3c13828e13dd9f8d629c3233af699b23542f7650ce3373967d2c07ef3823958b",
+    "../signal_sequence/history.py": "0f9409b88bf91e9511aba9bf56b6e567853b1f9ed7b8df194f11b4cb0e149124",
+    "../altitude_transfer/pressure.py": "8a7c03b324bc785f4d2c0fa5f5382293dfd62b5bb96d3fc79d2e63d74f89850c",
+    "../altitude_transfer/study.py": "44b10010eadb9aef3d919f0e1c588f4826a5fb91474fd76c0d30a3beee475b02",
+    "../altitude_transfer/aggregate.json": "2fa8b31abbdec093156e006ed1f244a87ac31cf0b0784ba12259cbd2eb979617",
+    "../route_transfer/site17.py": "5dd9f69612cb09cd57acd6c371447925861adb74485cb6143415ba001f6878d5",
+    "../tracking/evaluate.py": "0e4d599bcac5b8396f377098c5946921a82ced1992c0300feb52f66f4fa132b0",
+    "../paired/score.py": "58054b6d325fc98cee123f148eb183b5610ee43a344458c3224ff2be73245140"
+  },
+  "counts": {
+    "walks": 9,
+    "ticks": 14739,
+    "missing": 13,
+    "pressure_edited": 155,
+    "pressure_walks": 4,
+    "trace_edited": 495,
+    "trace_walks": 2
+  },
+  "groups": {
+    "all": {
+      "n": 607,
+      "missing": 2,
+      "scores": {
+        "original": {
+          "floor": 535,
+          "joint3": 318,
+          "joint5": 433,
+          "horizontal5": 481
+        },
+        "pressure": {
+          "floor": 543,
+          "joint3": 327,
+          "joint5": 441,
+          "horizontal5": 481
+        },
+        "pressure_graph": {
+          "floor": 543,
+          "joint3": 325,
+          "joint5": 441,
+          "horizontal5": 481
+        },
+        "pressure_features": {
+          "floor": 543,
+          "joint3": 327,
+          "joint5": 440,
+          "horizontal5": 480
+        },
+        "trace": {
+          "floor": 571,
+          "joint3": 331,
+          "joint5": 451,
+          "horizontal5": 481
+        },
+        "trace_graph": {
+          "floor": 571,
+          "joint3": 337,
+          "joint5": 456,
+          "horizontal5": 488
+        },
+        "trace_features": {
+          "floor": 571,
+          "joint3": 344,
+          "joint5": 461,
+          "horizontal5": 493
+        }
+      },
+      "changes": {
+        "original--pressure": {
+          "joint3": {
+            "gain": 9,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 9,
+            "loss": 1
+          }
+        },
+        "pressure--trace": {
+          "joint3": {
+            "gain": 4,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 11,
+            "loss": 1
+          }
+        },
+        "pressure--pressure_graph": {
+          "joint3": {
+            "gain": 3,
+            "loss": 5
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure--pressure_features": {
+          "joint3": {
+            "gain": 3,
+            "loss": 3
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 1
+          }
+        },
+        "pressure_graph--pressure_features": {
+          "joint3": {
+            "gain": 4,
+            "loss": 2
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 1
+          }
+        },
+        "trace--trace_graph": {
+          "joint3": {
+            "gain": 14,
+            "loss": 8
+          },
+          "joint5": {
+            "gain": 13,
+            "loss": 8
+          }
+        },
+        "trace--trace_features": {
+          "joint3": {
+            "gain": 20,
+            "loss": 7
+          },
+          "joint5": {
+            "gain": 16,
+            "loss": 6
+          }
+        },
+        "trace_graph--trace_features": {
+          "joint3": {
+            "gain": 14,
+            "loss": 7
+          },
+          "joint5": {
+            "gain": 7,
+            "loss": 2
+          }
+        },
+        "original--pressure_features": {
+          "joint3": {
+            "gain": 12,
+            "loss": 3
+          },
+          "joint5": {
+            "gain": 9,
+            "loss": 2
+          }
+        },
+        "pressure_features--trace_features": {
+          "joint3": {
+            "gain": 20,
+            "loss": 3
+          },
+          "joint5": {
+            "gain": 26,
+            "loss": 5
+          }
+        }
+      }
+    },
+    "pressure": {
+      "n": 295,
+      "missing": 0,
+      "scores": {
+        "original": {
+          "floor": 271,
+          "joint3": 205,
+          "joint5": 245,
+          "horizontal5": 269
+        },
+        "pressure": {
+          "floor": 279,
+          "joint3": 214,
+          "joint5": 253,
+          "horizontal5": 269
+        },
+        "pressure_graph": {
+          "floor": 279,
+          "joint3": 212,
+          "joint5": 253,
+          "horizontal5": 269
+        },
+        "pressure_features": {
+          "floor": 279,
+          "joint3": 214,
+          "joint5": 252,
+          "horizontal5": 268
+        },
+        "trace": {
+          "floor": 279,
+          "joint3": 214,
+          "joint5": 253,
+          "horizontal5": 269
+        },
+        "trace_graph": {
+          "floor": 279,
+          "joint3": 212,
+          "joint5": 253,
+          "horizontal5": 269
+        },
+        "trace_features": {
+          "floor": 279,
+          "joint3": 214,
+          "joint5": 252,
+          "horizontal5": 268
+        }
+      },
+      "changes": {
+        "original--pressure": {
+          "joint3": {
+            "gain": 9,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 9,
+            "loss": 1
+          }
+        },
+        "pressure--trace": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure--pressure_graph": {
+          "joint3": {
+            "gain": 3,
+            "loss": 5
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure--pressure_features": {
+          "joint3": {
+            "gain": 3,
+            "loss": 3
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 1
+          }
+        },
+        "pressure_graph--pressure_features": {
+          "joint3": {
+            "gain": 4,
+            "loss": 2
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 1
+          }
+        },
+        "trace--trace_graph": {
+          "joint3": {
+            "gain": 3,
+            "loss": 5
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "trace--trace_features": {
+          "joint3": {
+            "gain": 3,
+            "loss": 3
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 1
+          }
+        },
+        "trace_graph--trace_features": {
+          "joint3": {
+            "gain": 4,
+            "loss": 2
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 1
+          }
+        },
+        "original--pressure_features": {
+          "joint3": {
+            "gain": 12,
+            "loss": 3
+          },
+          "joint5": {
+            "gain": 9,
+            "loss": 2
+          }
+        },
+        "pressure_features--trace_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        }
+      }
+    },
+    "absent": {
+      "n": 312,
+      "missing": 2,
+      "scores": {
+        "original": {
+          "floor": 264,
+          "joint3": 113,
+          "joint5": 188,
+          "horizontal5": 212
+        },
+        "pressure": {
+          "floor": 264,
+          "joint3": 113,
+          "joint5": 188,
+          "horizontal5": 212
+        },
+        "pressure_graph": {
+          "floor": 264,
+          "joint3": 113,
+          "joint5": 188,
+          "horizontal5": 212
+        },
+        "pressure_features": {
+          "floor": 264,
+          "joint3": 113,
+          "joint5": 188,
+          "horizontal5": 212
+        },
+        "trace": {
+          "floor": 292,
+          "joint3": 117,
+          "joint5": 198,
+          "horizontal5": 212
+        },
+        "trace_graph": {
+          "floor": 292,
+          "joint3": 125,
+          "joint5": 203,
+          "horizontal5": 219
+        },
+        "trace_features": {
+          "floor": 292,
+          "joint3": 130,
+          "joint5": 209,
+          "horizontal5": 225
+        }
+      },
+      "changes": {
+        "original--pressure": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure--trace": {
+          "joint3": {
+            "gain": 4,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 11,
+            "loss": 1
+          }
+        },
+        "pressure--pressure_graph": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure--pressure_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure_graph--pressure_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "trace--trace_graph": {
+          "joint3": {
+            "gain": 11,
+            "loss": 3
+          },
+          "joint5": {
+            "gain": 13,
+            "loss": 8
+          }
+        },
+        "trace--trace_features": {
+          "joint3": {
+            "gain": 17,
+            "loss": 4
+          },
+          "joint5": {
+            "gain": 16,
+            "loss": 5
+          }
+        },
+        "trace_graph--trace_features": {
+          "joint3": {
+            "gain": 10,
+            "loss": 5
+          },
+          "joint5": {
+            "gain": 7,
+            "loss": 1
+          }
+        },
+        "original--pressure_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure_features--trace_features": {
+          "joint3": {
+            "gain": 20,
+            "loss": 3
+          },
+          "joint5": {
+            "gain": 26,
+            "loss": 5
+          }
+        }
+      }
+    },
+    "change": {
+      "n": 39,
+      "missing": 0,
+      "scores": {
+        "original": {
+          "floor": 17,
+          "joint3": 5,
+          "joint5": 11,
+          "horizontal5": 31
+        },
+        "pressure": {
+          "floor": 21,
+          "joint3": 9,
+          "joint5": 15,
+          "horizontal5": 31
+        },
+        "pressure_graph": {
+          "floor": 21,
+          "joint3": 9,
+          "joint5": 15,
+          "horizontal5": 31
+        },
+        "pressure_features": {
+          "floor": 21,
+          "joint3": 10,
+          "joint5": 14,
+          "horizontal5": 30
+        },
+        "trace": {
+          "floor": 21,
+          "joint3": 10,
+          "joint5": 16,
+          "horizontal5": 31
+        },
+        "trace_graph": {
+          "floor": 21,
+          "joint3": 9,
+          "joint5": 15,
+          "horizontal5": 32
+        },
+        "trace_features": {
+          "floor": 21,
+          "joint3": 10,
+          "joint5": 14,
+          "horizontal5": 31
+        }
+      },
+      "changes": {
+        "original--pressure": {
+          "joint3": {
+            "gain": 4,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 4,
+            "loss": 0
+          }
+        },
+        "pressure--trace": {
+          "joint3": {
+            "gain": 1,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 2,
+            "loss": 1
+          }
+        },
+        "pressure--pressure_graph": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure--pressure_features": {
+          "joint3": {
+            "gain": 1,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 1
+          }
+        },
+        "pressure_graph--pressure_features": {
+          "joint3": {
+            "gain": 1,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 1
+          }
+        },
+        "trace--trace_graph": {
+          "joint3": {
+            "gain": 0,
+            "loss": 1
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 1
+          }
+        },
+        "trace--trace_features": {
+          "joint3": {
+            "gain": 1,
+            "loss": 1
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 2
+          }
+        },
+        "trace_graph--trace_features": {
+          "joint3": {
+            "gain": 1,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 1
+          }
+        },
+        "original--pressure_features": {
+          "joint3": {
+            "gain": 5,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 4,
+            "loss": 1
+          }
+        },
+        "pressure_features--trace_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 1,
+            "loss": 1
+          }
+        }
+      }
+    },
+    "same": {
+      "n": 568,
+      "missing": 2,
+      "scores": {
+        "original": {
+          "floor": 518,
+          "joint3": 313,
+          "joint5": 422,
+          "horizontal5": 450
+        },
+        "pressure": {
+          "floor": 522,
+          "joint3": 318,
+          "joint5": 426,
+          "horizontal5": 450
+        },
+        "pressure_graph": {
+          "floor": 522,
+          "joint3": 316,
+          "joint5": 426,
+          "horizontal5": 450
+        },
+        "pressure_features": {
+          "floor": 522,
+          "joint3": 317,
+          "joint5": 426,
+          "horizontal5": 450
+        },
+        "trace": {
+          "floor": 550,
+          "joint3": 321,
+          "joint5": 435,
+          "horizontal5": 450
+        },
+        "trace_graph": {
+          "floor": 550,
+          "joint3": 328,
+          "joint5": 441,
+          "horizontal5": 456
+        },
+        "trace_features": {
+          "floor": 550,
+          "joint3": 334,
+          "joint5": 447,
+          "horizontal5": 462
+        }
+      },
+      "changes": {
+        "original--pressure": {
+          "joint3": {
+            "gain": 5,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 5,
+            "loss": 1
+          }
+        },
+        "pressure--trace": {
+          "joint3": {
+            "gain": 3,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 9,
+            "loss": 0
+          }
+        },
+        "pressure--pressure_graph": {
+          "joint3": {
+            "gain": 3,
+            "loss": 5
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure--pressure_features": {
+          "joint3": {
+            "gain": 2,
+            "loss": 3
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure_graph--pressure_features": {
+          "joint3": {
+            "gain": 3,
+            "loss": 2
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "trace--trace_graph": {
+          "joint3": {
+            "gain": 14,
+            "loss": 7
+          },
+          "joint5": {
+            "gain": 13,
+            "loss": 7
+          }
+        },
+        "trace--trace_features": {
+          "joint3": {
+            "gain": 19,
+            "loss": 6
+          },
+          "joint5": {
+            "gain": 16,
+            "loss": 4
+          }
+        },
+        "trace_graph--trace_features": {
+          "joint3": {
+            "gain": 13,
+            "loss": 7
+          },
+          "joint5": {
+            "gain": 7,
+            "loss": 1
+          }
+        },
+        "original--pressure_features": {
+          "joint3": {
+            "gain": 7,
+            "loss": 3
+          },
+          "joint5": {
+            "gain": 5,
+            "loss": 1
+          }
+        },
+        "pressure_features--trace_features": {
+          "joint3": {
+            "gain": 20,
+            "loss": 3
+          },
+          "joint5": {
+            "gain": 25,
+            "loss": 4
+          }
+        }
+      }
+    },
+    "eligible": {
+      "n": 164,
+      "missing": 2,
+      "scores": {
+        "original": {
+          "floor": 116,
+          "joint3": 47,
+          "joint5": 82,
+          "horizontal5": 106
+        },
+        "pressure": {
+          "floor": 116,
+          "joint3": 47,
+          "joint5": 82,
+          "horizontal5": 106
+        },
+        "pressure_graph": {
+          "floor": 116,
+          "joint3": 47,
+          "joint5": 82,
+          "horizontal5": 106
+        },
+        "pressure_features": {
+          "floor": 116,
+          "joint3": 47,
+          "joint5": 82,
+          "horizontal5": 106
+        },
+        "trace": {
+          "floor": 144,
+          "joint3": 51,
+          "joint5": 92,
+          "horizontal5": 106
+        },
+        "trace_graph": {
+          "floor": 144,
+          "joint3": 59,
+          "joint5": 97,
+          "horizontal5": 113
+        },
+        "trace_features": {
+          "floor": 144,
+          "joint3": 64,
+          "joint5": 103,
+          "horizontal5": 119
+        }
+      },
+      "changes": {
+        "original--pressure": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure--trace": {
+          "joint3": {
+            "gain": 4,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 11,
+            "loss": 1
+          }
+        },
+        "pressure--pressure_graph": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure--pressure_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure_graph--pressure_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "trace--trace_graph": {
+          "joint3": {
+            "gain": 11,
+            "loss": 3
+          },
+          "joint5": {
+            "gain": 13,
+            "loss": 8
+          }
+        },
+        "trace--trace_features": {
+          "joint3": {
+            "gain": 17,
+            "loss": 4
+          },
+          "joint5": {
+            "gain": 16,
+            "loss": 5
+          }
+        },
+        "trace_graph--trace_features": {
+          "joint3": {
+            "gain": 10,
+            "loss": 5
+          },
+          "joint5": {
+            "gain": 7,
+            "loss": 1
+          }
+        },
+        "original--pressure_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure_features--trace_features": {
+          "joint3": {
+            "gain": 20,
+            "loss": 3
+          },
+          "joint5": {
+            "gain": 26,
+            "loss": 5
+          }
+        }
+      }
+    },
+    "eligible_change": {
+      "n": 17,
+      "missing": 0,
+      "scores": {
+        "original": {
+          "floor": 3,
+          "joint3": 0,
+          "joint5": 1,
+          "horizontal5": 13
+        },
+        "pressure": {
+          "floor": 3,
+          "joint3": 0,
+          "joint5": 1,
+          "horizontal5": 13
+        },
+        "pressure_graph": {
+          "floor": 3,
+          "joint3": 0,
+          "joint5": 1,
+          "horizontal5": 13
+        },
+        "pressure_features": {
+          "floor": 3,
+          "joint3": 0,
+          "joint5": 1,
+          "horizontal5": 13
+        },
+        "trace": {
+          "floor": 3,
+          "joint3": 1,
+          "joint5": 2,
+          "horizontal5": 13
+        },
+        "trace_graph": {
+          "floor": 3,
+          "joint3": 0,
+          "joint5": 1,
+          "horizontal5": 14
+        },
+        "trace_features": {
+          "floor": 3,
+          "joint3": 0,
+          "joint5": 1,
+          "horizontal5": 14
+        }
+      },
+      "changes": {
+        "original--pressure": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure--trace": {
+          "joint3": {
+            "gain": 1,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 2,
+            "loss": 1
+          }
+        },
+        "pressure--pressure_graph": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure--pressure_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure_graph--pressure_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "trace--trace_graph": {
+          "joint3": {
+            "gain": 0,
+            "loss": 1
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 1
+          }
+        },
+        "trace--trace_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 1
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 1
+          }
+        },
+        "trace_graph--trace_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "original--pressure_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure_features--trace_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 1,
+            "loss": 1
+          }
+        }
+      }
+    },
+    "eligible_same": {
+      "n": 147,
+      "missing": 2,
+      "scores": {
+        "original": {
+          "floor": 113,
+          "joint3": 47,
+          "joint5": 81,
+          "horizontal5": 93
+        },
+        "pressure": {
+          "floor": 113,
+          "joint3": 47,
+          "joint5": 81,
+          "horizontal5": 93
+        },
+        "pressure_graph": {
+          "floor": 113,
+          "joint3": 47,
+          "joint5": 81,
+          "horizontal5": 93
+        },
+        "pressure_features": {
+          "floor": 113,
+          "joint3": 47,
+          "joint5": 81,
+          "horizontal5": 93
+        },
+        "trace": {
+          "floor": 141,
+          "joint3": 50,
+          "joint5": 90,
+          "horizontal5": 93
+        },
+        "trace_graph": {
+          "floor": 141,
+          "joint3": 59,
+          "joint5": 96,
+          "horizontal5": 99
+        },
+        "trace_features": {
+          "floor": 141,
+          "joint3": 64,
+          "joint5": 102,
+          "horizontal5": 105
+        }
+      },
+      "changes": {
+        "original--pressure": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure--trace": {
+          "joint3": {
+            "gain": 3,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 9,
+            "loss": 0
+          }
+        },
+        "pressure--pressure_graph": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure--pressure_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure_graph--pressure_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "trace--trace_graph": {
+          "joint3": {
+            "gain": 11,
+            "loss": 2
+          },
+          "joint5": {
+            "gain": 13,
+            "loss": 7
+          }
+        },
+        "trace--trace_features": {
+          "joint3": {
+            "gain": 17,
+            "loss": 3
+          },
+          "joint5": {
+            "gain": 16,
+            "loss": 4
+          }
+        },
+        "trace_graph--trace_features": {
+          "joint3": {
+            "gain": 10,
+            "loss": 5
+          },
+          "joint5": {
+            "gain": 7,
+            "loss": 1
+          }
+        },
+        "original--pressure_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure_features--trace_features": {
+          "joint3": {
+            "gain": 20,
+            "loss": 3
+          },
+          "joint5": {
+            "gain": 25,
+            "loss": 4
+          }
+        }
+      }
+    },
+    "pressure_change": {
+      "n": 22,
+      "missing": 0,
+      "scores": {
+        "original": {
+          "floor": 14,
+          "joint3": 5,
+          "joint5": 10,
+          "horizontal5": 18
+        },
+        "pressure": {
+          "floor": 18,
+          "joint3": 9,
+          "joint5": 14,
+          "horizontal5": 18
+        },
+        "pressure_graph": {
+          "floor": 18,
+          "joint3": 9,
+          "joint5": 14,
+          "horizontal5": 18
+        },
+        "pressure_features": {
+          "floor": 18,
+          "joint3": 10,
+          "joint5": 13,
+          "horizontal5": 17
+        },
+        "trace": {
+          "floor": 18,
+          "joint3": 9,
+          "joint5": 14,
+          "horizontal5": 18
+        },
+        "trace_graph": {
+          "floor": 18,
+          "joint3": 9,
+          "joint5": 14,
+          "horizontal5": 18
+        },
+        "trace_features": {
+          "floor": 18,
+          "joint3": 10,
+          "joint5": 13,
+          "horizontal5": 17
+        }
+      },
+      "changes": {
+        "original--pressure": {
+          "joint3": {
+            "gain": 4,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 4,
+            "loss": 0
+          }
+        },
+        "pressure--trace": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure--pressure_graph": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure--pressure_features": {
+          "joint3": {
+            "gain": 1,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 1
+          }
+        },
+        "pressure_graph--pressure_features": {
+          "joint3": {
+            "gain": 1,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 1
+          }
+        },
+        "trace--trace_graph": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "trace--trace_features": {
+          "joint3": {
+            "gain": 1,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 1
+          }
+        },
+        "trace_graph--trace_features": {
+          "joint3": {
+            "gain": 1,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 1
+          }
+        },
+        "original--pressure_features": {
+          "joint3": {
+            "gain": 5,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 4,
+            "loss": 1
+          }
+        },
+        "pressure_features--trace_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        }
+      }
+    },
+    "pressure_same": {
+      "n": 273,
+      "missing": 0,
+      "scores": {
+        "original": {
+          "floor": 257,
+          "joint3": 200,
+          "joint5": 235,
+          "horizontal5": 251
+        },
+        "pressure": {
+          "floor": 261,
+          "joint3": 205,
+          "joint5": 239,
+          "horizontal5": 251
+        },
+        "pressure_graph": {
+          "floor": 261,
+          "joint3": 203,
+          "joint5": 239,
+          "horizontal5": 251
+        },
+        "pressure_features": {
+          "floor": 261,
+          "joint3": 204,
+          "joint5": 239,
+          "horizontal5": 251
+        },
+        "trace": {
+          "floor": 261,
+          "joint3": 205,
+          "joint5": 239,
+          "horizontal5": 251
+        },
+        "trace_graph": {
+          "floor": 261,
+          "joint3": 203,
+          "joint5": 239,
+          "horizontal5": 251
+        },
+        "trace_features": {
+          "floor": 261,
+          "joint3": 204,
+          "joint5": 239,
+          "horizontal5": 251
+        }
+      },
+      "changes": {
+        "original--pressure": {
+          "joint3": {
+            "gain": 5,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 5,
+            "loss": 1
+          }
+        },
+        "pressure--trace": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure--pressure_graph": {
+          "joint3": {
+            "gain": 3,
+            "loss": 5
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure--pressure_features": {
+          "joint3": {
+            "gain": 2,
+            "loss": 3
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure_graph--pressure_features": {
+          "joint3": {
+            "gain": 3,
+            "loss": 2
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "trace--trace_graph": {
+          "joint3": {
+            "gain": 3,
+            "loss": 5
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "trace--trace_features": {
+          "joint3": {
+            "gain": 2,
+            "loss": 3
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "trace_graph--trace_features": {
+          "joint3": {
+            "gain": 3,
+            "loss": 2
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "original--pressure_features": {
+          "joint3": {
+            "gain": 7,
+            "loss": 3
+          },
+          "joint5": {
+            "gain": 5,
+            "loss": 1
+          }
+        },
+        "pressure_features--trace_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        }
+      }
+    },
+    "CAR": {
+      "n": 222,
+      "missing": 0,
+      "scores": {
+        "original": {
+          "floor": 222,
+          "joint3": 116,
+          "joint5": 169,
+          "horizontal5": 169
+        },
+        "pressure": {
+          "floor": 222,
+          "joint3": 116,
+          "joint5": 169,
+          "horizontal5": 169
+        },
+        "pressure_graph": {
+          "floor": 222,
+          "joint3": 116,
+          "joint5": 169,
+          "horizontal5": 169
+        },
+        "pressure_features": {
+          "floor": 222,
+          "joint3": 116,
+          "joint5": 169,
+          "horizontal5": 169
+        },
+        "trace": {
+          "floor": 222,
+          "joint3": 116,
+          "joint5": 169,
+          "horizontal5": 169
+        },
+        "trace_graph": {
+          "floor": 222,
+          "joint3": 116,
+          "joint5": 169,
+          "horizontal5": 169
+        },
+        "trace_features": {
+          "floor": 222,
+          "joint3": 116,
+          "joint5": 169,
+          "horizontal5": 169
+        }
+      },
+      "changes": {
+        "original--pressure": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure--trace": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure--pressure_graph": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure--pressure_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure_graph--pressure_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "trace--trace_graph": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "trace--trace_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "trace_graph--trace_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "original--pressure_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure_features--trace_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        }
+      }
+    },
+    "UJITI": {
+      "n": 57,
+      "missing": 0,
+      "scores": {
+        "original": {
+          "floor": 57,
+          "joint3": 44,
+          "joint5": 50,
+          "horizontal5": 50
+        },
+        "pressure": {
+          "floor": 57,
+          "joint3": 44,
+          "joint5": 50,
+          "horizontal5": 50
+        },
+        "pressure_graph": {
+          "floor": 57,
+          "joint3": 45,
+          "joint5": 50,
+          "horizontal5": 50
+        },
+        "pressure_features": {
+          "floor": 57,
+          "joint3": 44,
+          "joint5": 49,
+          "horizontal5": 49
+        },
+        "trace": {
+          "floor": 57,
+          "joint3": 44,
+          "joint5": 50,
+          "horizontal5": 50
+        },
+        "trace_graph": {
+          "floor": 57,
+          "joint3": 45,
+          "joint5": 50,
+          "horizontal5": 50
+        },
+        "trace_features": {
+          "floor": 57,
+          "joint3": 44,
+          "joint5": 49,
+          "horizontal5": 49
+        }
+      },
+      "changes": {
+        "original--pressure": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure--trace": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure--pressure_graph": {
+          "joint3": {
+            "gain": 1,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure--pressure_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 1
+          }
+        },
+        "pressure_graph--pressure_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 1
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 1
+          }
+        },
+        "trace--trace_graph": {
+          "joint3": {
+            "gain": 1,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "trace--trace_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 1
+          }
+        },
+        "trace_graph--trace_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 1
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 1
+          }
+        },
+        "original--pressure_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 1
+          }
+        },
+        "pressure_features--trace_features": {
+          "joint3": {
+            "gain": 0,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        }
+      }
+    },
+    "UJIUB": {
+      "n": 328,
+      "missing": 2,
+      "scores": {
+        "original": {
+          "floor": 256,
+          "joint3": 158,
+          "joint5": 214,
+          "horizontal5": 262
+        },
+        "pressure": {
+          "floor": 264,
+          "joint3": 167,
+          "joint5": 222,
+          "horizontal5": 262
+        },
+        "pressure_graph": {
+          "floor": 264,
+          "joint3": 164,
+          "joint5": 222,
+          "horizontal5": 262
+        },
+        "pressure_features": {
+          "floor": 264,
+          "joint3": 167,
+          "joint5": 222,
+          "horizontal5": 262
+        },
+        "trace": {
+          "floor": 292,
+          "joint3": 171,
+          "joint5": 232,
+          "horizontal5": 262
+        },
+        "trace_graph": {
+          "floor": 292,
+          "joint3": 176,
+          "joint5": 237,
+          "horizontal5": 269
+        },
+        "trace_features": {
+          "floor": 292,
+          "joint3": 184,
+          "joint5": 243,
+          "horizontal5": 275
+        }
+      },
+      "changes": {
+        "original--pressure": {
+          "joint3": {
+            "gain": 9,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 9,
+            "loss": 1
+          }
+        },
+        "pressure--trace": {
+          "joint3": {
+            "gain": 4,
+            "loss": 0
+          },
+          "joint5": {
+            "gain": 11,
+            "loss": 1
+          }
+        },
+        "pressure--pressure_graph": {
+          "joint3": {
+            "gain": 2,
+            "loss": 5
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure--pressure_features": {
+          "joint3": {
+            "gain": 3,
+            "loss": 3
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "pressure_graph--pressure_features": {
+          "joint3": {
+            "gain": 4,
+            "loss": 1
+          },
+          "joint5": {
+            "gain": 0,
+            "loss": 0
+          }
+        },
+        "trace--trace_graph": {
+          "joint3": {
+            "gain": 13,
+            "loss": 8
+          },
+          "joint5": {
+            "gain": 13,
+            "loss": 8
+          }
+        },
+        "trace--trace_features": {
+          "joint3": {
+            "gain": 20,
+            "loss": 7
+          },
+          "joint5": {
+            "gain": 16,
+            "loss": 5
+          }
+        },
+        "trace_graph--trace_features": {
+          "joint3": {
+            "gain": 14,
+            "loss": 6
+          },
+          "joint5": {
+            "gain": 7,
+            "loss": 1
+          }
+        },
+        "original--pressure_features": {
+          "joint3": {
+            "gain": 12,
+            "loss": 3
+          },
+          "joint5": {
+            "gain": 9,
+            "loss": 1
+          }
+        },
+        "pressure_features--trace_features": {
+          "joint3": {
+            "gain": 20,
+            "loss": 3
+          },
+          "joint5": {
+            "gain": 26,
+            "loss": 5
+          }
+        }
+      }
+    }
+  }
+}
