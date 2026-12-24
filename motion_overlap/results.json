@@ -1,0 +1,117 @@
+{
+  "source": {
+    "motion_overlap/__init__.py": "71998e3a994acfc743aa6032a0c80b5a36236709d69cefce669f36f92227bb15",
+    "motion_overlap/scope.py": "9e1977b0aab7e24b06678e8c6c83b6fe60edcc23cd65a9447c5b19b1f1ec8aaf",
+    "motion_overlap/search.py": "5841ba85e9da1018e5078716e4c94b88699f1a6d41aad56bb1e5bd3e197019d0",
+    "motion_overlap/windows.py": "253c8181b0517c7e0a89bb577e5c71fd3a38fd851e2d655e49c6f4b5178736e4",
+    "motion_overlap/audit.py": "f2b780bf9fdbdc64049fda55de9e4cfe896070373ec096386045fb583ec71adf"
+  },
+  "config": {
+    "seconds": 8,
+    "step": 1,
+    "unique_per_bin": 24,
+    "max_gap_s": 0.12,
+    "rms": {
+      "ACCE": 0.15,
+      "GYRO": 0.015
+    },
+    "active_bins": 6,
+    "tolerance_xyz": {
+      "ACCE": 0.02,
+      "GYRO": 0.002
+    },
+    "clock_tolerance_s": 0.002,
+    "exact_spread_s": 1e-06,
+    "anchor_stride": 32,
+    "anchor_indices": [
+      0,
+      5,
+      10,
+      15
+    ],
+    "anchor_swing": {
+      "ACCE": 0.3,
+      "GYRO": 0.03
+    },
+    "anchor_separation_s": 3.0
+  },
+  "partitions": {
+    "train": 311,
+    "validation": 63
+  },
+  "search": {
+    "ACCE": {
+      "samples": 14729018,
+      "with_anchors": 374,
+      "anchors": 447326,
+      "searched": 14424066,
+      "anchor_hits": 0,
+      "lag_candidates": 0,
+      "candidate_pairs": 0
+    },
+    "GYRO": {
+      "samples": 15896416,
+      "with_anchors": 374,
+      "anchors": 494557,
+      "searched": 15814341,
+      "anchor_hits": 0,
+      "lag_candidates": 0,
+      "candidate_pairs": 0
+    }
+  },
+  "results": {
+    "train_train": {
+      "pairs": 48205,
+      "candidates": 0,
+      "exact": 0,
+      "approximate": 0,
+      "acceleration_only": 0,
+      "gyroscope_only": 0,
+      "independent": 0,
+      "review": 0
+    },
+    "train_validation": {
+      "pairs": 19593,
+      "candidates": 0,
+      "exact": 0,
+      "approximate": 0,
+      "acceleration_only": 0,
+      "gyroscope_only": 0,
+      "independent": 0,
+      "review": 0
+    },
+    "validation_validation": {
+      "pairs": 1953,
+      "candidates": 0,
+      "exact": 0,
+      "approximate": 0,
+      "acceleration_only": 0,
+      "gyroscope_only": 0,
+      "independent": 0,
+      "review": 0
+    }
+  },
+  "review": 0,
+  "partitions_by_site": {
+    "2018": [
+      22,
+      15
+    ],
+    "2019": [
+      50,
+      9
+    ],
+    "2020": [
+      78,
+      13
+    ],
+    "2022": [
+      89,
+      24
+    ],
+    "2025": [
+      72,
+      2
+    ]
+  }
+}

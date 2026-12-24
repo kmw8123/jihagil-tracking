@@ -1,0 +1,1212 @@
+{
+  "source": {
+    "yaw_rebase/PLAN.md": "265a642e7d11f4cfb94cd59fa7671682030c432d662cc98fa8203fe827c56607",
+    "yaw_rebase/model.py": "d0a24a3d39fb6a91dbd59c5abb536f7ac1960e4c895352806a1426cbde607b17",
+    "yaw_rebase/diagnostic.py": "5ea079a36eb855e7b4ed3e1d32ab45871eded1ccbd3bcb4aee222659cae70487",
+    "yaw_rebase/run.py": "6c3a232d77e7904327bc760ccf2779e0f52f131e34d844ce5b7c7b59ad000ce9",
+    "attitude_gap/data.py": "fd5f36fd14e5b83a48272e8234d1e44847f1218b2a2749568bc383307c9c7396",
+    "attitude_gap/model.py": "dae0d5547a4835cbc7dff67057ae92aa6be623018b39d0b2180cdac36c8031c9",
+    "attitude_gap/backup.py": "8af4b3f8656800c7a8a7207cbc43d00e89567c0a6ad93965ddb1c21e68413703",
+    "attitude_gap/supplement.json": "8cc87a2677a3d31289db65015be414a253774f835078657dff87630223e1df03",
+    "tracking/train.py": "0cdef8d77cd4b0b02454a6a922f5adc7303e572fb14978473e60f7108797b8da",
+    "tracking/attitude.py": "3388612456141a49505872144b593c66818b19651593df3b2345222e0f4c5cd3",
+    "tracking/motion.py": "c46b8d7cc28d6cf370f110a27b7022b18c7a0d3421fb0daf782624d27eedb311",
+    "tracking/source.py": "a5d142b43f33be06ae9975d95d29420ce4c560ff7c1ee173f226bb9e4dd833f2",
+    "models/ipin2025/speed.npz": "0202bd198a067bcbfb4b2892140f92a136e3c1c67b717b6a491052aaeb3ec3fc",
+    "yaw_rebase/training.json": "ceabaf0265a9015c2bc6054c7a9f0124bf5f9d8bd186f82393868917291ed0fd",
+    "yaw_rebase/frozen.json": "e5511c56b633f444dbb453c685c57ec6de47f9bce8a8fe2700d9d6e1af080238"
+  },
+  "training": {
+    "masked": {
+      "walks": 307,
+      "marks": 3980,
+      "ticks": 137265,
+      "online": {
+        "relative": {
+          "pass3": 283,
+          "pass5": 578,
+          "gain": 301,
+          "loss": 644,
+          "cumulative_mean": 40.0288,
+          "cumulative_median": 24.25087,
+          "cumulative_rmse": 62.83101,
+          "segment3": 973,
+          "segment5": 1534,
+          "segment_mean": 17.37545,
+          "segment_median": 7.97094,
+          "over_cap": 0,
+          "over_5m": 0,
+          "max_step": 1.18762
+        },
+        "forward": {
+          "pass3": 398,
+          "pass5": 921,
+          "gain": 0,
+          "loss": 0,
+          "cumulative_mean": 25.51194,
+          "cumulative_median": 10.76247,
+          "cumulative_rmse": 49.44629,
+          "segment3": 1871,
+          "segment5": 2442,
+          "segment_mean": 11.03052,
+          "segment_median": 3.37733,
+          "over_cap": 0,
+          "over_5m": 0,
+          "max_step": 1.18762
+        },
+        "rebase": {
+          "pass3": 865,
+          "pass5": 1361,
+          "gain": 646,
+          "loss": 206,
+          "cumulative_mean": 22.61406,
+          "cumulative_median": 7.88666,
+          "cumulative_rmse": 49.05689,
+          "segment3": 1961,
+          "segment5": 2507,
+          "segment_mean": 11.0746,
+          "segment_median": 3.07837,
+          "over_cap": 1373,
+          "over_5m": 663,
+          "max_step": 86.81963
+        },
+        "limited": {
+          "pass3": 830,
+          "pass5": 1331,
+          "gain": 608,
+          "loss": 198,
+          "cumulative_mean": 22.67849,
+          "cumulative_median": 7.99261,
+          "cumulative_rmse": 49.01895,
+          "segment3": 1906,
+          "segment5": 2457,
+          "segment_mean": 11.18234,
+          "segment_median": 3.25619,
+          "over_cap": 0,
+          "over_5m": 0,
+          "max_step": 1.5
+        },
+        "all_scale": {
+          "pass3": 865,
+          "pass5": 1361,
+          "gain": 646,
+          "loss": 206,
+          "cumulative_mean": 22.61406,
+          "cumulative_median": 7.88666,
+          "cumulative_rmse": 49.05689,
+          "segment3": 1961,
+          "segment5": 2507,
+          "segment_mean": 11.0746,
+          "segment_median": 3.07837,
+          "over_cap": 1373,
+          "over_5m": 663,
+          "max_step": 86.81963
+        },
+        "all_drift": {
+          "pass3": 883,
+          "pass5": 1384,
+          "gain": 673,
+          "loss": 210,
+          "cumulative_mean": 22.07594,
+          "cumulative_median": 7.82391,
+          "cumulative_rmse": 46.38254,
+          "segment3": 1920,
+          "segment5": 2479,
+          "segment_mean": 11.15115,
+          "segment_median": 3.18909,
+          "over_cap": 1373,
+          "over_5m": 663,
+          "max_step": 86.70144
+        },
+        "all_both": {
+          "pass3": 883,
+          "pass5": 1384,
+          "gain": 673,
+          "loss": 210,
+          "cumulative_mean": 22.07594,
+          "cumulative_median": 7.82391,
+          "cumulative_rmse": 46.38254,
+          "segment3": 1920,
+          "segment5": 2479,
+          "segment_mean": 11.15115,
+          "segment_median": 3.18909,
+          "over_cap": 1373,
+          "over_5m": 663,
+          "max_step": 86.70144
+        },
+        "missing_scale": {
+          "pass3": 565,
+          "pass5": 981,
+          "gain": 448,
+          "loss": 388,
+          "cumulative_mean": 26.34393,
+          "cumulative_median": 10.0673,
+          "cumulative_rmse": 55.79928,
+          "segment3": 1664,
+          "segment5": 2293,
+          "segment_mean": 12.34473,
+          "segment_median": 3.96954,
+          "over_cap": 1456,
+          "over_5m": 736,
+          "max_step": 100.63542
+        },
+        "missing_drift": {
+          "pass3": 843,
+          "pass5": 1336,
+          "gain": 630,
+          "loss": 215,
+          "cumulative_mean": 23.16748,
+          "cumulative_median": 8.07147,
+          "cumulative_rmse": 50.64723,
+          "segment3": 1929,
+          "segment5": 2487,
+          "segment_mean": 11.30195,
+          "segment_median": 3.16978,
+          "over_cap": 1374,
+          "over_5m": 663,
+          "max_step": 86.86934
+        },
+        "missing_both": {
+          "pass3": 573,
+          "pass5": 967,
+          "gain": 434,
+          "loss": 388,
+          "cumulative_mean": 26.89799,
+          "cumulative_median": 10.13123,
+          "cumulative_rmse": 57.59773,
+          "segment3": 1634,
+          "segment5": 2270,
+          "segment_mean": 12.56546,
+          "segment_median": 3.95586,
+          "over_cap": 1456,
+          "over_5m": 737,
+          "max_step": 100.69304
+        }
+      },
+      "retrospective": {
+        "final_rotation": {
+          "pass3": 856,
+          "pass5": 1358,
+          "gain": 644,
+          "loss": 207,
+          "cumulative_mean": 22.57897,
+          "cumulative_median": 7.80811,
+          "cumulative_rmse": 49.05227,
+          "segment3": 1999,
+          "segment5": 2553,
+          "segment_mean": 10.69743,
+          "segment_median": 2.96732
+        },
+        "fixed_scale": {
+          "pass3": 1121,
+          "pass5": 1930,
+          "gain": 1172,
+          "loss": 163,
+          "cumulative_mean": 13.81141,
+          "cumulative_median": 5.17305,
+          "cumulative_rmse": 25.0086,
+          "segment3": 1845,
+          "segment5": 2482,
+          "segment_mean": 9.0785,
+          "segment_median": 3.27191
+        },
+        "static": {
+          "pass3": 1007,
+          "pass5": 1727,
+          "gain": 976,
+          "loss": 170,
+          "cumulative_mean": 14.06218,
+          "cumulative_median": 5.8216,
+          "cumulative_rmse": 36.52839,
+          "segment3": 2240,
+          "segment5": 2855,
+          "segment_mean": 6.98679,
+          "segment_median": 2.43027
+        },
+        "static_scale": {
+          "pass3": 1408,
+          "pass5": 2327,
+          "gain": 1531,
+          "loss": 125,
+          "cumulative_mean": 9.16524,
+          "cumulative_median": 4.16118,
+          "cumulative_rmse": 17.13152,
+          "segment3": 2069,
+          "segment5": 2769,
+          "segment_mean": 6.7683,
+          "segment_median": 2.83189
+        },
+        "linear": {
+          "pass3": 1225,
+          "pass5": 2149,
+          "gain": 1350,
+          "loss": 122,
+          "cumulative_mean": 8.11889,
+          "cumulative_median": 4.57979,
+          "cumulative_rmse": 19.07882,
+          "segment3": 2665,
+          "segment5": 3251,
+          "segment_mean": 4.60062,
+          "segment_median": 1.85188
+        },
+        "linear_scale": {
+          "pass3": 1875,
+          "pass5": 3002,
+          "gain": 2153,
+          "loss": 72,
+          "cumulative_mean": 5.51426,
+          "cumulative_median": 3.1607,
+          "cumulative_rmse": 11.72021,
+          "segment3": 2547,
+          "segment5": 3241,
+          "segment_mean": 4.30943,
+          "segment_median": 2.07231
+        }
+      },
+      "ceiling": {
+        "single_rotation_3": 1313,
+        "free_rotation_3": 1614,
+        "free_scale_3": 2074,
+        "single_rotation_5": 1975,
+        "free_rotation_5": 2208,
+        "free_scale_5": 2587
+      },
+      "diagnostics": {
+        "radial_sq": {
+          "n": 3980,
+          "mean": 1142.00093,
+          "median": 17.18584
+        },
+        "angular_sq": {
+          "n": 3980,
+          "mean": 1264.57725,
+          "median": 11.19496
+        },
+        "vector_bias": {
+          "n": 3980,
+          "mean": 0.30809,
+          "median": 0.08529
+        },
+        "chord_abs_error": {
+          "n": 3980,
+          "mean": 1.77749,
+          "median": 0.90813
+        },
+        "early_angle": {
+          "n": 1299,
+          "mean": 32.71115,
+          "median": 12.06582
+        },
+        "late_angle": {
+          "n": 1320,
+          "mean": 46.22,
+          "median": 30.07296
+        },
+        "tail_offset": {
+          "n": 2908,
+          "mean": 12.77252,
+          "median": 6.67149
+        },
+        "fit_yaw_gap": {
+          "n": 307,
+          "mean": 40.44114,
+          "median": 10.30137
+        }
+      }
+    },
+    "natural": {
+      "walks": 4,
+      "marks": 52,
+      "ticks": 1756,
+      "online": {
+        "relative": {
+          "pass3": 2,
+          "pass5": 6,
+          "gain": 3,
+          "loss": 17,
+          "cumulative_mean": 17.08566,
+          "cumulative_median": 11.87794,
+          "cumulative_rmse": 22.33877,
+          "segment3": 8,
+          "segment5": 23,
+          "segment_mean": 10.11764,
+          "segment_median": 5.80217,
+          "over_cap": 0,
+          "over_5m": 0,
+          "max_step": 1.17266
+        },
+        "forward": {
+          "pass3": 13,
+          "pass5": 20,
+          "gain": 0,
+          "loss": 0,
+          "cumulative_mean": 6.92042,
+          "cumulative_median": 5.67785,
+          "cumulative_rmse": 9.09092,
+          "segment3": 33,
+          "segment5": 38,
+          "segment_mean": 4.34656,
+          "segment_median": 2.1245,
+          "over_cap": 0,
+          "over_5m": 0,
+          "max_step": 1.17266
+        },
+        "rebase": {
+          "pass3": 9,
+          "pass5": 23,
+          "gain": 5,
+          "loss": 2,
+          "cumulative_mean": 7.07528,
+          "cumulative_median": 5.44822,
+          "cumulative_rmse": 9.15631,
+          "segment3": 31,
+          "segment5": 39,
+          "segment_mean": 4.47559,
+          "segment_median": 2.3988,
+          "over_cap": 7,
+          "over_5m": 0,
+          "max_step": 3.79937
+        },
+        "limited": {
+          "pass3": 9,
+          "pass5": 23,
+          "gain": 5,
+          "loss": 2,
+          "cumulative_mean": 7.07528,
+          "cumulative_median": 5.44822,
+          "cumulative_rmse": 9.15631,
+          "segment3": 31,
+          "segment5": 39,
+          "segment_mean": 4.47559,
+          "segment_median": 2.3988,
+          "over_cap": 0,
+          "over_5m": 0,
+          "max_step": 1.5
+        },
+        "all_scale": {
+          "pass3": 9,
+          "pass5": 23,
+          "gain": 5,
+          "loss": 2,
+          "cumulative_mean": 7.07528,
+          "cumulative_median": 5.44822,
+          "cumulative_rmse": 9.15631,
+          "segment3": 31,
+          "segment5": 39,
+          "segment_mean": 4.47559,
+          "segment_median": 2.3988,
+          "over_cap": 7,
+          "over_5m": 0,
+          "max_step": 3.79937
+        },
+        "all_drift": {
+          "pass3": 9,
+          "pass5": 23,
+          "gain": 5,
+          "loss": 2,
+          "cumulative_mean": 9.24011,
+          "cumulative_median": 6.06705,
+          "cumulative_rmse": 13.15734,
+          "segment3": 27,
+          "segment5": 35,
+          "segment_mean": 6.52717,
+          "segment_median": 2.83029,
+          "over_cap": 7,
+          "over_5m": 0,
+          "max_step": 3.79121
+        },
+        "all_both": {
+          "pass3": 9,
+          "pass5": 23,
+          "gain": 5,
+          "loss": 2,
+          "cumulative_mean": 9.24011,
+          "cumulative_median": 6.06705,
+          "cumulative_rmse": 13.15734,
+          "segment3": 27,
+          "segment5": 35,
+          "segment_mean": 6.52717,
+          "segment_median": 2.83029,
+          "over_cap": 7,
+          "over_5m": 0,
+          "max_step": 3.79121
+        },
+        "missing_scale": {
+          "pass3": 14,
+          "pass5": 19,
+          "gain": 5,
+          "loss": 6,
+          "cumulative_mean": 6.56457,
+          "cumulative_median": 6.60463,
+          "cumulative_rmse": 7.83824,
+          "segment3": 29,
+          "segment5": 36,
+          "segment_mean": 4.11428,
+          "segment_median": 2.31778,
+          "over_cap": 10,
+          "over_5m": 0,
+          "max_step": 4.43286
+        },
+        "missing_drift": {
+          "pass3": 10,
+          "pass5": 25,
+          "gain": 8,
+          "loss": 3,
+          "cumulative_mean": 6.32359,
+          "cumulative_median": 5.10959,
+          "cumulative_rmse": 8.03122,
+          "segment3": 32,
+          "segment5": 42,
+          "segment_mean": 3.71939,
+          "segment_median": 2.03641,
+          "over_cap": 7,
+          "over_5m": 0,
+          "max_step": 3.80339
+        },
+        "missing_both": {
+          "pass3": 16,
+          "pass5": 20,
+          "gain": 7,
+          "loss": 7,
+          "cumulative_mean": 5.48303,
+          "cumulative_median": 6.41372,
+          "cumulative_rmse": 6.27538,
+          "segment3": 33,
+          "segment5": 40,
+          "segment_mean": 3.06298,
+          "segment_median": 1.94324,
+          "over_cap": 10,
+          "over_5m": 0,
+          "max_step": 4.43754
+        }
+      },
+      "retrospective": {
+        "final_rotation": {
+          "pass3": 8,
+          "pass5": 23,
+          "gain": 5,
+          "loss": 2,
+          "cumulative_mean": 7.12661,
+          "cumulative_median": 5.44822,
+          "cumulative_rmse": 9.1381,
+          "segment3": 31,
+          "segment5": 39,
+          "segment_mean": 4.39296,
+          "segment_median": 2.36667
+        },
+        "fixed_scale": {
+          "pass3": 17,
+          "pass5": 28,
+          "gain": 10,
+          "loss": 2,
+          "cumulative_mean": 5.84168,
+          "cumulative_median": 4.81883,
+          "cumulative_rmse": 7.18389,
+          "segment3": 30,
+          "segment5": 38,
+          "segment_mean": 4.16476,
+          "segment_median": 2.43076
+        },
+        "static": {
+          "pass3": 13,
+          "pass5": 23,
+          "gain": 4,
+          "loss": 1,
+          "cumulative_mean": 6.13381,
+          "cumulative_median": 5.2263,
+          "cumulative_rmse": 7.71579,
+          "segment3": 30,
+          "segment5": 37,
+          "segment_mean": 3.82277,
+          "segment_median": 2.46124
+        },
+        "static_scale": {
+          "pass3": 19,
+          "pass5": 42,
+          "gain": 23,
+          "loss": 1,
+          "cumulative_mean": 4.07703,
+          "cumulative_median": 3.48405,
+          "cumulative_rmse": 4.8548,
+          "segment3": 35,
+          "segment5": 43,
+          "segment_mean": 3.17377,
+          "segment_median": 2.49791
+        },
+        "linear": {
+          "pass3": 15,
+          "pass5": 27,
+          "gain": 7,
+          "loss": 0,
+          "cumulative_mean": 5.50346,
+          "cumulative_median": 4.87261,
+          "cumulative_rmse": 7.07448,
+          "segment3": 33,
+          "segment5": 41,
+          "segment_mean": 3.52787,
+          "segment_median": 2.33362
+        },
+        "linear_scale": {
+          "pass3": 23,
+          "pass5": 44,
+          "gain": 25,
+          "loss": 1,
+          "cumulative_mean": 3.20996,
+          "cumulative_median": 3.30318,
+          "cumulative_rmse": 3.56991,
+          "segment3": 38,
+          "segment5": 47,
+          "segment_mean": 2.74222,
+          "segment_median": 2.38225
+        }
+      },
+      "ceiling": {
+        "single_rotation_3": 16,
+        "free_rotation_3": 18,
+        "free_scale_3": 26,
+        "single_rotation_5": 29,
+        "free_rotation_5": 36,
+        "free_scale_5": 35
+      },
+      "diagnostics": {
+        "radial_sq": {
+          "n": 52,
+          "mean": 51.79821,
+          "median": 14.85685
+        },
+        "angular_sq": {
+          "n": 52,
+          "mean": 32.03973,
+          "median": 9.9459
+        },
+        "vector_bias": {
+          "n": 52,
+          "mean": -1.22907,
+          "median": -1.07195
+        },
+        "chord_abs_error": {
+          "n": 52,
+          "mean": 3.11478,
+          "median": 1.75657
+        },
+        "early_angle": {
+          "n": 20,
+          "mean": 9.57091,
+          "median": 9.66461
+        },
+        "late_angle": {
+          "n": 20,
+          "mean": 11.3304,
+          "median": 10.76489
+        },
+        "tail_offset": {
+          "n": 36,
+          "mean": 1.76895,
+          "median": 1.63738
+        },
+        "fit_yaw_gap": {
+          "n": 4,
+          "mean": 8.68909,
+          "median": 7.74184
+        }
+      }
+    }
+  },
+  "development": {
+    "masked": {
+      "walks": 62,
+      "marks": 682,
+      "ticks": 55647,
+      "online": {
+        "relative": {
+          "pass3": 6,
+          "pass5": 7,
+          "gain": 4,
+          "loss": 30,
+          "cumulative_mean": 85.78634,
+          "cumulative_median": 66.88246,
+          "cumulative_rmse": 107.25872,
+          "segment3": 50,
+          "segment5": 93,
+          "segment_mean": 37.42974,
+          "segment_median": 23.57345,
+          "over_cap": 0,
+          "over_5m": 0,
+          "max_step": 1.20897
+        },
+        "forward": {
+          "pass3": 13,
+          "pass5": 33,
+          "gain": 0,
+          "loss": 0,
+          "cumulative_mean": 60.22112,
+          "cumulative_median": 43.03839,
+          "cumulative_rmse": 84.3076,
+          "segment3": 85,
+          "segment5": 157,
+          "segment_mean": 27.21772,
+          "segment_median": 15.70657,
+          "over_cap": 0,
+          "over_5m": 0,
+          "max_step": 1.20897
+        },
+        "rebase": {
+          "pass3": 40,
+          "pass5": 63,
+          "gain": 43,
+          "loss": 13,
+          "cumulative_mean": 52.31438,
+          "cumulative_median": 35.05729,
+          "cumulative_rmse": 78.65517,
+          "segment3": 95,
+          "segment5": 161,
+          "segment_mean": 27.07749,
+          "segment_median": 14.84532,
+          "over_cap": 395,
+          "over_5m": 182,
+          "max_step": 83.73249
+        },
+        "limited": {
+          "pass3": 36,
+          "pass5": 56,
+          "gain": 35,
+          "loss": 12,
+          "cumulative_mean": 52.69478,
+          "cumulative_median": 35.68599,
+          "cumulative_rmse": 78.77393,
+          "segment3": 85,
+          "segment5": 152,
+          "segment_mean": 27.3676,
+          "segment_median": 15.82232,
+          "over_cap": 0,
+          "over_5m": 0,
+          "max_step": 1.5
+        },
+        "all_scale": {
+          "pass3": 40,
+          "pass5": 63,
+          "gain": 43,
+          "loss": 13,
+          "cumulative_mean": 52.31438,
+          "cumulative_median": 35.05729,
+          "cumulative_rmse": 78.65517,
+          "segment3": 95,
+          "segment5": 161,
+          "segment_mean": 27.07749,
+          "segment_median": 14.84532,
+          "over_cap": 395,
+          "over_5m": 182,
+          "max_step": 83.73249
+        },
+        "all_drift": {
+          "pass3": 37,
+          "pass5": 60,
+          "gain": 41,
+          "loss": 14,
+          "cumulative_mean": 54.44541,
+          "cumulative_median": 39.16932,
+          "cumulative_rmse": 79.05858,
+          "segment3": 86,
+          "segment5": 136,
+          "segment_mean": 28.99844,
+          "segment_median": 15.48235,
+          "over_cap": 397,
+          "over_5m": 182,
+          "max_step": 82.43447
+        },
+        "all_both": {
+          "pass3": 37,
+          "pass5": 60,
+          "gain": 41,
+          "loss": 14,
+          "cumulative_mean": 54.44541,
+          "cumulative_median": 39.16932,
+          "cumulative_rmse": 79.05858,
+          "segment3": 86,
+          "segment5": 136,
+          "segment_mean": 28.99844,
+          "segment_median": 15.48235,
+          "over_cap": 397,
+          "over_5m": 182,
+          "max_step": 82.43447
+        },
+        "missing_scale": {
+          "pass3": 22,
+          "pass5": 38,
+          "gain": 22,
+          "loss": 17,
+          "cumulative_mean": 59.39361,
+          "cumulative_median": 40.89085,
+          "cumulative_rmse": 87.36493,
+          "segment3": 68,
+          "segment5": 117,
+          "segment_mean": 30.08308,
+          "segment_median": 17.05483,
+          "over_cap": 418,
+          "over_5m": 192,
+          "max_step": 97.05701
+        },
+        "missing_drift": {
+          "pass3": 39,
+          "pass5": 64,
+          "gain": 45,
+          "loss": 14,
+          "cumulative_mean": 52.69041,
+          "cumulative_median": 33.09537,
+          "cumulative_rmse": 79.38258,
+          "segment3": 93,
+          "segment5": 156,
+          "segment_mean": 27.49212,
+          "segment_median": 14.25214,
+          "over_cap": 394,
+          "over_5m": 182,
+          "max_step": 84.43008
+        },
+        "missing_both": {
+          "pass3": 22,
+          "pass5": 41,
+          "gain": 26,
+          "loss": 18,
+          "cumulative_mean": 59.89577,
+          "cumulative_median": 38.92599,
+          "cumulative_rmse": 88.25261,
+          "segment3": 66,
+          "segment5": 118,
+          "segment_mean": 30.55851,
+          "segment_median": 16.67121,
+          "over_cap": 417,
+          "over_5m": 192,
+          "max_step": 97.86561
+        }
+      },
+      "retrospective": {
+        "final_rotation": {
+          "pass3": 36,
+          "pass5": 62,
+          "gain": 43,
+          "loss": 14,
+          "cumulative_mean": 51.88306,
+          "cumulative_median": 34.07413,
+          "cumulative_rmse": 78.45782,
+          "segment3": 98,
+          "segment5": 172,
+          "segment_mean": 26.12562,
+          "segment_median": 13.42266
+        },
+        "fixed_scale": {
+          "pass3": 34,
+          "pass5": 55,
+          "gain": 41,
+          "loss": 19,
+          "cumulative_mean": 37.32154,
+          "cumulative_median": 26.77165,
+          "cumulative_rmse": 51.97821,
+          "segment3": 85,
+          "segment5": 166,
+          "segment_mean": 22.5446,
+          "segment_median": 14.09996
+        },
+        "static": {
+          "pass3": 30,
+          "pass5": 65,
+          "gain": 49,
+          "loss": 17,
+          "cumulative_mean": 32.31374,
+          "cumulative_median": 19.04887,
+          "cumulative_rmse": 47.39785,
+          "segment3": 122,
+          "segment5": 212,
+          "segment_mean": 20.11987,
+          "segment_median": 9.67306
+        },
+        "static_scale": {
+          "pass3": 54,
+          "pass5": 94,
+          "gain": 77,
+          "loss": 16,
+          "cumulative_mean": 25.26676,
+          "cumulative_median": 17.53403,
+          "cumulative_rmse": 35.61878,
+          "segment3": 124,
+          "segment5": 210,
+          "segment_mean": 18.19879,
+          "segment_median": 9.97652
+        },
+        "linear": {
+          "pass3": 60,
+          "pass5": 127,
+          "gain": 107,
+          "loss": 13,
+          "cumulative_mean": 19.98052,
+          "cumulative_median": 10.81075,
+          "cumulative_rmse": 32.15486,
+          "segment3": 189,
+          "segment5": 295,
+          "segment_mean": 12.15623,
+          "segment_median": 5.92749
+        },
+        "linear_scale": {
+          "pass3": 129,
+          "pass5": 207,
+          "gain": 182,
+          "loss": 8,
+          "cumulative_mean": 15.48632,
+          "cumulative_median": 9.26354,
+          "cumulative_rmse": 23.75645,
+          "segment3": 190,
+          "segment5": 304,
+          "segment_mean": 10.94236,
+          "segment_median": 5.75035
+        }
+      },
+      "ceiling": {
+        "single_rotation_3": 92,
+        "free_rotation_3": 125,
+        "free_scale_3": 117,
+        "single_rotation_5": 141,
+        "free_rotation_5": 191,
+        "free_scale_5": 143
+      },
+      "diagnostics": {
+        "radial_sq": {
+          "n": 682,
+          "mean": 1528.53675,
+          "median": 111.54749
+        },
+        "angular_sq": {
+          "n": 682,
+          "mean": 4658.09922,
+          "median": 498.55602
+        },
+        "vector_bias": {
+          "n": 682,
+          "mean": 0.82321,
+          "median": 0.36485
+        },
+        "chord_abs_error": {
+          "n": 682,
+          "mean": 3.7221,
+          "median": 1.74338
+        },
+        "early_angle": {
+          "n": 299,
+          "mean": 45.59022,
+          "median": 30.48599
+        },
+        "late_angle": {
+          "n": 307,
+          "mean": 77.40283,
+          "median": 69.23665
+        },
+        "tail_offset": {
+          "n": 590,
+          "mean": 22.54415,
+          "median": 14.63028
+        },
+        "fit_yaw_gap": {
+          "n": 62,
+          "mean": 40.40195,
+          "median": 26.70832
+        }
+      }
+    },
+    "natural": {
+      "walks": 1,
+      "marks": 9,
+      "ticks": 886,
+      "online": {
+        "relative": {
+          "pass3": 0,
+          "pass5": 0,
+          "gain": 0,
+          "loss": 0,
+          "cumulative_mean": 103.75774,
+          "cumulative_median": 130.26146,
+          "cumulative_rmse": 110.40245,
+          "segment3": 2,
+          "segment5": 2,
+          "segment_mean": 40.61325,
+          "segment_median": 33.76546,
+          "over_cap": 0,
+          "over_5m": 0,
+          "max_step": 1.16208
+        },
+        "forward": {
+          "pass3": 0,
+          "pass5": 0,
+          "gain": 0,
+          "loss": 0,
+          "cumulative_mean": 23.85206,
+          "cumulative_median": 24.7447,
+          "cumulative_rmse": 24.26581,
+          "segment3": 2,
+          "segment5": 5,
+          "segment_mean": 7.2392,
+          "segment_median": 4.87257,
+          "over_cap": 0,
+          "over_5m": 0,
+          "max_step": 1.16208
+        },
+        "rebase": {
+          "pass3": 0,
+          "pass5": 0,
+          "gain": 0,
+          "loss": 0,
+          "cumulative_mean": 12.43894,
+          "cumulative_median": 13.05746,
+          "cumulative_rmse": 13.18492,
+          "segment3": 2,
+          "segment5": 5,
+          "segment_mean": 6.04162,
+          "segment_median": 4.87257,
+          "over_cap": 10,
+          "over_5m": 5,
+          "max_step": 12.35877
+        },
+        "limited": {
+          "pass3": 0,
+          "pass5": 0,
+          "gain": 0,
+          "loss": 0,
+          "cumulative_mean": 12.43894,
+          "cumulative_median": 13.05746,
+          "cumulative_rmse": 13.18492,
+          "segment3": 2,
+          "segment5": 5,
+          "segment_mean": 6.04162,
+          "segment_median": 4.87257,
+          "over_cap": 0,
+          "over_5m": 0,
+          "max_step": 1.5
+        },
+        "all_scale": {
+          "pass3": 0,
+          "pass5": 0,
+          "gain": 0,
+          "loss": 0,
+          "cumulative_mean": 12.43894,
+          "cumulative_median": 13.05746,
+          "cumulative_rmse": 13.18492,
+          "segment3": 2,
+          "segment5": 5,
+          "segment_mean": 6.04162,
+          "segment_median": 4.87257,
+          "over_cap": 10,
+          "over_5m": 5,
+          "max_step": 12.35877
+        },
+        "all_drift": {
+          "pass3": 0,
+          "pass5": 1,
+          "gain": 1,
+          "loss": 0,
+          "cumulative_mean": 12.17054,
+          "cumulative_median": 9.7148,
+          "cumulative_rmse": 13.64202,
+          "segment3": 2,
+          "segment5": 3,
+          "segment_mean": 9.39333,
+          "segment_median": 10.02027,
+          "over_cap": 10,
+          "over_5m": 5,
+          "max_step": 12.37696
+        },
+        "all_both": {
+          "pass3": 0,
+          "pass5": 1,
+          "gain": 1,
+          "loss": 0,
+          "cumulative_mean": 12.17054,
+          "cumulative_median": 9.7148,
+          "cumulative_rmse": 13.64202,
+          "segment3": 2,
+          "segment5": 3,
+          "segment_mean": 9.39333,
+          "segment_median": 10.02027,
+          "over_cap": 10,
+          "over_5m": 5,
+          "max_step": 12.37696
+        },
+        "missing_scale": {
+          "pass3": 0,
+          "pass5": 1,
+          "gain": 1,
+          "loss": 0,
+          "cumulative_mean": 10.36891,
+          "cumulative_median": 8.77713,
+          "cumulative_rmse": 11.26988,
+          "segment3": 2,
+          "segment5": 4,
+          "segment_mean": 6.06168,
+          "segment_median": 5.13368,
+          "over_cap": 10,
+          "over_5m": 5,
+          "max_step": 14.32544
+        },
+        "missing_drift": {
+          "pass3": 0,
+          "pass5": 0,
+          "gain": 0,
+          "loss": 0,
+          "cumulative_mean": 14.37296,
+          "cumulative_median": 15.34112,
+          "cumulative_rmse": 15.60285,
+          "segment3": 3,
+          "segment5": 5,
+          "segment_mean": 6.71006,
+          "segment_median": 4.21021,
+          "over_cap": 10,
+          "over_5m": 5,
+          "max_step": 12.34849
+        },
+        "missing_both": {
+          "pass3": 1,
+          "pass5": 2,
+          "gain": 2,
+          "loss": 0,
+          "cumulative_mean": 11.57105,
+          "cumulative_median": 10.11118,
+          "cumulative_rmse": 13.60255,
+          "segment3": 3,
+          "segment5": 5,
+          "segment_mean": 7.05146,
+          "segment_median": 3.79078,
+          "over_cap": 10,
+          "over_5m": 5,
+          "max_step": 14.31353
+        }
+      },
+      "retrospective": {
+        "final_rotation": {
+          "pass3": 0,
+          "pass5": 0,
+          "gain": 0,
+          "loss": 0,
+          "cumulative_mean": 12.2801,
+          "cumulative_median": 13.05746,
+          "cumulative_rmse": 13.0979,
+          "segment3": 2,
+          "segment5": 5,
+          "segment_mean": 5.83411,
+          "segment_median": 4.87257
+        },
+        "fixed_scale": {
+          "pass3": 1,
+          "pass5": 1,
+          "gain": 1,
+          "loss": 0,
+          "cumulative_mean": 10.22665,
+          "cumulative_median": 8.02514,
+          "cumulative_rmse": 11.1188,
+          "segment3": 2,
+          "segment5": 4,
+          "segment_mean": 5.95424,
+          "segment_median": 5.08339
+        },
+        "static": {
+          "pass3": 1,
+          "pass5": 2,
+          "gain": 2,
+          "loss": 0,
+          "cumulative_mean": 8.88368,
+          "cumulative_median": 8.9136,
+          "cumulative_rmse": 9.6875,
+          "segment3": 2,
+          "segment5": 4,
+          "segment_mean": 5.85158,
+          "segment_median": 6.32961
+        },
+        "static_scale": {
+          "pass3": 0,
+          "pass5": 5,
+          "gain": 5,
+          "loss": 0,
+          "cumulative_mean": 5.50159,
+          "cumulative_median": 4.4862,
+          "cumulative_rmse": 5.74613,
+          "segment3": 2,
+          "segment5": 5,
+          "segment_mean": 5.40162,
+          "segment_median": 4.2391
+        },
+        "linear": {
+          "pass3": 1,
+          "pass5": 2,
+          "gain": 2,
+          "loss": 0,
+          "cumulative_mean": 9.01154,
+          "cumulative_median": 9.13102,
+          "cumulative_rmse": 9.67824,
+          "segment3": 2,
+          "segment5": 4,
+          "segment_mean": 5.5425,
+          "segment_median": 5.83947
+        },
+        "linear_scale": {
+          "pass3": 1,
+          "pass5": 6,
+          "gain": 6,
+          "loss": 0,
+          "cumulative_mean": 4.63707,
+          "cumulative_median": 4.40388,
+          "cumulative_rmse": 4.95518,
+          "segment3": 2,
+          "segment5": 6,
+          "segment_mean": 4.52682,
+          "segment_median": 4.30856
+        }
+      },
+      "ceiling": {
+        "single_rotation_3": 1,
+        "free_rotation_3": 2,
+        "free_scale_3": 1,
+        "single_rotation_5": 2,
+        "free_rotation_5": 2,
+        "free_scale_5": 2
+      },
+      "diagnostics": {
+        "radial_sq": {
+          "n": 9,
+          "mean": 71.49766,
+          "median": 53.02775
+        },
+        "angular_sq": {
+          "n": 9,
+          "mean": 102.34447,
+          "median": 57.11855
+        },
+        "vector_bias": {
+          "n": 9,
+          "mean": -2.00696,
+          "median": -1.12747
+        },
+        "chord_abs_error": {
+          "n": 9,
+          "mean": 3.39497,
+          "median": 2.35004
+        },
+        "early_angle": {
+          "n": 4,
+          "mean": 8.5243,
+          "median": 6.90312
+        },
+        "late_angle": {
+          "n": 3,
+          "mean": 10.12063,
+          "median": 11.30155
+        },
+        "tail_offset": {
+          "n": 8,
+          "mean": 13.58041,
+          "median": 13.58041
+        },
+        "fit_yaw_gap": {
+          "n": 1,
+          "mean": 8.44508,
+          "median": 8.44508
+        }
+      }
+    }
+  },
+  "scoring_inputs": "ea63891dfddf35f73cc79499465b5ebbd2133e781fec06c1060679b241540cf5"
+}

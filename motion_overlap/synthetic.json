@@ -1,0 +1,79 @@
+{
+  "source": {
+    "motion_overlap/__init__.py": "71998e3a994acfc743aa6032a0c80b5a36236709d69cefce669f36f92227bb15",
+    "motion_overlap/scope.py": "9e1977b0aab7e24b06678e8c6c83b6fe60edcc23cd65a9447c5b19b1f1ec8aaf",
+    "motion_overlap/search.py": "5841ba85e9da1018e5078716e4c94b88699f1a6d41aad56bb1e5bd3e197019d0",
+    "motion_overlap/windows.py": "253c8181b0517c7e0a89bb577e5c71fd3a38fd851e2d655e49c6f4b5178736e4",
+    "motion_overlap/audit.py": "f2b780bf9fdbdc64049fda55de9e4cfe896070373ec096386045fb583ec71adf",
+    "motion_overlap/challenge.py": "161094331f110e935c907d2a6b673ae3221279627880ba0d315f76379d62febd"
+  },
+  "cases": {
+    "shifted_interior": {
+      "expected": "exact",
+      "trials": 12,
+      "correct": 12
+    },
+    "tied_timestamps": {
+      "expected": "exact",
+      "trials": 12,
+      "correct": 12
+    },
+    "noisy_interior": {
+      "expected": "approximate",
+      "trials": 12,
+      "correct": 12
+    },
+    "acceleration": {
+      "expected": "acceleration_only",
+      "trials": 12,
+      "correct": 12
+    },
+    "rotation": {
+      "expected": "gyroscope_only",
+      "trials": 12,
+      "correct": 12
+    },
+    "clock_conflict": {
+      "expected": "independent",
+      "trials": 12,
+      "correct": 12
+    },
+    "independent_motion": {
+      "expected": "clear",
+      "trials": 12,
+      "correct": 12
+    },
+    "common_cadence": {
+      "expected": "clear",
+      "trials": 12,
+      "correct": 12
+    },
+    "inactive": {
+      "expected": "clear",
+      "trials": 12,
+      "correct": 12
+    },
+    "short": {
+      "expected": "clear",
+      "trials": 12,
+      "correct": 12
+    },
+    "interrupted": {
+      "expected": "clear",
+      "trials": 12,
+      "correct": 12
+    },
+    "unaligned_clocks": {
+      "expected": "clear",
+      "trials": 12,
+      "correct": 12
+    },
+    "sparse_activity": {
+      "expected": "clear",
+      "trials": 12,
+      "correct": 12
+    }
+  },
+  "trials": 156,
+  "correct": 156
+}
