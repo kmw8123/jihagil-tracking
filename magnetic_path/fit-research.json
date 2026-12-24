@@ -1,0 +1,405 @@
+{
+  "mode": "research",
+  "source": {
+    "PLAN.md": "571766f120aa832e414de4ec70e8b71116b7dd745c4778acea5c4b656648efa4",
+    "__init__.py": "e5f57b2cac5dd9d31a7555c9700f8277ad3d8e1479211066a26e956b9479250f",
+    "fit.py": "d982998017ee0f5dd352b47e1f075ce20d105f3a564afecd7b849ca9560352b5",
+    "field.py": "a7c219f8c9c2f99c53cb0067533ff0bb5d3c39c0d93d6db7a32347e4d238d215",
+    "model.py": "c83c1ef0f028662f3889a49f93470a72ca8e3f19d50f3113890f8466e8462b5b",
+    "../future_risk/held.json": "6eafff3051b73e9e6d8f4f4e21319de9dc441140a49f8b527486ef758ec69089",
+    "../future_risk/held.py": "2c7ea97aadf5efe0a367d077f9108276bf9105508ffde544b679ab728fa32c6f",
+    "../future_risk/trees.py": "6d2ad7468cf0462c1380dd7f135281fc540ff3fd38731f0963c6bfb3159dbfaa",
+    "../survey_mix/survey.py": "4b344157e37d0695f3455ae31169424eb8952ac87c26455d863a1219dd1b9756",
+    "../survey_mix/survey.json": "e9bc3c53debda0720ff398644487e4c33adbf08c9f125d8f66b3805f7ffdbcd5",
+    "../survey_mix/fit.py": "3c410b0f07fb6f97fac996e02ac02d939aff93aebb7c8376f0a82b369f0f19ab",
+    "../history_rank/survey.py": "7b0a70bfec338550d07bbb471f5721fdfdbad2375ef0057b61603c68c4ff4f22",
+    "../history_rank/survey.json": "458d7e4fe395d7b736f49c90370e77020b9d24bf96fed817bea32c12deb7c2a8",
+    "../history_rank/estimator.py": "e9060f1b93da7b1ac2a14514087a1116352313f3e92c6a34413fb54d018e6ffd",
+    "../signal_sequence/prepare.py": "db6d567e3a57c270d36675032a6a31d9c8d198e0dec9f08d353fb37751c4506f",
+    "../sequence_match/samples.py": "fdc3de4b703950e3a3a6ae656d21438c13e64a193afd6daa045d127f8d582cc1",
+    "../coast_choice/model.py": "26346544d104f3f43b4ed527d6b5bfcdda5c42cfe0f3df3ffb37f792f28c5c29",
+    "../coast_choice/fit.py": "1444366cb736fef661f24071947a4505fcea83448bfb0ebd615c01a632b8e916",
+    "../route_transfer/online.py": "f65c851bf83933da702de2f5f018985ca8b2fb118c52c426145f5bf02dae7356",
+    "../route_transfer/evaluate.py": "127da2172b139b71baefe97336972128e7e99c657ec0132876618ea18ed1a5ea",
+    "../aihub71420/advantage_data.py": "c9166f7b9e34294dbc0300530d6368102451e18e80945351bd49e4459255ce0b",
+    "../signal_match/features.py": "b2f16d7abd713f56c5c4927282ba9babafa4bd3bf8130420a30a8be1aa7006ed",
+    "../tracking/motion.py": "214e2933225dd4000bcd910ebb5092fc58520e4ffb584163b2edb3f434c25afe",
+    "weights-research.json": "1238a00aaba505a5961b027a31f5cc8a9eecf44cf4438b6dd6a4d8fa5b8783e4"
+  },
+  "sites": {
+    "2018": {
+      "marks": 299,
+      "eligible": 299,
+      "usable": 278,
+      "pairs": 1946,
+      "walks": 22,
+      "ticks": 12386,
+      "options": 31017,
+      "folds": 4
+    },
+    "2019": {
+      "marks": 478,
+      "eligible": 478,
+      "usable": 390,
+      "pairs": 3221,
+      "walks": 50,
+      "ticks": 27087,
+      "options": 77550,
+      "folds": 4
+    },
+    "2020": {
+      "marks": 1230,
+      "eligible": 1223,
+      "usable": 1033,
+      "pairs": 6895,
+      "walks": 78,
+      "ticks": 23419,
+      "options": 53707,
+      "folds": 4
+    },
+    "2022": {
+      "marks": 1249,
+      "eligible": 1182,
+      "usable": 999,
+      "pairs": 7392,
+      "walks": 89,
+      "ticks": 42415,
+      "options": 107569,
+      "folds": 4
+    },
+    "2025": {
+      "marks": 776,
+      "eligible": 776,
+      "usable": 494,
+      "pairs": 4587,
+      "walks": 72,
+      "ticks": 33714,
+      "options": 94350,
+      "folds": 4
+    }
+  },
+  "total": {
+    "marks": 4032,
+    "eligible": 3958,
+    "usable": 3194,
+    "pairs": 24041,
+    "walks": 311,
+    "ticks": 139021,
+    "options": 364193,
+    "folds": 20
+  },
+  "threshold": 0.02,
+  "folds": {
+    "2018": {
+      "0.02": {
+        "marks": 299,
+        "walks": 22,
+        "pass3": 291,
+        "pass5": 295,
+        "gain": 2,
+        "loss": 1,
+        "active": 2012,
+        "reverse": 217
+      },
+      "0.05": {
+        "marks": 299,
+        "walks": 22,
+        "pass3": 287,
+        "pass5": 295,
+        "gain": 2,
+        "loss": 1,
+        "active": 1102,
+        "reverse": 131
+      },
+      "0.1": {
+        "marks": 299,
+        "walks": 22,
+        "pass3": 287,
+        "pass5": 295,
+        "gain": 2,
+        "loss": 1,
+        "active": 740,
+        "reverse": 83
+      },
+      "0.2": {
+        "marks": 299,
+        "walks": 22,
+        "pass3": 285,
+        "pass5": 295,
+        "gain": 2,
+        "loss": 1,
+        "active": 392,
+        "reverse": 48
+      },
+      "2.0": {
+        "marks": 299,
+        "walks": 22,
+        "pass3": 279,
+        "pass5": 294,
+        "gain": 0,
+        "loss": 0,
+        "active": 0,
+        "reverse": 14
+      }
+    },
+    "2019": {
+      "0.02": {
+        "marks": 478,
+        "walks": 50,
+        "pass3": 462,
+        "pass5": 473,
+        "gain": 1,
+        "loss": 3,
+        "active": 5334,
+        "reverse": 511
+      },
+      "0.05": {
+        "marks": 478,
+        "walks": 50,
+        "pass3": 460,
+        "pass5": 473,
+        "gain": 1,
+        "loss": 3,
+        "active": 4141,
+        "reverse": 420
+      },
+      "0.1": {
+        "marks": 478,
+        "walks": 50,
+        "pass3": 460,
+        "pass5": 475,
+        "gain": 1,
+        "loss": 1,
+        "active": 3163,
+        "reverse": 364
+      },
+      "0.2": {
+        "marks": 478,
+        "walks": 50,
+        "pass3": 457,
+        "pass5": 476,
+        "gain": 1,
+        "loss": 0,
+        "active": 1959,
+        "reverse": 263
+      },
+      "2.0": {
+        "marks": 478,
+        "walks": 50,
+        "pass3": 450,
+        "pass5": 475,
+        "gain": 0,
+        "loss": 0,
+        "active": 0,
+        "reverse": 80
+      }
+    },
+    "2020": {
+      "0.02": {
+        "marks": 1230,
+        "walks": 78,
+        "pass3": 1190,
+        "pass5": 1209,
+        "gain": 5,
+        "loss": 0,
+        "active": 3038,
+        "reverse": 146
+      },
+      "0.05": {
+        "marks": 1230,
+        "walks": 78,
+        "pass3": 1187,
+        "pass5": 1208,
+        "gain": 4,
+        "loss": 0,
+        "active": 824,
+        "reverse": 65
+      },
+      "0.1": {
+        "marks": 1230,
+        "walks": 78,
+        "pass3": 1179,
+        "pass5": 1208,
+        "gain": 4,
+        "loss": 0,
+        "active": 422,
+        "reverse": 48
+      },
+      "0.2": {
+        "marks": 1230,
+        "walks": 78,
+        "pass3": 1164,
+        "pass5": 1208,
+        "gain": 4,
+        "loss": 0,
+        "active": 134,
+        "reverse": 20
+      },
+      "2.0": {
+        "marks": 1230,
+        "walks": 78,
+        "pass3": 1157,
+        "pass5": 1204,
+        "gain": 0,
+        "loss": 0,
+        "active": 0,
+        "reverse": 5
+      }
+    },
+    "2022": {
+      "0.02": {
+        "marks": 1249,
+        "walks": 89,
+        "pass3": 945,
+        "pass5": 1048,
+        "gain": 32,
+        "loss": 0,
+        "active": 5386,
+        "reverse": 708
+      },
+      "0.05": {
+        "marks": 1249,
+        "walks": 89,
+        "pass3": 935,
+        "pass5": 1046,
+        "gain": 30,
+        "loss": 0,
+        "active": 3776,
+        "reverse": 590
+      },
+      "0.1": {
+        "marks": 1249,
+        "walks": 89,
+        "pass3": 915,
+        "pass5": 1042,
+        "gain": 26,
+        "loss": 0,
+        "active": 2423,
+        "reverse": 488
+      },
+      "0.2": {
+        "marks": 1249,
+        "walks": 89,
+        "pass3": 878,
+        "pass5": 1036,
+        "gain": 20,
+        "loss": 0,
+        "active": 1004,
+        "reverse": 411
+      },
+      "2.0": {
+        "marks": 1249,
+        "walks": 89,
+        "pass3": 849,
+        "pass5": 1016,
+        "gain": 0,
+        "loss": 0,
+        "active": 0,
+        "reverse": 338
+      }
+    },
+    "2025": {
+      "0.02": {
+        "marks": 776,
+        "walks": 72,
+        "pass3": 673,
+        "pass5": 727,
+        "gain": 11,
+        "loss": 13,
+        "active": 9596,
+        "reverse": 1058
+      },
+      "0.05": {
+        "marks": 776,
+        "walks": 72,
+        "pass3": 672,
+        "pass5": 728,
+        "gain": 11,
+        "loss": 12,
+        "active": 7694,
+        "reverse": 872
+      },
+      "0.1": {
+        "marks": 776,
+        "walks": 72,
+        "pass3": 664,
+        "pass5": 730,
+        "gain": 11,
+        "loss": 10,
+        "active": 6281,
+        "reverse": 747
+      },
+      "0.2": {
+        "marks": 776,
+        "walks": 72,
+        "pass3": 647,
+        "pass5": 732,
+        "gain": 11,
+        "loss": 8,
+        "active": 4565,
+        "reverse": 597
+      },
+      "2.0": {
+        "marks": 776,
+        "walks": 72,
+        "pass3": 607,
+        "pass5": 729,
+        "gain": 0,
+        "loss": 0,
+        "active": 0,
+        "reverse": 132
+      }
+    }
+  },
+  "summary": {
+    "0.02": {
+      "marks": 4032,
+      "walks": 311,
+      "pass3": 3561,
+      "pass5": 3752,
+      "gain": 51,
+      "loss": 17,
+      "active": 25366,
+      "reverse": 2640
+    },
+    "0.05": {
+      "marks": 4032,
+      "walks": 311,
+      "pass3": 3541,
+      "pass5": 3750,
+      "gain": 48,
+      "loss": 16,
+      "active": 17537,
+      "reverse": 2078
+    },
+    "0.1": {
+      "marks": 4032,
+      "walks": 311,
+      "pass3": 3505,
+      "pass5": 3750,
+      "gain": 44,
+      "loss": 12,
+      "active": 13029,
+      "reverse": 1730
+    },
+    "0.2": {
+      "marks": 4032,
+      "walks": 311,
+      "pass3": 3431,
+      "pass5": 3747,
+      "gain": 38,
+      "loss": 9,
+      "active": 8054,
+      "reverse": 1339
+    },
+    "2.0": {
+      "marks": 4032,
+      "walks": 311,
+      "pass3": 3342,
+      "pass5": 3718,
+      "reverse": 569
+    }
+  },
+  "max_abs": 0.0,
+  "sklearn": "1.8.0"
+}
