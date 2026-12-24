@@ -1,0 +1,1483 @@
+{
+  "source": {
+    "run.mjs": "a758019ef8f1f9ec31051521c76d6e925b9757d1bcbaa1dabd047b699c084c6f",
+    "baseline.json": "4683b59e8451b451aade73bf3b07642b705ec2cf565d227797cf5e8700312b54",
+    "routes.mjs": "110718ad90e13770d9d2a831c6b02a354d5fa36be7bbf2de7c0f45539114e89e",
+    "mesh.mjs": "fcafbf6e4213bc9a7945646fdc7a83a1a49bd74d15c3bb0666c4f9316260675c",
+    "../station_system/source.mjs": "a1cc065ac99aa3cb023638e303abc24341474f4914ba7abf70a2da264a4b6afa",
+    "../station_system/inventory.mjs": "5a143bc47a064879554ecc5a89aacadff6e068a1eb52ecd3f7db1a26fc6c9b47",
+    "../station_system/exercise.mjs": "d4082c8e7d2bdb62bef7748f0ece3c743c0a01d1ea14c035f0ceb6c34cf43f12",
+    "../station_system/tracking.mjs": "cb1c139790710ed4b028cc5937b2eaebc1b8edc43a10a4923721e42835838918",
+    "../temporal_live/live.mjs": "5d890525e555825adfa1a9c67fe970b28da34265184240b4cd1636ba9cac9063",
+    "../temporal_input/stream.mjs": "1248c83d3eb7dcaec877a5479fcaca41bb07f334c2b17866dd1582a6d469c4a7",
+    "../temporal_vote/time.json": "fd1527c6191632cd0f0c1574f938e020ed0d26f9ae573e35072a3866572db66c"
+  },
+  "app": {
+    "src/domain/physicalWalk.ts": "e23aa99ec3b43120d99f5968c7d85870d412a8cabc0670d3704a0992aa4cab17",
+    "src/data/line1SourceModels.json": "63f90e9ac8ba9439c95e47b675d2d470742255806268911a59386f44ca732a4e",
+    "src/data/line1Walk.ts": "00da8c431213258e22f9a20f8a1c58b9642783fb1c1b794d0768b5b11c5312cb",
+    "src/data/yongsanBoarding.ts": "2e7e2aaad0ea8b7045544d8f138f5f3a8fb715fe962ce96a109a0532af161798",
+    "public/draco/draco_wasm_wrapper.js": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6",
+    "public/draco/draco_decoder.wasm": "a680d927bed9cb864ddbd63521868891af2bfbe755092761b4837487618df8ac"
+  },
+  "stations": [
+    {
+      "station": "동대문역",
+      "id": "st-0155",
+      "digest": "8efeb690e9efcc3ebb3929f419c20097d35fb056dc439a52c0005fd34803c5b4",
+      "stats": {
+        "started": 76,
+        "moving": 75,
+        "ticks": 1900,
+        "unknownFloor": 0,
+        "notGrounded": 0,
+        "evaluated": 836,
+        "origins": 19,
+        "reachable": 19,
+        "mapped": 1437,
+        "blocked": 311,
+        "level_pending": 76,
+        "missing": 76
+      },
+      "differences": {},
+      "origins": [
+        {
+          "labels": [
+            "10"
+          ],
+          "floor": "1F",
+          "attempts": [
+            {
+              "headings": [
+                "+Z",
+                "-X"
+              ],
+              "maxMm": 89
+            }
+          ],
+          "sides": [
+            {
+              "direction": "+Z",
+              "column": 0,
+              "same": 0,
+              "furniture": 0,
+              "canStep": false,
+              "directMm": 50,
+              "envelope": {
+                "center": false,
+                "side": false
+              },
+              "visible": {
+                "center": false,
+                "side": false
+              },
+              "original": {
+                "base": false,
+                "foot": [
+                  false,
+                  false,
+                  true,
+                  true
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  false,
+                  false,
+                  false
+                ]
+              },
+              "scene": {
+                "base": true,
+                "foot": [
+                  false,
+                  false,
+                  true,
+                  true
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  false,
+                  false,
+                  false
+                ]
+              }
+            },
+            {
+              "direction": "-X",
+              "column": 0,
+              "same": 0,
+              "furniture": 0,
+              "canStep": false,
+              "directMm": 50,
+              "envelope": {
+                "center": false,
+                "side": false
+              },
+              "visible": {
+                "center": false,
+                "side": false
+              },
+              "original": {
+                "base": false,
+                "foot": [
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  false,
+                  false,
+                  false
+                ]
+              },
+              "scene": {
+                "base": true,
+                "foot": [
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  false,
+                  false,
+                  false
+                ]
+              }
+            }
+          ],
+          "checks": {
+            "menus": 4,
+            "arrived": 4,
+            "normal": 0,
+            "elevator": 4,
+            "rides": 8,
+            "controls": {
+              "-Z": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station": "서울역",
+      "id": "st-0150",
+      "digest": "cd3b8bd4d83bbca0c783ca942ad1bae13745dc7e3855b580e2ef98cfdcf6755f",
+      "stats": {
+        "started": 96,
+        "moving": 90,
+        "ticks": 2400,
+        "unknownFloor": 0,
+        "notGrounded": 0,
+        "evaluated": 1022,
+        "origins": 24,
+        "reachable": 24,
+        "mapped": 1484,
+        "blocked": 644,
+        "level_pending": 176,
+        "missing": 96
+      },
+      "differences": {
+        "B4": {
+          "catalog": 11735,
+          "decoded": 11731
+        }
+      },
+      "origins": [
+        {
+          "labels": [
+            "1번 출구 연결 통로"
+          ],
+          "floor": "B1",
+          "attempts": [
+            {
+              "headings": [
+                "+X",
+                "+Z"
+              ],
+              "maxMm": 89
+            },
+            {
+              "headings": [
+                "+Z",
+                "-X"
+              ],
+              "maxMm": 89
+            }
+          ],
+          "sides": [
+            {
+              "direction": "+X",
+              "column": 0,
+              "same": 0,
+              "furniture": 0,
+              "canStep": false,
+              "directMm": 50,
+              "envelope": {
+                "center": false,
+                "side": false
+              },
+              "visible": {
+                "center": false,
+                "side": false
+              },
+              "original": {
+                "base": false,
+                "foot": [
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  false,
+                  false,
+                  false
+                ]
+              },
+              "scene": {
+                "base": true,
+                "foot": [
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  false,
+                  false,
+                  false
+                ]
+              }
+            },
+            {
+              "direction": "+Z",
+              "column": 1,
+              "same": 0,
+              "furniture": 0,
+              "canStep": false,
+              "directMm": 50,
+              "envelope": {
+                "center": false,
+                "side": false
+              },
+              "visible": {
+                "center": false,
+                "side": false
+              },
+              "original": {
+                "base": false,
+                "foot": [
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  false,
+                  false,
+                  false
+                ]
+              },
+              "scene": {
+                "base": true,
+                "foot": [
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  false,
+                  false,
+                  false
+                ]
+              }
+            },
+            {
+              "direction": "-X",
+              "column": 1,
+              "same": 0,
+              "furniture": 0,
+              "canStep": false,
+              "directMm": 50,
+              "envelope": {
+                "center": false,
+                "side": false
+              },
+              "visible": {
+                "center": false,
+                "side": false
+              },
+              "original": {
+                "base": false,
+                "foot": [
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  false,
+                  false,
+                  false
+                ]
+              },
+              "scene": {
+                "base": true,
+                "foot": [
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  false,
+                  false,
+                  false
+                ]
+              }
+            }
+          ],
+          "checks": {
+            "menus": 4,
+            "arrived": 4,
+            "normal": 4,
+            "elevator": 0,
+            "rides": 0,
+            "controls": {
+              "-Z": true
+            }
+          }
+        },
+        {
+          "labels": [
+            "4",
+            "4번 출입구"
+          ],
+          "floor": "1F",
+          "attempts": [
+            {
+              "headings": [
+                "-X",
+                "-Z"
+              ],
+              "maxMm": 89
+            }
+          ],
+          "sides": [
+            {
+              "direction": "-X",
+              "column": 0,
+              "same": 0,
+              "furniture": 0,
+              "canStep": false,
+              "directMm": 50,
+              "envelope": {
+                "center": false,
+                "side": false
+              },
+              "visible": {
+                "center": false,
+                "side": false
+              },
+              "original": {
+                "base": false,
+                "foot": [
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  false,
+                  false,
+                  false
+                ]
+              },
+              "scene": {
+                "base": true,
+                "foot": [
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  false,
+                  false,
+                  false
+                ]
+              }
+            },
+            {
+              "direction": "-Z",
+              "column": 0,
+              "same": 0,
+              "furniture": 0,
+              "canStep": false,
+              "directMm": 50,
+              "envelope": {
+                "center": false,
+                "side": false
+              },
+              "visible": {
+                "center": false,
+                "side": false
+              },
+              "original": {
+                "base": false,
+                "foot": [
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  false,
+                  false,
+                  false
+                ]
+              },
+              "scene": {
+                "base": true,
+                "foot": [
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  false,
+                  false,
+                  false
+                ]
+              }
+            }
+          ],
+          "checks": {
+            "menus": 10,
+            "arrived": 10,
+            "normal": 7,
+            "elevator": 3,
+            "rides": 7,
+            "controls": {
+              "+Z": true
+            }
+          }
+        },
+        {
+          "labels": [
+            "7",
+            "7번 출입구"
+          ],
+          "floor": "1F",
+          "attempts": [
+            {
+              "headings": [
+                "-X",
+                "-Z"
+              ],
+              "maxMm": 89
+            }
+          ],
+          "sides": [
+            {
+              "direction": "-X",
+              "column": 0,
+              "same": 0,
+              "furniture": 0,
+              "canStep": false,
+              "directMm": 50,
+              "envelope": {
+                "center": false,
+                "side": false
+              },
+              "visible": {
+                "center": false,
+                "side": false
+              },
+              "original": {
+                "base": false,
+                "foot": [
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  false,
+                  false,
+                  false
+                ]
+              },
+              "scene": {
+                "base": true,
+                "foot": [
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  false,
+                  false,
+                  false
+                ]
+              }
+            },
+            {
+              "direction": "-Z",
+              "column": 0,
+              "same": 0,
+              "furniture": 0,
+              "canStep": false,
+              "directMm": 50,
+              "envelope": {
+                "center": false,
+                "side": false
+              },
+              "visible": {
+                "center": false,
+                "side": false
+              },
+              "original": {
+                "base": false,
+                "foot": [
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  false,
+                  false,
+                  false
+                ]
+              },
+              "scene": {
+                "base": true,
+                "foot": [
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  false,
+                  false,
+                  false
+                ]
+              }
+            }
+          ],
+          "checks": {
+            "menus": 7,
+            "arrived": 7,
+            "normal": 7,
+            "elevator": 0,
+            "rides": 0,
+            "controls": {
+              "+Z": true
+            }
+          }
+        },
+        {
+          "labels": [
+            "8",
+            "8번 출입구"
+          ],
+          "floor": "1F",
+          "attempts": [
+            {
+              "headings": [
+                "-X",
+                "-Z"
+              ],
+              "maxMm": 89
+            }
+          ],
+          "sides": [
+            {
+              "direction": "-X",
+              "column": 0,
+              "same": 0,
+              "furniture": 0,
+              "canStep": false,
+              "directMm": 50,
+              "envelope": {
+                "center": false,
+                "side": false
+              },
+              "visible": {
+                "center": false,
+                "side": false
+              },
+              "original": {
+                "base": false,
+                "foot": [
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  false,
+                  false,
+                  false
+                ]
+              },
+              "scene": {
+                "base": true,
+                "foot": [
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  false,
+                  false,
+                  false
+                ]
+              }
+            },
+            {
+              "direction": "-Z",
+              "column": 0,
+              "same": 0,
+              "furniture": 0,
+              "canStep": false,
+              "directMm": 50,
+              "envelope": {
+                "center": false,
+                "side": false
+              },
+              "visible": {
+                "center": false,
+                "side": false
+              },
+              "original": {
+                "base": false,
+                "foot": [
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  false,
+                  false,
+                  false
+                ]
+              },
+              "scene": {
+                "base": true,
+                "foot": [
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  false,
+                  false,
+                  false
+                ]
+              }
+            }
+          ],
+          "checks": {
+            "menus": 7,
+            "arrived": 7,
+            "normal": 7,
+            "elevator": 0,
+            "rides": 0,
+            "controls": {
+              "+Z": true
+            }
+          }
+        },
+        {
+          "labels": [
+            "12번 출입구 안쪽",
+            "12번 출입구"
+          ],
+          "floor": "1F",
+          "attempts": [
+            {
+              "headings": [
+                "+X",
+                "+Z"
+              ],
+              "maxMm": 89
+            }
+          ],
+          "sides": [
+            {
+              "direction": "+X",
+              "column": 0,
+              "same": 0,
+              "furniture": 0,
+              "canStep": false,
+              "directMm": 50,
+              "envelope": {
+                "center": false,
+                "side": false
+              },
+              "visible": {
+                "center": false,
+                "side": false
+              },
+              "original": {
+                "base": false,
+                "foot": [
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  false,
+                  false,
+                  false
+                ]
+              },
+              "scene": {
+                "base": true,
+                "foot": [
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  false,
+                  false,
+                  false
+                ]
+              }
+            },
+            {
+              "direction": "+Z",
+              "column": 0,
+              "same": 0,
+              "furniture": 0,
+              "canStep": false,
+              "directMm": 50,
+              "envelope": {
+                "center": false,
+                "side": false
+              },
+              "visible": {
+                "center": false,
+                "side": false
+              },
+              "original": {
+                "base": false,
+                "foot": [
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  false,
+                  false,
+                  false
+                ]
+              },
+              "scene": {
+                "base": true,
+                "foot": [
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  false,
+                  false,
+                  false
+                ]
+              }
+            }
+          ],
+          "checks": {
+            "menus": 15,
+            "arrived": 15,
+            "normal": 11,
+            "elevator": 4,
+            "rides": 8,
+            "controls": {
+              "-X": true,
+              "-Z": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station": "시청역",
+      "id": "st-0151",
+      "digest": "ae58bfaed0c0e029dc911c0502caeadc9b1058712a5ad15b1d98aa2fe522b7e1",
+      "stats": {
+        "started": 100,
+        "moving": 99,
+        "ticks": 2500,
+        "unknownFloor": 0,
+        "notGrounded": 0,
+        "evaluated": 1061,
+        "origins": 25,
+        "reachable": 25,
+        "mapped": 1615,
+        "level_pending": 196,
+        "missing": 100,
+        "blocked": 589
+      },
+      "differences": {},
+      "origins": [
+        {
+          "labels": [
+            "9"
+          ],
+          "floor": "1F",
+          "attempts": [
+            {
+              "headings": [
+                "-Z",
+                "+X"
+              ],
+              "maxMm": 89
+            }
+          ],
+          "sides": [
+            {
+              "direction": "-Z",
+              "column": 0,
+              "same": 0,
+              "furniture": 0,
+              "canStep": false,
+              "directMm": 50,
+              "envelope": {
+                "center": false,
+                "side": true
+              },
+              "visible": {
+                "center": false,
+                "side": true
+              },
+              "original": {
+                "base": true,
+                "foot": [
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  false,
+                  false,
+                  false
+                ]
+              },
+              "scene": {
+                "base": true,
+                "foot": [
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  false,
+                  false,
+                  false
+                ]
+              }
+            },
+            {
+              "direction": "+X",
+              "column": 0,
+              "same": 0,
+              "furniture": 0,
+              "canStep": false,
+              "directMm": 50,
+              "envelope": {
+                "center": false,
+                "side": true
+              },
+              "visible": {
+                "center": false,
+                "side": true
+              },
+              "original": {
+                "base": true,
+                "foot": [
+                  true,
+                  true,
+                  false,
+                  false
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              "scene": {
+                "base": true,
+                "foot": [
+                  true,
+                  true,
+                  false,
+                  false
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  true,
+                  true,
+                  true
+                ]
+              }
+            }
+          ],
+          "checks": {
+            "menus": 4,
+            "arrived": 4,
+            "normal": 0,
+            "elevator": 4,
+            "rides": 8,
+            "controls": {
+              "+Z": true,
+              "-X": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station": "신도림역",
+      "id": "st-1007",
+      "digest": "fad11c383e7647a9ca85cb43d6e72e289ab24d9cc1fc9a7193f65a4b94d0c432",
+      "stats": {
+        "started": 32,
+        "moving": 30,
+        "ticks": 800,
+        "unknownFloor": 0,
+        "notGrounded": 0,
+        "evaluated": 330,
+        "origins": 8,
+        "reachable": 8,
+        "mapped": 552,
+        "blocked": 134,
+        "level_pending": 82,
+        "missing": 32
+      },
+      "differences": {},
+      "origins": [
+        {
+          "labels": [
+            "7"
+          ],
+          "floor": "1F",
+          "attempts": [
+            {
+              "headings": [
+                "+X",
+                "+Z"
+              ],
+              "maxMm": 89
+            },
+            {
+              "headings": [
+                "+Z",
+                "-X"
+              ],
+              "maxMm": 89
+            }
+          ],
+          "sides": [
+            {
+              "direction": "+X",
+              "column": 0,
+              "same": 0,
+              "furniture": 0,
+              "canStep": false,
+              "directMm": 50,
+              "envelope": {
+                "center": false,
+                "side": true
+              },
+              "visible": {
+                "center": false,
+                "side": true
+              },
+              "original": {
+                "base": true,
+                "foot": [
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  true,
+                  false,
+                  false
+                ]
+              },
+              "scene": {
+                "base": true,
+                "foot": [
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  true,
+                  false,
+                  false
+                ]
+              }
+            },
+            {
+              "direction": "+Z",
+              "column": 0,
+              "same": 0,
+              "furniture": 0,
+              "canStep": false,
+              "directMm": 50,
+              "envelope": {
+                "center": false,
+                "side": true
+              },
+              "visible": {
+                "center": false,
+                "side": true
+              },
+              "original": {
+                "base": true,
+                "foot": [
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              "scene": {
+                "base": true,
+                "foot": [
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  true,
+                  true,
+                  true
+                ]
+              }
+            },
+            {
+              "direction": "-X",
+              "column": 0,
+              "same": 0,
+              "furniture": 0,
+              "canStep": false,
+              "directMm": 50,
+              "envelope": {
+                "center": false,
+                "side": true
+              },
+              "visible": {
+                "center": false,
+                "side": true
+              },
+              "original": {
+                "base": true,
+                "foot": [
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  false,
+                  false,
+                  false
+                ]
+              },
+              "scene": {
+                "base": true,
+                "foot": [
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  false,
+                  false,
+                  false
+                ]
+              }
+            }
+          ],
+          "checks": {
+            "menus": 14,
+            "arrived": 14,
+            "normal": 7,
+            "elevator": 7,
+            "rides": 14,
+            "controls": {
+              "-Z": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station": "종각역",
+      "id": "st-0152",
+      "digest": "affe8de3f381b76a9676f7b14ba9c71e5e3ceab556e160d7cf067ad330287db1",
+      "stats": {
+        "started": 104,
+        "moving": 103,
+        "ticks": 2600,
+        "unknownFloor": 0,
+        "notGrounded": 0,
+        "evaluated": 1059,
+        "origins": 26,
+        "reachable": 26,
+        "mapped": 1700,
+        "level_pending": 311,
+        "missing": 104,
+        "blocked": 485
+      },
+      "differences": {},
+      "origins": [
+        {
+          "labels": [
+            "6"
+          ],
+          "floor": "1F",
+          "attempts": [
+            {
+              "headings": [
+                "-Z",
+                "+X"
+              ],
+              "maxMm": 89
+            }
+          ],
+          "sides": [
+            {
+              "direction": "-Z",
+              "column": 0,
+              "same": 0,
+              "furniture": 0,
+              "canStep": false,
+              "directMm": 50,
+              "envelope": {
+                "center": false,
+                "side": true
+              },
+              "visible": {
+                "center": false,
+                "side": true
+              },
+              "original": {
+                "base": true,
+                "foot": [
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  true,
+                  true,
+                  false
+                ]
+              },
+              "scene": {
+                "base": true,
+                "foot": [
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  true,
+                  true,
+                  false
+                ]
+              }
+            },
+            {
+              "direction": "+X",
+              "column": 0,
+              "same": 0,
+              "furniture": 0,
+              "canStep": false,
+              "directMm": 50,
+              "envelope": {
+                "center": false,
+                "side": true
+              },
+              "visible": {
+                "center": false,
+                "side": true
+              },
+              "original": {
+                "base": true,
+                "foot": [
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  true,
+                  true,
+                  false
+                ]
+              },
+              "scene": {
+                "base": true,
+                "foot": [
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "adjacent": [
+                  false,
+                  false,
+                  false
+                ],
+                "near": [
+                  true,
+                  true,
+                  false
+                ]
+              }
+            }
+          ],
+          "checks": {
+            "menus": 2,
+            "arrived": 2,
+            "normal": 0,
+            "elevator": 2,
+            "rides": 4,
+            "controls": {
+              "-X": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
