@@ -1,0 +1,795 @@
+{
+  "source": {
+    "PLAN.md": "7003277edd431f11cef905b790f77f64a5cdefa70e3afea926cd437e68f82e98",
+    "model.py": "e741582bb60e8a64134aa4c3973da90eee58cd3cc35f262fe35b6ecaf76ee36e",
+    "study.py": "539510214afc27bb368298a9f8550238487d9b1d79f6b86e0f9a32d6bebf9392",
+    "../survey_reverse/cross.py": "33eed8fc160ae27f094836ffe9f6fffec235892190e6292178fa11b382c6ecf1",
+    "../survey_reverse/cross-external.json": "00b9a1f9e7227d40fbc866e2796fa359d56044b5e16150e568223dc14a972c3f",
+    "../survey_reverse/fusion.py": "2ca1daa63c52315c03c4a2e3bae5012ab6371298ca0951355ac98c79b97f5db3",
+    "../survey_reverse/replay.py": "7c8259f56e17f197a944f832cb7392eb87cb39b977dedb8f59af1e149662280d",
+    "../route_transfer/site17.py": "5dd9f69612cb09cd57acd6c371447925861adb74485cb6143415ba001f6878d5",
+    "../signal_sequence/history.py": "0f9409b88bf91e9511aba9bf56b6e567853b1f9ed7b8df194f11b4cb0e149124",
+    "../slot_signal/extract.py": "cfb71dce35334118ec37f7c4143ca8ca46aa1932c0a587afef60782eac42e05f",
+    "../tracking/evaluate.py": "0e4d599bcac5b8396f377098c5946921a82ced1992c0300feb52f66f4fa132b0",
+    "../altitude_transfer/study.py": "44b10010eadb9aef3d919f0e1c588f4826a5fb91474fd76c0d30a3beee475b02",
+    "../altitude_transfer/pressure.py": "8a7c03b324bc785f4d2c0fa5f5382293dfd62b5bb96d3fc79d2e63d74f89850c",
+    "../heldout_sources/ipin2017.py": "5c9453026b3aca097a4c6dbd238fba5ef06c3bd081f679757370cafde93a193a"
+  },
+  "training": {
+    "buildings": {
+      "CAR": {
+        "records": 9,
+        "levels": 1,
+        "slots": 48,
+        "training_scans": 0,
+        "links": 0
+      },
+      "UJITI": {
+        "records": 4,
+        "levels": 3,
+        "slots": 165,
+        "training_scans": 1150,
+        "links": 3
+      },
+      "UJIUB": {
+        "records": 12,
+        "levels": 6,
+        "slots": 192,
+        "training_scans": 966,
+        "links": 5
+      }
+    },
+    "cv": {
+      "1": {
+        "walks": 16,
+        "change": 72,
+        "same": 1038,
+        "change_hit": 1,
+        "same_hit": 849,
+        "switches": 85,
+        "returns10": 0
+      },
+      "2": {
+        "walks": 16,
+        "change": 72,
+        "same": 1038,
+        "change_hit": 5,
+        "same_hit": 878,
+        "switches": 90,
+        "returns10": 1
+      },
+      "4": {
+        "walks": 16,
+        "change": 72,
+        "same": 1038,
+        "change_hit": 12,
+        "same_hit": 900,
+        "switches": 100,
+        "returns10": 4
+      }
+    },
+    "power": 4
+  },
+  "counts": {
+    "all": {
+      "ticks": 14739,
+      "walks": 9,
+      "scans": 295,
+      "scan_eligible": 2196,
+      "scan_altered": 435,
+      "trace_eligible": 2324,
+      "trace_altered": 495
+    },
+    "absent": {
+      "ticks": 8126,
+      "walks": 4,
+      "scans": 295,
+      "scan_eligible": 2196,
+      "scan_altered": 435,
+      "trace_eligible": 2324,
+      "trace_altered": 495
+    },
+    "pressure": {
+      "ticks": 6613,
+      "walks": 5,
+      "scans": 0,
+      "scan_eligible": 0,
+      "scan_altered": 0,
+      "trace_eligible": 0,
+      "trace_altered": 0
+    },
+    "eligible": {
+      "ticks": 2363,
+      "walks": 2,
+      "scans": 295,
+      "scan_eligible": 2196,
+      "scan_altered": 435,
+      "trace_eligible": 2324,
+      "trace_altered": 495
+    }
+  },
+  "groups": {
+    "all": {
+      "scan": {
+        "n": 607,
+        "missing": 2,
+        "floor": {
+          "old": 543,
+          "new": 572,
+          "gain": 30,
+          "loss": 1
+        },
+        "joint3": {
+          "old": 327,
+          "new": 333,
+          "gain": 6,
+          "loss": 0
+        },
+        "joint5": {
+          "old": 441,
+          "new": 452,
+          "gain": 12,
+          "loss": 1
+        }
+      },
+      "trace": {
+        "n": 607,
+        "missing": 2,
+        "floor": {
+          "old": 543,
+          "new": 571,
+          "gain": 30,
+          "loss": 2
+        },
+        "joint3": {
+          "old": 327,
+          "new": 331,
+          "gain": 4,
+          "loss": 0
+        },
+        "joint5": {
+          "old": 441,
+          "new": 451,
+          "gain": 11,
+          "loss": 1
+        }
+      }
+    },
+    "pressure": {
+      "scan": {
+        "n": 295,
+        "missing": 0,
+        "floor": {
+          "old": 279,
+          "new": 279,
+          "gain": 0,
+          "loss": 0
+        },
+        "joint3": {
+          "old": 214,
+          "new": 214,
+          "gain": 0,
+          "loss": 0
+        },
+        "joint5": {
+          "old": 253,
+          "new": 253,
+          "gain": 0,
+          "loss": 0
+        }
+      },
+      "trace": {
+        "n": 295,
+        "missing": 0,
+        "floor": {
+          "old": 279,
+          "new": 279,
+          "gain": 0,
+          "loss": 0
+        },
+        "joint3": {
+          "old": 214,
+          "new": 214,
+          "gain": 0,
+          "loss": 0
+        },
+        "joint5": {
+          "old": 253,
+          "new": 253,
+          "gain": 0,
+          "loss": 0
+        }
+      }
+    },
+    "absent": {
+      "scan": {
+        "n": 312,
+        "missing": 2,
+        "floor": {
+          "old": 264,
+          "new": 293,
+          "gain": 30,
+          "loss": 1
+        },
+        "joint3": {
+          "old": 113,
+          "new": 119,
+          "gain": 6,
+          "loss": 0
+        },
+        "joint5": {
+          "old": 188,
+          "new": 199,
+          "gain": 12,
+          "loss": 1
+        }
+      },
+      "trace": {
+        "n": 312,
+        "missing": 2,
+        "floor": {
+          "old": 264,
+          "new": 292,
+          "gain": 30,
+          "loss": 2
+        },
+        "joint3": {
+          "old": 113,
+          "new": 117,
+          "gain": 4,
+          "loss": 0
+        },
+        "joint5": {
+          "old": 188,
+          "new": 198,
+          "gain": 11,
+          "loss": 1
+        }
+      }
+    },
+    "eligible": {
+      "scan": {
+        "n": 164,
+        "missing": 2,
+        "floor": {
+          "old": 116,
+          "new": 145,
+          "gain": 30,
+          "loss": 1
+        },
+        "joint3": {
+          "old": 47,
+          "new": 53,
+          "gain": 6,
+          "loss": 0
+        },
+        "joint5": {
+          "old": 82,
+          "new": 93,
+          "gain": 12,
+          "loss": 1
+        }
+      },
+      "trace": {
+        "n": 164,
+        "missing": 2,
+        "floor": {
+          "old": 116,
+          "new": 144,
+          "gain": 30,
+          "loss": 2
+        },
+        "joint3": {
+          "old": 47,
+          "new": 51,
+          "gain": 4,
+          "loss": 0
+        },
+        "joint5": {
+          "old": 82,
+          "new": 92,
+          "gain": 11,
+          "loss": 1
+        }
+      }
+    },
+    "CAR": {
+      "scan": {
+        "n": 222,
+        "missing": 0,
+        "floor": {
+          "old": 222,
+          "new": 222,
+          "gain": 0,
+          "loss": 0
+        },
+        "joint3": {
+          "old": 116,
+          "new": 116,
+          "gain": 0,
+          "loss": 0
+        },
+        "joint5": {
+          "old": 169,
+          "new": 169,
+          "gain": 0,
+          "loss": 0
+        }
+      },
+      "trace": {
+        "n": 222,
+        "missing": 0,
+        "floor": {
+          "old": 222,
+          "new": 222,
+          "gain": 0,
+          "loss": 0
+        },
+        "joint3": {
+          "old": 116,
+          "new": 116,
+          "gain": 0,
+          "loss": 0
+        },
+        "joint5": {
+          "old": 169,
+          "new": 169,
+          "gain": 0,
+          "loss": 0
+        }
+      }
+    },
+    "UJITI": {
+      "scan": {
+        "n": 57,
+        "missing": 0,
+        "floor": {
+          "old": 57,
+          "new": 57,
+          "gain": 0,
+          "loss": 0
+        },
+        "joint3": {
+          "old": 44,
+          "new": 44,
+          "gain": 0,
+          "loss": 0
+        },
+        "joint5": {
+          "old": 50,
+          "new": 50,
+          "gain": 0,
+          "loss": 0
+        }
+      },
+      "trace": {
+        "n": 57,
+        "missing": 0,
+        "floor": {
+          "old": 57,
+          "new": 57,
+          "gain": 0,
+          "loss": 0
+        },
+        "joint3": {
+          "old": 44,
+          "new": 44,
+          "gain": 0,
+          "loss": 0
+        },
+        "joint5": {
+          "old": 50,
+          "new": 50,
+          "gain": 0,
+          "loss": 0
+        }
+      }
+    },
+    "UJIUB": {
+      "scan": {
+        "n": 328,
+        "missing": 2,
+        "floor": {
+          "old": 264,
+          "new": 293,
+          "gain": 30,
+          "loss": 1
+        },
+        "joint3": {
+          "old": 167,
+          "new": 173,
+          "gain": 6,
+          "loss": 0
+        },
+        "joint5": {
+          "old": 222,
+          "new": 233,
+          "gain": 12,
+          "loss": 1
+        }
+      },
+      "trace": {
+        "n": 328,
+        "missing": 2,
+        "floor": {
+          "old": 264,
+          "new": 292,
+          "gain": 30,
+          "loss": 2
+        },
+        "joint3": {
+          "old": 167,
+          "new": 171,
+          "gain": 4,
+          "loss": 0
+        },
+        "joint5": {
+          "old": 222,
+          "new": 232,
+          "gain": 11,
+          "loss": 1
+        }
+      }
+    },
+    "change": {
+      "scan": {
+        "n": 39,
+        "missing": 0,
+        "floor": {
+          "old": 21,
+          "new": 23,
+          "gain": 3,
+          "loss": 1
+        },
+        "joint3": {
+          "old": 9,
+          "new": 12,
+          "gain": 3,
+          "loss": 0
+        },
+        "joint5": {
+          "old": 15,
+          "new": 17,
+          "gain": 3,
+          "loss": 1
+        }
+      },
+      "trace": {
+        "n": 39,
+        "missing": 0,
+        "floor": {
+          "old": 21,
+          "new": 21,
+          "gain": 2,
+          "loss": 2
+        },
+        "joint3": {
+          "old": 9,
+          "new": 10,
+          "gain": 1,
+          "loss": 0
+        },
+        "joint5": {
+          "old": 15,
+          "new": 16,
+          "gain": 2,
+          "loss": 1
+        }
+      }
+    },
+    "same": {
+      "scan": {
+        "n": 568,
+        "missing": 2,
+        "floor": {
+          "old": 522,
+          "new": 549,
+          "gain": 27,
+          "loss": 0
+        },
+        "joint3": {
+          "old": 318,
+          "new": 321,
+          "gain": 3,
+          "loss": 0
+        },
+        "joint5": {
+          "old": 426,
+          "new": 435,
+          "gain": 9,
+          "loss": 0
+        }
+      },
+      "trace": {
+        "n": 568,
+        "missing": 2,
+        "floor": {
+          "old": 522,
+          "new": 550,
+          "gain": 28,
+          "loss": 0
+        },
+        "joint3": {
+          "old": 318,
+          "new": 321,
+          "gain": 3,
+          "loss": 0
+        },
+        "joint5": {
+          "old": 426,
+          "new": 435,
+          "gain": 9,
+          "loss": 0
+        }
+      }
+    },
+    "eligible_change": {
+      "scan": {
+        "n": 17,
+        "missing": 0,
+        "floor": {
+          "old": 3,
+          "new": 5,
+          "gain": 3,
+          "loss": 1
+        },
+        "joint3": {
+          "old": 0,
+          "new": 3,
+          "gain": 3,
+          "loss": 0
+        },
+        "joint5": {
+          "old": 1,
+          "new": 3,
+          "gain": 3,
+          "loss": 1
+        }
+      },
+      "trace": {
+        "n": 17,
+        "missing": 0,
+        "floor": {
+          "old": 3,
+          "new": 3,
+          "gain": 2,
+          "loss": 2
+        },
+        "joint3": {
+          "old": 0,
+          "new": 1,
+          "gain": 1,
+          "loss": 0
+        },
+        "joint5": {
+          "old": 1,
+          "new": 2,
+          "gain": 2,
+          "loss": 1
+        }
+      }
+    },
+    "eligible_same": {
+      "scan": {
+        "n": 147,
+        "missing": 2,
+        "floor": {
+          "old": 113,
+          "new": 140,
+          "gain": 27,
+          "loss": 0
+        },
+        "joint3": {
+          "old": 47,
+          "new": 50,
+          "gain": 3,
+          "loss": 0
+        },
+        "joint5": {
+          "old": 81,
+          "new": 90,
+          "gain": 9,
+          "loss": 0
+        }
+      },
+      "trace": {
+        "n": 147,
+        "missing": 2,
+        "floor": {
+          "old": 113,
+          "new": 141,
+          "gain": 28,
+          "loss": 0
+        },
+        "joint3": {
+          "old": 47,
+          "new": 50,
+          "gain": 3,
+          "loss": 0
+        },
+        "joint5": {
+          "old": 81,
+          "new": 90,
+          "gain": 9,
+          "loss": 0
+        }
+      }
+    }
+  },
+  "activity": {
+    "all": {
+      "damp": {
+        "switches": 92,
+        "returns10": 22,
+        "first": 39,
+        "hit": 21,
+        "by5": 3,
+        "by10": 4,
+        "censored": 14,
+        "not_seen": 0
+      },
+      "scan": {
+        "switches": 71,
+        "returns10": 14,
+        "first": 39,
+        "hit": 23,
+        "by5": 6,
+        "by10": 8,
+        "censored": 8,
+        "not_seen": 0
+      },
+      "trace": {
+        "switches": 55,
+        "returns10": 4,
+        "first": 39,
+        "hit": 21,
+        "by5": 8,
+        "by10": 10,
+        "censored": 8,
+        "not_seen": 0
+      }
+    },
+    "absent": {
+      "damp": {
+        "switches": 61,
+        "returns10": 18,
+        "first": 17,
+        "hit": 3,
+        "by5": 3,
+        "by10": 4,
+        "censored": 10,
+        "not_seen": 0
+      },
+      "scan": {
+        "switches": 40,
+        "returns10": 10,
+        "first": 17,
+        "hit": 5,
+        "by5": 6,
+        "by10": 8,
+        "censored": 4,
+        "not_seen": 0
+      },
+      "trace": {
+        "switches": 24,
+        "returns10": 0,
+        "first": 17,
+        "hit": 3,
+        "by5": 8,
+        "by10": 10,
+        "censored": 4,
+        "not_seen": 0
+      }
+    },
+    "CAR": {
+      "damp": {
+        "switches": 0,
+        "returns10": 0
+      },
+      "scan": {
+        "switches": 0,
+        "returns10": 0
+      },
+      "trace": {
+        "switches": 0,
+        "returns10": 0
+      }
+    },
+    "pressure": {
+      "damp": {
+        "switches": 31,
+        "returns10": 4,
+        "first": 22,
+        "hit": 18,
+        "by5": 0,
+        "by10": 0,
+        "censored": 4,
+        "not_seen": 0
+      },
+      "scan": {
+        "switches": 31,
+        "returns10": 4,
+        "first": 22,
+        "hit": 18,
+        "by5": 0,
+        "by10": 0,
+        "censored": 4,
+        "not_seen": 0
+      },
+      "trace": {
+        "switches": 31,
+        "returns10": 4,
+        "first": 22,
+        "hit": 18,
+        "by5": 0,
+        "by10": 0,
+        "censored": 4,
+        "not_seen": 0
+      }
+    },
+    "UJITI": {
+      "damp": {
+        "switches": 5,
+        "returns10": 0
+      },
+      "scan": {
+        "switches": 5,
+        "returns10": 0
+      },
+      "trace": {
+        "switches": 5,
+        "returns10": 0
+      }
+    },
+    "UJIUB": {
+      "damp": {
+        "switches": 87,
+        "returns10": 22
+      },
+      "scan": {
+        "switches": 66,
+        "returns10": 14
+      },
+      "trace": {
+        "switches": 50,
+        "returns10": 4
+      }
+    },
+    "eligible": {
+      "damp": {
+        "switches": 61,
+        "returns10": 18,
+        "first": 17,
+        "hit": 3,
+        "by5": 3,
+        "by10": 4,
+        "censored": 10,
+        "not_seen": 0
+      },
+      "scan": {
+        "switches": 40,
+        "returns10": 10,
+        "first": 17,
+        "hit": 5,
+        "by5": 6,
+        "by10": 8,
+        "censored": 4,
+        "not_seen": 0
+      },
+      "trace": {
+        "switches": 24,
+        "returns10": 0,
+        "first": 17,
+        "hit": 3,
+        "by5": 8,
+        "by10": 10,
+        "censored": 4,
+        "not_seen": 0
+      }
+    }
+  },
+  "versions": {
+    "sklearn": "1.8.0",
+    "numpy": "2.5.1"
+  }
+}

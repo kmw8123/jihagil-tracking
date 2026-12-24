@@ -1,0 +1,169 @@
+{
+  "source": {
+    "__init__.py": "7424ce1f8dfe61494de850d9a4d6960aaf1d837ed68ff98864b7c96a130fb903",
+    "live.mjs": "a184eda468ec699888f1e1328531b34da70de9565b8570a5efd08534f74806bb",
+    "check.mjs": "c3e24dec7eb3ff2cf8f2ea44132e2c982843e481a3cbda3aa515fc01e7ae5358",
+    "parity.py": "86c91beb7be0ab5d0f66906311d8c044bb1b4357c745c4b43cb4ebf752750e68",
+    "../survey_reverse/replay.py": "7c8259f56e17f197a944f832cb7392eb87cb39b977dedb8f59af1e149662280d",
+    "../survey_reverse/fusion.py": "2ca1daa63c52315c03c4a2e3bae5012ab6371298ca0951355ac98c79b97f5db3",
+    "../survey_reverse/cross.py": "33eed8fc160ae27f094836ffe9f6fffec235892190e6292178fa11b382c6ecf1",
+    "../route_transfer/online.py": "f65c851bf83933da702de2f5f018985ca8b2fb118c52c426145f5bf02dae7356",
+    "../route_transfer/evaluate.py": "127da2172b139b71baefe97336972128e7e99c657ec0132876618ea18ed1a5ea",
+    "../yaw_anchor/motion.py": "c9fcecc1f4dadac3778036f77b66d21da5cca1e190e800e20858e1a042fa1a09",
+    "../corridor_posterior/inputs.py": "8f82daef574c4a47c18e458ed2ba101c75da72c880b4f3b6fd025a8070611a79",
+    "../corridor_posterior/inputs.json": "7888d0eb10ea970040611960ab553c35fe03eae33ac287e06b8e13b80b25c0d6",
+    "../corridor_posterior/evaluate.py": "98ef13520d00fc401f4c9be7389076d28a135cf08e1c84a8e74d1677eb56697a",
+    "../corridor_posterior/field.py": "6fed53e2ef6668f2ff24861880d71b23b9960b98d2ddd2f5407579224f6ccd59",
+    "../survey_reverse/freeze-research.json": "dee105196a9e5945ea3a38bc0638e69c864848ab35f853fc10acbea925ee2297",
+    "../survey_reverse/cross-research.json": "fd86f04fff3ef720dae754d3ecdd359dfe2124581bb995c9270c807ff92f5ee2",
+    "../survey_reverse/freeze-external.json": "b8d9943045bf5c0f478d2f13a77b651c8aacf8776181aa0c1f855603f853bd5c",
+    "../survey_reverse/cross-external.json": "00b9a1f9e7227d40fbc866e2796fa359d56044b5e16150e568223dc14a972c3f"
+  },
+  "groups": {
+    "research": {
+      "controls": {
+        "walks": 63,
+        "ticks": 56533,
+        "gaps": 0
+      },
+      "arms": {
+        "ordinary": {
+          "follow": {
+            "max_abs_m": 3.552713678800501e-14,
+            "ticks": 56533,
+            "gaps": 0,
+            "changed": 53271,
+            "direct": 1587,
+            "within_two": 1926,
+            "long": 1844
+          },
+          "damp": {
+            "max_abs_m": 3.552713678800501e-14,
+            "ticks": 56533,
+            "gaps": 0,
+            "changed": 53382,
+            "direct": 32,
+            "within_two": 1400,
+            "long": 2039,
+            "held": 1378
+          }
+        },
+        "augmented": {
+          "follow": {
+            "max_abs_m": 3.776586443654626e-14,
+            "ticks": 56533,
+            "gaps": 0,
+            "changed": 53228,
+            "direct": 1595,
+            "within_two": 1946,
+            "long": 1859
+          },
+          "damp": {
+            "max_abs_m": 3.1776437161565096e-14,
+            "ticks": 56533,
+            "gaps": 0,
+            "changed": 53352,
+            "direct": 37,
+            "within_two": 1408,
+            "long": 2037,
+            "held": 1384
+          }
+        },
+        "blend": {
+          "follow": {
+            "max_abs_m": 5.859285502108464e-14,
+            "ticks": 56533,
+            "gaps": 0,
+            "changed": 53501,
+            "direct": 1537,
+            "within_two": 1873,
+            "long": 1781
+          },
+          "damp": {
+            "max_abs_m": 5.859285502108464e-14,
+            "ticks": 56533,
+            "gaps": 0,
+            "changed": 53631,
+            "direct": 40,
+            "within_two": 1346,
+            "long": 1947,
+            "held": 1325
+          }
+        }
+      }
+    },
+    "external": {
+      "controls": {
+        "walks": 9,
+        "ticks": 14739,
+        "gaps": 13
+      },
+      "arms": {
+        "ordinary": {
+          "follow": {
+            "max_abs_m": 1.5888218580782548e-14,
+            "ticks": 14739,
+            "gaps": 13,
+            "changed": 13707,
+            "direct": 328,
+            "within_two": 467,
+            "long": 514
+          },
+          "damp": {
+            "max_abs_m": 1.5888218580782548e-14,
+            "ticks": 14739,
+            "gaps": 13,
+            "changed": 13743,
+            "direct": 20,
+            "within_two": 386,
+            "long": 571,
+            "held": 291
+          }
+        },
+        "augmented": {
+          "follow": {
+            "max_abs_m": 1.464821375527116e-14,
+            "ticks": 14739,
+            "gaps": 13,
+            "changed": 13983,
+            "direct": 313,
+            "within_two": 468,
+            "long": 520
+          },
+          "damp": {
+            "max_abs_m": 1.5888218580782548e-14,
+            "ticks": 14739,
+            "gaps": 13,
+            "changed": 14010,
+            "direct": 20,
+            "within_two": 399,
+            "long": 549,
+            "held": 271
+          }
+        },
+        "blend": {
+          "follow": {
+            "max_abs_m": 1.5888218580782548e-14,
+            "ticks": 14739,
+            "gaps": 13,
+            "changed": 13971,
+            "direct": 317,
+            "within_two": 474,
+            "long": 488
+          },
+          "damp": {
+            "max_abs_m": 2.1316282072803006e-14,
+            "ticks": 14739,
+            "gaps": 13,
+            "changed": 13995,
+            "direct": 22,
+            "within_two": 398,
+            "long": 523,
+            "held": 270
+          }
+        }
+      }
+    }
+  },
+  "tolerance_m": 1e-08
+}
