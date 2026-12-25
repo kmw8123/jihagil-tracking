@@ -8,7 +8,7 @@
 
 [공개 보행의 세 구역과 속도 오차 분석](graph_walker/) · [속도 추정기의 기기 이식](stride_bridge/) · [안드로이드 입력 시각](phone_ticks/) · [센서와 105개 역의 출발점](imu_bridge/) · [기압 지연과 유턴](height_guard/) · [일방통행과 복구](height_recovery/)
 
-[보행 자료와 시계 검사](pace_sources/) · [속도 공동 학습](pace_transfer/) · [가속도 단독 비교](motion_accel/) · [센서 수신과 지도 재생](phone_motion/) · [개찰 없이 도달하는 경로 검사](fare_escape/)
+[보행 자료와 시계 검사](pace_sources/) · [속도 공동 학습](pace_transfer/) · [보행별 분리 혼합 실험](pace_blend/) · [가속도 단독 비교](motion_accel/) · [센서 수신과 지도 재생](phone_motion/) · [개찰 없이 도달하는 경로 검사](fare_escape/)
 
 ## 해외 개발 세트의 이전 결과
 
