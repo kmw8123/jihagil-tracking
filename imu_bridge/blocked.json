@@ -1,0 +1,195 @@
+{
+  "source": {
+    "stations.json": "af919b29a115f6162a257893a55f60767c2330c533fc76cc298dcc5977214429",
+    "blocked.mjs": "650fad0e5b8e159acec8042a9bc7b7b436a1581c15af489326d6c01d77e0b6f1",
+    "blocked.py": "4d0a6a21b84fa18c0f05f4c43552599792e2942c8ffdc55b8aa8129b8bd832c4",
+    "../blocked_motion/routes.mjs": "110718ad90e13770d9d2a831c6b02a354d5fa36be7bbf2de7c0f45539114e89e"
+  },
+  "stations": {
+    "st-0150": [
+      {
+        "labels": [
+          "1번 출구 연결 통로"
+        ],
+        "failed": [
+          "+Z"
+        ],
+        "tests": {
+          "+X": {
+            "failed": false,
+            "adjacent": false,
+            "directMm": 50,
+            "maxMm": 6166,
+            "counts": {
+              "mapped": 6,
+              "blocked": 2,
+              "unresolved": 8
+            }
+          },
+          "+Z": {
+            "failed": true,
+            "adjacent": false,
+            "directMm": 50,
+            "maxMm": 0,
+            "counts": {
+              "blocked": 8,
+              "unresolved": 8
+            }
+          },
+          "-X": {
+            "failed": false,
+            "adjacent": false,
+            "directMm": 50,
+            "maxMm": 9181,
+            "counts": {
+              "mapped": 16
+            }
+          },
+          "-Z": {
+            "failed": false,
+            "adjacent": true,
+            "directMm": 500,
+            "maxMm": 6478,
+            "counts": {
+              "mapped": 15,
+              "blocked": 1
+            }
+          }
+        },
+        "checks": {
+          "menus": 4,
+          "arrived": 4,
+          "normal": 4,
+          "elevator": 0,
+          "rides": 0,
+          "controls": {
+            "-Z": true
+          }
+        }
+      }
+    ],
+    "st-1909": [
+      {
+        "labels": [
+          "1"
+        ],
+        "failed": [
+          "-Z"
+        ],
+        "tests": {
+          "+X": {
+            "failed": false,
+            "adjacent": true,
+            "directMm": 500,
+            "maxMm": 6450,
+            "counts": {
+              "mapped": 12,
+              "blocked": 4
+            }
+          },
+          "+Z": {
+            "failed": false,
+            "adjacent": true,
+            "directMm": 500,
+            "maxMm": 9005,
+            "counts": {
+              "mapped": 16
+            }
+          },
+          "-X": {
+            "failed": false,
+            "adjacent": true,
+            "directMm": 500,
+            "maxMm": 4502,
+            "counts": {
+              "mapped": 8,
+              "blocked": 8
+            }
+          },
+          "-Z": {
+            "failed": true,
+            "adjacent": false,
+            "directMm": 50,
+            "maxMm": 0,
+            "counts": {
+              "blocked": 8,
+              "unresolved": 8
+            }
+          }
+        },
+        "checks": {
+          "menus": 12,
+          "arrived": 12,
+          "normal": 6,
+          "elevator": 6,
+          "rides": 6,
+          "controls": {
+            "+Z": true
+          }
+        }
+      },
+      {
+        "labels": [
+          "2"
+        ],
+        "failed": [
+          "+Z"
+        ],
+        "tests": {
+          "+X": {
+            "failed": false,
+            "adjacent": true,
+            "directMm": 500,
+            "maxMm": 8100,
+            "counts": {
+              "mapped": 15,
+              "blocked": 1
+            }
+          },
+          "+Z": {
+            "failed": true,
+            "adjacent": false,
+            "directMm": 50,
+            "maxMm": 0,
+            "counts": {
+              "blocked": 8,
+              "unresolved": 8
+            }
+          },
+          "-X": {
+            "failed": false,
+            "adjacent": true,
+            "directMm": 500,
+            "maxMm": 8850,
+            "counts": {
+              "mapped": 16
+            }
+          },
+          "-Z": {
+            "failed": false,
+            "adjacent": true,
+            "directMm": 500,
+            "maxMm": 8850,
+            "counts": {
+              "mapped": 16
+            }
+          }
+        },
+        "checks": {
+          "menus": 12,
+          "arrived": 12,
+          "normal": 6,
+          "elevator": 6,
+          "rides": 6,
+          "controls": {
+            "-Z": true
+          }
+        }
+      }
+    ]
+  },
+  "cases": 3,
+  "menus": 28,
+  "arrived": 28,
+  "fieldVerified": false
+}
