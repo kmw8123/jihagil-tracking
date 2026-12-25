@@ -15,6 +15,17 @@ export async function gangnam(app,gates){
     let p=first.point,zone=initialFareZone(floor,p);
     return {id:'st-0222',floor,get point(){return p;},get paid(){return zone;},
       accepts(level){return levelCode(floor)===level;},
+      reaches(point){
+        const probe=begin(p,floor);
+        if(!probe||probe.paid!==zone)return false;
+        const dx=point[0]-p[0],dz=point[2]-p[2],n=Math.max(1,Math.ceil(Math.hypot(dx,dz)/.12));
+        if(n>11)return false;
+        for(let j=0;j<n;j++){
+          probe.move(dx/n,dz/n);
+          if(probe.paid!==zone)return false;
+        }
+        return gap(probe.point,point)<.2;
+      },
       move(dx,dz){
         const next=moveKeyboardOnSurface(mover,p,{x:dx,z:dz},floor);
         const step=next.grounded&&gap(p,next.point)<=1.50001&&walkFareStep(zone,floor,p,next.point,gates);

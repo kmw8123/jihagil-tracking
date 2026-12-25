@@ -40,10 +40,11 @@ class MotionTests(unittest.TestCase):
                     if all(v['visible']['side'] and v['envelope']['side'] for v in sides):
                         causes.append('clearance')
                     elif any(v['scene']['foot'][0] for v in sides):
-                        causes.append('check')
+                        self.assertTrue(any(all(v['original']['near']) and not any(v['scene']['near']) for v in sides))
+                        causes.append('render')
                     else:
                         causes.append('edge')
-        self.assertCountEqual(causes,['edge']*6+['clearance']*4+['check'])
+        self.assertCountEqual(causes,['edge']*6+['clearance']*4+['render'])
 
     def test_guided_walks(self):
         checks=[o['checks'] for s in read('audit')['stations'] for o in s['origins']]
@@ -56,6 +57,9 @@ class MotionTests(unittest.TestCase):
         d=read('seoul')
         self.assertEqual((d['kept'],d['extra']),(168,3))
         self.assertEqual(d['audit'],[dict(status='arrived',rides=3)]*3)
+        self.assertEqual(d['restored']['near'],[True]*3)
+        self.assertEqual(d['restored']['foot'],[True]*4)
+        self.assertTrue(d['restored']['body']['center'])
         self.assertEqual(d['stats'],read('baseline')['stations']['st-0150']['replay'])
 
 

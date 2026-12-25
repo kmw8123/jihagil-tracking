@@ -3,8 +3,20 @@ function check(ok){if(!ok)throw new RangeError('Unusable survey alignment');}
 const distinct=values=>new Set(values).size===values.length;
 const avg=a=>a.reduce((x,y)=>x+y,0)/a.length;
 const radial=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
+// Bind the survey control points to the loader's current asset AND coordinate
+// axes. No actual coordinates are exported to the research repository.
+import {createHash} from 'node:crypto';
+export function alignmentKey(app,station,digest){
+  check(/^[a-f0-9]{64}$/.test(digest));
+  const axes=[[0,0],[50,0],[0,50]].map(([x,z])=>{
+    const {latitude,longitude}=app.stationToGeo(station.key,x,z);
+    check(Number.isFinite(latitude)&&Number.isFinite(longitude));
+    return [latitude.toFixed(9),longitude.toFixed(9)];
+  });
+  return createHash('sha256').update(JSON.stringify([station.id,station.key,digest,axes])).digest('hex');
+}
 export function fitFrame(app,station,digest,controls){
-  check(controls.station===station.id&&controls.map===digest&&/^[a-f0-9]{64}$/.test(digest));
+  check(controls.station===station.id&&controls.map===digest&&controls.registration===alignmentKey(app,station,digest));
   check(controls.source==='survey_control'&&typeof controls.level==='string'&&Number.isInteger(controls.floor));
   const samples=controls.samples;
   check(Array.isArray(samples)&&samples.length>=4&&distinct(samples.map(p=>p.id)));

@@ -1,0 +1,78 @@
+{
+  "source": {
+    "../recovery_guard/model.py": "6be52e913b9ea1b4ce59f325071fb2c17ed5cb7a3081ffe22b6a14b338b3e6ca",
+    "../recovery_guard/run.py": "f25c2d9fd09caa8623d5b3df7b2c91bf763209b5d3fb52957db7e925d8100843",
+    "../recovery_guard/PLAN.md": "e0dbc65f47b868632bf1e504309a0cc78ebccd1c055677cbcd55d8e35cb88e84",
+    "../recovery_guard/__init__.py": "fb03473cd3a9c3ca4d62f3283520b9f207cdf7d034383546f9837b6e8fd906ea",
+    "study.py": "48d41070f0af1551b92e79041dcc0dc6faff6dab61c3176dc5e6fa615bbc5f4c",
+    "aggregate.json": "2e6d8e01316f8e2b6683a975b8d19f6bb9dca21c4c2b21e65394643d28bb5874",
+    "coefficients.json": "9563865f276ca82aaac47299e757fc469cb37171de33d716e377639a615a7ce5",
+    "response.py": "c77a478799996567b59d93cfb6e0ac13cf096bbc2fc20dbf3b634aa04addde7c",
+    "replay.py": "201c9e963a229cad79f0d8eca05bfee2759e3136cf5138d178c0c7755f4e188d",
+    "controller.py": "b462494e0082f2890ec0d12b886b5a6ad3825a09c06d23e8dc093cd88e6ee078",
+    "align.py": "0006a2f532fa534826220353d468d4c4d9e59e81c8fda8f0cb8008d593741f82",
+    "../route_transfer/online.py": "f65c851bf83933da702de2f5f018985ca8b2fb118c52c426145f5bf02dae7356",
+    "../route_transfer/site17.py": "5dd9f69612cb09cd57acd6c371447925861adb74485cb6143415ba001f6878d5",
+    "../route_transfer/evaluate.py": "127da2172b139b71baefe97336972128e7e99c657ec0132876618ea18ed1a5ea",
+    "../tracking/filter.py": "6a119ea48ec5f3979ea011bcd6cc4c785adbc17c82dafef8bf48093ee09e9bca",
+    "../tracking/evaluate.py": "0e4d599bcac5b8396f377098c5946921a82ced1992c0300feb52f66f4fa132b0",
+    "../signal_sequence/history.py": "0f9409b88bf91e9511aba9bf56b6e567853b1f9ed7b8df194f11b4cb0e149124",
+    "../deep_relock/freeze.json": "facce2f325bea8e360c34ea6f9e93e767ba2f34db5e6f11efc08cdfa1fd816c5",
+    "../floor_response/freeze.json": "afa16a696f4cbdea8472fb0b60d5f1a8996c068aa8a3491dfe87de34025b4c07"
+  },
+  "signature": "5e5fa522c7427aa695fc9768af7455bd051f7893fe8981e9726079c58c3decd5",
+  "fit": {
+    "weights": [
+      -1.4873192378,
+      1.6491523459,
+      2.9920400811,
+      -2.0539880393,
+      1.1684403236,
+      -0.4239756798,
+      0.1493875431,
+      0.0866054501,
+      0.5750365725,
+      1.351e-07,
+      0.6682464157,
+      0.2399675205,
+      0.6496474979,
+      0.3827882322
+    ],
+    "landmarks": 1551,
+    "pairs": 867975,
+    "training_loss": 0.469049
+  },
+  "counts": {
+    "floors": 10,
+    "nodes": 3149,
+    "edges": 33723,
+    "prefixes": 9,
+    "ticks": 14739
+  },
+  "activity": {
+    "diffuse": {
+      "ticks": 14739,
+      "gaps": 13,
+      "changed": 9527,
+      "direct": 137,
+      "within_two": 485,
+      "long": 537
+    },
+    "raw": {
+      "ticks": 14739,
+      "gaps": 13,
+      "changed": 10724,
+      "direct": 113,
+      "within_two": 447,
+      "long": 502
+    },
+    "adaptive": {
+      "ticks": 14739,
+      "gaps": 13,
+      "changed": 10762,
+      "direct": 125,
+      "within_two": 471,
+      "long": 523
+    }
+  }
+}

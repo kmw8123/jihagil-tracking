@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {fitFrame} from './frame.mjs';
+import {alignmentKey,fitFrame} from './frame.mjs';
 import {MapDisplay,levelCode,cellSurface} from './tracking.mjs';
 import {readFileSync} from 'node:fs';
 const model=JSON.parse(readFileSync(new URL('../temporal_vote/time.json',import.meta.url),'utf8'));
@@ -8,7 +8,7 @@ const app={geoToStation:(key,latitude,longitude)=>({x:longitude,z:latitude}),
   stationToGeo:(key,x,z)=>({latitude:z,longitude:x})};
 const st={id:'st-0205',key:'ddp'};
 const hash='a'.repeat(64);
-const controls=()=>({station:st.id,map:hash,source:'survey_control',level:'B1',floor:-1,reviewed:true,
+const controls=()=>({station:st.id,map:hash,registration:alignmentKey(app,st,hash),source:'survey_control',level:'B1',floor:-1,reviewed:true,
   samples:[[0,0],[30,0],[0,20],[30,20]].map(([x,z],j)=>({x,z,id:'p'+j,role:j===3?'check':'fit',longitude:60-z,latitude:x-8}))});
 const field=()=>({station:st.id,status:'mapped',ms:500,sensorMs:400,floor:'B1',point:[1,6,2]});
 test('held position never affects the transform and wrong bearing blocks export',()=>{
@@ -28,6 +28,9 @@ test('held position never affects the transform and wrong bearing blocks export'
 test('no cross-station, scaled diagram, unreviewed, wrong level or late display',()=>{
   const c=controls();
   assert.throws(()=>fitFrame(app,st,'b'.repeat(64),c));
+  const rotated={...app,stationToGeo:(k,x,z)=>({latitude:x,longitude:-z})};
+  assert.throws(()=>fitFrame(rotated,st,hash,c));
+  assert.throws(()=>fitFrame(app,st,hash,{...c,registration:undefined}));
   assert.throws(()=>fitFrame(app,{...st,id:'st-0222'},hash,c));
   const f=fitFrame(app,st,hash,c);
   assert.equal(f.sample({...field(),floor:'B2'},510).status,'unconfirmed');

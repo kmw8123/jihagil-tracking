@@ -21,7 +21,11 @@ const signatures=()=>({
   source:Object.fromEntries(files.map(f=>[f,readHash(here(f))])),
   app:Object.fromEntries(appFiles.map(f=>[f,f.endsWith('wasm')?hash(readFileSync(app.path(f))):readHash(app.path(f))]))})
 const pins=signatures()
-assert.equal(pins.app['src/domain/physicalWalk.ts'],'e23aa99ec3b43120d99f5968c7d85870d412a8cabc0670d3704a0992aa4cab17')
+// Original and post-Onsu label engine. Retain the strict per-station
+// comparison when replaying the historical probes on the updated engine.
+const engines=['e23aa99ec3b43120d99f5968c7d85870d412a8cabc0670d3704a0992aa4cab17',
+  'faf531cc60d742e7b4410d0a1b1d9e44c8ca64d2970c9b5cbac48c52e75e3656']
+assert(engines.includes(pins.app['src/domain/physicalWalk.ts']))
 const stations=[]
 const failed=[]
 // Observe the real replay, restoring the method before the positive control.
@@ -66,12 +70,15 @@ try{
     let {map}=world
     const routes=(await app.loadWalkRoutes(st.id)).filter(r=>r.boarding)
     const live=world.row.digest
+    // Recreate the archived display as well as its frozen walk table.
+    const scenePath=st.id==='st-0150'?app.path('artifacts/line1/dec25/seoul-original/scene.bin'):
+      app.path('public/line1-physical',st.id,'scene.bin')
     if(live!==ref.digest){
       assert.equal(st.id,'st-0150')
       const spec=readFileSync(app.path('artifacts/line1/st-0150/walk.before.json'))
       const dir=app.path('public/line1-physical',st.id)
       const bytes=readFileSync(dir+'/surface.bin')
-      const digest=hash([hash(spec),hash(readFileSync(dir+'/scene.bin')),hash(bytes)].join('/'))
+      const digest=hash([hash(spec),hash(readFileSync(scenePath)),hash(bytes)].join('/'))
       assert.equal(digest,ref.digest)
       map=new app.StationSurface(JSON.parse(spec),bytes.buffer.slice(bytes.byteOffset,bytes.byteOffset+bytes.length))
       world.map=map
@@ -82,8 +89,15 @@ try{
     const unique=[...new Set(failed.map(t=>map.nearest(t.origin)))]
     const base=()=>unique.map(i=>({origin:map.xyz(i),floor:[],faces:[]}))
     const src=base(),built=base(),differences={}
+    // The metro GLB is offset vertically in Seoul's composite atlas. These
+    // frozen origins all belong to the metro model (not AREX/GTX).
+    if(st.id==='st-0150'){
+      const dy=map.data.atlas.metroVerticalOffset
+      assert.equal(dy,18.4)
+      for(const o of src)o.origin[1]-=dy
+    }
     inspect(original(app,st.id,map.data.sha,d,differences),src)
-    inspect(scene(readFileSync(app.path('public/line1-physical',st.id,'scene.bin'))),built)
+    inspect(scene(readFileSync(scenePath)),built)
     const origins=[]
     for(const [pos,i] of unique.entries()){
       const labels=[...new Set(routes.filter(r=>map.data.routes[r.id]?.start&&map.nearest(map.data.routes[r.id].start)===i)
@@ -104,6 +118,7 @@ try{
   }
   assert.deepEqual(signatures(),pins)
   const out={...pins,stations}
+  assert.deepEqual(stations,json(here('audit.json')).stations,'Historical probe or route regression')
   if(process.argv.includes('--write'))writeFileSync(here('audit.json'),JSON.stringify(out,null,2)+'\n')
   else assert.deepEqual(out,json(here('audit.json')))
 }finally{await app.close()}

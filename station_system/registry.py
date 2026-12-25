@@ -13,7 +13,7 @@ HERE=Path(__file__).resolve().parent
 def files():
     names=['../GOAL.md','../temporal_vote/time.json','../temporal_live/live.mjs',
            '../temporal_input/stream.mjs','../station_trial/score.py','../station_trial/audit.py',
-           'registry.py','source.mjs','inventory.mjs','tracking.mjs','exercise.mjs','gangnam.mjs','run.mjs']
+           'registry.py','source.mjs','inventory.mjs','tracking.mjs','exercise.mjs','gangnam.mjs','run.mjs','frame.mjs']
     return {f:sha256((HERE/f).read_bytes().replace(b'\r\n',b'\n')).hexdigest() for f in names}
 
 
@@ -85,6 +85,9 @@ def verify(doc):
     require(doc['totals']['stations']==base['station_count'] and
             all(r['field']=='no_test' and r['joint5_pct'] is None and not r['fieldVerified'] for r in rows.values()),
             'No field measurements in a map audit')
+    require(len({r['registration'] for r in rows.values()})==len(rows) and
+            all(len(r['registration'])==64 and r['registration']!=r['digest'] for r in rows.values()),
+            'Coordinate registration version missing')
     require(all(not r['issues'] and r['xyRoundTrip']['failed']==0 and r['xyRoundTrip']['maxMm']<=10 and
                 r['replay']['reachable']==r['replay']['origins']>0 and not r['replay']['unknownFloor'] and
                 r['replay']['evaluated']>0 and r['walkable']>0 for r in rows.values()),'Station regression')

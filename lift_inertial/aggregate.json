@@ -1,0 +1,657 @@
+{
+  "seal": {
+    "source": {
+      "PLAN.md": "aab9ec1fcabed8489bfa5442d7ac0df3db50217c7f122fcf458369f198837277",
+      "__init__.py": "f64ebc21f4894713bb1e608170a0f117c64ff67d37c71800e209bd9619cea2be",
+      "signals.py": "4f163a70368cb24415721abf97f026a8acfe7e1a6dbe609645df7a54d9849e1b",
+      "model.py": "38900a9e2f9504407f5cae184c5ec5878f04d8c8129a5cf739245d3a8648f01d",
+      "run.py": "be6ba34c16b4705e8db7a575ac4fcf4a87df1e4a7bcc800801f2130dbaffe4d0",
+      "../carry_pressure/experiment.py": "473b01ff6c7301f790f9d31e27551680f7934df28641e68895fa33ad88f0e492",
+      "../vertical_modes/prepare.py": "95c9e648708d29a0f2936b514a680fb41ccf44b27d7bca1fa883642cdd20f731",
+      "../lift_link/full.json": "890e18744cc8725bbc379fc4af1bb5f79646b0f4d1349a635635d54559a1740e",
+      "../lift_link/detector.mjs": "5551bb2354ea0f670bd2608d2ea62d538c3d085480dd1ab3cc57364892f52ab2"
+    },
+    "model": "b9166e65cc91834e0fb57849b4c88807755b07a6beebea2c8c397be5ecc1df99",
+    "validation": "10e63df7948b18dc58951112cade4a5a4d28d233b0d19a90da6ce2d27a7784cc",
+    "signature": "a94bf307187ae3c8f0ba5ed52bcaa8ab97a09baddcc2a4063edf30cf69128ba3",
+    "prefix_checks": 943,
+    "candidates": 147751,
+    "bins": 314295
+  },
+  "groups": {
+    "insufficient_pressure": {
+      "stream": {
+        "totals": {
+          "elevator": 66,
+          "other": 434,
+          "false_alarm": 11,
+          "correct_direction_only": 55,
+          "opposite_at_least_once": 8,
+          "omitted": 3
+        },
+        "up": {
+          "n": 32,
+          "participants": 1,
+          "correct_direction_only": 28,
+          "opposite_at_least_once": 4,
+          "omitted": 0
+        },
+        "down": {
+          "n": 34,
+          "participants": 1,
+          "correct_direction_only": 27,
+          "opposite_at_least_once": 4,
+          "omitted": 3
+        },
+        "both": 8,
+        "other": {
+          "Downstairs": [
+            0,
+            113
+          ],
+          "LyingDown": [
+            3,
+            17
+          ],
+          "RampDown": [
+            0,
+            30
+          ],
+          "RampUp": [
+            0,
+            31
+          ],
+          "Running": [
+            0,
+            21
+          ],
+          "Sitting": [
+            2,
+            28
+          ],
+          "Standing": [
+            6,
+            29
+          ],
+          "Upstairs": [
+            0,
+            114
+          ],
+          "Walking": [
+            0,
+            51
+          ]
+        },
+        "detected": {
+          "n": 66,
+          "gain": 55,
+          "lost": 0,
+          "people": 1,
+          "delta_pp": 83.3333,
+          "interval_pp": [
+            83.3333,
+            83.3333
+          ]
+        },
+        "opposite": {
+          "n": 66,
+          "gain": 8,
+          "lost": 0,
+          "people": 1,
+          "delta_pp": 12.1212,
+          "interval_pp": [
+            12.1212,
+            12.1212
+          ]
+        },
+        "alarms": {
+          "n": 434,
+          "gain": 11,
+          "lost": 0,
+          "people": 11,
+          "delta_pp": 2.5346,
+          "interval_pp": [
+            0.8696,
+            5.0209
+          ]
+        }
+      },
+      "whole_activity": {
+        "totals": {
+          "elevator": 66,
+          "other": 434,
+          "false_alarm": 30,
+          "correct_direction_only": 65,
+          "opposite_at_least_once": 0,
+          "omitted": 1
+        },
+        "up": {
+          "n": 32,
+          "participants": 1,
+          "correct_direction_only": 32,
+          "opposite_at_least_once": 0,
+          "omitted": 0
+        },
+        "down": {
+          "n": 34,
+          "participants": 1,
+          "correct_direction_only": 33,
+          "opposite_at_least_once": 0,
+          "omitted": 1
+        },
+        "both": 0,
+        "other": {
+          "Downstairs": [
+            0,
+            113
+          ],
+          "LyingDown": [
+            6,
+            17
+          ],
+          "RampDown": [
+            0,
+            30
+          ],
+          "RampUp": [
+            0,
+            31
+          ],
+          "Running": [
+            0,
+            21
+          ],
+          "Sitting": [
+            10,
+            28
+          ],
+          "Standing": [
+            14,
+            29
+          ],
+          "Upstairs": [
+            0,
+            114
+          ],
+          "Walking": [
+            0,
+            51
+          ]
+        },
+        "detected": {
+          "n": 66,
+          "gain": 65,
+          "lost": 0,
+          "people": 1,
+          "delta_pp": 98.4848,
+          "interval_pp": [
+            98.4848,
+            98.4848
+          ]
+        },
+        "opposite": {
+          "n": 66,
+          "gain": 0,
+          "lost": 0,
+          "people": 1,
+          "delta_pp": 0.0,
+          "interval_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "alarms": {
+          "n": 434,
+          "gain": 30,
+          "lost": 0,
+          "people": 11,
+          "delta_pp": 6.9124,
+          "interval_pp": [
+            4.2251,
+            11.6567
+          ]
+        }
+      },
+      "prior": {
+        "other": 434,
+        "false_alarm": 0,
+        "elevator": 66,
+        "correct_direction_only": 0,
+        "opposite_at_least_once": 0,
+        "omitted": 66
+      },
+      "unfiltered": {
+        "other": 434,
+        "false_alarm": 27,
+        "elevator": 66,
+        "correct_direction_only": 13,
+        "opposite_at_least_once": 51,
+        "omitted": 2
+      },
+      "people": 11
+    },
+    "with_pressure": {
+      "stream": {
+        "totals": {
+          "elevator": 59,
+          "other": 384,
+          "false_alarm": 1,
+          "correct_direction_only": 28,
+          "opposite_at_least_once": 29,
+          "omitted": 2
+        },
+        "up": {
+          "n": 29,
+          "participants": 3,
+          "correct_direction_only": 14,
+          "opposite_at_least_once": 14,
+          "omitted": 1
+        },
+        "down": {
+          "n": 30,
+          "participants": 3,
+          "correct_direction_only": 14,
+          "opposite_at_least_once": 15,
+          "omitted": 1
+        },
+        "both": 29,
+        "other": {
+          "Downstairs": [
+            0,
+            48
+          ],
+          "LyingDown": [
+            0,
+            4
+          ],
+          "RampDown": [
+            0,
+            16
+          ],
+          "RampUp": [
+            0,
+            17
+          ],
+          "Running": [
+            0,
+            20
+          ],
+          "Sitting": [
+            1,
+            20
+          ],
+          "Standing": [
+            0,
+            15
+          ],
+          "Upstairs": [
+            0,
+            46
+          ],
+          "Walking": [
+            0,
+            198
+          ]
+        },
+        "detected": {
+          "n": 59,
+          "gain": 28,
+          "lost": 0,
+          "people": 3,
+          "delta_pp": 47.4576,
+          "interval_pp": [
+            0.0,
+            100.0
+          ]
+        },
+        "opposite": {
+          "n": 59,
+          "gain": 29,
+          "lost": 0,
+          "people": 3,
+          "delta_pp": 49.1525,
+          "interval_pp": [
+            0.0,
+            100.0
+          ]
+        },
+        "alarms": {
+          "n": 384,
+          "gain": 1,
+          "lost": 0,
+          "people": 17,
+          "delta_pp": 0.2604,
+          "interval_pp": [
+            0.0,
+            1.2098
+          ]
+        }
+      },
+      "whole_activity": {
+        "totals": {
+          "elevator": 59,
+          "other": 384,
+          "false_alarm": 16,
+          "correct_direction_only": 49,
+          "opposite_at_least_once": 9,
+          "omitted": 1
+        },
+        "up": {
+          "n": 29,
+          "participants": 3,
+          "correct_direction_only": 24,
+          "opposite_at_least_once": 5,
+          "omitted": 0
+        },
+        "down": {
+          "n": 30,
+          "participants": 3,
+          "correct_direction_only": 25,
+          "opposite_at_least_once": 4,
+          "omitted": 1
+        },
+        "both": 0,
+        "other": {
+          "Downstairs": [
+            0,
+            48
+          ],
+          "LyingDown": [
+            1,
+            4
+          ],
+          "RampDown": [
+            0,
+            16
+          ],
+          "RampUp": [
+            0,
+            17
+          ],
+          "Running": [
+            0,
+            20
+          ],
+          "Sitting": [
+            4,
+            20
+          ],
+          "Standing": [
+            5,
+            15
+          ],
+          "Upstairs": [
+            0,
+            46
+          ],
+          "Walking": [
+            6,
+            198
+          ]
+        },
+        "detected": {
+          "n": 59,
+          "gain": 49,
+          "lost": 0,
+          "people": 3,
+          "delta_pp": 83.0508,
+          "interval_pp": [
+            68.9655,
+            100.0
+          ]
+        },
+        "opposite": {
+          "n": 59,
+          "gain": 9,
+          "lost": 0,
+          "people": 3,
+          "delta_pp": 15.2542,
+          "interval_pp": [
+            0.0,
+            31.0345
+          ]
+        },
+        "alarms": {
+          "n": 384,
+          "gain": 16,
+          "lost": 0,
+          "people": 17,
+          "delta_pp": 4.1667,
+          "interval_pp": [
+            1.0415,
+            10.685
+          ]
+        }
+      },
+      "prior": {
+        "other": 384,
+        "false_alarm": 1,
+        "elevator": 59,
+        "correct_direction_only": 58,
+        "opposite_at_least_once": 0,
+        "omitted": 1
+      },
+      "unfiltered": {
+        "other": 384,
+        "false_alarm": 34,
+        "elevator": 59,
+        "correct_direction_only": 32,
+        "opposite_at_least_once": 26,
+        "omitted": 1
+      },
+      "people": 17
+    },
+    "all": {
+      "stream": {
+        "totals": {
+          "elevator": 125,
+          "other": 818,
+          "false_alarm": 12,
+          "correct_direction_only": 83,
+          "opposite_at_least_once": 37,
+          "omitted": 5
+        },
+        "up": {
+          "n": 61,
+          "participants": 3,
+          "correct_direction_only": 42,
+          "opposite_at_least_once": 18,
+          "omitted": 1
+        },
+        "down": {
+          "n": 64,
+          "participants": 3,
+          "correct_direction_only": 41,
+          "opposite_at_least_once": 19,
+          "omitted": 4
+        },
+        "both": 37,
+        "other": {
+          "Downstairs": [
+            0,
+            161
+          ],
+          "LyingDown": [
+            3,
+            21
+          ],
+          "RampDown": [
+            0,
+            46
+          ],
+          "RampUp": [
+            0,
+            48
+          ],
+          "Running": [
+            0,
+            41
+          ],
+          "Sitting": [
+            3,
+            48
+          ],
+          "Standing": [
+            6,
+            44
+          ],
+          "Upstairs": [
+            0,
+            160
+          ],
+          "Walking": [
+            0,
+            249
+          ]
+        },
+        "detected": {
+          "n": 125,
+          "gain": 83,
+          "lost": 0,
+          "people": 3,
+          "delta_pp": 66.4,
+          "interval_pp": [
+            57.8947,
+            100.0
+          ]
+        },
+        "opposite": {
+          "n": 125,
+          "gain": 37,
+          "lost": 0,
+          "people": 3,
+          "delta_pp": 29.6,
+          "interval_pp": [
+            0.0,
+            38.9474
+          ]
+        },
+        "alarms": {
+          "n": 818,
+          "gain": 12,
+          "lost": 0,
+          "people": 21,
+          "delta_pp": 1.467,
+          "interval_pp": [
+            0.3795,
+            3.2456
+          ]
+        }
+      },
+      "whole_activity": {
+        "totals": {
+          "elevator": 125,
+          "other": 818,
+          "false_alarm": 46,
+          "correct_direction_only": 114,
+          "opposite_at_least_once": 9,
+          "omitted": 2
+        },
+        "up": {
+          "n": 61,
+          "participants": 3,
+          "correct_direction_only": 56,
+          "opposite_at_least_once": 5,
+          "omitted": 0
+        },
+        "down": {
+          "n": 64,
+          "participants": 3,
+          "correct_direction_only": 58,
+          "opposite_at_least_once": 4,
+          "omitted": 2
+        },
+        "both": 0,
+        "other": {
+          "Downstairs": [
+            0,
+            161
+          ],
+          "LyingDown": [
+            7,
+            21
+          ],
+          "RampDown": [
+            0,
+            46
+          ],
+          "RampUp": [
+            0,
+            48
+          ],
+          "Running": [
+            0,
+            41
+          ],
+          "Sitting": [
+            14,
+            48
+          ],
+          "Standing": [
+            19,
+            44
+          ],
+          "Upstairs": [
+            0,
+            160
+          ],
+          "Walking": [
+            6,
+            249
+          ]
+        },
+        "detected": {
+          "n": 125,
+          "gain": 114,
+          "lost": 0,
+          "people": 3,
+          "delta_pp": 91.2,
+          "interval_pp": [
+            89.4737,
+            100.0
+          ]
+        },
+        "opposite": {
+          "n": 125,
+          "gain": 9,
+          "lost": 0,
+          "people": 3,
+          "delta_pp": 7.2,
+          "interval_pp": [
+            0.0,
+            9.4737
+          ]
+        },
+        "alarms": {
+          "n": 818,
+          "gain": 46,
+          "lost": 0,
+          "people": 21,
+          "delta_pp": 5.6235,
+          "interval_pp": [
+            3.2758,
+            10.1267
+          ]
+        }
+      },
+      "prior": {
+        "other": 818,
+        "false_alarm": 1,
+        "elevator": 125,
+        "correct_direction_only": 58,
+        "opposite_at_least_once": 0,
+        "omitted": 67
+      },
+      "unfiltered": {
+        "other": 818,
+        "false_alarm": 61,
+        "elevator": 125,
+        "correct_direction_only": 45,
+        "opposite_at_least_once": 77,
+        "omitted": 3
+      },
+      "people": 21
+    }
+  },
+  "station_accuracy": false
+}

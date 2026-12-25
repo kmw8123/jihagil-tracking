@@ -21,6 +21,12 @@ class StepFreeTest(unittest.TestCase):
                          {'st-0150': 3, 'st-1821': 20})
         self.assertEqual(len({r['route'] for r in confirmed}), 23)
         self.assertEqual(sum(r.get('replay', False) for r in rows), 13)
+        # Moving the normal origin to the foot of the external stairs removed
+        # the artificial indoor shortcut. Keep these six cases outstanding.
+        door = [r for r in rows if r['station']=='st-1005' and r['exit']=='7']
+        self.assertEqual(len(door), 6)
+        self.assertTrue(all(r['reason']=='entry' and not r['outside'] and
+                            'route' not in r and not r['replay'] for r in door))
         for r in rows:
             if r.get('replay'):
                 self.assertEqual(r['reason'], 'potential')
