@@ -1,0 +1,1609 @@
+{
+  "extra": true,
+  "inputs": {
+    "windows.mjs": "e91b2fda1212926b9d23ffd44fb12f4fb9dc1bd8beaf3349ff6b139d8ccea6c9",
+    "extract.mjs": "2753ae2370bf6b551e2b2aa77e0ce10bf57b960f5a7c5a2ae9d2efc470c67d96",
+    "adapter.mjs": "982d14cadc5f81a7c5507f843550b04aa2412d76554ead285b7a77d87fd31394",
+    "replay.mjs": "dfbc3bc39aaa144f55d51bf4fd7ee046308bdef67da3192ca87b384ab20826fb",
+    "../station_system/tracking.mjs": "08213bda9c361ef1e7befc3317579be1ce4277281cab6b49d18b9749f4c7f1b6",
+    "../station_system/source.mjs": "a1cc065ac99aa3cb023638e303abc24341474f4914ba7abf70a2da264a4b6afa",
+    "../temporal_input/stream.mjs": "1248c83d3eb7dcaec877a5479fcaca41bb07f334c2b17866dd1582a6d469c4a7",
+    "../temporal_live/live.mjs": "5d890525e555825adfa1a9c67fe970b28da34265184240b4cd1636ba9cac9063",
+    "../temporal_vote/time.json": "fd1527c6191632cd0f0c1574f938e020ed0d26f9ae573e35072a3866572db66c",
+    "extra.mjs": "6b300621531fa06bcde217478d857f4bde64c3b4de8f477cd447b05dad3cfe44",
+    "walking.mjs": "273b735054d821e91741959aa4519eca3328abc6a1574d91a402a31910af20a0",
+    "audit.mjs": "102788b1d3a30762e3481e295d4dda39d0428c239746fe1862a194c44d881f47",
+    "report.json": "39760be8f453275cd99d003bb028f073822c7adfc39d71cc0417f856045ab196",
+    "../lift_map/adapter.mjs": "6a698cea0615fd9b92e7b4e25d99ff0aef05be9b9ef90305fbd05d694bdf3aa9",
+    "../lift_link/bridge.mjs": "3d81021cb5188f2199163072eeec5528a02607811cc833a7b06a299c225f38b8",
+    "../lift_map/aligned.mjs": "13f390cf856bc3b91a8b2c6949acc50bfbf646f174fb63c3581977887d79cfec"
+  },
+  "engine": "c0b88bfc50f1cb270b71f9ddd3bf967b780d843e373817d8a83d219fe5fba77f",
+  "counts": {
+    "total": 256,
+    "noVisibleChange": 2,
+    "multiple": 160,
+    "endsOnStartLevel": 67,
+    "collapsed": 62
+  },
+  "cases": {
+    "onTime": {
+      "n": 256,
+      "ticks": 4565,
+      "old": 67,
+      "trial": 229,
+      "assists": 398,
+      "fixed": 162,
+      "lost": 0,
+      "oldWrong": 0,
+      "wrong": 0,
+      "oldPending": 2078,
+      "pending": 595,
+      "old3": 2487,
+      "trial3": 3970,
+      "old5": 2487,
+      "trial5": 3970,
+      "bank": 0,
+      "floor": 14,
+      "space": 13
+    },
+    "early1": {
+      "n": 256,
+      "ticks": 4565,
+      "old": 75,
+      "trial": 216,
+      "assists": 862,
+      "fixed": 142,
+      "lost": 1,
+      "oldWrong": 66,
+      "wrong": 6,
+      "oldPending": 2474,
+      "pending": 1415,
+      "old3": 2024,
+      "trial3": 3144,
+      "old5": 2025,
+      "trial5": 3144,
+      "bank": 0,
+      "floor": 27,
+      "space": 28
+    },
+    "early2": {
+      "n": 256,
+      "ticks": 4565,
+      "old": 84,
+      "trial": 177,
+      "assists": 909,
+      "fixed": 94,
+      "lost": 1,
+      "oldWrong": 38,
+      "wrong": 17,
+      "oldPending": 2860,
+      "pending": 2193,
+      "old3": 1667,
+      "trial3": 2355,
+      "old5": 1667,
+      "trial5": 2355,
+      "bank": 0,
+      "floor": 64,
+      "space": 65
+    },
+    "late2": {
+      "n": 256,
+      "ticks": 4565,
+      "old": 189,
+      "trial": 190,
+      "assists": 79,
+      "fixed": 1,
+      "lost": 0,
+      "oldWrong": 10,
+      "wrong": 8,
+      "oldPending": 1371,
+      "pending": 1367,
+      "old3": 3184,
+      "trial3": 3190,
+      "old5": 3184,
+      "trial5": 3190,
+      "bank": 0,
+      "floor": 5,
+      "space": 7
+    },
+    "wrong": {
+      "n": 256,
+      "ticks": 4565,
+      "old": 65,
+      "trial": 151,
+      "assists": 289,
+      "fixed": 86,
+      "lost": 0,
+      "oldWrong": 0,
+      "wrong": 0,
+      "oldPending": 2921,
+      "pending": 2385,
+      "old3": 1627,
+      "trial3": 2177,
+      "old5": 1644,
+      "trial5": 2180,
+      "bank": 0,
+      "floor": 92,
+      "space": 91
+    },
+    "gap": {
+      "n": 256,
+      "ticks": 4565,
+      "old": 73,
+      "trial": 143,
+      "assists": 736,
+      "fixed": 72,
+      "lost": 2,
+      "oldWrong": 76,
+      "wrong": 51,
+      "oldPending": 3034,
+      "pending": 2654,
+      "old3": 1455,
+      "trial3": 1860,
+      "old5": 1455,
+      "trial5": 1860,
+      "bank": 0,
+      "floor": 85,
+      "space": 95
+    }
+  },
+  "kinds": {
+    "nearby": {
+      "onTime": {
+        "n": 195,
+        "ticks": 3692,
+        "old": 65,
+        "trial": 170,
+        "assists": 337,
+        "fixed": 105,
+        "lost": 0,
+        "oldWrong": 0,
+        "wrong": 0,
+        "oldPending": 1482,
+        "pending": 512,
+        "old3": 2210,
+        "trial3": 3180,
+        "old5": 2210,
+        "trial5": 3180,
+        "bank": 0,
+        "floor": 12,
+        "space": 11
+      },
+      "early1": {
+        "n": 195,
+        "ticks": 3692,
+        "old": 73,
+        "trial": 163,
+        "assists": 707,
+        "fixed": 91,
+        "lost": 1,
+        "oldWrong": 66,
+        "wrong": 6,
+        "oldPending": 1757,
+        "pending": 1151,
+        "old3": 1868,
+        "trial3": 2535,
+        "old5": 1869,
+        "trial5": 2535,
+        "bank": 0,
+        "floor": 19,
+        "space": 20
+      },
+      "early2": {
+        "n": 195,
+        "ticks": 3692,
+        "old": 82,
+        "trial": 157,
+        "assists": 825,
+        "fixed": 76,
+        "lost": 1,
+        "oldWrong": 38,
+        "wrong": 17,
+        "oldPending": 2057,
+        "pending": 1518,
+        "old3": 1597,
+        "trial3": 2157,
+        "old5": 1597,
+        "trial5": 2157,
+        "bank": 0,
+        "floor": 23,
+        "space": 24
+      },
+      "late2": {
+        "n": 195,
+        "ticks": 3692,
+        "old": 134,
+        "trial": 135,
+        "assists": 77,
+        "fixed": 1,
+        "lost": 0,
+        "oldWrong": 10,
+        "wrong": 8,
+        "oldPending": 1133,
+        "pending": 1129,
+        "old3": 2549,
+        "trial3": 2555,
+        "old5": 2549,
+        "trial5": 2555,
+        "bank": 0,
+        "floor": 5,
+        "space": 7
+      },
+      "wrong": {
+        "n": 195,
+        "ticks": 3692,
+        "old": 63,
+        "trial": 136,
+        "assists": 255,
+        "fixed": 73,
+        "lost": 0,
+        "oldWrong": 0,
+        "wrong": 0,
+        "oldPending": 2113,
+        "pending": 1674,
+        "old3": 1562,
+        "trial3": 2015,
+        "old5": 1579,
+        "trial5": 2018,
+        "bank": 0,
+        "floor": 46,
+        "space": 45
+      },
+      "gap": {
+        "n": 195,
+        "ticks": 3692,
+        "old": 71,
+        "trial": 130,
+        "assists": 678,
+        "fixed": 61,
+        "lost": 2,
+        "oldWrong": 76,
+        "wrong": 51,
+        "oldPending": 2223,
+        "pending": 1937,
+        "old3": 1393,
+        "trial3": 1704,
+        "old5": 1393,
+        "trial5": 1704,
+        "bank": 0,
+        "floor": 41,
+        "space": 51
+      }
+    },
+    "short": {
+      "onTime": {
+        "n": 61,
+        "ticks": 873,
+        "old": 2,
+        "trial": 59,
+        "assists": 61,
+        "fixed": 57,
+        "lost": 0,
+        "oldWrong": 0,
+        "wrong": 0,
+        "oldPending": 596,
+        "pending": 83,
+        "old3": 277,
+        "trial3": 790,
+        "old5": 277,
+        "trial5": 790,
+        "bank": 0,
+        "floor": 2,
+        "space": 2
+      },
+      "early1": {
+        "n": 61,
+        "ticks": 873,
+        "old": 2,
+        "trial": 53,
+        "assists": 155,
+        "fixed": 51,
+        "lost": 0,
+        "oldWrong": 0,
+        "wrong": 0,
+        "oldPending": 717,
+        "pending": 264,
+        "old3": 156,
+        "trial3": 609,
+        "old5": 156,
+        "trial5": 609,
+        "bank": 0,
+        "floor": 8,
+        "space": 8
+      },
+      "early2": {
+        "n": 61,
+        "ticks": 873,
+        "old": 2,
+        "trial": 20,
+        "assists": 84,
+        "fixed": 18,
+        "lost": 0,
+        "oldWrong": 0,
+        "wrong": 0,
+        "oldPending": 803,
+        "pending": 675,
+        "old3": 70,
+        "trial3": 198,
+        "old5": 70,
+        "trial5": 198,
+        "bank": 0,
+        "floor": 41,
+        "space": 41
+      },
+      "late2": {
+        "n": 61,
+        "ticks": 873,
+        "old": 55,
+        "trial": 55,
+        "assists": 2,
+        "fixed": 0,
+        "lost": 0,
+        "oldWrong": 0,
+        "wrong": 0,
+        "oldPending": 238,
+        "pending": 238,
+        "old3": 635,
+        "trial3": 635,
+        "old5": 635,
+        "trial5": 635,
+        "bank": 0,
+        "floor": 0,
+        "space": 0
+      },
+      "wrong": {
+        "n": 61,
+        "ticks": 873,
+        "old": 2,
+        "trial": 15,
+        "assists": 34,
+        "fixed": 13,
+        "lost": 0,
+        "oldWrong": 0,
+        "wrong": 0,
+        "oldPending": 808,
+        "pending": 711,
+        "old3": 65,
+        "trial3": 162,
+        "old5": 65,
+        "trial5": 162,
+        "bank": 0,
+        "floor": 46,
+        "space": 46
+      },
+      "gap": {
+        "n": 61,
+        "ticks": 873,
+        "old": 2,
+        "trial": 13,
+        "assists": 58,
+        "fixed": 11,
+        "lost": 0,
+        "oldWrong": 0,
+        "wrong": 0,
+        "oldPending": 811,
+        "pending": 717,
+        "old3": 62,
+        "trial3": 156,
+        "old5": 62,
+        "trial5": 156,
+        "bank": 0,
+        "floor": 44,
+        "space": 44
+      }
+    }
+  },
+  "stations": [
+    {
+      "id": "st-1801",
+      "count": 3,
+      "source": "a7a32a70c7a796b51ab37ff17702091b9409efbb2647862c94d52a479467ba08",
+      "cases": {
+        "onTime": [
+          2,
+          3,
+          1,
+          0,
+          0,
+          5
+        ],
+        "early1": [
+          0,
+          3,
+          3,
+          0,
+          0,
+          11
+        ],
+        "early2": [
+          0,
+          3,
+          3,
+          0,
+          0,
+          15
+        ],
+        "late2": [
+          3,
+          3,
+          0,
+          0,
+          0,
+          12
+        ],
+        "wrong": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          35
+        ],
+        "gap": [
+          0,
+          3,
+          3,
+          0,
+          0,
+          22
+        ]
+      }
+    },
+    {
+      "id": "st-1004",
+      "count": 11,
+      "source": "886dd616851ddd3e1ea79b441c73bfa6f5f7b8e0b0a2a14bd305aaf53e83f1bd",
+      "cases": {
+        "onTime": [
+          3,
+          10,
+          7,
+          0,
+          0,
+          26
+        ],
+        "early1": [
+          0,
+          9,
+          9,
+          0,
+          0,
+          60
+        ],
+        "early2": [
+          1,
+          9,
+          8,
+          0,
+          0,
+          83
+        ],
+        "late2": [
+          10,
+          10,
+          0,
+          0,
+          0,
+          55
+        ],
+        "wrong": [
+          1,
+          4,
+          3,
+          0,
+          0,
+          130
+        ],
+        "gap": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          156
+        ]
+      }
+    },
+    {
+      "id": "st-1005",
+      "count": 22,
+      "source": "5c38e205088b52cbd0f22ec8b542b798c2c924360ea539ce3d7cdd0538f5bc9f",
+      "cases": {
+        "onTime": [
+          0,
+          22,
+          22,
+          0,
+          0,
+          32
+        ],
+        "early1": [
+          6,
+          20,
+          14,
+          0,
+          2,
+          82
+        ],
+        "early2": [
+          0,
+          18,
+          18,
+          0,
+          4,
+          137
+        ],
+        "late2": [
+          16,
+          16,
+          0,
+          0,
+          0,
+          88
+        ],
+        "wrong": [
+          2,
+          12,
+          10,
+          0,
+          0,
+          179
+        ],
+        "gap": [
+          0,
+          4,
+          4,
+          0,
+          0,
+          245
+        ]
+      }
+    },
+    {
+      "id": "st-1714",
+      "count": 3,
+      "source": "6650e5a6aad1aa9237347536f3369ee5543b3f8ceb0cdd191aa1378293237267",
+      "cases": {
+        "onTime": [
+          0,
+          3,
+          3,
+          0,
+          0,
+          9
+        ],
+        "early1": [
+          1,
+          3,
+          2,
+          0,
+          0,
+          24
+        ],
+        "early2": [
+          3,
+          3,
+          0,
+          0,
+          2,
+          24
+        ],
+        "late2": [
+          2,
+          2,
+          0,
+          0,
+          0,
+          28
+        ],
+        "wrong": [
+          1,
+          2,
+          1,
+          0,
+          0,
+          33
+        ],
+        "gap": [
+          2,
+          2,
+          0,
+          0,
+          4,
+          34
+        ]
+      }
+    },
+    {
+      "id": "st-0155",
+      "count": 26,
+      "source": "5464a47385678cca43f70efdb3c1afb55c06b174c496181fae518cc57312c67f",
+      "cases": {
+        "onTime": [
+          4,
+          22,
+          18,
+          0,
+          0,
+          116
+        ],
+        "early1": [
+          4,
+          20,
+          16,
+          0,
+          0,
+          220
+        ],
+        "early2": [
+          4,
+          18,
+          14,
+          0,
+          4,
+          278
+        ],
+        "late2": [
+          12,
+          12,
+          0,
+          0,
+          0,
+          202
+        ],
+        "wrong": [
+          4,
+          22,
+          18,
+          0,
+          0,
+          216
+        ],
+        "gap": [
+          4,
+          18,
+          14,
+          0,
+          10,
+          300
+        ]
+      }
+    },
+    {
+      "id": "st-0159",
+      "count": 11,
+      "source": "f74c4658be935adb0a05b9cb4c6c95808d293a5fe2e4755e93c01ad25484218a",
+      "cases": {
+        "onTime": [
+          5,
+          9,
+          4,
+          0,
+          0,
+          40
+        ],
+        "early1": [
+          8,
+          9,
+          2,
+          1,
+          0,
+          79
+        ],
+        "early2": [
+          9,
+          8,
+          0,
+          1,
+          3,
+          113
+        ],
+        "late2": [
+          6,
+          6,
+          0,
+          0,
+          4,
+          82
+        ],
+        "wrong": [
+          5,
+          8,
+          3,
+          0,
+          0,
+          91
+        ],
+        "gap": [
+          9,
+          8,
+          0,
+          1,
+          4,
+          119
+        ]
+      }
+    },
+    {
+      "id": "st-1808",
+      "count": 2,
+      "source": "0b433a40aa37ed3fcc3f820b334ff6ddf54930676a39f3f6d03289c4cb4e56f7",
+      "cases": {
+        "onTime": [
+          0,
+          2,
+          2,
+          0,
+          0,
+          2
+        ],
+        "early1": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          26
+        ],
+        "early2": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          26
+        ],
+        "late2": [
+          2,
+          2,
+          0,
+          0,
+          0,
+          8
+        ],
+        "wrong": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          26
+        ],
+        "gap": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          26
+        ]
+      }
+    },
+    {
+      "id": "st-1901",
+      "count": 6,
+      "source": "06ee7fafe412939bfc36d8bf36f133d67bb6ee06462556c866840f80f34d2df9",
+      "cases": {
+        "onTime": [
+          6,
+          6,
+          0,
+          0,
+          0,
+          9
+        ],
+        "early1": [
+          6,
+          6,
+          0,
+          0,
+          0,
+          26
+        ],
+        "early2": [
+          6,
+          6,
+          0,
+          0,
+          0,
+          38
+        ],
+        "late2": [
+          6,
+          6,
+          0,
+          0,
+          0,
+          34
+        ],
+        "wrong": [
+          4,
+          6,
+          2,
+          0,
+          0,
+          40
+        ],
+        "gap": [
+          6,
+          6,
+          0,
+          0,
+          1,
+          43
+        ]
+      }
+    },
+    {
+      "id": "st-0150",
+      "count": 50,
+      "source": "70a52fd0e83368c60605e97cc649341fea36dca0558a8df28343524e4893fa6d",
+      "cases": {
+        "onTime": [
+          34,
+          43,
+          9,
+          0,
+          0,
+          102
+        ],
+        "early1": [
+          34,
+          42,
+          8,
+          0,
+          0,
+          278
+        ],
+        "early2": [
+          38,
+          40,
+          2,
+          0,
+          0,
+          365
+        ],
+        "late2": [
+          39,
+          40,
+          1,
+          0,
+          0,
+          306
+        ],
+        "wrong": [
+          35,
+          40,
+          5,
+          0,
+          0,
+          366
+        ],
+        "gap": [
+          38,
+          39,
+          1,
+          0,
+          14,
+          402
+        ]
+      }
+    },
+    {
+      "id": "st-1711",
+      "count": 1,
+      "source": "e4f5c20ad4d706ccba1772620609146a40eea5609db2142ab9a896d7ff927d48",
+      "cases": {
+        "onTime": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          2
+        ],
+        "early1": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          6
+        ],
+        "early2": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          10
+        ],
+        "late2": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          6
+        ],
+        "wrong": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          9
+        ],
+        "gap": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          12
+        ]
+      }
+    },
+    {
+      "id": "st-0151",
+      "count": 6,
+      "source": "e1c776f111c396731f8ff6b3b311aee9af137e038cc9d11f1d000f20b0717b30",
+      "cases": {
+        "onTime": [
+          4,
+          6,
+          2,
+          0,
+          0,
+          6
+        ],
+        "early1": [
+          4,
+          6,
+          2,
+          0,
+          0,
+          14
+        ],
+        "early2": [
+          4,
+          5,
+          1,
+          0,
+          0,
+          26
+        ],
+        "late2": [
+          6,
+          6,
+          0,
+          0,
+          0,
+          16
+        ],
+        "wrong": [
+          4,
+          5,
+          1,
+          0,
+          0,
+          37
+        ],
+        "gap": [
+          4,
+          5,
+          1,
+          0,
+          0,
+          34
+        ]
+      }
+    },
+    {
+      "id": "st-1032",
+      "count": 7,
+      "source": "16faeb27fa91f37aae1abdfebf1a657437cc3671dd1a71adcaec167a77cb2b76",
+      "cases": {
+        "onTime": [
+          4,
+          6,
+          2,
+          0,
+          0,
+          20
+        ],
+        "early1": [
+          4,
+          5,
+          1,
+          0,
+          0,
+          44
+        ],
+        "early2": [
+          4,
+          5,
+          1,
+          0,
+          0,
+          52
+        ],
+        "late2": [
+          7,
+          7,
+          0,
+          0,
+          0,
+          30
+        ],
+        "wrong": [
+          4,
+          5,
+          1,
+          0,
+          0,
+          60
+        ],
+        "gap": [
+          4,
+          5,
+          1,
+          0,
+          2,
+          60
+        ]
+      }
+    },
+    {
+      "id": "st-1007",
+      "count": 1,
+      "source": "548789fa8e1f2e8350b05a8aaa65e2fb4e8b13eb0578e7439fe67b403c89d7e0",
+      "cases": {
+        "onTime": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "early1": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          3
+        ],
+        "early2": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          15
+        ],
+        "late2": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          4
+        ],
+        "wrong": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          15
+        ],
+        "gap": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          15
+        ]
+      }
+    },
+    {
+      "id": "st-0156",
+      "count": 35,
+      "source": "e5d509f7c6b9a82c885d0d4f336c13992f129013d5a5cfd1daa5c6830dadde47",
+      "cases": {
+        "onTime": [
+          5,
+          26,
+          21,
+          0,
+          0,
+          84
+        ],
+        "early1": [
+          5,
+          24,
+          19,
+          0,
+          4,
+          186
+        ],
+        "early2": [
+          5,
+          16,
+          11,
+          0,
+          4,
+          313
+        ],
+        "late2": [
+          23,
+          23,
+          0,
+          0,
+          4,
+          146
+        ],
+        "wrong": [
+          5,
+          12,
+          7,
+          0,
+          0,
+          349
+        ],
+        "gap": [
+          5,
+          12,
+          7,
+          0,
+          9,
+          382
+        ]
+      }
+    },
+    {
+      "id": "st-1006",
+      "count": 1,
+      "source": "ba523086f5392fbd9ef9f6e3f279bf54e20adb3f4165f7d787fc27408d0c5449",
+      "cases": {
+        "onTime": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "early1": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          3
+        ],
+        "early2": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          15
+        ],
+        "late2": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          4
+        ],
+        "wrong": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          15
+        ],
+        "gap": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          15
+        ]
+      }
+    },
+    {
+      "id": "st-1821",
+      "count": 4,
+      "source": "37ed9bac91ab641cbcae5cacb2a218b0e114172276687a7d5b81a4a7a8921c0a",
+      "cases": {
+        "onTime": [
+          0,
+          4,
+          4,
+          0,
+          0,
+          4
+        ],
+        "early1": [
+          0,
+          3,
+          3,
+          0,
+          0,
+          22
+        ],
+        "early2": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          56
+        ],
+        "late2": [
+          4,
+          4,
+          0,
+          0,
+          0,
+          16
+        ],
+        "wrong": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          56
+        ],
+        "gap": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          56
+        ]
+      }
+    },
+    {
+      "id": "st-1906",
+      "count": 4,
+      "source": "138c7eb1f47c68a10e4bf8dea47a55c1565296da6556f0b40ae419de2945bcef",
+      "cases": {
+        "onTime": [
+          0,
+          4,
+          4,
+          0,
+          0,
+          8
+        ],
+        "early1": [
+          0,
+          4,
+          4,
+          0,
+          0,
+          24
+        ],
+        "early2": [
+          0,
+          4,
+          4,
+          0,
+          0,
+          40
+        ],
+        "late2": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          24
+        ],
+        "wrong": [
+          0,
+          4,
+          4,
+          0,
+          0,
+          36
+        ],
+        "gap": [
+          0,
+          4,
+          4,
+          0,
+          0,
+          48
+        ]
+      }
+    },
+    {
+      "id": "st-0152",
+      "count": 6,
+      "source": "4345d53d9a0606460a74b950dfaf7a04991703453adf50f03cd658bcec7a33e3",
+      "cases": {
+        "onTime": [
+          0,
+          6,
+          6,
+          0,
+          0,
+          6
+        ],
+        "early1": [
+          0,
+          6,
+          6,
+          0,
+          0,
+          18
+        ],
+        "early2": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          77
+        ],
+        "late2": [
+          6,
+          6,
+          0,
+          0,
+          0,
+          24
+        ],
+        "wrong": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          79
+        ],
+        "gap": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          78
+        ]
+      }
+    },
+    {
+      "id": "st-0153",
+      "count": 13,
+      "source": "09f090e9f444aa01e7d14c10176b06473c61d9ed342e3c9775221fc6f6db8634",
+      "cases": {
+        "onTime": [
+          0,
+          13,
+          13,
+          0,
+          0,
+          13
+        ],
+        "early1": [
+          0,
+          12,
+          12,
+          0,
+          0,
+          48
+        ],
+        "early2": [
+          0,
+          5,
+          5,
+          0,
+          0,
+          139
+        ],
+        "late2": [
+          13,
+          13,
+          0,
+          0,
+          0,
+          52
+        ],
+        "wrong": [
+          0,
+          5,
+          5,
+          0,
+          0,
+          150
+        ],
+        "gap": [
+          0,
+          5,
+          5,
+          0,
+          0,
+          146
+        ]
+      }
+    },
+    {
+      "id": "st-0154",
+      "count": 29,
+      "source": "323aba08d05ebb4c9d3afb79f28a3196e504f93342d9bad65548c414a878d68b",
+      "cases": {
+        "onTime": [
+          0,
+          29,
+          29,
+          0,
+          0,
+          52
+        ],
+        "early1": [
+          3,
+          29,
+          26,
+          0,
+          0,
+          130
+        ],
+        "early2": [
+          10,
+          23,
+          13,
+          0,
+          0,
+          206
+        ],
+        "late2": [
+          29,
+          29,
+          0,
+          0,
+          0,
+          146
+        ],
+        "wrong": [
+          0,
+          19,
+          19,
+          0,
+          0,
+          263
+        ],
+        "gap": [
+          0,
+          17,
+          17,
+          0,
+          5,
+          272
+        ]
+      }
+    },
+    {
+      "id": "st-0412",
+      "count": 12,
+      "source": "dc613ae0e882fc8793e3a3930ed720ad8f01290520bcd6299b1124688047af19",
+      "cases": {
+        "onTime": [
+          0,
+          12,
+          12,
+          0,
+          0,
+          24
+        ],
+        "early1": [
+          0,
+          12,
+          12,
+          0,
+          0,
+          72
+        ],
+        "early2": [
+          0,
+          12,
+          12,
+          0,
+          0,
+          120
+        ],
+        "late2": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          72
+        ],
+        "wrong": [
+          0,
+          4,
+          4,
+          0,
+          0,
+          156
+        ],
+        "gap": [
+          0,
+          12,
+          12,
+          0,
+          0,
+          144
+        ]
+      }
+    },
+    {
+      "id": "st-0158",
+      "count": 3,
+      "source": "f85639430610718c8a79caebd701558cd433acf315f080f78c76a86f415e3f61",
+      "cases": {
+        "onTime": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          33
+        ],
+        "early1": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          39
+        ],
+        "early2": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          45
+        ],
+        "late2": [
+          3,
+          3,
+          0,
+          0,
+          0,
+          12
+        ],
+        "wrong": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          44
+        ],
+        "gap": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          45
+        ]
+      }
+    }
+  ]
+}

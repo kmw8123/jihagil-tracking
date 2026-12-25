@@ -1,0 +1,73 @@
+{
+  "train": {
+    "records": 25,
+    "queries": 1551,
+    "pairs": 84046,
+    "added": 37567,
+    "features": 134
+  },
+  "dev": 9,
+  "source": {
+    "../recent_anchor/model.py": "97bfcc762ec143a295f77d3711ff131c9b27bc06f9e073d4fe9f76f9e09ff6e2",
+    "../recent_anchor/PLAN.md": "f2b3e4c344f73e7da9f8b5383705e7f4778ce6f8d300e6640f38a01643045f41",
+    "../recent_anchor/run.py": "ccc24f35164300ab19718b28e8c7b718ed01e0cde35e6e0ea27b4696ca71fd5a",
+    "../signal_sequence/pair.py": "fa3e70b33dd50a4932638d1d34abeccfc5b42454586df4ca87e3699f6ded29ef",
+    "../signal_sequence/history.py": "0f9409b88bf91e9511aba9bf56b6e567853b1f9ed7b8df194f11b4cb0e149124",
+    "../local_radio17/model.py": "ddab47755080e8d4d32d6cb0b24f56ca4a992433a74c49322b2786b0155eeeb2",
+    "controller.py": "b462494e0082f2890ec0d12b886b5a6ad3825a09c06d23e8dc093cd88e6ee078",
+    "../tracking/evaluate.py": "0e4d599bcac5b8396f377098c5946921a82ced1992c0300feb52f66f4fa132b0",
+    "../recovery_guard/freeze.json": "2c058fbf09bbf6a88f12f95ad8b23c0c81a5eedd2c21fd610dbe7630e059acd8",
+    "../deep_relock/freeze.json": "facce2f325bea8e360c34ea6f9e93e767ba2f34db5e6f11efc08cdfa1fd816c5",
+    "../floor_response/freeze.json": "afa16a696f4cbdea8472fb0b60d5f1a8996c068aa8a3491dfe87de34025b4c07",
+    "../route_transfer/site17.py": "5dd9f69612cb09cd57acd6c371447925861adb74485cb6143415ba001f6878d5",
+    "../twin_peak/PLAN.md": "d81dfafa35fb31e258abeba83809514309fbfa6f8a9f0d540f435bbaf0248618",
+    "../twin_peak/model.py": "92e7ecfba894e39231fd6278c3c8405e95daf9578c75cc33c28e0a510b8fe4fb",
+    "../twin_peak/run.py": "979e328458651da3d2c2d5649eb6b4b27817f6512d2e706c1b7ee23e34f98073",
+    "../recent_anchor/floor.py": "2f33dec39b2ff0772137a08402590a5d65ae5afff161533e2f4a8f4aa81b452d",
+    "../recent_anchor/floor.json": "788db74a35903615e48e508c6d8606e0c1172521de6d4802db2fba7d979ef446",
+    "../recent_anchor/diagnosis.json": "c20a35421172c62743fa089880b0af0518fc494984d7e1d5c1a677ffda8f6137",
+    "study.py": "48d41070f0af1551b92e79041dcc0dc6faff6dab61c3176dc5e6fa615bbc5f4c",
+    "../local_radio17/study.py": "f48f0b8d353eaa8b524a7db4391ff3aa31ab833a6f01016364f1b823ca95a2ed",
+    "../corridor_posterior/evaluate.py": "98ef13520d00fc401f4c9be7389076d28a135cf08e1c84a8e74d1677eb56697a",
+    "../motion_consensus/PLAN.md": "2b5ed86dee84b29f600eeea04b5059242e4afbfd9dce8918d80c690d32602606",
+    "../motion_consensus/model.py": "0aeb6ecbb1c9423736591c709800abded465d708069626f53d11ef740ba7bcf0",
+    "../motion_consensus/run.py": "d17bdd54c071659c4410ab0f8d42218d20ec5c91c292a56e7fa89627b3add27f",
+    "../twin_peak/report.json": "d1ea54b7ad111c202f7c340c8939360f66a7ece65a8db2212855b2e3ddc9d2cd",
+    "../twin_peak/freeze.json": "8ad5f124116643979a78a1ed4ec1b55885b7249f69e232596d8b97f87b3179ac"
+  },
+  "motion": {
+    "weak_hybrid": {
+      "ticks": 14739,
+      "gaps": 13,
+      "changed": 0,
+      "direct": 113,
+      "within_two": 462,
+      "long": 578
+    },
+    "switched": {
+      "ticks": 14739,
+      "gaps": 13,
+      "changed": 4753,
+      "direct": 132,
+      "within_two": 471,
+      "long": 544
+    },
+    "open": {
+      "ticks": 14739,
+      "gaps": 13,
+      "changed": 12179,
+      "direct": 144,
+      "within_two": 491,
+      "long": 545
+    },
+    "track": {
+      "ticks": 14739,
+      "gaps": 13,
+      "changed": 12108,
+      "direct": 179,
+      "within_two": 489,
+      "long": 625
+    }
+  },
+  "signature": "d4d4a68546b1381ff5d5075015ed8b9c15027f9bd6ec569c0ac5e747c484c491"
+}

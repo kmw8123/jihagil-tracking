@@ -1,0 +1,7798 @@
+{
+  "source": {
+    "PLAN.md": "9ce21cbcbd3b6f420589c24fac60b97468488565441774d778cebe42687a405b",
+    "step.mjs": "392bbe76fd68be431b0ef80b4dcd92ca61418243d03513d2c89e4224ebe878b1",
+    "run.mjs": "127eb5b600e4269c7994a5fe388c5d2bf7bc919117cc0d8d58d5d7cdd2f524ea",
+    "../floor_sync/isolated.json": "ffc05efc357bc4dcb732733af31a2ba4a370b7422bf5759da0d7138388517bc5",
+    "../floor_sync/additional.json": "e1f4adfff14a936debc31e76dcfb4145051516f8fb057bf8f7e16bd3cb18cdc8",
+    "../floor_sync/pace.json": "bd358ab4cefbf3fb2b2de0864164ae4b9b75847baba9b614080ed9fe5a584038",
+    "../floor_sync/pause.mjs": "d6c9503ff949840f8e8db8df6d5d31690dfd5ddf58cfd695d956a4c5498824f1",
+    "../floor_sync/windows.mjs": "e91b2fda1212926b9d23ffd44fb12f4fb9dc1bd8beaf3349ff6b139d8ccea6c9",
+    "../floor_sync/extract.mjs": "2753ae2370bf6b551e2b2aa77e0ce10bf57b960f5a7c5a2ae9d2efc470c67d96",
+    "../floor_sync/adapter.mjs": "982d14cadc5f81a7c5507f843550b04aa2412d76554ead285b7a77d87fd31394",
+    "../floor_sync/replay.mjs": "dfbc3bc39aaa144f55d51bf4fd7ee046308bdef67da3192ca87b384ab20826fb",
+    "../floor_sync/../station_system/tracking.mjs": "08213bda9c361ef1e7befc3317579be1ce4277281cab6b49d18b9749f4c7f1b6",
+    "../floor_sync/../station_system/source.mjs": "a1cc065ac99aa3cb023638e303abc24341474f4914ba7abf70a2da264a4b6afa",
+    "../floor_sync/../temporal_input/stream.mjs": "1248c83d3eb7dcaec877a5479fcaca41bb07f334c2b17866dd1582a6d469c4a7",
+    "../floor_sync/../temporal_live/live.mjs": "5d890525e555825adfa1a9c67fe970b28da34265184240b4cd1636ba9cac9063",
+    "../floor_sync/../temporal_vote/time.json": "fd1527c6191632cd0f0c1574f938e020ed0d26f9ae573e35072a3866572db66c",
+    "../floor_sync/extra.mjs": "6b300621531fa06bcde217478d857f4bde64c3b4de8f477cd447b05dad3cfe44",
+    "../floor_sync/walking.mjs": "273b735054d821e91741959aa4519eca3328abc6a1574d91a402a31910af20a0",
+    "../floor_sync/audit.mjs": "102788b1d3a30762e3481e295d4dda39d0428c239746fe1862a194c44d881f47",
+    "../floor_sync/report.json": "39760be8f453275cd99d003bb028f073822c7adfc39d71cc0417f856045ab196",
+    "../floor_sync/../lift_map/adapter.mjs": "6a698cea0615fd9b92e7b4e25d99ff0aef05be9b9ef90305fbd05d694bdf3aa9",
+    "../floor_sync/../lift_link/bridge.mjs": "3d81021cb5188f2199163072eeec5528a02607811cc833a7b06a299c225f38b8",
+    "../floor_sync/../lift_map/aligned.mjs": "13f390cf856bc3b91a8b2c6949acc50bfbf646f174fb63c3581977887d79cfec"
+  },
+  "engine": "c0b88bfc50f1cb270b71f9ddd3bf967b780d843e373817d8a83d219fe5fba77f",
+  "total": {
+    "onTime": {
+      "n": 1396,
+      "ticks": 26194,
+      "prior": 1347,
+      "trial": 1360,
+      "extra": 1512,
+      "pairedWrong": 7,
+      "approach": 7,
+      "crossed": 1505,
+      "prior3": 24229,
+      "prior5": 24229,
+      "priorWrong": 0,
+      "priorPending": 1965,
+      "priorBadFare": 1,
+      "trial3": 25734,
+      "trial5": 25734,
+      "trialWrong": 7,
+      "trialPending": 453,
+      "trialBadFare": 1
+    },
+    "early2": {
+      "n": 1396,
+      "ticks": 26194,
+      "prior": 1268,
+      "trial": 1281,
+      "extra": 6389,
+      "pairedWrong": 2,
+      "approach": 5159,
+      "crossed": 1230,
+      "prior3": 17790,
+      "prior5": 17790,
+      "priorWrong": 17,
+      "priorPending": 8387,
+      "priorBadFare": 1,
+      "trial3": 24177,
+      "trial5": 24177,
+      "trialWrong": 19,
+      "trialPending": 1998,
+      "trialBadFare": 1
+    },
+    "late2": {
+      "n": 1396,
+      "ticks": 26194,
+      "prior": 1326,
+      "trial": 1326,
+      "extra": 71,
+      "pairedWrong": 0,
+      "approach": 57,
+      "crossed": 14,
+      "prior3": 20229,
+      "prior5": 20229,
+      "priorWrong": 25,
+      "priorPending": 5940,
+      "priorBadFare": 0,
+      "trial3": 20300,
+      "trial5": 20300,
+      "trialWrong": 25,
+      "trialPending": 5869,
+      "trialBadFare": 0
+    },
+    "gap": {
+      "n": 1396,
+      "ticks": 26194,
+      "prior": 1093,
+      "trial": 1106,
+      "extra": 2817,
+      "pairedWrong": 1,
+      "approach": 2755,
+      "crossed": 62,
+      "prior3": 14014,
+      "prior5": 14014,
+      "priorWrong": 51,
+      "priorPending": 12129,
+      "priorBadFare": 1,
+      "trial3": 16830,
+      "trial5": 16830,
+      "trialWrong": 52,
+      "trialPending": 9312,
+      "trialBadFare": 1
+    },
+    "wrong": {
+      "n": 1396,
+      "ticks": 26194,
+      "prior": 1059,
+      "trial": 1072,
+      "extra": 87,
+      "pairedWrong": 1,
+      "approach": 1,
+      "crossed": 86,
+      "prior3": 13112,
+      "prior5": 13118,
+      "priorWrong": 0,
+      "priorPending": 13076,
+      "priorBadFare": 2,
+      "trial3": 13198,
+      "trial5": 13204,
+      "trialWrong": 1,
+      "trialPending": 12989,
+      "trialBadFare": 2
+    },
+    "neighbor": {
+      "n": 1396,
+      "ticks": 26194,
+      "prior": 1344,
+      "trial": 1357,
+      "extra": 3958,
+      "pairedWrong": 6,
+      "approach": 2466,
+      "crossed": 1492,
+      "prior3": 21624,
+      "prior5": 21624,
+      "priorWrong": 1,
+      "priorPending": 4569,
+      "priorBadFare": 1,
+      "trial3": 25576,
+      "trial5": 25576,
+      "trialWrong": 7,
+      "trialPending": 611,
+      "trialBadFare": 1
+    },
+    "noise": {
+      "n": 1396,
+      "ticks": 26194,
+      "prior": 1029,
+      "trial": 1034,
+      "extra": 618,
+      "pairedWrong": 230,
+      "approach": 230,
+      "crossed": 388,
+      "prior3": 20545,
+      "prior5": 20578,
+      "priorWrong": 0,
+      "priorPending": 5615,
+      "priorBadFare": 1,
+      "trial3": 20933,
+      "trial5": 20966,
+      "trialWrong": 230,
+      "trialPending": 4997,
+      "trialBadFare": 1
+    },
+    "noiseLead": {
+      "n": 1396,
+      "ticks": 26194,
+      "prior": 967,
+      "trial": 975,
+      "extra": 2499,
+      "pairedWrong": 223,
+      "approach": 1986,
+      "crossed": 513,
+      "prior3": 14665,
+      "prior5": 14683,
+      "priorWrong": 123,
+      "priorPending": 11388,
+      "priorBadFare": 1,
+      "trial3": 16941,
+      "trial5": 16959,
+      "trialWrong": 346,
+      "trialPending": 8889,
+      "trialBadFare": 1
+    },
+    "drift": {
+      "n": 1396,
+      "ticks": 26194,
+      "prior": 960,
+      "trial": 962,
+      "extra": 258,
+      "pairedWrong": 169,
+      "approach": 169,
+      "crossed": 89,
+      "prior3": 19364,
+      "prior5": 19404,
+      "priorWrong": 0,
+      "priorPending": 6789,
+      "priorBadFare": 3,
+      "trial3": 19453,
+      "trial5": 19493,
+      "trialWrong": 169,
+      "trialPending": 6531,
+      "trialBadFare": 3
+    }
+  },
+  "kinds": {
+    "isolated": {
+      "onTime": {
+        "n": 1140,
+        "ticks": 21629,
+        "prior": 1118,
+        "trial": 1118,
+        "extra": 1124,
+        "pairedWrong": 7,
+        "approach": 7,
+        "crossed": 1117,
+        "prior3": 20259,
+        "prior5": 20259,
+        "priorWrong": 0,
+        "priorPending": 1370,
+        "priorBadFare": 1,
+        "trial3": 21376,
+        "trial5": 21376,
+        "trialWrong": 7,
+        "trialPending": 246,
+        "trialBadFare": 1
+      },
+      "early2": {
+        "n": 1140,
+        "ticks": 21629,
+        "prior": 1091,
+        "trial": 1091,
+        "extra": 5493,
+        "pairedWrong": 0,
+        "approach": 4403,
+        "crossed": 1090,
+        "prior3": 15435,
+        "prior5": 15435,
+        "priorWrong": 0,
+        "priorPending": 6194,
+        "priorBadFare": 1,
+        "trial3": 20928,
+        "trial5": 20928,
+        "trialWrong": 0,
+        "trialPending": 701,
+        "trialBadFare": 1
+      },
+      "late2": {
+        "n": 1140,
+        "ticks": 21629,
+        "prior": 1136,
+        "trial": 1136,
+        "extra": 0,
+        "pairedWrong": 0,
+        "approach": 0,
+        "crossed": 0,
+        "prior3": 17039,
+        "prior5": 17039,
+        "priorWrong": 17,
+        "priorPending": 4573,
+        "priorBadFare": 0,
+        "trial3": 17039,
+        "trial5": 17039,
+        "trialWrong": 17,
+        "trialPending": 4573,
+        "trialBadFare": 0
+      },
+      "gap": {
+        "n": 1140,
+        "ticks": 21629,
+        "prior": 950,
+        "trial": 950,
+        "extra": 2216,
+        "pairedWrong": 1,
+        "approach": 2215,
+        "crossed": 1,
+        "prior3": 12154,
+        "prior5": 12154,
+        "priorWrong": 0,
+        "priorPending": 9475,
+        "priorBadFare": 1,
+        "trial3": 14369,
+        "trial5": 14369,
+        "trialWrong": 1,
+        "trialPending": 7259,
+        "trialBadFare": 1
+      },
+      "wrong": {
+        "n": 1140,
+        "ticks": 21629,
+        "prior": 908,
+        "trial": 908,
+        "extra": 1,
+        "pairedWrong": 1,
+        "approach": 1,
+        "crossed": 0,
+        "prior3": 10935,
+        "prior5": 10938,
+        "priorWrong": 0,
+        "priorPending": 10691,
+        "priorBadFare": 2,
+        "trial3": 10935,
+        "trial5": 10938,
+        "trialWrong": 1,
+        "trialPending": 10690,
+        "trialBadFare": 2
+      },
+      "neighbor": {
+        "n": 1140,
+        "ticks": 21629,
+        "prior": 1115,
+        "trial": 1115,
+        "extra": 3334,
+        "pairedWrong": 6,
+        "approach": 2220,
+        "crossed": 1114,
+        "prior3": 17949,
+        "prior5": 17949,
+        "priorWrong": 0,
+        "priorPending": 3680,
+        "priorBadFare": 1,
+        "trial3": 21277,
+        "trial5": 21277,
+        "trialWrong": 6,
+        "trialPending": 346,
+        "trialBadFare": 1
+      },
+      "noise": {
+        "n": 1140,
+        "ticks": 21629,
+        "prior": 881,
+        "trial": 881,
+        "extra": 476,
+        "pairedWrong": 175,
+        "approach": 175,
+        "crossed": 301,
+        "prior3": 17372,
+        "prior5": 17396,
+        "priorWrong": 0,
+        "priorPending": 4233,
+        "priorBadFare": 1,
+        "trial3": 17673,
+        "trial5": 17697,
+        "trialWrong": 175,
+        "trialPending": 3757,
+        "trialBadFare": 1
+      },
+      "noiseLead": {
+        "n": 1140,
+        "ticks": 21629,
+        "prior": 850,
+        "trial": 850,
+        "extra": 2219,
+        "pairedWrong": 201,
+        "approach": 1751,
+        "crossed": 468,
+        "prior3": 12836,
+        "prior5": 12850,
+        "priorWrong": 1,
+        "priorPending": 8778,
+        "priorBadFare": 1,
+        "trial3": 14854,
+        "trial5": 14868,
+        "trialWrong": 202,
+        "trialPending": 6559,
+        "trialBadFare": 1
+      },
+      "drift": {
+        "n": 1140,
+        "ticks": 21629,
+        "prior": 821,
+        "trial": 821,
+        "extra": 184,
+        "pairedWrong": 123,
+        "approach": 123,
+        "crossed": 61,
+        "prior3": 16315,
+        "prior5": 16335,
+        "priorWrong": 0,
+        "priorPending": 5294,
+        "priorBadFare": 2,
+        "trial3": 16376,
+        "trial5": 16396,
+        "trialWrong": 123,
+        "trialPending": 5110,
+        "trialBadFare": 2
+      }
+    },
+    "nearby": {
+      "onTime": {
+        "n": 195,
+        "ticks": 3692,
+        "prior": 170,
+        "trial": 183,
+        "extra": 327,
+        "pairedWrong": 0,
+        "approach": 0,
+        "crossed": 327,
+        "prior3": 3180,
+        "prior5": 3180,
+        "priorWrong": 0,
+        "priorPending": 512,
+        "priorBadFare": 0,
+        "trial3": 3507,
+        "trial5": 3507,
+        "trialWrong": 0,
+        "trialPending": 185,
+        "trialBadFare": 0
+      },
+      "early2": {
+        "n": 195,
+        "ticks": 3692,
+        "prior": 157,
+        "trial": 170,
+        "extra": 812,
+        "pairedWrong": 2,
+        "approach": 690,
+        "crossed": 122,
+        "prior3": 2157,
+        "prior5": 2157,
+        "priorWrong": 17,
+        "priorPending": 1518,
+        "priorBadFare": 0,
+        "trial3": 2967,
+        "trial5": 2967,
+        "trialWrong": 19,
+        "trialPending": 706,
+        "trialBadFare": 0
+      },
+      "late2": {
+        "n": 195,
+        "ticks": 3692,
+        "prior": 135,
+        "trial": 135,
+        "extra": 69,
+        "pairedWrong": 0,
+        "approach": 57,
+        "crossed": 12,
+        "prior3": 2555,
+        "prior5": 2555,
+        "priorWrong": 8,
+        "priorPending": 1129,
+        "priorBadFare": 0,
+        "trial3": 2624,
+        "trial5": 2624,
+        "trialWrong": 8,
+        "trialPending": 1060,
+        "trialBadFare": 0
+      },
+      "gap": {
+        "n": 195,
+        "ticks": 3692,
+        "prior": 130,
+        "trial": 143,
+        "extra": 568,
+        "pairedWrong": 0,
+        "approach": 507,
+        "crossed": 61,
+        "prior3": 1704,
+        "prior5": 1704,
+        "priorWrong": 51,
+        "priorPending": 1937,
+        "priorBadFare": 0,
+        "trial3": 2272,
+        "trial5": 2272,
+        "trialWrong": 51,
+        "trialPending": 1369,
+        "trialBadFare": 0
+      },
+      "wrong": {
+        "n": 195,
+        "ticks": 3692,
+        "prior": 136,
+        "trial": 149,
+        "extra": 84,
+        "pairedWrong": 0,
+        "approach": 0,
+        "crossed": 84,
+        "prior3": 2015,
+        "prior5": 2018,
+        "priorWrong": 0,
+        "priorPending": 1674,
+        "priorBadFare": 0,
+        "trial3": 2099,
+        "trial5": 2102,
+        "trialWrong": 0,
+        "trialPending": 1590,
+        "trialBadFare": 0
+      },
+      "neighbor": {
+        "n": 195,
+        "ticks": 3692,
+        "prior": 170,
+        "trial": 183,
+        "extra": 551,
+        "pairedWrong": 0,
+        "approach": 234,
+        "crossed": 317,
+        "prior3": 2940,
+        "prior5": 2940,
+        "priorWrong": 1,
+        "priorPending": 751,
+        "priorBadFare": 0,
+        "trial3": 3491,
+        "trial5": 3491,
+        "trialWrong": 1,
+        "trialPending": 200,
+        "trialBadFare": 0
+      },
+      "noise": {
+        "n": 195,
+        "ticks": 3692,
+        "prior": 101,
+        "trial": 105,
+        "extra": 108,
+        "pairedWrong": 41,
+        "approach": 41,
+        "crossed": 67,
+        "prior3": 2490,
+        "prior5": 2499,
+        "priorWrong": 0,
+        "priorPending": 1192,
+        "priorBadFare": 0,
+        "trial3": 2557,
+        "trial5": 2566,
+        "trialWrong": 41,
+        "trialPending": 1084,
+        "trialBadFare": 0
+      },
+      "noiseLead": {
+        "n": 195,
+        "ticks": 3692,
+        "prior": 100,
+        "trial": 107,
+        "extra": 247,
+        "pairedWrong": 18,
+        "approach": 210,
+        "crossed": 37,
+        "prior3": 1653,
+        "prior5": 1657,
+        "priorWrong": 119,
+        "priorPending": 1916,
+        "priorBadFare": 0,
+        "trial3": 1882,
+        "trial5": 1886,
+        "trialWrong": 137,
+        "trialPending": 1669,
+        "trialBadFare": 0
+      },
+      "drift": {
+        "n": 195,
+        "ticks": 3692,
+        "prior": 99,
+        "trial": 101,
+        "extra": 63,
+        "pairedWrong": 40,
+        "approach": 40,
+        "crossed": 23,
+        "prior3": 2432,
+        "prior5": 2452,
+        "priorWrong": 0,
+        "priorPending": 1239,
+        "priorBadFare": 1,
+        "trial3": 2455,
+        "trial5": 2475,
+        "trialWrong": 40,
+        "trialPending": 1176,
+        "trialBadFare": 1
+      }
+    },
+    "short": {
+      "onTime": {
+        "n": 61,
+        "ticks": 873,
+        "prior": 59,
+        "trial": 59,
+        "extra": 61,
+        "pairedWrong": 0,
+        "approach": 0,
+        "crossed": 61,
+        "prior3": 790,
+        "prior5": 790,
+        "priorWrong": 0,
+        "priorPending": 83,
+        "priorBadFare": 0,
+        "trial3": 851,
+        "trial5": 851,
+        "trialWrong": 0,
+        "trialPending": 22,
+        "trialBadFare": 0
+      },
+      "early2": {
+        "n": 61,
+        "ticks": 873,
+        "prior": 20,
+        "trial": 20,
+        "extra": 84,
+        "pairedWrong": 0,
+        "approach": 66,
+        "crossed": 18,
+        "prior3": 198,
+        "prior5": 198,
+        "priorWrong": 0,
+        "priorPending": 675,
+        "priorBadFare": 0,
+        "trial3": 282,
+        "trial5": 282,
+        "trialWrong": 0,
+        "trialPending": 591,
+        "trialBadFare": 0
+      },
+      "late2": {
+        "n": 61,
+        "ticks": 873,
+        "prior": 55,
+        "trial": 55,
+        "extra": 2,
+        "pairedWrong": 0,
+        "approach": 0,
+        "crossed": 2,
+        "prior3": 635,
+        "prior5": 635,
+        "priorWrong": 0,
+        "priorPending": 238,
+        "priorBadFare": 0,
+        "trial3": 637,
+        "trial5": 637,
+        "trialWrong": 0,
+        "trialPending": 236,
+        "trialBadFare": 0
+      },
+      "gap": {
+        "n": 61,
+        "ticks": 873,
+        "prior": 13,
+        "trial": 13,
+        "extra": 33,
+        "pairedWrong": 0,
+        "approach": 33,
+        "crossed": 0,
+        "prior3": 156,
+        "prior5": 156,
+        "priorWrong": 0,
+        "priorPending": 717,
+        "priorBadFare": 0,
+        "trial3": 189,
+        "trial5": 189,
+        "trialWrong": 0,
+        "trialPending": 684,
+        "trialBadFare": 0
+      },
+      "wrong": {
+        "n": 61,
+        "ticks": 873,
+        "prior": 15,
+        "trial": 15,
+        "extra": 2,
+        "pairedWrong": 0,
+        "approach": 0,
+        "crossed": 2,
+        "prior3": 162,
+        "prior5": 162,
+        "priorWrong": 0,
+        "priorPending": 711,
+        "priorBadFare": 0,
+        "trial3": 164,
+        "trial5": 164,
+        "trialWrong": 0,
+        "trialPending": 709,
+        "trialBadFare": 0
+      },
+      "neighbor": {
+        "n": 61,
+        "ticks": 873,
+        "prior": 59,
+        "trial": 59,
+        "extra": 73,
+        "pairedWrong": 0,
+        "approach": 12,
+        "crossed": 61,
+        "prior3": 735,
+        "prior5": 735,
+        "priorWrong": 0,
+        "priorPending": 138,
+        "priorBadFare": 0,
+        "trial3": 808,
+        "trial5": 808,
+        "trialWrong": 0,
+        "trialPending": 65,
+        "trialBadFare": 0
+      },
+      "noise": {
+        "n": 61,
+        "ticks": 873,
+        "prior": 47,
+        "trial": 48,
+        "extra": 34,
+        "pairedWrong": 14,
+        "approach": 14,
+        "crossed": 20,
+        "prior3": 683,
+        "prior5": 683,
+        "priorWrong": 0,
+        "priorPending": 190,
+        "priorBadFare": 0,
+        "trial3": 703,
+        "trial5": 703,
+        "trialWrong": 14,
+        "trialPending": 156,
+        "trialBadFare": 0
+      },
+      "noiseLead": {
+        "n": 61,
+        "ticks": 873,
+        "prior": 17,
+        "trial": 18,
+        "extra": 33,
+        "pairedWrong": 4,
+        "approach": 25,
+        "crossed": 8,
+        "prior3": 176,
+        "prior5": 176,
+        "priorWrong": 3,
+        "priorPending": 694,
+        "priorBadFare": 0,
+        "trial3": 205,
+        "trial5": 205,
+        "trialWrong": 7,
+        "trialPending": 661,
+        "trialBadFare": 0
+      },
+      "drift": {
+        "n": 61,
+        "ticks": 873,
+        "prior": 40,
+        "trial": 40,
+        "extra": 11,
+        "pairedWrong": 6,
+        "approach": 6,
+        "crossed": 5,
+        "prior3": 617,
+        "prior5": 617,
+        "priorWrong": 0,
+        "priorPending": 256,
+        "priorBadFare": 0,
+        "trial3": 622,
+        "trial5": 622,
+        "trialWrong": 6,
+        "trialPending": 245,
+        "trialBadFare": 0
+      }
+    }
+  },
+  "stations": [
+    {
+      "id": "st-1907",
+      "n": 4,
+      "results": {
+        "onTime": [
+          76,
+          72,
+          76,
+          0,
+          4
+        ],
+        "early2": [
+          76,
+          56,
+          76,
+          0,
+          4
+        ],
+        "late2": [
+          76,
+          60,
+          60,
+          0,
+          4
+        ],
+        "gap": [
+          76,
+          48,
+          56,
+          0,
+          4
+        ],
+        "wrong": [
+          76,
+          44,
+          44,
+          0,
+          4
+        ],
+        "neighbor": [
+          76,
+          64,
+          76,
+          0,
+          4
+        ],
+        "noise": [
+          76,
+          70,
+          71,
+          0,
+          4
+        ],
+        "noiseLead": [
+          76,
+          55,
+          59,
+          2,
+          4
+        ],
+        "drift": [
+          76,
+          60,
+          60,
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "id": "st-1702",
+      "n": 37,
+      "results": {
+        "onTime": [
+          703,
+          666,
+          703,
+          0,
+          37
+        ],
+        "early2": [
+          703,
+          518,
+          703,
+          0,
+          37
+        ],
+        "late2": [
+          703,
+          555,
+          555,
+          0,
+          37
+        ],
+        "gap": [
+          703,
+          446,
+          520,
+          0,
+          37
+        ],
+        "wrong": [
+          703,
+          393,
+          393,
+          0,
+          35
+        ],
+        "neighbor": [
+          703,
+          592,
+          703,
+          0,
+          37
+        ],
+        "noise": [
+          703,
+          591,
+          598,
+          4,
+          33
+        ],
+        "noiseLead": [
+          703,
+          432,
+          478,
+          7,
+          30
+        ],
+        "drift": [
+          703,
+          588,
+          589,
+          4,
+          33
+        ]
+      }
+    },
+    {
+      "id": "st-1816",
+      "n": 4,
+      "results": {
+        "onTime": [
+          76,
+          72,
+          76,
+          0,
+          4
+        ],
+        "early2": [
+          76,
+          56,
+          76,
+          0,
+          4
+        ],
+        "late2": [
+          76,
+          60,
+          60,
+          0,
+          4
+        ],
+        "gap": [
+          76,
+          48,
+          56,
+          0,
+          4
+        ],
+        "wrong": [
+          76,
+          44,
+          44,
+          0,
+          4
+        ],
+        "neighbor": [
+          76,
+          64,
+          76,
+          0,
+          4
+        ],
+        "noise": [
+          76,
+          69,
+          72,
+          1,
+          4
+        ],
+        "noiseLead": [
+          76,
+          53,
+          61,
+          1,
+          4
+        ],
+        "drift": [
+          76,
+          64,
+          64,
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "id": "st-1801",
+      "n": 8,
+      "results": {
+        "onTime": [
+          152,
+          142,
+          152,
+          0,
+          8
+        ],
+        "early2": [
+          152,
+          112,
+          150,
+          0,
+          8
+        ],
+        "late2": [
+          152,
+          120,
+          120,
+          0,
+          8
+        ],
+        "gap": [
+          152,
+          87,
+          106,
+          0,
+          7
+        ],
+        "wrong": [
+          152,
+          70,
+          70,
+          0,
+          5
+        ],
+        "neighbor": [
+          152,
+          126,
+          152,
+          0,
+          8
+        ],
+        "noise": [
+          152,
+          107,
+          108,
+          0,
+          2
+        ],
+        "noiseLead": [
+          152,
+          73,
+          81,
+          0,
+          2
+        ],
+        "drift": [
+          152,
+          108,
+          108,
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "id": "st-1705",
+      "n": 4,
+      "results": {
+        "onTime": [
+          76,
+          72,
+          76,
+          0,
+          4
+        ],
+        "early2": [
+          76,
+          56,
+          76,
+          0,
+          4
+        ],
+        "late2": [
+          76,
+          60,
+          60,
+          0,
+          4
+        ],
+        "gap": [
+          76,
+          40,
+          48,
+          0,
+          3
+        ],
+        "wrong": [
+          76,
+          37,
+          37,
+          0,
+          3
+        ],
+        "neighbor": [
+          76,
+          64,
+          76,
+          0,
+          4
+        ],
+        "noise": [
+          76,
+          60,
+          62,
+          0,
+          2
+        ],
+        "noiseLead": [
+          76,
+          44,
+          54,
+          0,
+          2
+        ],
+        "drift": [
+          76,
+          57,
+          58,
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "id": "st-1750",
+      "n": 6,
+      "results": {
+        "onTime": [
+          114,
+          108,
+          114,
+          0,
+          6
+        ],
+        "early2": [
+          114,
+          84,
+          114,
+          0,
+          6
+        ],
+        "late2": [
+          114,
+          90,
+          90,
+          0,
+          6
+        ],
+        "gap": [
+          114,
+          72,
+          84,
+          0,
+          6
+        ],
+        "wrong": [
+          114,
+          66,
+          66,
+          0,
+          6
+        ],
+        "neighbor": [
+          114,
+          96,
+          114,
+          0,
+          6
+        ],
+        "noise": [
+          114,
+          97,
+          97,
+          0,
+          6
+        ],
+        "noiseLead": [
+          114,
+          72,
+          83,
+          0,
+          5
+        ],
+        "drift": [
+          114,
+          96,
+          96,
+          0,
+          6
+        ]
+      }
+    },
+    {
+      "id": "st-1019",
+      "n": 7,
+      "results": {
+        "onTime": [
+          133,
+          126,
+          133,
+          0,
+          7
+        ],
+        "early2": [
+          133,
+          98,
+          133,
+          0,
+          7
+        ],
+        "late2": [
+          133,
+          105,
+          105,
+          0,
+          7
+        ],
+        "gap": [
+          133,
+          60,
+          74,
+          0,
+          4
+        ],
+        "wrong": [
+          133,
+          51,
+          51,
+          0,
+          3
+        ],
+        "neighbor": [
+          133,
+          112,
+          133,
+          0,
+          7
+        ],
+        "noise": [
+          133,
+          90,
+          91,
+          0,
+          3
+        ],
+        "noiseLead": [
+          133,
+          56,
+          65,
+          2,
+          2
+        ],
+        "drift": [
+          133,
+          102,
+          102,
+          2,
+          5
+        ]
+      }
+    },
+    {
+      "id": "st-1701",
+      "n": 18,
+      "results": {
+        "onTime": [
+          342,
+          324,
+          342,
+          0,
+          18
+        ],
+        "early2": [
+          342,
+          252,
+          342,
+          0,
+          18
+        ],
+        "late2": [
+          342,
+          270,
+          270,
+          0,
+          18
+        ],
+        "gap": [
+          342,
+          216,
+          252,
+          0,
+          18
+        ],
+        "wrong": [
+          342,
+          198,
+          198,
+          0,
+          18
+        ],
+        "neighbor": [
+          342,
+          288,
+          338,
+          0,
+          18
+        ],
+        "noise": [
+          342,
+          308,
+          317,
+          2,
+          16
+        ],
+        "noiseLead": [
+          342,
+          242,
+          282,
+          5,
+          16
+        ],
+        "drift": [
+          342,
+          276,
+          277,
+          0,
+          13
+        ]
+      }
+    },
+    {
+      "id": "st-1813",
+      "n": 6,
+      "results": {
+        "onTime": [
+          114,
+          107,
+          112,
+          0,
+          6
+        ],
+        "early2": [
+          114,
+          83,
+          112,
+          0,
+          6
+        ],
+        "late2": [
+          114,
+          90,
+          90,
+          0,
+          6
+        ],
+        "gap": [
+          114,
+          69,
+          81,
+          0,
+          6
+        ],
+        "wrong": [
+          114,
+          66,
+          66,
+          0,
+          6
+        ],
+        "neighbor": [
+          114,
+          95,
+          112,
+          0,
+          6
+        ],
+        "noise": [
+          114,
+          93,
+          93,
+          0,
+          4
+        ],
+        "noiseLead": [
+          114,
+          54,
+          59,
+          1,
+          2
+        ],
+        "drift": [
+          114,
+          74,
+          74,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "st-1709",
+      "n": 7,
+      "results": {
+        "onTime": [
+          133,
+          126,
+          133,
+          0,
+          7
+        ],
+        "early2": [
+          133,
+          98,
+          133,
+          0,
+          7
+        ],
+        "late2": [
+          133,
+          105,
+          105,
+          0,
+          7
+        ],
+        "gap": [
+          133,
+          84,
+          98,
+          0,
+          7
+        ],
+        "wrong": [
+          133,
+          77,
+          77,
+          0,
+          7
+        ],
+        "neighbor": [
+          133,
+          112,
+          133,
+          0,
+          7
+        ],
+        "noise": [
+          133,
+          105,
+          106,
+          0,
+          6
+        ],
+        "noiseLead": [
+          133,
+          80,
+          94,
+          0,
+          6
+        ],
+        "drift": [
+          133,
+          117,
+          118,
+          0,
+          7
+        ]
+      }
+    },
+    {
+      "id": "st-1708",
+      "n": 16,
+      "results": {
+        "onTime": [
+          304,
+          288,
+          304,
+          0,
+          16
+        ],
+        "early2": [
+          304,
+          224,
+          304,
+          0,
+          16
+        ],
+        "late2": [
+          304,
+          240,
+          240,
+          0,
+          16
+        ],
+        "gap": [
+          304,
+          192,
+          224,
+          0,
+          16
+        ],
+        "wrong": [
+          304,
+          175,
+          175,
+          0,
+          16
+        ],
+        "neighbor": [
+          304,
+          256,
+          302,
+          0,
+          16
+        ],
+        "noise": [
+          304,
+          251,
+          255,
+          2,
+          15
+        ],
+        "noiseLead": [
+          304,
+          184,
+          210,
+          0,
+          15
+        ],
+        "drift": [
+          304,
+          247,
+          248,
+          5,
+          14
+        ]
+      }
+    },
+    {
+      "id": "st-1703",
+      "n": 4,
+      "results": {
+        "onTime": [
+          76,
+          72,
+          76,
+          0,
+          4
+        ],
+        "early2": [
+          76,
+          56,
+          76,
+          0,
+          4
+        ],
+        "late2": [
+          76,
+          60,
+          60,
+          0,
+          4
+        ],
+        "gap": [
+          76,
+          48,
+          56,
+          0,
+          4
+        ],
+        "wrong": [
+          76,
+          44,
+          44,
+          0,
+          4
+        ],
+        "neighbor": [
+          76,
+          64,
+          76,
+          0,
+          4
+        ],
+        "noise": [
+          76,
+          68,
+          71,
+          0,
+          3
+        ],
+        "noiseLead": [
+          76,
+          54,
+          65,
+          0,
+          3
+        ],
+        "drift": [
+          76,
+          65,
+          66,
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "id": "st-1002",
+      "n": 2,
+      "results": {
+        "onTime": [
+          38,
+          36,
+          38,
+          0,
+          2
+        ],
+        "early2": [
+          38,
+          28,
+          38,
+          0,
+          2
+        ],
+        "late2": [
+          38,
+          30,
+          30,
+          0,
+          2
+        ],
+        "gap": [
+          38,
+          16,
+          20,
+          0,
+          1
+        ],
+        "wrong": [
+          38,
+          8,
+          8,
+          0,
+          0
+        ],
+        "neighbor": [
+          38,
+          32,
+          38,
+          0,
+          2
+        ],
+        "noise": [
+          38,
+          16,
+          16,
+          0,
+          0
+        ],
+        "noiseLead": [
+          38,
+          8,
+          10,
+          0,
+          0
+        ],
+        "drift": [
+          38,
+          34,
+          34,
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "id": "st-1004",
+      "n": 42,
+      "results": {
+        "onTime": [
+          789,
+          712,
+          750,
+          0,
+          39
+        ],
+        "early2": [
+          789,
+          531,
+          732,
+          2,
+          38
+        ],
+        "late2": [
+          789,
+          610,
+          610,
+          0,
+          41
+        ],
+        "gap": [
+          789,
+          382,
+          469,
+          0,
+          28
+        ],
+        "wrong": [
+          789,
+          377,
+          379,
+          0,
+          30
+        ],
+        "neighbor": [
+          789,
+          636,
+          750,
+          0,
+          39
+        ],
+        "noise": [
+          789,
+          613,
+          624,
+          10,
+          29
+        ],
+        "noiseLead": [
+          789,
+          450,
+          523,
+          9,
+          28
+        ],
+        "drift": [
+          789,
+          540,
+          542,
+          5,
+          23
+        ]
+      }
+    },
+    {
+      "id": "st-1908",
+      "n": 2,
+      "results": {
+        "onTime": [
+          38,
+          36,
+          38,
+          0,
+          2
+        ],
+        "early2": [
+          38,
+          28,
+          38,
+          0,
+          2
+        ],
+        "late2": [
+          38,
+          30,
+          30,
+          0,
+          2
+        ],
+        "gap": [
+          38,
+          24,
+          28,
+          0,
+          2
+        ],
+        "wrong": [
+          38,
+          22,
+          22,
+          0,
+          2
+        ],
+        "neighbor": [
+          38,
+          32,
+          38,
+          0,
+          2
+        ],
+        "noise": [
+          38,
+          34,
+          34,
+          1,
+          2
+        ],
+        "noiseLead": [
+          38,
+          27,
+          30,
+          1,
+          2
+        ],
+        "drift": [
+          38,
+          36,
+          36,
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "id": "st-1021",
+      "n": 8,
+      "results": {
+        "onTime": [
+          152,
+          144,
+          152,
+          0,
+          8
+        ],
+        "early2": [
+          152,
+          112,
+          152,
+          0,
+          8
+        ],
+        "late2": [
+          152,
+          120,
+          120,
+          0,
+          8
+        ],
+        "gap": [
+          152,
+          96,
+          112,
+          0,
+          8
+        ],
+        "wrong": [
+          152,
+          88,
+          88,
+          0,
+          8
+        ],
+        "neighbor": [
+          152,
+          128,
+          152,
+          0,
+          8
+        ],
+        "noise": [
+          152,
+          137,
+          140,
+          2,
+          8
+        ],
+        "noiseLead": [
+          152,
+          105,
+          133,
+          2,
+          8
+        ],
+        "drift": [
+          152,
+          133,
+          133,
+          1,
+          8
+        ]
+      }
+    },
+    {
+      "id": "st-1729",
+      "n": 5,
+      "results": {
+        "onTime": [
+          95,
+          90,
+          95,
+          0,
+          5
+        ],
+        "early2": [
+          95,
+          70,
+          95,
+          0,
+          5
+        ],
+        "late2": [
+          95,
+          75,
+          75,
+          0,
+          5
+        ],
+        "gap": [
+          95,
+          60,
+          70,
+          0,
+          5
+        ],
+        "wrong": [
+          95,
+          55,
+          55,
+          0,
+          5
+        ],
+        "neighbor": [
+          95,
+          80,
+          95,
+          0,
+          5
+        ],
+        "noise": [
+          95,
+          84,
+          86,
+          1,
+          5
+        ],
+        "noiseLead": [
+          95,
+          66,
+          74,
+          2,
+          5
+        ],
+        "drift": [
+          95,
+          85,
+          85,
+          1,
+          5
+        ]
+      }
+    },
+    {
+      "id": "st-1005",
+      "n": 44,
+      "results": {
+        "onTime": [
+          776,
+          720,
+          770,
+          2,
+          44
+        ],
+        "early2": [
+          776,
+          523,
+          713,
+          0,
+          40
+        ],
+        "late2": [
+          776,
+          600,
+          600,
+          0,
+          38
+        ],
+        "gap": [
+          776,
+          308,
+          390,
+          0,
+          16
+        ],
+        "wrong": [
+          776,
+          334,
+          338,
+          0,
+          20
+        ],
+        "neighbor": [
+          776,
+          641,
+          763,
+          2,
+          44
+        ],
+        "noise": [
+          776,
+          517,
+          528,
+          6,
+          24
+        ],
+        "noiseLead": [
+          776,
+          355,
+          417,
+          5,
+          23
+        ],
+        "drift": [
+          776,
+          497,
+          502,
+          10,
+          20
+        ]
+      }
+    },
+    {
+      "id": "st-1910",
+      "n": 2,
+      "results": {
+        "onTime": [
+          38,
+          36,
+          38,
+          0,
+          2
+        ],
+        "early2": [
+          38,
+          28,
+          38,
+          0,
+          2
+        ],
+        "late2": [
+          38,
+          30,
+          30,
+          0,
+          2
+        ],
+        "gap": [
+          38,
+          24,
+          28,
+          0,
+          2
+        ],
+        "wrong": [
+          38,
+          22,
+          22,
+          0,
+          2
+        ],
+        "neighbor": [
+          38,
+          32,
+          38,
+          0,
+          2
+        ],
+        "noise": [
+          38,
+          33,
+          34,
+          1,
+          2
+        ],
+        "noiseLead": [
+          38,
+          26,
+          33,
+          0,
+          2
+        ],
+        "drift": [
+          38,
+          28,
+          28,
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "id": "st-1911",
+      "n": 4,
+      "results": {
+        "onTime": [
+          76,
+          72,
+          76,
+          0,
+          4
+        ],
+        "early2": [
+          76,
+          56,
+          76,
+          0,
+          4
+        ],
+        "late2": [
+          76,
+          60,
+          60,
+          0,
+          4
+        ],
+        "gap": [
+          76,
+          48,
+          56,
+          0,
+          4
+        ],
+        "wrong": [
+          76,
+          44,
+          44,
+          0,
+          4
+        ],
+        "neighbor": [
+          76,
+          64,
+          76,
+          0,
+          4
+        ],
+        "noise": [
+          76,
+          61,
+          61,
+          0,
+          3
+        ],
+        "noiseLead": [
+          76,
+          42,
+          58,
+          0,
+          2
+        ],
+        "drift": [
+          76,
+          70,
+          70,
+          0,
+          3
+        ]
+      }
+    },
+    {
+      "id": "st-1903",
+      "n": 17,
+      "results": {
+        "onTime": [
+          323,
+          306,
+          323,
+          0,
+          17
+        ],
+        "early2": [
+          323,
+          238,
+          323,
+          0,
+          17
+        ],
+        "late2": [
+          323,
+          255,
+          255,
+          0,
+          17
+        ],
+        "gap": [
+          323,
+          151,
+          185,
+          0,
+          10
+        ],
+        "wrong": [
+          323,
+          137,
+          137,
+          0,
+          10
+        ],
+        "neighbor": [
+          323,
+          272,
+          323,
+          0,
+          17
+        ],
+        "noise": [
+          323,
+          225,
+          228,
+          2,
+          9
+        ],
+        "noiseLead": [
+          323,
+          143,
+          168,
+          4,
+          6
+        ],
+        "drift": [
+          323,
+          214,
+          214,
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "id": "st-1902",
+      "n": 4,
+      "results": {
+        "onTime": [
+          76,
+          72,
+          76,
+          0,
+          4
+        ],
+        "early2": [
+          76,
+          56,
+          76,
+          0,
+          4
+        ],
+        "late2": [
+          76,
+          60,
+          60,
+          0,
+          4
+        ],
+        "gap": [
+          76,
+          48,
+          56,
+          0,
+          4
+        ],
+        "wrong": [
+          76,
+          44,
+          44,
+          0,
+          4
+        ],
+        "neighbor": [
+          76,
+          64,
+          76,
+          0,
+          4
+        ],
+        "noise": [
+          76,
+          60,
+          63,
+          0,
+          3
+        ],
+        "noiseLead": [
+          76,
+          44,
+          51,
+          0,
+          3
+        ],
+        "drift": [
+          76,
+          59,
+          59,
+          0,
+          3
+        ]
+      }
+    },
+    {
+      "id": "st-1817",
+      "n": 2,
+      "results": {
+        "onTime": [
+          38,
+          36,
+          38,
+          0,
+          2
+        ],
+        "early2": [
+          38,
+          28,
+          38,
+          0,
+          2
+        ],
+        "late2": [
+          38,
+          30,
+          30,
+          0,
+          2
+        ],
+        "gap": [
+          38,
+          24,
+          28,
+          0,
+          2
+        ],
+        "wrong": [
+          38,
+          22,
+          22,
+          0,
+          2
+        ],
+        "neighbor": [
+          38,
+          32,
+          38,
+          0,
+          2
+        ],
+        "noise": [
+          38,
+          30,
+          30,
+          0,
+          2
+        ],
+        "noiseLead": [
+          38,
+          21,
+          22,
+          0,
+          2
+        ],
+        "drift": [
+          38,
+          31,
+          31,
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "id": "st-1823",
+      "n": 6,
+      "results": {
+        "onTime": [
+          114,
+          108,
+          114,
+          0,
+          6
+        ],
+        "early2": [
+          114,
+          84,
+          114,
+          0,
+          6
+        ],
+        "late2": [
+          114,
+          90,
+          90,
+          0,
+          6
+        ],
+        "gap": [
+          114,
+          72,
+          84,
+          0,
+          6
+        ],
+        "wrong": [
+          114,
+          66,
+          66,
+          0,
+          6
+        ],
+        "neighbor": [
+          114,
+          96,
+          114,
+          0,
+          6
+        ],
+        "noise": [
+          114,
+          96,
+          98,
+          1,
+          6
+        ],
+        "noiseLead": [
+          114,
+          71,
+          84,
+          1,
+          6
+        ],
+        "drift": [
+          114,
+          92,
+          92,
+          0,
+          6
+        ]
+      }
+    },
+    {
+      "id": "st-1714",
+      "n": 6,
+      "results": {
+        "onTime": [
+          114,
+          102,
+          114,
+          0,
+          6
+        ],
+        "early2": [
+          114,
+          73,
+          92,
+          0,
+          6
+        ],
+        "late2": [
+          114,
+          74,
+          74,
+          0,
+          5
+        ],
+        "gap": [
+          114,
+          47,
+          55,
+          0,
+          4
+        ],
+        "wrong": [
+          114,
+          43,
+          45,
+          0,
+          3
+        ],
+        "neighbor": [
+          114,
+          93,
+          113,
+          0,
+          6
+        ],
+        "noise": [
+          114,
+          67,
+          71,
+          0,
+          3
+        ],
+        "noiseLead": [
+          114,
+          43,
+          49,
+          0,
+          3
+        ],
+        "drift": [
+          114,
+          66,
+          66,
+          0,
+          3
+        ]
+      }
+    },
+    {
+      "id": "st-0155",
+      "n": 51,
+      "results": {
+        "onTime": [
+          969,
+          826,
+          895,
+          2,
+          49
+        ],
+        "early2": [
+          969,
+          530,
+          782,
+          0,
+          42
+        ],
+        "late2": [
+          969,
+          667,
+          697,
+          0,
+          37
+        ],
+        "gap": [
+          969,
+          410,
+          573,
+          0,
+          36
+        ],
+        "wrong": [
+          969,
+          462,
+          484,
+          0,
+          36
+        ],
+        "neighbor": [
+          969,
+          768,
+          907,
+          2,
+          49
+        ],
+        "noise": [
+          969,
+          622,
+          631,
+          10,
+          19
+        ],
+        "noiseLead": [
+          969,
+          404,
+          493,
+          7,
+          23
+        ],
+        "drift": [
+          969,
+          624,
+          628,
+          15,
+          19
+        ]
+      }
+    },
+    {
+      "id": "st-1915",
+      "n": 12,
+      "results": {
+        "onTime": [
+          228,
+          216,
+          228,
+          0,
+          12
+        ],
+        "early2": [
+          228,
+          168,
+          228,
+          0,
+          12
+        ],
+        "late2": [
+          228,
+          180,
+          180,
+          0,
+          12
+        ],
+        "gap": [
+          228,
+          144,
+          168,
+          0,
+          12
+        ],
+        "wrong": [
+          228,
+          132,
+          132,
+          0,
+          12
+        ],
+        "neighbor": [
+          228,
+          192,
+          228,
+          0,
+          12
+        ],
+        "noise": [
+          228,
+          201,
+          203,
+          4,
+          11
+        ],
+        "noiseLead": [
+          228,
+          152,
+          168,
+          2,
+          11
+        ],
+        "drift": [
+          228,
+          186,
+          186,
+          1,
+          10
+        ]
+      }
+    },
+    {
+      "id": "st-1913",
+      "n": 4,
+      "results": {
+        "onTime": [
+          76,
+          72,
+          76,
+          0,
+          4
+        ],
+        "early2": [
+          76,
+          56,
+          76,
+          0,
+          4
+        ],
+        "late2": [
+          76,
+          60,
+          60,
+          0,
+          4
+        ],
+        "gap": [
+          76,
+          48,
+          56,
+          0,
+          4
+        ],
+        "wrong": [
+          76,
+          44,
+          44,
+          0,
+          4
+        ],
+        "neighbor": [
+          76,
+          64,
+          76,
+          0,
+          4
+        ],
+        "noise": [
+          76,
+          68,
+          68,
+          0,
+          4
+        ],
+        "noiseLead": [
+          76,
+          53,
+          62,
+          0,
+          4
+        ],
+        "drift": [
+          76,
+          61,
+          61,
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "id": "st-0159",
+      "n": 48,
+      "results": {
+        "onTime": [
+          907,
+          820,
+          874,
+          0,
+          46
+        ],
+        "early2": [
+          907,
+          536,
+          738,
+          0,
+          39
+        ],
+        "late2": [
+          907,
+          673,
+          673,
+          0,
+          43
+        ],
+        "gap": [
+          907,
+          439,
+          529,
+          0,
+          35
+        ],
+        "wrong": [
+          907,
+          458,
+          466,
+          0,
+          37
+        ],
+        "neighbor": [
+          907,
+          734,
+          870,
+          0,
+          46
+        ],
+        "noise": [
+          907,
+          641,
+          652,
+          13,
+          30
+        ],
+        "noiseLead": [
+          907,
+          439,
+          514,
+          6,
+          32
+        ],
+        "drift": [
+          907,
+          656,
+          660,
+          4,
+          32
+        ]
+      }
+    },
+    {
+      "id": "st-1808",
+      "n": 6,
+      "results": {
+        "onTime": [
+          102,
+          96,
+          102,
+          0,
+          6
+        ],
+        "early2": [
+          102,
+          56,
+          76,
+          0,
+          4
+        ],
+        "late2": [
+          102,
+          78,
+          78,
+          0,
+          6
+        ],
+        "gap": [
+          102,
+          48,
+          56,
+          0,
+          4
+        ],
+        "wrong": [
+          102,
+          44,
+          44,
+          0,
+          4
+        ],
+        "neighbor": [
+          102,
+          88,
+          102,
+          0,
+          6
+        ],
+        "noise": [
+          102,
+          90,
+          93,
+          1,
+          3
+        ],
+        "noiseLead": [
+          102,
+          53,
+          57,
+          2,
+          1
+        ],
+        "drift": [
+          102,
+          82,
+          84,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "st-1811",
+      "n": 7,
+      "results": {
+        "onTime": [
+          133,
+          126,
+          133,
+          0,
+          7
+        ],
+        "early2": [
+          133,
+          98,
+          133,
+          0,
+          7
+        ],
+        "late2": [
+          133,
+          105,
+          105,
+          0,
+          7
+        ],
+        "gap": [
+          133,
+          84,
+          98,
+          0,
+          7
+        ],
+        "wrong": [
+          133,
+          77,
+          77,
+          0,
+          7
+        ],
+        "neighbor": [
+          133,
+          112,
+          133,
+          0,
+          7
+        ],
+        "noise": [
+          133,
+          115,
+          117,
+          1,
+          7
+        ],
+        "noiseLead": [
+          133,
+          86,
+          106,
+          1,
+          7
+        ],
+        "drift": [
+          133,
+          125,
+          125,
+          0,
+          7
+        ]
+      }
+    },
+    {
+      "id": "st-1727",
+      "n": 4,
+      "results": {
+        "onTime": [
+          76,
+          72,
+          76,
+          0,
+          4
+        ],
+        "early2": [
+          76,
+          56,
+          76,
+          0,
+          4
+        ],
+        "late2": [
+          76,
+          60,
+          60,
+          0,
+          4
+        ],
+        "gap": [
+          76,
+          48,
+          56,
+          0,
+          4
+        ],
+        "wrong": [
+          76,
+          44,
+          44,
+          0,
+          4
+        ],
+        "neighbor": [
+          76,
+          64,
+          76,
+          0,
+          4
+        ],
+        "noise": [
+          76,
+          69,
+          70,
+          1,
+          4
+        ],
+        "noiseLead": [
+          76,
+          56,
+          67,
+          2,
+          4
+        ],
+        "drift": [
+          76,
+          60,
+          60,
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "id": "st-1904",
+      "n": 4,
+      "results": {
+        "onTime": [
+          76,
+          72,
+          76,
+          0,
+          4
+        ],
+        "early2": [
+          76,
+          56,
+          76,
+          0,
+          4
+        ],
+        "late2": [
+          76,
+          60,
+          60,
+          0,
+          4
+        ],
+        "gap": [
+          76,
+          48,
+          56,
+          0,
+          4
+        ],
+        "wrong": [
+          76,
+          44,
+          44,
+          0,
+          4
+        ],
+        "neighbor": [
+          76,
+          64,
+          76,
+          0,
+          4
+        ],
+        "noise": [
+          76,
+          71,
+          73,
+          0,
+          4
+        ],
+        "noiseLead": [
+          76,
+          57,
+          64,
+          1,
+          4
+        ],
+        "drift": [
+          76,
+          71,
+          71,
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "id": "st-1707",
+      "n": 4,
+      "results": {
+        "onTime": [
+          76,
+          72,
+          76,
+          0,
+          4
+        ],
+        "early2": [
+          76,
+          56,
+          76,
+          0,
+          4
+        ],
+        "late2": [
+          76,
+          60,
+          60,
+          0,
+          4
+        ],
+        "gap": [
+          76,
+          48,
+          56,
+          0,
+          4
+        ],
+        "wrong": [
+          76,
+          44,
+          44,
+          0,
+          4
+        ],
+        "neighbor": [
+          76,
+          64,
+          76,
+          0,
+          4
+        ],
+        "noise": [
+          76,
+          69,
+          71,
+          2,
+          4
+        ],
+        "noiseLead": [
+          76,
+          54,
+          65,
+          1,
+          4
+        ],
+        "drift": [
+          76,
+          71,
+          71,
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "id": "st-1901",
+      "n": 12,
+      "results": {
+        "onTime": [
+          226,
+          211,
+          226,
+          0,
+          12
+        ],
+        "early2": [
+          226,
+          158,
+          209,
+          0,
+          12
+        ],
+        "late2": [
+          226,
+          168,
+          168,
+          0,
+          12
+        ],
+        "gap": [
+          226,
+          134,
+          151,
+          0,
+          11
+        ],
+        "wrong": [
+          226,
+          126,
+          130,
+          0,
+          10
+        ],
+        "neighbor": [
+          226,
+          191,
+          222,
+          0,
+          12
+        ],
+        "noise": [
+          226,
+          194,
+          200,
+          2,
+          11
+        ],
+        "noiseLead": [
+          226,
+          148,
+          159,
+          2,
+          11
+        ],
+        "drift": [
+          226,
+          186,
+          189,
+          1,
+          10
+        ]
+      }
+    },
+    {
+      "id": "st-1405",
+      "n": 2,
+      "results": {
+        "onTime": [
+          38,
+          36,
+          38,
+          0,
+          2
+        ],
+        "early2": [
+          38,
+          28,
+          38,
+          0,
+          2
+        ],
+        "late2": [
+          38,
+          30,
+          30,
+          0,
+          2
+        ],
+        "gap": [
+          38,
+          24,
+          28,
+          0,
+          2
+        ],
+        "wrong": [
+          38,
+          22,
+          22,
+          0,
+          2
+        ],
+        "neighbor": [
+          38,
+          32,
+          38,
+          0,
+          2
+        ],
+        "noise": [
+          38,
+          34,
+          34,
+          0,
+          1
+        ],
+        "noiseLead": [
+          38,
+          27,
+          28,
+          1,
+          1
+        ],
+        "drift": [
+          38,
+          32,
+          32,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "st-1807",
+      "n": 5,
+      "results": {
+        "onTime": [
+          95,
+          90,
+          95,
+          0,
+          5
+        ],
+        "early2": [
+          95,
+          70,
+          95,
+          0,
+          5
+        ],
+        "late2": [
+          95,
+          75,
+          75,
+          0,
+          5
+        ],
+        "gap": [
+          95,
+          60,
+          70,
+          0,
+          5
+        ],
+        "wrong": [
+          95,
+          55,
+          55,
+          0,
+          5
+        ],
+        "neighbor": [
+          95,
+          80,
+          95,
+          0,
+          5
+        ],
+        "noise": [
+          95,
+          79,
+          81,
+          0,
+          4
+        ],
+        "noiseLead": [
+          95,
+          60,
+          75,
+          1,
+          4
+        ],
+        "drift": [
+          95,
+          70,
+          70,
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "id": "st-1716",
+      "n": 6,
+      "results": {
+        "onTime": [
+          114,
+          108,
+          114,
+          0,
+          6
+        ],
+        "early2": [
+          114,
+          84,
+          114,
+          0,
+          6
+        ],
+        "late2": [
+          114,
+          90,
+          90,
+          0,
+          6
+        ],
+        "gap": [
+          114,
+          72,
+          84,
+          0,
+          6
+        ],
+        "wrong": [
+          114,
+          66,
+          66,
+          0,
+          6
+        ],
+        "neighbor": [
+          114,
+          96,
+          114,
+          0,
+          6
+        ],
+        "noise": [
+          114,
+          103,
+          104,
+          0,
+          4
+        ],
+        "noiseLead": [
+          114,
+          80,
+          91,
+          0,
+          4
+        ],
+        "drift": [
+          114,
+          90,
+          90,
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "id": "st-1914",
+      "n": 3,
+      "results": {
+        "onTime": [
+          57,
+          54,
+          57,
+          0,
+          3
+        ],
+        "early2": [
+          57,
+          42,
+          57,
+          0,
+          3
+        ],
+        "late2": [
+          57,
+          45,
+          45,
+          0,
+          3
+        ],
+        "gap": [
+          57,
+          36,
+          42,
+          0,
+          3
+        ],
+        "wrong": [
+          57,
+          33,
+          33,
+          0,
+          3
+        ],
+        "neighbor": [
+          57,
+          48,
+          57,
+          0,
+          3
+        ],
+        "noise": [
+          57,
+          52,
+          52,
+          0,
+          3
+        ],
+        "noiseLead": [
+          57,
+          41,
+          48,
+          0,
+          3
+        ],
+        "drift": [
+          57,
+          47,
+          48,
+          0,
+          3
+        ]
+      }
+    },
+    {
+      "id": "st-1401",
+      "n": 4,
+      "results": {
+        "onTime": [
+          76,
+          72,
+          76,
+          0,
+          4
+        ],
+        "early2": [
+          76,
+          56,
+          76,
+          0,
+          4
+        ],
+        "late2": [
+          76,
+          60,
+          60,
+          0,
+          4
+        ],
+        "gap": [
+          76,
+          48,
+          56,
+          0,
+          4
+        ],
+        "wrong": [
+          76,
+          44,
+          44,
+          0,
+          4
+        ],
+        "neighbor": [
+          76,
+          64,
+          76,
+          0,
+          4
+        ],
+        "noise": [
+          76,
+          59,
+          60,
+          0,
+          3
+        ],
+        "noiseLead": [
+          76,
+          43,
+          50,
+          2,
+          3
+        ],
+        "drift": [
+          76,
+          69,
+          69,
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "id": "st-1815",
+      "n": 4,
+      "results": {
+        "onTime": [
+          76,
+          72,
+          76,
+          0,
+          4
+        ],
+        "early2": [
+          76,
+          56,
+          76,
+          0,
+          4
+        ],
+        "late2": [
+          76,
+          60,
+          60,
+          0,
+          4
+        ],
+        "gap": [
+          76,
+          48,
+          56,
+          0,
+          4
+        ],
+        "wrong": [
+          76,
+          44,
+          44,
+          0,
+          4
+        ],
+        "neighbor": [
+          76,
+          64,
+          76,
+          0,
+          4
+        ],
+        "noise": [
+          76,
+          69,
+          71,
+          1,
+          4
+        ],
+        "noiseLead": [
+          76,
+          54,
+          61,
+          1,
+          4
+        ],
+        "drift": [
+          76,
+          55,
+          55,
+          0,
+          3
+        ]
+      }
+    },
+    {
+      "id": "st-1804",
+      "n": 9,
+      "results": {
+        "onTime": [
+          171,
+          162,
+          171,
+          0,
+          9
+        ],
+        "early2": [
+          171,
+          126,
+          171,
+          0,
+          9
+        ],
+        "late2": [
+          171,
+          135,
+          135,
+          0,
+          9
+        ],
+        "gap": [
+          171,
+          108,
+          126,
+          0,
+          9
+        ],
+        "wrong": [
+          171,
+          99,
+          99,
+          0,
+          9
+        ],
+        "neighbor": [
+          171,
+          144,
+          171,
+          0,
+          9
+        ],
+        "noise": [
+          171,
+          149,
+          152,
+          2,
+          9
+        ],
+        "noiseLead": [
+          171,
+          106,
+          124,
+          0,
+          8
+        ],
+        "drift": [
+          171,
+          136,
+          137,
+          0,
+          9
+        ]
+      }
+    },
+    {
+      "id": "st-1806",
+      "n": 46,
+      "results": {
+        "onTime": [
+          874,
+          828,
+          874,
+          0,
+          46
+        ],
+        "early2": [
+          874,
+          644,
+          874,
+          0,
+          46
+        ],
+        "late2": [
+          874,
+          690,
+          690,
+          0,
+          46
+        ],
+        "gap": [
+          874,
+          528,
+          620,
+          0,
+          43
+        ],
+        "wrong": [
+          874,
+          485,
+          485,
+          0,
+          43
+        ],
+        "neighbor": [
+          874,
+          736,
+          874,
+          0,
+          46
+        ],
+        "noise": [
+          874,
+          757,
+          767,
+          8,
+          43
+        ],
+        "noiseLead": [
+          874,
+          579,
+          664,
+          11,
+          42
+        ],
+        "drift": [
+          874,
+          723,
+          727,
+          6,
+          41
+        ]
+      }
+    },
+    {
+      "id": "st-1749",
+      "n": 3,
+      "results": {
+        "onTime": [
+          57,
+          54,
+          57,
+          0,
+          3
+        ],
+        "early2": [
+          57,
+          42,
+          57,
+          0,
+          3
+        ],
+        "late2": [
+          57,
+          45,
+          45,
+          0,
+          3
+        ],
+        "gap": [
+          57,
+          36,
+          42,
+          0,
+          3
+        ],
+        "wrong": [
+          57,
+          33,
+          33,
+          0,
+          3
+        ],
+        "neighbor": [
+          57,
+          48,
+          57,
+          0,
+          3
+        ],
+        "noise": [
+          57,
+          52,
+          52,
+          0,
+          3
+        ],
+        "noiseLead": [
+          57,
+          42,
+          48,
+          0,
+          3
+        ],
+        "drift": [
+          57,
+          51,
+          51,
+          0,
+          3
+        ]
+      }
+    },
+    {
+      "id": "st-0150",
+      "n": 95,
+      "results": {
+        "onTime": [
+          1792,
+          1624,
+          1769,
+          1,
+          93
+        ],
+        "early2": [
+          1792,
+          1181,
+          1584,
+          0,
+          90
+        ],
+        "late2": [
+          1792,
+          1306,
+          1319,
+          0,
+          85
+        ],
+        "gap": [
+          1792,
+          977,
+          1206,
+          0,
+          81
+        ],
+        "wrong": [
+          1792,
+          971,
+          984,
+          0,
+          78
+        ],
+        "neighbor": [
+          1792,
+          1475,
+          1766,
+          1,
+          93
+        ],
+        "noise": [
+          1792,
+          1358,
+          1390,
+          22,
+          64
+        ],
+        "noiseLead": [
+          1792,
+          992,
+          1161,
+          9,
+          68
+        ],
+        "drift": [
+          1792,
+          1232,
+          1243,
+          18,
+          57
+        ]
+      }
+    },
+    {
+      "id": "st-1722",
+      "n": 7,
+      "results": {
+        "onTime": [
+          133,
+          126,
+          133,
+          0,
+          7
+        ],
+        "early2": [
+          133,
+          98,
+          133,
+          0,
+          7
+        ],
+        "late2": [
+          133,
+          105,
+          105,
+          0,
+          7
+        ],
+        "gap": [
+          133,
+          84,
+          98,
+          0,
+          7
+        ],
+        "wrong": [
+          133,
+          77,
+          77,
+          0,
+          7
+        ],
+        "neighbor": [
+          133,
+          112,
+          133,
+          0,
+          7
+        ],
+        "noise": [
+          133,
+          118,
+          120,
+          2,
+          7
+        ],
+        "noiseLead": [
+          133,
+          87,
+          92,
+          3,
+          7
+        ],
+        "drift": [
+          133,
+          106,
+          106,
+          0,
+          7
+        ]
+      }
+    },
+    {
+      "id": "st-1018",
+      "n": 19,
+      "results": {
+        "onTime": [
+          361,
+          342,
+          361,
+          0,
+          19
+        ],
+        "early2": [
+          361,
+          246,
+          337,
+          0,
+          17
+        ],
+        "late2": [
+          361,
+          285,
+          285,
+          0,
+          19
+        ],
+        "gap": [
+          361,
+          219,
+          257,
+          0,
+          18
+        ],
+        "wrong": [
+          361,
+          202,
+          202,
+          0,
+          18
+        ],
+        "neighbor": [
+          361,
+          304,
+          361,
+          0,
+          19
+        ],
+        "noise": [
+          361,
+          320,
+          327,
+          2,
+          16
+        ],
+        "noiseLead": [
+          361,
+          247,
+          277,
+          5,
+          15
+        ],
+        "drift": [
+          361,
+          272,
+          273,
+          2,
+          12
+        ]
+      }
+    },
+    {
+      "id": "st-1704",
+      "n": 4,
+      "results": {
+        "onTime": [
+          76,
+          72,
+          76,
+          0,
+          4
+        ],
+        "early2": [
+          76,
+          56,
+          76,
+          0,
+          4
+        ],
+        "late2": [
+          76,
+          60,
+          60,
+          0,
+          4
+        ],
+        "gap": [
+          76,
+          48,
+          56,
+          0,
+          4
+        ],
+        "wrong": [
+          76,
+          44,
+          44,
+          0,
+          4
+        ],
+        "neighbor": [
+          76,
+          64,
+          76,
+          0,
+          4
+        ],
+        "noise": [
+          76,
+          68,
+          69,
+          1,
+          4
+        ],
+        "noiseLead": [
+          76,
+          54,
+          62,
+          1,
+          4
+        ],
+        "drift": [
+          76,
+          68,
+          68,
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "id": "st-1711",
+      "n": 20,
+      "results": {
+        "onTime": [
+          380,
+          359,
+          380,
+          0,
+          20
+        ],
+        "early2": [
+          380,
+          275,
+          380,
+          0,
+          20
+        ],
+        "late2": [
+          380,
+          298,
+          298,
+          0,
+          19
+        ],
+        "gap": [
+          380,
+          235,
+          280,
+          0,
+          20
+        ],
+        "wrong": [
+          380,
+          219,
+          220,
+          0,
+          20
+        ],
+        "neighbor": [
+          380,
+          319,
+          380,
+          0,
+          20
+        ],
+        "noise": [
+          380,
+          315,
+          321,
+          5,
+          15
+        ],
+        "noiseLead": [
+          380,
+          231,
+          269,
+          4,
+          15
+        ],
+        "drift": [
+          380,
+          280,
+          282,
+          4,
+          14
+        ]
+      }
+    },
+    {
+      "id": "st-1725",
+      "n": 6,
+      "results": {
+        "onTime": [
+          114,
+          108,
+          114,
+          0,
+          6
+        ],
+        "early2": [
+          114,
+          84,
+          114,
+          0,
+          6
+        ],
+        "late2": [
+          114,
+          90,
+          90,
+          0,
+          6
+        ],
+        "gap": [
+          114,
+          73,
+          85,
+          0,
+          6
+        ],
+        "wrong": [
+          114,
+          59,
+          59,
+          0,
+          5
+        ],
+        "neighbor": [
+          114,
+          96,
+          114,
+          0,
+          6
+        ],
+        "noise": [
+          114,
+          80,
+          81,
+          1,
+          4
+        ],
+        "noiseLead": [
+          114,
+          53,
+          62,
+          1,
+          3
+        ],
+        "drift": [
+          114,
+          89,
+          89,
+          0,
+          6
+        ]
+      }
+    },
+    {
+      "id": "st-1715",
+      "n": 3,
+      "results": {
+        "onTime": [
+          57,
+          54,
+          57,
+          0,
+          3
+        ],
+        "early2": [
+          57,
+          42,
+          57,
+          0,
+          3
+        ],
+        "late2": [
+          57,
+          45,
+          45,
+          0,
+          3
+        ],
+        "gap": [
+          57,
+          36,
+          42,
+          0,
+          3
+        ],
+        "wrong": [
+          57,
+          33,
+          33,
+          0,
+          3
+        ],
+        "neighbor": [
+          57,
+          48,
+          57,
+          0,
+          3
+        ],
+        "noise": [
+          57,
+          53,
+          53,
+          0,
+          3
+        ],
+        "noiseLead": [
+          57,
+          42,
+          48,
+          1,
+          3
+        ],
+        "drift": [
+          57,
+          54,
+          54,
+          0,
+          3
+        ]
+      }
+    },
+    {
+      "id": "st-1717",
+      "n": 4,
+      "results": {
+        "onTime": [
+          76,
+          72,
+          76,
+          0,
+          4
+        ],
+        "early2": [
+          76,
+          56,
+          76,
+          0,
+          4
+        ],
+        "late2": [
+          76,
+          60,
+          60,
+          0,
+          4
+        ],
+        "gap": [
+          76,
+          48,
+          56,
+          0,
+          4
+        ],
+        "wrong": [
+          76,
+          44,
+          44,
+          0,
+          4
+        ],
+        "neighbor": [
+          76,
+          64,
+          76,
+          0,
+          4
+        ],
+        "noise": [
+          76,
+          63,
+          64,
+          0,
+          4
+        ],
+        "noiseLead": [
+          76,
+          49,
+          56,
+          1,
+          4
+        ],
+        "drift": [
+          76,
+          59,
+          59,
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "id": "st-1814",
+      "n": 32,
+      "results": {
+        "onTime": [
+          608,
+          576,
+          608,
+          0,
+          32
+        ],
+        "early2": [
+          608,
+          448,
+          608,
+          0,
+          32
+        ],
+        "late2": [
+          608,
+          480,
+          480,
+          0,
+          32
+        ],
+        "gap": [
+          608,
+          384,
+          448,
+          0,
+          32
+        ],
+        "wrong": [
+          608,
+          352,
+          352,
+          0,
+          32
+        ],
+        "neighbor": [
+          608,
+          512,
+          608,
+          0,
+          32
+        ],
+        "noise": [
+          608,
+          526,
+          535,
+          3,
+          30
+        ],
+        "noiseLead": [
+          608,
+          382,
+          425,
+          5,
+          29
+        ],
+        "drift": [
+          608,
+          512,
+          515,
+          4,
+          29
+        ]
+      }
+    },
+    {
+      "id": "st-1916",
+      "n": 2,
+      "results": {
+        "onTime": [
+          38,
+          36,
+          38,
+          0,
+          2
+        ],
+        "early2": [
+          38,
+          28,
+          38,
+          0,
+          2
+        ],
+        "late2": [
+          38,
+          30,
+          30,
+          0,
+          2
+        ],
+        "gap": [
+          38,
+          24,
+          28,
+          0,
+          2
+        ],
+        "wrong": [
+          38,
+          22,
+          22,
+          0,
+          2
+        ],
+        "neighbor": [
+          38,
+          32,
+          38,
+          0,
+          2
+        ],
+        "noise": [
+          38,
+          32,
+          33,
+          0,
+          2
+        ],
+        "noiseLead": [
+          38,
+          21,
+          21,
+          0,
+          2
+        ],
+        "drift": [
+          38,
+          31,
+          31,
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "id": "st-1805",
+      "n": 7,
+      "results": {
+        "onTime": [
+          133,
+          126,
+          133,
+          0,
+          7
+        ],
+        "early2": [
+          133,
+          98,
+          133,
+          0,
+          7
+        ],
+        "late2": [
+          133,
+          105,
+          105,
+          0,
+          7
+        ],
+        "gap": [
+          133,
+          84,
+          98,
+          0,
+          7
+        ],
+        "wrong": [
+          133,
+          77,
+          77,
+          0,
+          7
+        ],
+        "neighbor": [
+          133,
+          112,
+          133,
+          0,
+          7
+        ],
+        "noise": [
+          133,
+          120,
+          124,
+          2,
+          7
+        ],
+        "noiseLead": [
+          133,
+          94,
+          107,
+          1,
+          7
+        ],
+        "drift": [
+          133,
+          103,
+          103,
+          0,
+          6
+        ]
+      }
+    },
+    {
+      "id": "st-1721",
+      "n": 7,
+      "results": {
+        "onTime": [
+          133,
+          126,
+          133,
+          0,
+          7
+        ],
+        "early2": [
+          133,
+          88,
+          118,
+          0,
+          6
+        ],
+        "late2": [
+          133,
+          105,
+          105,
+          0,
+          7
+        ],
+        "gap": [
+          133,
+          76,
+          88,
+          0,
+          6
+        ],
+        "wrong": [
+          133,
+          70,
+          70,
+          0,
+          6
+        ],
+        "neighbor": [
+          133,
+          112,
+          132,
+          0,
+          7
+        ],
+        "noise": [
+          133,
+          111,
+          114,
+          1,
+          6
+        ],
+        "noiseLead": [
+          133,
+          76,
+          85,
+          1,
+          5
+        ],
+        "drift": [
+          133,
+          106,
+          107,
+          0,
+          6
+        ]
+      }
+    },
+    {
+      "id": "st-1713",
+      "n": 33,
+      "results": {
+        "onTime": [
+          627,
+          594,
+          627,
+          0,
+          33
+        ],
+        "early2": [
+          627,
+          462,
+          627,
+          0,
+          33
+        ],
+        "late2": [
+          627,
+          495,
+          495,
+          0,
+          33
+        ],
+        "gap": [
+          627,
+          396,
+          462,
+          0,
+          33
+        ],
+        "wrong": [
+          627,
+          363,
+          363,
+          0,
+          33
+        ],
+        "neighbor": [
+          627,
+          528,
+          627,
+          0,
+          33
+        ],
+        "noise": [
+          627,
+          536,
+          549,
+          7,
+          28
+        ],
+        "noiseLead": [
+          627,
+          398,
+          472,
+          7,
+          26
+        ],
+        "drift": [
+          627,
+          499,
+          503,
+          3,
+          26
+        ]
+      }
+    },
+    {
+      "id": "st-0151",
+      "n": 27,
+      "results": {
+        "onTime": [
+          487,
+          443,
+          468,
+          0,
+          25
+        ],
+        "early2": [
+          487,
+          340,
+          445,
+          0,
+          24
+        ],
+        "late2": [
+          487,
+          376,
+          376,
+          0,
+          25
+        ],
+        "gap": [
+          487,
+          261,
+          305,
+          0,
+          21
+        ],
+        "wrong": [
+          487,
+          250,
+          250,
+          0,
+          22
+        ],
+        "neighbor": [
+          487,
+          394,
+          462,
+          0,
+          25
+        ],
+        "noise": [
+          487,
+          372,
+          377,
+          2,
+          20
+        ],
+        "noiseLead": [
+          487,
+          282,
+          319,
+          1,
+          19
+        ],
+        "drift": [
+          487,
+          354,
+          355,
+          2,
+          19
+        ]
+      }
+    },
+    {
+      "id": "st-1032",
+      "n": 25,
+      "results": {
+        "onTime": [
+          475,
+          437,
+          464,
+          0,
+          24
+        ],
+        "early2": [
+          475,
+          333,
+          444,
+          0,
+          23
+        ],
+        "late2": [
+          475,
+          373,
+          377,
+          0,
+          25
+        ],
+        "gap": [
+          475,
+          231,
+          280,
+          0,
+          16
+        ],
+        "wrong": [
+          475,
+          209,
+          209,
+          0,
+          14
+        ],
+        "neighbor": [
+          475,
+          392,
+          464,
+          0,
+          24
+        ],
+        "noise": [
+          475,
+          375,
+          383,
+          8,
+          20
+        ],
+        "noiseLead": [
+          475,
+          273,
+          308,
+          5,
+          18
+        ],
+        "drift": [
+          475,
+          376,
+          378,
+          8,
+          20
+        ]
+      }
+    },
+    {
+      "id": "st-1007",
+      "n": 32,
+      "results": {
+        "onTime": [
+          604,
+          562,
+          593,
+          0,
+          31
+        ],
+        "early2": [
+          604,
+          414,
+          565,
+          0,
+          29
+        ],
+        "late2": [
+          604,
+          476,
+          476,
+          0,
+          32
+        ],
+        "gap": [
+          604,
+          262,
+          324,
+          0,
+          17
+        ],
+        "wrong": [
+          604,
+          206,
+          206,
+          0,
+          11
+        ],
+        "neighbor": [
+          604,
+          499,
+          592,
+          0,
+          31
+        ],
+        "noise": [
+          604,
+          422,
+          429,
+          7,
+          15
+        ],
+        "noiseLead": [
+          604,
+          290,
+          351,
+          5,
+          14
+        ],
+        "drift": [
+          604,
+          440,
+          440,
+          4,
+          17
+        ]
+      }
+    },
+    {
+      "id": "st-0156",
+      "n": 55,
+      "results": {
+        "onTime": [
+          989,
+          840,
+          892,
+          0,
+          45
+        ],
+        "early2": [
+          989,
+          512,
+          665,
+          0,
+          33
+        ],
+        "late2": [
+          989,
+          740,
+          744,
+          0,
+          41
+        ],
+        "gap": [
+          989,
+          371,
+          461,
+          0,
+          24
+        ],
+        "wrong": [
+          989,
+          407,
+          416,
+          0,
+          24
+        ],
+        "neighbor": [
+          989,
+          765,
+          867,
+          0,
+          45
+        ],
+        "noise": [
+          989,
+          604,
+          611,
+          5,
+          22
+        ],
+        "noiseLead": [
+          989,
+          383,
+          423,
+          6,
+          17
+        ],
+        "drift": [
+          989,
+          606,
+          608,
+          6,
+          22
+        ]
+      }
+    },
+    {
+      "id": "st-1017",
+      "n": 11,
+      "results": {
+        "onTime": [
+          209,
+          187,
+          197,
+          1,
+          10
+        ],
+        "early2": [
+          209,
+          134,
+          179,
+          0,
+          9
+        ],
+        "late2": [
+          209,
+          165,
+          165,
+          0,
+          11
+        ],
+        "gap": [
+          209,
+          64,
+          82,
+          0,
+          3
+        ],
+        "wrong": [
+          209,
+          58,
+          58,
+          0,
+          2
+        ],
+        "neighbor": [
+          209,
+          166,
+          194,
+          0,
+          10
+        ],
+        "noise": [
+          209,
+          162,
+          164,
+          1,
+          8
+        ],
+        "noiseLead": [
+          209,
+          124,
+          143,
+          3,
+          8
+        ],
+        "drift": [
+          209,
+          144,
+          145,
+          1,
+          7
+        ]
+      }
+    },
+    {
+      "id": "st-1408",
+      "n": 2,
+      "results": {
+        "onTime": [
+          38,
+          36,
+          38,
+          0,
+          2
+        ],
+        "early2": [
+          38,
+          28,
+          38,
+          0,
+          2
+        ],
+        "late2": [
+          38,
+          30,
+          30,
+          0,
+          2
+        ],
+        "gap": [
+          38,
+          24,
+          28,
+          0,
+          2
+        ],
+        "wrong": [
+          38,
+          22,
+          22,
+          0,
+          2
+        ],
+        "neighbor": [
+          38,
+          32,
+          38,
+          0,
+          2
+        ],
+        "noise": [
+          38,
+          29,
+          30,
+          1,
+          2
+        ],
+        "noiseLead": [
+          38,
+          17,
+          18,
+          0,
+          1
+        ],
+        "drift": [
+          38,
+          22,
+          22,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "st-1402",
+      "n": 2,
+      "results": {
+        "onTime": [
+          38,
+          36,
+          38,
+          0,
+          2
+        ],
+        "early2": [
+          38,
+          28,
+          38,
+          0,
+          2
+        ],
+        "late2": [
+          38,
+          30,
+          30,
+          0,
+          2
+        ],
+        "gap": [
+          38,
+          24,
+          28,
+          0,
+          2
+        ],
+        "wrong": [
+          38,
+          22,
+          22,
+          0,
+          2
+        ],
+        "neighbor": [
+          38,
+          32,
+          38,
+          0,
+          2
+        ],
+        "noise": [
+          38,
+          34,
+          36,
+          2,
+          2
+        ],
+        "noiseLead": [
+          38,
+          26,
+          32,
+          1,
+          2
+        ],
+        "drift": [
+          38,
+          31,
+          31,
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "id": "st-1403",
+      "n": 2,
+      "results": {
+        "onTime": [
+          38,
+          36,
+          38,
+          0,
+          2
+        ],
+        "early2": [
+          38,
+          28,
+          38,
+          0,
+          2
+        ],
+        "late2": [
+          38,
+          30,
+          30,
+          0,
+          2
+        ],
+        "gap": [
+          38,
+          24,
+          28,
+          0,
+          2
+        ],
+        "wrong": [
+          38,
+          22,
+          22,
+          0,
+          2
+        ],
+        "neighbor": [
+          38,
+          32,
+          38,
+          0,
+          2
+        ],
+        "noise": [
+          38,
+          34,
+          34,
+          0,
+          1
+        ],
+        "noiseLead": [
+          38,
+          27,
+          32,
+          0,
+          1
+        ],
+        "drift": [
+          38,
+          29,
+          29,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "st-1706",
+      "n": 7,
+      "results": {
+        "onTime": [
+          133,
+          126,
+          133,
+          0,
+          7
+        ],
+        "early2": [
+          133,
+          98,
+          133,
+          0,
+          7
+        ],
+        "late2": [
+          133,
+          105,
+          105,
+          0,
+          7
+        ],
+        "gap": [
+          133,
+          84,
+          98,
+          0,
+          7
+        ],
+        "wrong": [
+          133,
+          77,
+          77,
+          0,
+          7
+        ],
+        "neighbor": [
+          133,
+          112,
+          133,
+          0,
+          7
+        ],
+        "noise": [
+          133,
+          116,
+          118,
+          1,
+          7
+        ],
+        "noiseLead": [
+          133,
+          91,
+          102,
+          1,
+          7
+        ],
+        "drift": [
+          133,
+          110,
+          111,
+          4,
+          7
+        ]
+      }
+    },
+    {
+      "id": "st-1909",
+      "n": 4,
+      "results": {
+        "onTime": [
+          76,
+          72,
+          76,
+          0,
+          4
+        ],
+        "early2": [
+          76,
+          56,
+          76,
+          0,
+          4
+        ],
+        "late2": [
+          76,
+          60,
+          60,
+          0,
+          4
+        ],
+        "gap": [
+          76,
+          48,
+          56,
+          0,
+          4
+        ],
+        "wrong": [
+          76,
+          44,
+          44,
+          0,
+          4
+        ],
+        "neighbor": [
+          76,
+          64,
+          76,
+          0,
+          4
+        ],
+        "noise": [
+          76,
+          69,
+          71,
+          0,
+          4
+        ],
+        "noiseLead": [
+          76,
+          53,
+          61,
+          1,
+          4
+        ],
+        "drift": [
+          76,
+          70,
+          70,
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "id": "st-1803",
+      "n": 6,
+      "results": {
+        "onTime": [
+          114,
+          108,
+          114,
+          0,
+          6
+        ],
+        "early2": [
+          114,
+          84,
+          114,
+          0,
+          6
+        ],
+        "late2": [
+          114,
+          90,
+          90,
+          0,
+          6
+        ],
+        "gap": [
+          114,
+          72,
+          84,
+          0,
+          6
+        ],
+        "wrong": [
+          114,
+          66,
+          66,
+          0,
+          6
+        ],
+        "neighbor": [
+          114,
+          96,
+          114,
+          0,
+          6
+        ],
+        "noise": [
+          114,
+          95,
+          98,
+          0,
+          5
+        ],
+        "noiseLead": [
+          114,
+          71,
+          82,
+          0,
+          5
+        ],
+        "drift": [
+          114,
+          92,
+          92,
+          0,
+          5
+        ]
+      }
+    },
+    {
+      "id": "st-1919",
+      "n": 5,
+      "results": {
+        "onTime": [
+          95,
+          90,
+          95,
+          0,
+          5
+        ],
+        "early2": [
+          95,
+          70,
+          95,
+          0,
+          5
+        ],
+        "late2": [
+          95,
+          75,
+          75,
+          0,
+          5
+        ],
+        "gap": [
+          95,
+          60,
+          70,
+          0,
+          5
+        ],
+        "wrong": [
+          95,
+          55,
+          55,
+          0,
+          5
+        ],
+        "neighbor": [
+          95,
+          80,
+          95,
+          0,
+          5
+        ],
+        "noise": [
+          95,
+          84,
+          86,
+          1,
+          4
+        ],
+        "noiseLead": [
+          95,
+          66,
+          75,
+          1,
+          4
+        ],
+        "drift": [
+          95,
+          75,
+          75,
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "id": "st-1006",
+      "n": 18,
+      "results": {
+        "onTime": [
+          338,
+          320,
+          338,
+          0,
+          18
+        ],
+        "early2": [
+          338,
+          238,
+          323,
+          0,
+          17
+        ],
+        "late2": [
+          338,
+          266,
+          266,
+          0,
+          18
+        ],
+        "gap": [
+          338,
+          117,
+          151,
+          0,
+          6
+        ],
+        "wrong": [
+          338,
+          104,
+          104,
+          0,
+          5
+        ],
+        "neighbor": [
+          338,
+          285,
+          337,
+          0,
+          18
+        ],
+        "noise": [
+          338,
+          278,
+          283,
+          1,
+          15
+        ],
+        "noiseLead": [
+          338,
+          185,
+          215,
+          2,
+          12
+        ],
+        "drift": [
+          338,
+          224,
+          226,
+          2,
+          10
+        ]
+      }
+    },
+    {
+      "id": "st-1802",
+      "n": 5,
+      "results": {
+        "onTime": [
+          95,
+          90,
+          95,
+          0,
+          5
+        ],
+        "early2": [
+          95,
+          70,
+          95,
+          0,
+          5
+        ],
+        "late2": [
+          95,
+          75,
+          75,
+          0,
+          5
+        ],
+        "gap": [
+          95,
+          54,
+          64,
+          0,
+          4
+        ],
+        "wrong": [
+          95,
+          50,
+          50,
+          0,
+          4
+        ],
+        "neighbor": [
+          95,
+          80,
+          95,
+          0,
+          5
+        ],
+        "noise": [
+          95,
+          49,
+          49,
+          0,
+          2
+        ],
+        "noiseLead": [
+          95,
+          26,
+          31,
+          0,
+          1
+        ],
+        "drift": [
+          95,
+          65,
+          65,
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "id": "st-1718",
+      "n": 4,
+      "results": {
+        "onTime": [
+          76,
+          72,
+          76,
+          0,
+          4
+        ],
+        "early2": [
+          76,
+          56,
+          76,
+          0,
+          4
+        ],
+        "late2": [
+          76,
+          60,
+          60,
+          0,
+          4
+        ],
+        "gap": [
+          76,
+          48,
+          56,
+          0,
+          4
+        ],
+        "wrong": [
+          76,
+          44,
+          44,
+          0,
+          4
+        ],
+        "neighbor": [
+          76,
+          64,
+          76,
+          0,
+          4
+        ],
+        "noise": [
+          76,
+          65,
+          67,
+          1,
+          4
+        ],
+        "noiseLead": [
+          76,
+          49,
+          56,
+          1,
+          4
+        ],
+        "drift": [
+          76,
+          64,
+          64,
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "id": "st-1719",
+      "n": 6,
+      "results": {
+        "onTime": [
+          114,
+          108,
+          114,
+          0,
+          6
+        ],
+        "early2": [
+          114,
+          84,
+          114,
+          0,
+          6
+        ],
+        "late2": [
+          114,
+          90,
+          90,
+          0,
+          6
+        ],
+        "gap": [
+          114,
+          72,
+          84,
+          0,
+          6
+        ],
+        "wrong": [
+          114,
+          66,
+          66,
+          0,
+          6
+        ],
+        "neighbor": [
+          114,
+          96,
+          114,
+          0,
+          6
+        ],
+        "noise": [
+          114,
+          104,
+          105,
+          0,
+          6
+        ],
+        "noiseLead": [
+          114,
+          84,
+          102,
+          1,
+          6
+        ],
+        "drift": [
+          114,
+          95,
+          95,
+          0,
+          6
+        ]
+      }
+    },
+    {
+      "id": "st-1821",
+      "n": 30,
+      "results": {
+        "onTime": [
+          550,
+          519,
+          549,
+          1,
+          30
+        ],
+        "early2": [
+          550,
+          363,
+          491,
+          0,
+          26
+        ],
+        "late2": [
+          550,
+          430,
+          430,
+          0,
+          30
+        ],
+        "gap": [
+          550,
+          261,
+          313,
+          0,
+          19
+        ],
+        "wrong": [
+          550,
+          237,
+          237,
+          0,
+          18
+        ],
+        "neighbor": [
+          550,
+          466,
+          548,
+          1,
+          30
+        ],
+        "noise": [
+          550,
+          444,
+          449,
+          9,
+          22
+        ],
+        "noiseLead": [
+          550,
+          301,
+          341,
+          5,
+          19
+        ],
+        "drift": [
+          550,
+          328,
+          329,
+          3,
+          15
+        ]
+      }
+    },
+    {
+      "id": "st-1407",
+      "n": 3,
+      "results": {
+        "onTime": [
+          57,
+          54,
+          57,
+          0,
+          3
+        ],
+        "early2": [
+          57,
+          42,
+          57,
+          0,
+          3
+        ],
+        "late2": [
+          57,
+          45,
+          45,
+          0,
+          3
+        ],
+        "gap": [
+          57,
+          36,
+          42,
+          0,
+          3
+        ],
+        "wrong": [
+          57,
+          33,
+          33,
+          0,
+          3
+        ],
+        "neighbor": [
+          57,
+          48,
+          57,
+          0,
+          3
+        ],
+        "noise": [
+          57,
+          52,
+          53,
+          0,
+          3
+        ],
+        "noiseLead": [
+          57,
+          40,
+          47,
+          0,
+          3
+        ],
+        "drift": [
+          57,
+          48,
+          48,
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "id": "st-1016",
+      "n": 8,
+      "results": {
+        "onTime": [
+          152,
+          144,
+          152,
+          0,
+          8
+        ],
+        "early2": [
+          152,
+          102,
+          137,
+          0,
+          7
+        ],
+        "late2": [
+          152,
+          120,
+          120,
+          0,
+          8
+        ],
+        "gap": [
+          152,
+          88,
+          102,
+          0,
+          7
+        ],
+        "wrong": [
+          152,
+          81,
+          81,
+          0,
+          7
+        ],
+        "neighbor": [
+          152,
+          118,
+          139,
+          0,
+          7
+        ],
+        "noise": [
+          152,
+          128,
+          130,
+          0,
+          7
+        ],
+        "noiseLead": [
+          152,
+          100,
+          117,
+          1,
+          7
+        ],
+        "drift": [
+          152,
+          127,
+          128,
+          1,
+          7
+        ]
+      }
+    },
+    {
+      "id": "st-1003",
+      "n": 10,
+      "results": {
+        "onTime": [
+          190,
+          180,
+          190,
+          0,
+          10
+        ],
+        "early2": [
+          190,
+          140,
+          190,
+          0,
+          10
+        ],
+        "late2": [
+          190,
+          150,
+          150,
+          0,
+          10
+        ],
+        "gap": [
+          190,
+          114,
+          134,
+          0,
+          9
+        ],
+        "wrong": [
+          190,
+          98,
+          98,
+          0,
+          8
+        ],
+        "neighbor": [
+          190,
+          160,
+          188,
+          0,
+          10
+        ],
+        "noise": [
+          190,
+          124,
+          124,
+          2,
+          5
+        ],
+        "noiseLead": [
+          190,
+          74,
+          90,
+          3,
+          4
+        ],
+        "drift": [
+          190,
+          110,
+          111,
+          0,
+          3
+        ]
+      }
+    },
+    {
+      "id": "st-1020",
+      "n": 8,
+      "results": {
+        "onTime": [
+          152,
+          134,
+          141,
+          0,
+          7
+        ],
+        "early2": [
+          152,
+          102,
+          141,
+          0,
+          7
+        ],
+        "late2": [
+          152,
+          120,
+          120,
+          0,
+          8
+        ],
+        "gap": [
+          152,
+          88,
+          104,
+          0,
+          7
+        ],
+        "wrong": [
+          152,
+          81,
+          81,
+          0,
+          7
+        ],
+        "neighbor": [
+          152,
+          118,
+          141,
+          0,
+          7
+        ],
+        "noise": [
+          152,
+          124,
+          128,
+          2,
+          7
+        ],
+        "noiseLead": [
+          152,
+          89,
+          110,
+          1,
+          6
+        ],
+        "drift": [
+          152,
+          114,
+          114,
+          0,
+          7
+        ]
+      }
+    },
+    {
+      "id": "st-1710",
+      "n": 12,
+      "results": {
+        "onTime": [
+          228,
+          216,
+          228,
+          0,
+          12
+        ],
+        "early2": [
+          228,
+          168,
+          228,
+          0,
+          12
+        ],
+        "late2": [
+          228,
+          180,
+          180,
+          0,
+          12
+        ],
+        "gap": [
+          228,
+          144,
+          168,
+          0,
+          12
+        ],
+        "wrong": [
+          228,
+          132,
+          132,
+          0,
+          12
+        ],
+        "neighbor": [
+          228,
+          192,
+          228,
+          0,
+          12
+        ],
+        "noise": [
+          228,
+          200,
+          204,
+          1,
+          11
+        ],
+        "noiseLead": [
+          228,
+          153,
+          175,
+          2,
+          11
+        ],
+        "drift": [
+          228,
+          203,
+          204,
+          0,
+          11
+        ]
+      }
+    },
+    {
+      "id": "st-1906",
+      "n": 34,
+      "results": {
+        "onTime": [
+          646,
+          598,
+          635,
+          0,
+          33
+        ],
+        "early2": [
+          646,
+          406,
+          573,
+          0,
+          29
+        ],
+        "late2": [
+          646,
+          502,
+          502,
+          0,
+          30
+        ],
+        "gap": [
+          646,
+          348,
+          428,
+          1,
+          29
+        ],
+        "wrong": [
+          646,
+          335,
+          339,
+          1,
+          29
+        ],
+        "neighbor": [
+          646,
+          530,
+          627,
+          0,
+          33
+        ],
+        "noise": [
+          646,
+          524,
+          540,
+          7,
+          20
+        ],
+        "noiseLead": [
+          646,
+          341,
+          396,
+          7,
+          18
+        ],
+        "drift": [
+          646,
+          466,
+          468,
+          2,
+          16
+        ]
+      }
+    },
+    {
+      "id": "st-1812",
+      "n": 8,
+      "results": {
+        "onTime": [
+          152,
+          144,
+          152,
+          0,
+          8
+        ],
+        "early2": [
+          152,
+          112,
+          152,
+          0,
+          8
+        ],
+        "late2": [
+          152,
+          120,
+          120,
+          0,
+          8
+        ],
+        "gap": [
+          152,
+          96,
+          112,
+          0,
+          8
+        ],
+        "wrong": [
+          152,
+          88,
+          88,
+          0,
+          8
+        ],
+        "neighbor": [
+          152,
+          128,
+          152,
+          0,
+          8
+        ],
+        "noise": [
+          152,
+          136,
+          140,
+          1,
+          8
+        ],
+        "noiseLead": [
+          152,
+          107,
+          130,
+          0,
+          8
+        ],
+        "drift": [
+          152,
+          126,
+          126,
+          1,
+          8
+        ]
+      }
+    },
+    {
+      "id": "st-1918",
+      "n": 14,
+      "results": {
+        "onTime": [
+          266,
+          252,
+          266,
+          0,
+          14
+        ],
+        "early2": [
+          266,
+          196,
+          266,
+          0,
+          14
+        ],
+        "late2": [
+          266,
+          210,
+          210,
+          0,
+          14
+        ],
+        "gap": [
+          266,
+          168,
+          196,
+          0,
+          14
+        ],
+        "wrong": [
+          266,
+          154,
+          154,
+          0,
+          14
+        ],
+        "neighbor": [
+          266,
+          224,
+          266,
+          0,
+          14
+        ],
+        "noise": [
+          266,
+          237,
+          239,
+          3,
+          13
+        ],
+        "noiseLead": [
+          266,
+          179,
+          206,
+          3,
+          13
+        ],
+        "drift": [
+          266,
+          219,
+          219,
+          0,
+          12
+        ]
+      }
+    },
+    {
+      "id": "st-0157",
+      "n": 11,
+      "results": {
+        "onTime": [
+          209,
+          198,
+          209,
+          0,
+          11
+        ],
+        "early2": [
+          209,
+          154,
+          209,
+          0,
+          11
+        ],
+        "late2": [
+          209,
+          165,
+          165,
+          0,
+          11
+        ],
+        "gap": [
+          209,
+          116,
+          138,
+          0,
+          9
+        ],
+        "wrong": [
+          209,
+          100,
+          100,
+          0,
+          8
+        ],
+        "neighbor": [
+          209,
+          165,
+          195,
+          0,
+          10
+        ],
+        "noise": [
+          209,
+          151,
+          154,
+          1,
+          6
+        ],
+        "noiseLead": [
+          209,
+          118,
+          141,
+          2,
+          7
+        ],
+        "drift": [
+          209,
+          155,
+          155,
+          1,
+          7
+        ]
+      }
+    },
+    {
+      "id": "st-1810",
+      "n": 6,
+      "results": {
+        "onTime": [
+          114,
+          108,
+          114,
+          0,
+          6
+        ],
+        "early2": [
+          114,
+          84,
+          114,
+          0,
+          6
+        ],
+        "late2": [
+          114,
+          90,
+          90,
+          0,
+          6
+        ],
+        "gap": [
+          114,
+          72,
+          84,
+          0,
+          6
+        ],
+        "wrong": [
+          114,
+          66,
+          66,
+          0,
+          6
+        ],
+        "neighbor": [
+          114,
+          96,
+          114,
+          0,
+          6
+        ],
+        "noise": [
+          114,
+          92,
+          94,
+          2,
+          6
+        ],
+        "noiseLead": [
+          114,
+          63,
+          72,
+          1,
+          5
+        ],
+        "drift": [
+          114,
+          93,
+          94,
+          3,
+          6
+        ]
+      }
+    },
+    {
+      "id": "st-0152",
+      "n": 21,
+      "results": {
+        "onTime": [
+          369,
+          338,
+          358,
+          0,
+          20
+        ],
+        "early2": [
+          369,
+          207,
+          282,
+          0,
+          15
+        ],
+        "late2": [
+          369,
+          285,
+          285,
+          0,
+          21
+        ],
+        "gap": [
+          369,
+          164,
+          194,
+          0,
+          13
+        ],
+        "wrong": [
+          369,
+          144,
+          144,
+          0,
+          12
+        ],
+        "neighbor": [
+          369,
+          304,
+          352,
+          0,
+          20
+        ],
+        "noise": [
+          369,
+          297,
+          303,
+          3,
+          16
+        ],
+        "noiseLead": [
+          369,
+          184,
+          211,
+          2,
+          13
+        ],
+        "drift": [
+          369,
+          255,
+          256,
+          1,
+          12
+        ]
+      }
+    },
+    {
+      "id": "st-0153",
+      "n": 72,
+      "results": {
+        "onTime": [
+          1312,
+          1240,
+          1312,
+          0,
+          72
+        ],
+        "early2": [
+          1312,
+          857,
+          1170,
+          0,
+          62
+        ],
+        "late2": [
+          1312,
+          1024,
+          1024,
+          0,
+          72
+        ],
+        "gap": [
+          1312,
+          471,
+          598,
+          0,
+          28
+        ],
+        "wrong": [
+          1312,
+          411,
+          411,
+          0,
+          23
+        ],
+        "neighbor": [
+          1312,
+          1108,
+          1298,
+          0,
+          72
+        ],
+        "noise": [
+          1312,
+          995,
+          1014,
+          17,
+          52
+        ],
+        "noiseLead": [
+          1312,
+          641,
+          764,
+          14,
+          42
+        ],
+        "drift": [
+          1312,
+          863,
+          868,
+          17,
+          38
+        ]
+      }
+    },
+    {
+      "id": "st-0154",
+      "n": 34,
+      "results": {
+        "onTime": [
+          613,
+          556,
+          613,
+          0,
+          34
+        ],
+        "early2": [
+          613,
+          362,
+          421,
+          0,
+          26
+        ],
+        "late2": [
+          613,
+          447,
+          467,
+          0,
+          34
+        ],
+        "gap": [
+          613,
+          269,
+          307,
+          0,
+          18
+        ],
+        "wrong": [
+          613,
+          283,
+          296,
+          0,
+          20
+        ],
+        "neighbor": [
+          613,
+          508,
+          596,
+          0,
+          34
+        ],
+        "noise": [
+          613,
+          452,
+          466,
+          5,
+          26
+        ],
+        "noiseLead": [
+          613,
+          284,
+          304,
+          3,
+          19
+        ],
+        "drift": [
+          613,
+          420,
+          423,
+          2,
+          21
+        ]
+      }
+    },
+    {
+      "id": "st-1809",
+      "n": 21,
+      "results": {
+        "onTime": [
+          399,
+          378,
+          399,
+          0,
+          21
+        ],
+        "early2": [
+          399,
+          294,
+          399,
+          0,
+          21
+        ],
+        "late2": [
+          399,
+          315,
+          315,
+          0,
+          21
+        ],
+        "gap": [
+          399,
+          252,
+          294,
+          0,
+          21
+        ],
+        "wrong": [
+          399,
+          231,
+          231,
+          0,
+          21
+        ],
+        "neighbor": [
+          399,
+          336,
+          399,
+          0,
+          21
+        ],
+        "noise": [
+          399,
+          342,
+          347,
+          2,
+          20
+        ],
+        "noiseLead": [
+          399,
+          261,
+          290,
+          2,
+          19
+        ],
+        "drift": [
+          399,
+          313,
+          313,
+          0,
+          20
+        ]
+      }
+    },
+    {
+      "id": "st-1822",
+      "n": 4,
+      "results": {
+        "onTime": [
+          76,
+          72,
+          76,
+          0,
+          4
+        ],
+        "early2": [
+          76,
+          56,
+          76,
+          0,
+          4
+        ],
+        "late2": [
+          76,
+          60,
+          60,
+          0,
+          4
+        ],
+        "gap": [
+          76,
+          48,
+          56,
+          0,
+          4
+        ],
+        "wrong": [
+          76,
+          44,
+          44,
+          0,
+          4
+        ],
+        "neighbor": [
+          76,
+          64,
+          76,
+          0,
+          4
+        ],
+        "noise": [
+          76,
+          60,
+          61,
+          0,
+          3
+        ],
+        "noiseLead": [
+          76,
+          54,
+          65,
+          1,
+          4
+        ],
+        "drift": [
+          76,
+          72,
+          72,
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "id": "st-1912",
+      "n": 4,
+      "results": {
+        "onTime": [
+          76,
+          72,
+          76,
+          0,
+          4
+        ],
+        "early2": [
+          76,
+          56,
+          76,
+          0,
+          4
+        ],
+        "late2": [
+          76,
+          60,
+          60,
+          0,
+          4
+        ],
+        "gap": [
+          76,
+          48,
+          56,
+          0,
+          4
+        ],
+        "wrong": [
+          76,
+          44,
+          44,
+          0,
+          4
+        ],
+        "neighbor": [
+          76,
+          64,
+          76,
+          0,
+          4
+        ],
+        "noise": [
+          76,
+          64,
+          65,
+          0,
+          4
+        ],
+        "noiseLead": [
+          76,
+          46,
+          51,
+          1,
+          3
+        ],
+        "drift": [
+          76,
+          54,
+          55,
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "id": "st-1726",
+      "n": 4,
+      "results": {
+        "onTime": [
+          76,
+          72,
+          76,
+          0,
+          4
+        ],
+        "early2": [
+          76,
+          56,
+          76,
+          0,
+          4
+        ],
+        "late2": [
+          76,
+          60,
+          60,
+          0,
+          4
+        ],
+        "gap": [
+          76,
+          48,
+          56,
+          0,
+          4
+        ],
+        "wrong": [
+          76,
+          44,
+          44,
+          0,
+          4
+        ],
+        "neighbor": [
+          76,
+          64,
+          76,
+          0,
+          4
+        ],
+        "noise": [
+          76,
+          66,
+          66,
+          0,
+          4
+        ],
+        "noiseLead": [
+          76,
+          52,
+          61,
+          0,
+          4
+        ],
+        "drift": [
+          76,
+          72,
+          72,
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "id": "st-1720",
+      "n": 4,
+      "results": {
+        "onTime": [
+          76,
+          72,
+          76,
+          0,
+          4
+        ],
+        "early2": [
+          76,
+          56,
+          76,
+          0,
+          4
+        ],
+        "late2": [
+          76,
+          60,
+          60,
+          0,
+          4
+        ],
+        "gap": [
+          76,
+          48,
+          56,
+          0,
+          4
+        ],
+        "wrong": [
+          76,
+          44,
+          44,
+          0,
+          4
+        ],
+        "neighbor": [
+          76,
+          64,
+          76,
+          0,
+          4
+        ],
+        "noise": [
+          76,
+          65,
+          67,
+          1,
+          4
+        ],
+        "noiseLead": [
+          76,
+          45,
+          48,
+          0,
+          4
+        ],
+        "drift": [
+          76,
+          55,
+          55,
+          0,
+          3
+        ]
+      }
+    },
+    {
+      "id": "st-0412",
+      "n": 42,
+      "results": {
+        "onTime": [
+          798,
+          744,
+          798,
+          0,
+          42
+        ],
+        "early2": [
+          798,
+          508,
+          768,
+          0,
+          40
+        ],
+        "late2": [
+          798,
+          606,
+          606,
+          0,
+          30
+        ],
+        "gap": [
+          798,
+          428,
+          568,
+          0,
+          40
+        ],
+        "wrong": [
+          798,
+          392,
+          396,
+          0,
+          32
+        ],
+        "neighbor": [
+          798,
+          660,
+          796,
+          0,
+          42
+        ],
+        "noise": [
+          798,
+          576,
+          586,
+          7,
+          25
+        ],
+        "noiseLead": [
+          798,
+          378,
+          455,
+          7,
+          26
+        ],
+        "drift": [
+          798,
+          521,
+          525,
+          2,
+          21
+        ]
+      }
+    },
+    {
+      "id": "st-1728",
+      "n": 9,
+      "results": {
+        "onTime": [
+          171,
+          162,
+          171,
+          0,
+          9
+        ],
+        "early2": [
+          171,
+          126,
+          171,
+          0,
+          9
+        ],
+        "late2": [
+          171,
+          135,
+          135,
+          0,
+          9
+        ],
+        "gap": [
+          171,
+          108,
+          126,
+          0,
+          9
+        ],
+        "wrong": [
+          171,
+          99,
+          99,
+          0,
+          9
+        ],
+        "neighbor": [
+          171,
+          144,
+          171,
+          0,
+          9
+        ],
+        "noise": [
+          171,
+          145,
+          148,
+          0,
+          8
+        ],
+        "noiseLead": [
+          171,
+          122,
+          142,
+          2,
+          9
+        ],
+        "drift": [
+          171,
+          155,
+          155,
+          1,
+          9
+        ]
+      }
+    },
+    {
+      "id": "st-0158",
+      "n": 30,
+      "results": {
+        "onTime": [
+          570,
+          450,
+          471,
+          0,
+          21
+        ],
+        "early2": [
+          570,
+          330,
+          435,
+          0,
+          21
+        ],
+        "late2": [
+          570,
+          450,
+          450,
+          0,
+          30
+        ],
+        "gap": [
+          570,
+          288,
+          330,
+          0,
+          21
+        ],
+        "wrong": [
+          570,
+          270,
+          270,
+          0,
+          21
+        ],
+        "neighbor": [
+          570,
+          391,
+          454,
+          0,
+          21
+        ],
+        "noise": [
+          570,
+          407,
+          414,
+          2,
+          19
+        ],
+        "noiseLead": [
+          570,
+          252,
+          281,
+          4,
+          14
+        ],
+        "drift": [
+          570,
+          432,
+          435,
+          1,
+          22
+        ]
+      }
+    },
+    {
+      "id": "st-1917",
+      "n": 2,
+      "results": {
+        "onTime": [
+          38,
+          36,
+          38,
+          0,
+          2
+        ],
+        "early2": [
+          38,
+          28,
+          38,
+          0,
+          2
+        ],
+        "late2": [
+          38,
+          30,
+          30,
+          0,
+          2
+        ],
+        "gap": [
+          38,
+          24,
+          28,
+          0,
+          2
+        ],
+        "wrong": [
+          38,
+          22,
+          22,
+          0,
+          2
+        ],
+        "neighbor": [
+          38,
+          32,
+          38,
+          0,
+          2
+        ],
+        "noise": [
+          38,
+          30,
+          30,
+          0,
+          2
+        ],
+        "noiseLead": [
+          38,
+          22,
+          25,
+          1,
+          2
+        ],
+        "drift": [
+          38,
+          36,
+          36,
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "id": "st-1404",
+      "n": 2,
+      "results": {
+        "onTime": [
+          38,
+          36,
+          38,
+          0,
+          2
+        ],
+        "early2": [
+          38,
+          28,
+          38,
+          0,
+          2
+        ],
+        "late2": [
+          38,
+          30,
+          30,
+          0,
+          2
+        ],
+        "gap": [
+          38,
+          24,
+          28,
+          0,
+          2
+        ],
+        "wrong": [
+          38,
+          22,
+          22,
+          0,
+          2
+        ],
+        "neighbor": [
+          38,
+          32,
+          38,
+          0,
+          2
+        ],
+        "noise": [
+          38,
+          30,
+          30,
+          1,
+          2
+        ],
+        "noiseLead": [
+          38,
+          22,
+          26,
+          0,
+          2
+        ],
+        "drift": [
+          38,
+          30,
+          30,
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "id": "st-1724",
+      "n": 6,
+      "results": {
+        "onTime": [
+          114,
+          108,
+          114,
+          0,
+          6
+        ],
+        "early2": [
+          114,
+          84,
+          114,
+          0,
+          6
+        ],
+        "late2": [
+          114,
+          90,
+          90,
+          0,
+          6
+        ],
+        "gap": [
+          114,
+          72,
+          84,
+          0,
+          6
+        ],
+        "wrong": [
+          114,
+          66,
+          66,
+          0,
+          6
+        ],
+        "neighbor": [
+          114,
+          96,
+          114,
+          0,
+          6
+        ],
+        "noise": [
+          114,
+          105,
+          107,
+          1,
+          6
+        ],
+        "noiseLead": [
+          114,
+          83,
+          88,
+          2,
+          6
+        ],
+        "drift": [
+          114,
+          94,
+          94,
+          2,
+          6
+        ]
+      }
+    },
+    {
+      "id": "st-1723",
+      "n": 6,
+      "results": {
+        "onTime": [
+          114,
+          108,
+          114,
+          0,
+          6
+        ],
+        "early2": [
+          114,
+          84,
+          114,
+          0,
+          6
+        ],
+        "late2": [
+          114,
+          90,
+          90,
+          0,
+          6
+        ],
+        "gap": [
+          114,
+          72,
+          84,
+          0,
+          6
+        ],
+        "wrong": [
+          114,
+          59,
+          59,
+          0,
+          5
+        ],
+        "neighbor": [
+          114,
+          96,
+          114,
+          0,
+          6
+        ],
+        "noise": [
+          114,
+          93,
+          95,
+          0,
+          4
+        ],
+        "noiseLead": [
+          114,
+          63,
+          77,
+          0,
+          4
+        ],
+        "drift": [
+          114,
+          82,
+          82,
+          5,
+          4
+        ]
+      }
+    },
+    {
+      "id": "st-1712",
+      "n": 5,
+      "results": {
+        "onTime": [
+          95,
+          90,
+          95,
+          0,
+          5
+        ],
+        "early2": [
+          95,
+          70,
+          95,
+          0,
+          5
+        ],
+        "late2": [
+          95,
+          75,
+          75,
+          0,
+          5
+        ],
+        "gap": [
+          95,
+          60,
+          70,
+          0,
+          5
+        ],
+        "wrong": [
+          95,
+          55,
+          55,
+          0,
+          5
+        ],
+        "neighbor": [
+          95,
+          80,
+          95,
+          0,
+          5
+        ],
+        "noise": [
+          95,
+          85,
+          88,
+          1,
+          5
+        ],
+        "noiseLead": [
+          95,
+          65,
+          75,
+          2,
+          5
+        ],
+        "drift": [
+          95,
+          85,
+          85,
+          0,
+          5
+        ]
+      }
+    },
+    {
+      "id": "st-1015",
+      "n": 6,
+      "results": {
+        "onTime": [
+          114,
+          108,
+          114,
+          0,
+          6
+        ],
+        "early2": [
+          114,
+          84,
+          114,
+          0,
+          6
+        ],
+        "late2": [
+          114,
+          90,
+          90,
+          0,
+          6
+        ],
+        "gap": [
+          114,
+          66,
+          78,
+          0,
+          5
+        ],
+        "wrong": [
+          114,
+          24,
+          24,
+          0,
+          0
+        ],
+        "neighbor": [
+          114,
+          85,
+          100,
+          0,
+          5
+        ],
+        "noise": [
+          114,
+          81,
+          84,
+          1,
+          4
+        ],
+        "noiseLead": [
+          114,
+          55,
+          61,
+          1,
+          4
+        ],
+        "drift": [
+          114,
+          62,
+          64,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "st-1905",
+      "n": 31,
+      "results": {
+        "onTime": [
+          589,
+          558,
+          589,
+          0,
+          31
+        ],
+        "early2": [
+          589,
+          434,
+          589,
+          0,
+          31
+        ],
+        "late2": [
+          589,
+          465,
+          465,
+          0,
+          31
+        ],
+        "gap": [
+          589,
+          372,
+          434,
+          0,
+          31
+        ],
+        "wrong": [
+          589,
+          341,
+          341,
+          0,
+          31
+        ],
+        "neighbor": [
+          589,
+          496,
+          589,
+          0,
+          31
+        ],
+        "noise": [
+          589,
+          505,
+          514,
+          7,
+          30
+        ],
+        "noiseLead": [
+          589,
+          382,
+          436,
+          7,
+          29
+        ],
+        "drift": [
+          589,
+          472,
+          472,
+          2,
+          29
+        ]
+      }
+    }
+  ]
+}
