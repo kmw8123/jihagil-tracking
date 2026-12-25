@@ -4,6 +4,8 @@
 
 [공식 도면·점검 결과](station_system/GEOMETRY.md) · [78개 층의 2D·3D 정합](metro_pose/) · [승강기 탑승과 지도 연결](lift_link/) · [기압 기록이 부족할 때의 가속도 모델](lift_inertial/) · [수신 시각별 센서 결합](lift_causal/) · [승강기 문과 경보 시차](lift_map/ALIGNMENT.md) · [지나간 표식 복구](recent_anchor/) · [보행당 후보 2개 검증](twin_peak/) · [시간대별 후보 학습](motion_consensus/) · [102개 역 층 전환](floor_sync/) · [층 판정 시차와 흔들림](floor_agreement/) · [남영역 수정과 종로3가 시험](station_system/LANDING.md) · [신설동 출구 12곳](station_system/SINSEOL.md) · [승강기 수직 이동과 종로3가](station_system/THROUGH.md) · [큰 오차의 원인과 복구 실험](recovery_guard/) · [출발 지점 11건 재검증](blocked_motion/)
 
+[출입구부터 승차면까지 추적 실험](continuity/) · [앱의 층 반복과 이동 기록 복원](sample_recovery/)
+
 ## 해외 개발 세트의 이전 결과
 
 **연구 목표는 같은 층에서 수평 오차가 5m 이내인 비율 95%다.** [16초 이동 이력으로 통로 후보를 비교](temporal_vote/)한 개발 실험에서 연구용 수신 조건의 최고값은 663/691곳(95.95%)이었다. 보수적으로 보정하자 [기존 661곳](yaw_anchor/)보다 2곳 늘었고, 다층 이동은 452/475곳(95.16%)이었다. 3m 동시 적중은 598곳에서 595곳으로 줄었다. 사전에 정한 주 비교 조건은 657곳이었다. 같은 개발 자료에서 여러 조건을 비교한 값이며 국내 지하철의 독립 현장 검증은 남아 있다.
