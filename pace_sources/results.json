@@ -1,0 +1,1652 @@
+{
+  "selectedSplits": [
+    "train",
+    "val"
+  ],
+  "viconManifestOnly": {
+    "train": {
+      "sessions": 133,
+      "people": 8
+    },
+    "val": {
+      "sessions": 42,
+      "people": 2
+    },
+    "test": {
+      "sessions": 39,
+      "people": 2
+    }
+  },
+  "train": {
+    "quality": {
+      "rows": 1671719,
+      "opticalRowsMissing": 38,
+      "rawJumps": 0,
+      "imuGapsOver20ms": 0,
+      "staleTicks": 0,
+      "jumpTicks": 0,
+      "gapTicks": 0,
+      "durationS": 8358.227,
+      "worstGapMs": 9.0,
+      "medianAccelerationNorm": {
+        "min": 9.01265,
+        "p05": 9.50463,
+        "median": 9.84316,
+        "p95": 10.1849,
+        "max": 10.36476
+      }
+    },
+    "groups": {
+      "all": {
+        "sessions": 73,
+        "people": 8,
+        "ticks": 33396,
+        "good": 33396,
+        "imuOnly": 33396,
+        "filterStops": 767,
+        "filterStopsAtLeastPoint2": 184,
+        "belowPoint45": 7085,
+        "sessionMeanMps": {
+          "min": 0.23217,
+          "p05": 0.33304,
+          "median": 0.71018,
+          "p95": 1.30824,
+          "max": 1.43836
+        },
+        "seconds": {
+          "1": {
+            "complete": 8320,
+            "valid": 8320,
+            "speedMps": {
+              "min": 0.0019,
+              "p05": 0.15407,
+              "median": 0.6875,
+              "p95": 1.42008,
+              "max": 2.30045
+            },
+            "slow": 2722,
+            "straight": 6599,
+            "slowStraight": 1921,
+            "slowStraightSessions": 65
+          },
+          "5": {
+            "complete": 1635,
+            "valid": 1635,
+            "speedMps": {
+              "min": 0.003,
+              "p05": 0.24789,
+              "median": 0.70321,
+              "p95": 1.29975,
+              "max": 1.69226
+            },
+            "slow": 544,
+            "straight": 249,
+            "slowStraight": 71,
+            "slowStraightSessions": 25
+          },
+          "10": {
+            "complete": 798,
+            "valid": 798,
+            "speedMps": {
+              "min": 0.0036,
+              "p05": 0.27087,
+              "median": 0.69348,
+              "p95": 1.28392,
+              "max": 1.59453
+            },
+            "slow": 269,
+            "straight": 14,
+            "slowStraight": 14,
+            "slowStraightSessions": 11
+          },
+          "30": {
+            "complete": 241,
+            "valid": 241,
+            "speedMps": {
+              "min": 0.167,
+              "p05": 0.30715,
+              "median": 0.69113,
+              "p95": 1.23152,
+              "max": 1.54404
+            },
+            "slow": 85,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          }
+        }
+      },
+      "fast": {
+        "sessions": 18,
+        "people": 8,
+        "ticks": 6402,
+        "good": 6402,
+        "imuOnly": 6402,
+        "filterStops": 15,
+        "filterStopsAtLeastPoint2": 3,
+        "belowPoint45": 401,
+        "sessionMeanMps": {
+          "min": 0.99459,
+          "p05": 1.01868,
+          "median": 1.15084,
+          "p95": 1.42741,
+          "max": 1.43836
+        },
+        "seconds": {
+          "1": {
+            "complete": 1594,
+            "valid": 1594,
+            "speedMps": {
+              "min": 0.0126,
+              "p05": 0.48924,
+              "median": 1.18973,
+              "p95": 1.84342,
+              "max": 2.30045
+            },
+            "slow": 59,
+            "straight": 1270,
+            "slowStraight": 18,
+            "slowStraightSessions": 12
+          },
+          "5": {
+            "complete": 311,
+            "valid": 311,
+            "speedMps": {
+              "min": 0.05394,
+              "p05": 0.86436,
+              "median": 1.19027,
+              "p95": 1.50337,
+              "max": 1.69226
+            },
+            "slow": 3,
+            "straight": 17,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          },
+          "10": {
+            "complete": 149,
+            "valid": 149,
+            "speedMps": {
+              "min": 0.18983,
+              "p05": 0.95152,
+              "median": 1.18249,
+              "p95": 1.52385,
+              "max": 1.59453
+            },
+            "slow": 0,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          },
+          "30": {
+            "complete": 43,
+            "valid": 43,
+            "speedMps": {
+              "min": 0.91313,
+              "p05": 1.01839,
+              "median": 1.19197,
+              "p95": 1.48088,
+              "max": 1.54404
+            },
+            "slow": 0,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          }
+        }
+      },
+      "hand_fast": {
+        "sessions": 8,
+        "people": 8,
+        "ticks": 2710,
+        "good": 2710,
+        "imuOnly": 2710,
+        "filterStops": 4,
+        "filterStopsAtLeastPoint2": 2,
+        "belowPoint45": 70,
+        "sessionMeanMps": {
+          "min": 1.04143,
+          "p05": 1.06989,
+          "median": 1.18183,
+          "p95": 1.39989,
+          "max": 1.42548
+        },
+        "seconds": {
+          "1": {
+            "complete": 675,
+            "valid": 675,
+            "speedMps": {
+              "min": 0.1652,
+              "p05": 0.65993,
+              "median": 1.19902,
+              "p95": 1.84527,
+              "max": 2.16944
+            },
+            "slow": 20,
+            "straight": 542,
+            "slowStraight": 3,
+            "slowStraightSessions": 3
+          },
+          "5": {
+            "complete": 132,
+            "valid": 132,
+            "speedMps": {
+              "min": 0.74248,
+              "p05": 0.87966,
+              "median": 1.20208,
+              "p95": 1.50611,
+              "max": 1.68764
+            },
+            "slow": 0,
+            "straight": 3,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          },
+          "10": {
+            "complete": 64,
+            "valid": 64,
+            "speedMps": {
+              "min": 0.79896,
+              "p05": 0.93984,
+              "median": 1.19878,
+              "p95": 1.53133,
+              "max": 1.54776
+            },
+            "slow": 0,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          },
+          "30": {
+            "complete": 18,
+            "valid": 18,
+            "speedMps": {
+              "min": 0.91313,
+              "p05": 1.06928,
+              "median": 1.21304,
+              "p95": 1.42963,
+              "max": 1.43788
+            },
+            "slow": 0,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          }
+        }
+      },
+      "hand_normal": {
+        "sessions": 12,
+        "people": 8,
+        "ticks": 5305,
+        "good": 5305,
+        "imuOnly": 5305,
+        "filterStops": 133,
+        "filterStopsAtLeastPoint2": 2,
+        "belowPoint45": 717,
+        "sessionMeanMps": {
+          "min": 0.60476,
+          "p05": 0.61654,
+          "median": 0.72503,
+          "p95": 0.90775,
+          "max": 0.95433
+        },
+        "seconds": {
+          "1": {
+            "complete": 1322,
+            "valid": 1322,
+            "speedMps": {
+              "min": 0.0019,
+              "p05": 0.04796,
+              "median": 0.76818,
+              "p95": 1.10148,
+              "max": 1.38942
+            },
+            "slow": 194,
+            "straight": 1056,
+            "slowStraight": 109,
+            "slowStraightSessions": 12
+          },
+          "5": {
+            "complete": 262,
+            "valid": 262,
+            "speedMps": {
+              "min": 0.003,
+              "p05": 0.07,
+              "median": 0.78399,
+              "p95": 0.99927,
+              "max": 1.08771
+            },
+            "slow": 31,
+            "straight": 37,
+            "slowStraight": 4,
+            "slowStraightSessions": 4
+          },
+          "10": {
+            "complete": 128,
+            "valid": 128,
+            "speedMps": {
+              "min": 0.0036,
+              "p05": 0.29428,
+              "median": 0.78236,
+              "p95": 0.99135,
+              "max": 1.05617
+            },
+            "slow": 15,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          },
+          "30": {
+            "complete": 39,
+            "valid": 39,
+            "speedMps": {
+              "min": 0.30472,
+              "p05": 0.38709,
+              "median": 0.79,
+              "p95": 0.9856,
+              "max": 0.99308
+            },
+            "slow": 5,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          }
+        }
+      },
+      "hand_slow": {
+        "sessions": 6,
+        "people": 6,
+        "ticks": 2873,
+        "good": 2873,
+        "imuOnly": 2873,
+        "filterStops": 262,
+        "filterStopsAtLeastPoint2": 131,
+        "belowPoint45": 1569,
+        "sessionMeanMps": {
+          "min": 0.23217,
+          "p05": 0.23865,
+          "median": 0.41471,
+          "p95": 0.62392,
+          "max": 0.64903
+        },
+        "seconds": {
+          "1": {
+            "complete": 716,
+            "valid": 716,
+            "speedMps": {
+              "min": 0.01689,
+              "p05": 0.15813,
+              "median": 0.41502,
+              "p95": 0.73094,
+              "max": 0.8903
+            },
+            "slow": 500,
+            "straight": 578,
+            "slowStraight": 390,
+            "slowStraightSessions": 6
+          },
+          "5": {
+            "complete": 140,
+            "valid": 140,
+            "speedMps": {
+              "min": 0.04104,
+              "p05": 0.19975,
+              "median": 0.38702,
+              "p95": 0.68877,
+              "max": 0.73969
+            },
+            "slow": 108,
+            "straight": 24,
+            "slowStraight": 17,
+            "slowStraightSessions": 4
+          },
+          "10": {
+            "complete": 68,
+            "valid": 68,
+            "speedMps": {
+              "min": 0.05325,
+              "p05": 0.2102,
+              "median": 0.37632,
+              "p95": 0.66253,
+              "max": 0.69676
+            },
+            "slow": 54,
+            "straight": 5,
+            "slowStraight": 5,
+            "slowStraightSessions": 3
+          },
+          "30": {
+            "complete": 21,
+            "valid": 21,
+            "speedMps": {
+              "min": 0.21503,
+              "p05": 0.22238,
+              "median": 0.36624,
+              "p95": 0.65536,
+              "max": 0.6718
+            },
+            "slow": 17,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          }
+        }
+      },
+      "normal": {
+        "sessions": 36,
+        "people": 8,
+        "ticks": 17626,
+        "good": 17626,
+        "imuOnly": 17626,
+        "filterStops": 348,
+        "filterStopsAtLeastPoint2": 6,
+        "belowPoint45": 2278,
+        "sessionMeanMps": {
+          "min": 0.48663,
+          "p05": 0.58857,
+          "median": 0.71263,
+          "p95": 0.9142,
+          "max": 0.95433
+        },
+        "seconds": {
+          "1": {
+            "complete": 4392,
+            "valid": 4392,
+            "speedMps": {
+              "min": 0.0019,
+              "p05": 0.10921,
+              "median": 0.73423,
+              "p95": 1.06962,
+              "max": 1.38942
+            },
+            "slow": 898,
+            "straight": 3494,
+            "slowStraight": 539,
+            "slowStraightSessions": 34
+          },
+          "5": {
+            "complete": 866,
+            "valid": 866,
+            "speedMps": {
+              "min": 0.003,
+              "p05": 0.35366,
+              "median": 0.74698,
+              "p95": 0.99912,
+              "max": 1.16674
+            },
+            "slow": 168,
+            "straight": 145,
+            "slowStraight": 14,
+            "slowStraightSessions": 10
+          },
+          "10": {
+            "complete": 425,
+            "valid": 425,
+            "speedMps": {
+              "min": 0.0036,
+              "p05": 0.44717,
+              "median": 0.74004,
+              "p95": 0.98519,
+              "max": 1.16053
+            },
+            "slow": 80,
+            "straight": 4,
+            "slowStraight": 4,
+            "slowStraightSessions": 4
+          },
+          "30": {
+            "complete": 130,
+            "valid": 130,
+            "speedMps": {
+              "min": 0.30472,
+              "p05": 0.49599,
+              "median": 0.72526,
+              "p95": 0.96812,
+              "max": 1.05739
+            },
+            "slow": 25,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          }
+        }
+      },
+      "pocket_fast": {
+        "sessions": 10,
+        "people": 7,
+        "ticks": 3692,
+        "good": 3692,
+        "imuOnly": 3692,
+        "filterStops": 11,
+        "filterStopsAtLeastPoint2": 1,
+        "belowPoint45": 331,
+        "sessionMeanMps": {
+          "min": 0.99459,
+          "p05": 1.00734,
+          "median": 1.12456,
+          "p95": 1.39162,
+          "max": 1.43836
+        },
+        "seconds": {
+          "1": {
+            "complete": 919,
+            "valid": 919,
+            "speedMps": {
+              "min": 0.0126,
+              "p05": 0.1911,
+              "median": 1.17951,
+              "p95": 1.83672,
+              "max": 2.30045
+            },
+            "slow": 39,
+            "straight": 728,
+            "slowStraight": 15,
+            "slowStraightSessions": 9
+          },
+          "5": {
+            "complete": 179,
+            "valid": 179,
+            "speedMps": {
+              "min": 0.05394,
+              "p05": 0.86217,
+              "median": 1.18272,
+              "p95": 1.49925,
+              "max": 1.69226
+            },
+            "slow": 3,
+            "straight": 14,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          },
+          "10": {
+            "complete": 85,
+            "valid": 85,
+            "speedMps": {
+              "min": 0.18983,
+              "p05": 0.97365,
+              "median": 1.17698,
+              "p95": 1.4998,
+              "max": 1.59453
+            },
+            "slow": 0,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          },
+          "30": {
+            "complete": 25,
+            "valid": 25,
+            "speedMps": {
+              "min": 0.93277,
+              "p05": 1.01857,
+              "median": 1.14762,
+              "p95": 1.48779,
+              "max": 1.54404
+            },
+            "slow": 0,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          }
+        }
+      },
+      "pocket_normal": {
+        "sessions": 24,
+        "people": 8,
+        "ticks": 12321,
+        "good": 12321,
+        "imuOnly": 12321,
+        "filterStops": 215,
+        "filterStopsAtLeastPoint2": 4,
+        "belowPoint45": 1561,
+        "sessionMeanMps": {
+          "min": 0.48663,
+          "p05": 0.5688,
+          "median": 0.69789,
+          "p95": 0.90999,
+          "max": 0.91697
+        },
+        "seconds": {
+          "1": {
+            "complete": 3070,
+            "valid": 3070,
+            "speedMps": {
+              "min": 0.00405,
+              "p05": 0.17892,
+              "median": 0.71825,
+              "p95": 1.05496,
+              "max": 1.34947
+            },
+            "slow": 704,
+            "straight": 2438,
+            "slowStraight": 430,
+            "slowStraightSessions": 22
+          },
+          "5": {
+            "complete": 604,
+            "valid": 604,
+            "speedMps": {
+              "min": 0.00848,
+              "p05": 0.40368,
+              "median": 0.73574,
+              "p95": 0.99483,
+              "max": 1.16674
+            },
+            "slow": 137,
+            "straight": 108,
+            "slowStraight": 10,
+            "slowStraightSessions": 6
+          },
+          "10": {
+            "complete": 297,
+            "valid": 297,
+            "speedMps": {
+              "min": 0.01032,
+              "p05": 0.47746,
+              "median": 0.72401,
+              "p95": 0.96629,
+              "max": 1.16053
+            },
+            "slow": 65,
+            "straight": 4,
+            "slowStraight": 4,
+            "slowStraightSessions": 4
+          },
+          "30": {
+            "complete": 91,
+            "valid": 91,
+            "speedMps": {
+              "min": 0.47947,
+              "p05": 0.50699,
+              "median": 0.71726,
+              "p95": 0.95988,
+              "max": 1.05739
+            },
+            "slow": 20,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          }
+        }
+      },
+      "pocket_slow": {
+        "sessions": 13,
+        "people": 7,
+        "ticks": 6495,
+        "good": 6495,
+        "imuOnly": 6495,
+        "filterStops": 142,
+        "filterStopsAtLeastPoint2": 44,
+        "belowPoint45": 2837,
+        "sessionMeanMps": {
+          "min": 0.30485,
+          "p05": 0.32037,
+          "median": 0.46587,
+          "p95": 0.57963,
+          "max": 0.61977
+        },
+        "seconds": {
+          "1": {
+            "complete": 1618,
+            "valid": 1618,
+            "speedMps": {
+              "min": 0.00597,
+              "p05": 0.13166,
+              "median": 0.46727,
+              "p95": 0.66968,
+              "max": 0.89939
+            },
+            "slow": 1265,
+            "straight": 1257,
+            "slowStraight": 974,
+            "slowStraightSessions": 13
+          },
+          "5": {
+            "complete": 318,
+            "valid": 318,
+            "speedMps": {
+              "min": 0.01456,
+              "p05": 0.2727,
+              "median": 0.46814,
+              "p95": 0.6361,
+              "max": 0.78558
+            },
+            "slow": 265,
+            "straight": 63,
+            "slowStraight": 40,
+            "slowStraightSessions": 11
+          },
+          "10": {
+            "complete": 156,
+            "valid": 156,
+            "speedMps": {
+              "min": 0.04981,
+              "p05": 0.28184,
+              "median": 0.4747,
+              "p95": 0.6201,
+              "max": 0.70409
+            },
+            "slow": 135,
+            "straight": 5,
+            "slowStraight": 5,
+            "slowStraightSessions": 4
+          },
+          "30": {
+            "complete": 47,
+            "valid": 47,
+            "speedMps": {
+              "min": 0.167,
+              "p05": 0.26482,
+              "median": 0.46995,
+              "p95": 0.59599,
+              "max": 0.69454
+            },
+            "slow": 43,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          }
+        }
+      },
+      "slow": {
+        "sessions": 19,
+        "people": 8,
+        "ticks": 9368,
+        "good": 9368,
+        "imuOnly": 9368,
+        "filterStops": 404,
+        "filterStopsAtLeastPoint2": 175,
+        "belowPoint45": 4406,
+        "sessionMeanMps": {
+          "min": 0.23217,
+          "p05": 0.2555,
+          "median": 0.46587,
+          "p95": 0.6227,
+          "max": 0.64903
+        },
+        "seconds": {
+          "1": {
+            "complete": 2334,
+            "valid": 2334,
+            "speedMps": {
+              "min": 0.00597,
+              "p05": 0.14336,
+              "median": 0.45846,
+              "p95": 0.69428,
+              "max": 0.89939
+            },
+            "slow": 1765,
+            "straight": 1835,
+            "slowStraight": 1364,
+            "slowStraightSessions": 19
+          },
+          "5": {
+            "complete": 458,
+            "valid": 458,
+            "speedMps": {
+              "min": 0.01456,
+              "p05": 0.21393,
+              "median": 0.46453,
+              "p95": 0.66294,
+              "max": 0.78558
+            },
+            "slow": 373,
+            "straight": 87,
+            "slowStraight": 57,
+            "slowStraightSessions": 15
+          },
+          "10": {
+            "complete": 224,
+            "valid": 224,
+            "speedMps": {
+              "min": 0.04981,
+              "p05": 0.21578,
+              "median": 0.46948,
+              "p95": 0.64342,
+              "max": 0.70409
+            },
+            "slow": 189,
+            "straight": 10,
+            "slowStraight": 10,
+            "slowStraightSessions": 7
+          },
+          "30": {
+            "complete": 68,
+            "valid": 68,
+            "speedMps": {
+              "min": 0.167,
+              "p05": 0.22558,
+              "median": 0.46936,
+              "p95": 0.64271,
+              "max": 0.69454
+            },
+            "slow": 60,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          }
+        }
+      }
+    }
+  },
+  "val": {
+    "quality": {
+      "rows": 420995,
+      "opticalRowsMissing": 10,
+      "rawJumps": 4,
+      "imuGapsOver20ms": 0,
+      "staleTicks": 0,
+      "jumpTicks": 1,
+      "gapTicks": 0,
+      "durationS": 2104.839,
+      "worstGapMs": 9.0,
+      "medianAccelerationNorm": {
+        "min": 9.59329,
+        "p05": 9.763,
+        "median": 9.82968,
+        "p95": 10.31391,
+        "max": 11.08073
+      }
+    },
+    "groups": {
+      "all": {
+        "sessions": 26,
+        "people": 2,
+        "ticks": 8404,
+        "good": 8403,
+        "imuOnly": 8404,
+        "filterStops": 157,
+        "filterStopsAtLeastPoint2": 32,
+        "belowPoint45": 1832,
+        "sessionMeanMps": {
+          "min": 0.33752,
+          "p05": 0.35043,
+          "median": 0.71563,
+          "p95": 1.07825,
+          "max": 1.16257
+        },
+        "seconds": {
+          "1": {
+            "complete": 2089,
+            "valid": 2088,
+            "speedMps": {
+              "min": 0.00834,
+              "p05": 0.07191,
+              "median": 0.75968,
+              "p95": 1.2593,
+              "max": 2.51468
+            },
+            "slow": 472,
+            "straight": 1639,
+            "slowStraight": 281,
+            "slowStraightSessions": 25
+          },
+          "5": {
+            "complete": 407,
+            "valid": 406,
+            "speedMps": {
+              "min": 0.02917,
+              "p05": 0.26018,
+              "median": 0.78143,
+              "p95": 1.158,
+              "max": 1.51603
+            },
+            "slow": 81,
+            "straight": 101,
+            "slowStraight": 10,
+            "slowStraightSessions": 6
+          },
+          "10": {
+            "complete": 197,
+            "valid": 196,
+            "speedMps": {
+              "min": 0.03797,
+              "p05": 0.30295,
+              "median": 0.76911,
+              "p95": 1.16175,
+              "max": 1.34798
+            },
+            "slow": 36,
+            "straight": 1,
+            "slowStraight": 1,
+            "slowStraightSessions": 1
+          },
+          "30": {
+            "complete": 59,
+            "valid": 58,
+            "speedMps": {
+              "min": 0.19141,
+              "p05": 0.30994,
+              "median": 0.75544,
+              "p95": 1.08828,
+              "max": 1.26206
+            },
+            "slow": 11,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          }
+        }
+      },
+      "fast": {
+        "sessions": 7,
+        "people": 2,
+        "ticks": 1915,
+        "good": 1914,
+        "imuOnly": 1915,
+        "filterStops": 19,
+        "filterStopsAtLeastPoint2": 1,
+        "belowPoint45": 249,
+        "sessionMeanMps": {
+          "min": 0.83087,
+          "p05": 0.86739,
+          "median": 1.0655,
+          "p95": 1.13739,
+          "max": 1.16257
+        },
+        "seconds": {
+          "1": {
+            "complete": 477,
+            "valid": 476,
+            "speedMps": {
+              "min": 0.00834,
+              "p05": 0.0682,
+              "median": 1.01248,
+              "p95": 1.89221,
+              "max": 2.51468
+            },
+            "slow": 31,
+            "straight": 379,
+            "slowStraight": 14,
+            "slowStraightSessions": 6
+          },
+          "5": {
+            "complete": 93,
+            "valid": 92,
+            "speedMps": {
+              "min": 0.04091,
+              "p05": 0.22612,
+              "median": 1.05335,
+              "p95": 1.37698,
+              "max": 1.51603
+            },
+            "slow": 4,
+            "straight": 14,
+            "slowStraight": 1,
+            "slowStraightSessions": 1
+          },
+          "10": {
+            "complete": 45,
+            "valid": 44,
+            "speedMps": {
+              "min": 0.10152,
+              "p05": 0.56263,
+              "median": 1.06536,
+              "p95": 1.31242,
+              "max": 1.34798
+            },
+            "slow": 2,
+            "straight": 1,
+            "slowStraight": 1,
+            "slowStraightSessions": 1
+          },
+          "30": {
+            "complete": 13,
+            "valid": 12,
+            "speedMps": {
+              "min": 0.49667,
+              "p05": 0.75318,
+              "median": 1.04597,
+              "p95": 1.23484,
+              "max": 1.26206
+            },
+            "slow": 1,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          }
+        }
+      },
+      "hand_fast": {
+        "sessions": 4,
+        "people": 2,
+        "ticks": 781,
+        "good": 780,
+        "imuOnly": 781,
+        "filterStops": 19,
+        "filterStopsAtLeastPoint2": 1,
+        "belowPoint45": 73,
+        "sessionMeanMps": {
+          "min": 0.98219,
+          "p05": 0.99642,
+          "median": 1.07786,
+          "p95": 1.14998,
+          "max": 1.16257
+        },
+        "seconds": {
+          "1": {
+            "complete": 194,
+            "valid": 193,
+            "speedMps": {
+              "min": 0.00834,
+              "p05": 0.24093,
+              "median": 1.08469,
+              "p95": 1.95526,
+              "max": 2.17465
+            },
+            "slow": 11,
+            "straight": 161,
+            "slowStraight": 4,
+            "slowStraightSessions": 3
+          },
+          "5": {
+            "complete": 37,
+            "valid": 36,
+            "speedMps": {
+              "min": 0.26412,
+              "p05": 0.7736,
+              "median": 1.11849,
+              "p95": 1.38321,
+              "max": 1.51603
+            },
+            "slow": 2,
+            "straight": 4,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          },
+          "10": {
+            "complete": 18,
+            "valid": 17,
+            "speedMps": {
+              "min": 0.8854,
+              "p05": 0.9851,
+              "median": 1.14899,
+              "p95": 1.32671,
+              "max": 1.34798
+            },
+            "slow": 0,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          },
+          "30": {
+            "complete": 5,
+            "valid": 4,
+            "speedMps": {
+              "min": 1.07019,
+              "p05": 1.07122,
+              "median": 1.14482,
+              "p95": 1.25463,
+              "max": 1.26206
+            },
+            "slow": 0,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          }
+        }
+      },
+      "hand_normal": {
+        "sessions": 4,
+        "people": 2,
+        "ticks": 943,
+        "good": 943,
+        "imuOnly": 943,
+        "filterStops": 26,
+        "filterStopsAtLeastPoint2": 0,
+        "belowPoint45": 142,
+        "sessionMeanMps": {
+          "min": 0.64145,
+          "p05": 0.65035,
+          "median": 0.7202,
+          "p95": 0.9039,
+          "max": 0.93288
+        },
+        "seconds": {
+          "1": {
+            "complete": 233,
+            "valid": 233,
+            "speedMps": {
+              "min": 0.00882,
+              "p05": 0.17846,
+              "median": 0.84293,
+              "p95": 1.12799,
+              "max": 1.43084
+            },
+            "slow": 29,
+            "straight": 183,
+            "slowStraight": 13,
+            "slowStraightSessions": 4
+          },
+          "5": {
+            "complete": 45,
+            "valid": 45,
+            "speedMps": {
+              "min": 0.32285,
+              "p05": 0.36445,
+              "median": 0.88015,
+              "p95": 1.00409,
+              "max": 1.128
+            },
+            "slow": 6,
+            "straight": 13,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          },
+          "10": {
+            "complete": 21,
+            "valid": 21,
+            "speedMps": {
+              "min": 0.61628,
+              "p05": 0.61806,
+              "median": 0.81852,
+              "p95": 0.99519,
+              "max": 1.01929
+            },
+            "slow": 0,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          },
+          "30": {
+            "complete": 6,
+            "valid": 6,
+            "speedMps": {
+              "min": 0.71964,
+              "p05": 0.72534,
+              "median": 0.86592,
+              "p95": 0.96301,
+              "max": 0.96827
+            },
+            "slow": 0,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          }
+        }
+      },
+      "hand_slow": {
+        "sessions": 4,
+        "people": 2,
+        "ticks": 967,
+        "good": 967,
+        "imuOnly": 967,
+        "filterStops": 38,
+        "filterStopsAtLeastPoint2": 8,
+        "belowPoint45": 417,
+        "sessionMeanMps": {
+          "min": 0.33752,
+          "p05": 0.33951,
+          "median": 0.36785,
+          "p95": 0.78661,
+          "max": 0.8575
+        },
+        "seconds": {
+          "1": {
+            "complete": 240,
+            "valid": 240,
+            "speedMps": {
+              "min": 0.01467,
+              "p05": 0.06339,
+              "median": 0.47444,
+              "p95": 1.02464,
+              "max": 1.12028
+            },
+            "slow": 130,
+            "straight": 170,
+            "slowStraight": 83,
+            "slowStraightSessions": 4
+          },
+          "5": {
+            "complete": 47,
+            "valid": 47,
+            "speedMps": {
+              "min": 0.03575,
+              "p05": 0.21204,
+              "median": 0.45157,
+              "p95": 0.92165,
+              "max": 0.99184
+            },
+            "slow": 27,
+            "straight": 9,
+            "slowStraight": 5,
+            "slowStraightSessions": 3
+          },
+          "10": {
+            "complete": 23,
+            "valid": 23,
+            "speedMps": {
+              "min": 0.19305,
+              "p05": 0.21386,
+              "median": 0.45956,
+              "p95": 0.90893,
+              "max": 0.94045
+            },
+            "slow": 13,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          },
+          "30": {
+            "complete": 7,
+            "valid": 7,
+            "speedMps": {
+              "min": 0.31072,
+              "p05": 0.31373,
+              "median": 0.38996,
+              "p95": 0.88664,
+              "max": 0.88796
+            },
+            "slow": 4,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          }
+        }
+      },
+      "normal": {
+        "sessions": 11,
+        "people": 2,
+        "ticks": 3713,
+        "good": 3713,
+        "imuOnly": 3713,
+        "filterStops": 69,
+        "filterStopsAtLeastPoint2": 2,
+        "belowPoint45": 731,
+        "sessionMeanMps": {
+          "min": 0.47109,
+          "p05": 0.52385,
+          "median": 0.66173,
+          "p95": 0.89184,
+          "max": 0.93288
+        },
+        "seconds": {
+          "1": {
+            "complete": 921,
+            "valid": 921,
+            "speedMps": {
+              "min": 0.00882,
+              "p05": 0.06027,
+              "median": 0.78525,
+              "p95": 1.08057,
+              "max": 1.43084
+            },
+            "slow": 148,
+            "straight": 716,
+            "slowStraight": 69,
+            "slowStraightSessions": 11
+          },
+          "5": {
+            "complete": 179,
+            "valid": 179,
+            "speedMps": {
+              "min": 0.02917,
+              "p05": 0.17969,
+              "median": 0.78422,
+              "p95": 0.97446,
+              "max": 1.128
+            },
+            "slow": 26,
+            "straight": 46,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          },
+          "10": {
+            "complete": 86,
+            "valid": 86,
+            "speedMps": {
+              "min": 0.03797,
+              "p05": 0.26074,
+              "median": 0.774,
+              "p95": 0.95721,
+              "max": 1.01929
+            },
+            "slow": 11,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          },
+          "30": {
+            "complete": 26,
+            "valid": 26,
+            "speedMps": {
+              "min": 0.19141,
+              "p05": 0.31852,
+              "median": 0.77085,
+              "p95": 0.94376,
+              "max": 0.96827
+            },
+            "slow": 3,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          }
+        }
+      },
+      "pocket_fast": {
+        "sessions": 3,
+        "people": 2,
+        "ticks": 1134,
+        "good": 1134,
+        "imuOnly": 1134,
+        "filterStops": 0,
+        "filterStopsAtLeastPoint2": 0,
+        "belowPoint45": 176,
+        "sessionMeanMps": {
+          "min": 0.83087,
+          "p05": 0.84305,
+          "median": 0.95261,
+          "p95": 1.05421,
+          "max": 1.0655
+        },
+        "seconds": {
+          "1": {
+            "complete": 283,
+            "valid": 283,
+            "speedMps": {
+              "min": 0.02067,
+              "p05": 0.06228,
+              "median": 0.97267,
+              "p95": 1.76053,
+              "max": 2.51468
+            },
+            "slow": 20,
+            "straight": 218,
+            "slowStraight": 10,
+            "slowStraightSessions": 3
+          },
+          "5": {
+            "complete": 56,
+            "valid": 56,
+            "speedMps": {
+              "min": 0.04091,
+              "p05": 0.11549,
+              "median": 1.02143,
+              "p95": 1.36829,
+              "max": 1.46985
+            },
+            "slow": 2,
+            "straight": 10,
+            "slowStraight": 1,
+            "slowStraightSessions": 1
+          },
+          "10": {
+            "complete": 27,
+            "valid": 27,
+            "speedMps": {
+              "min": 0.10152,
+              "p05": 0.41413,
+              "median": 1.02213,
+              "p95": 1.23426,
+              "max": 1.31257
+            },
+            "slow": 2,
+            "straight": 1,
+            "slowStraight": 1,
+            "slowStraightSessions": 1
+          },
+          "30": {
+            "complete": 8,
+            "valid": 8,
+            "speedMps": {
+              "min": 0.49667,
+              "p05": 0.6599,
+              "median": 1.00623,
+              "p95": 1.11746,
+              "max": 1.15179
+            },
+            "slow": 1,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          }
+        }
+      },
+      "pocket_normal": {
+        "sessions": 7,
+        "people": 2,
+        "ticks": 2770,
+        "good": 2770,
+        "imuOnly": 2770,
+        "filterStops": 43,
+        "filterStopsAtLeastPoint2": 2,
+        "belowPoint45": 589,
+        "sessionMeanMps": {
+          "min": 0.47109,
+          "p05": 0.50275,
+          "median": 0.64526,
+          "p95": 0.83079,
+          "max": 0.8508
+        },
+        "seconds": {
+          "1": {
+            "complete": 688,
+            "valid": 688,
+            "speedMps": {
+              "min": 0.01287,
+              "p05": 0.05311,
+              "median": 0.76197,
+              "p95": 1.02081,
+              "max": 1.2181
+            },
+            "slow": 119,
+            "straight": 533,
+            "slowStraight": 56,
+            "slowStraightSessions": 7
+          },
+          "5": {
+            "complete": 134,
+            "valid": 134,
+            "speedMps": {
+              "min": 0.02917,
+              "p05": 0.08158,
+              "median": 0.75963,
+              "p95": 0.93411,
+              "max": 1.05003
+            },
+            "slow": 20,
+            "straight": 33,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          },
+          "10": {
+            "complete": 65,
+            "valid": 65,
+            "speedMps": {
+              "min": 0.03797,
+              "p05": 0.18536,
+              "median": 0.7687,
+              "p95": 0.90669,
+              "max": 0.97174
+            },
+            "slow": 11,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          },
+          "30": {
+            "complete": 20,
+            "valid": 20,
+            "speedMps": {
+              "min": 0.19141,
+              "p05": 0.23442,
+              "median": 0.7447,
+              "p95": 0.88025,
+              "max": 0.93337
+            },
+            "slow": 3,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          }
+        }
+      },
+      "pocket_slow": {
+        "sessions": 4,
+        "people": 2,
+        "ticks": 1809,
+        "good": 1809,
+        "imuOnly": 1809,
+        "filterStops": 31,
+        "filterStopsAtLeastPoint2": 21,
+        "belowPoint45": 435,
+        "sessionMeanMps": {
+          "min": 0.35031,
+          "p05": 0.39957,
+          "median": 0.68693,
+          "p95": 0.72521,
+          "max": 0.73051
+        },
+        "seconds": {
+          "1": {
+            "complete": 451,
+            "valid": 451,
+            "speedMps": {
+              "min": 0.01939,
+              "p05": 0.25784,
+              "median": 0.68244,
+              "p95": 0.87292,
+              "max": 0.96401
+            },
+            "slow": 163,
+            "straight": 374,
+            "slowStraight": 115,
+            "slowStraightSessions": 4
+          },
+          "5": {
+            "complete": 88,
+            "valid": 88,
+            "speedMps": {
+              "min": 0.03869,
+              "p05": 0.33298,
+              "median": 0.68231,
+              "p95": 0.81514,
+              "max": 0.84726
+            },
+            "slow": 24,
+            "straight": 32,
+            "slowStraight": 4,
+            "slowStraightSessions": 2
+          },
+          "10": {
+            "complete": 43,
+            "valid": 43,
+            "speedMps": {
+              "min": 0.16086,
+              "p05": 0.34012,
+              "median": 0.70757,
+              "p95": 0.7599,
+              "max": 0.81355
+            },
+            "slow": 10,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          },
+          "30": {
+            "complete": 13,
+            "valid": 13,
+            "speedMps": {
+              "min": 0.30547,
+              "p05": 0.33544,
+              "median": 0.70307,
+              "p95": 0.75498,
+              "max": 0.75774
+            },
+            "slow": 3,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          }
+        }
+      },
+      "slow": {
+        "sessions": 8,
+        "people": 2,
+        "ticks": 2776,
+        "good": 2776,
+        "imuOnly": 2776,
+        "filterStops": 69,
+        "filterStopsAtLeastPoint2": 29,
+        "belowPoint45": 852,
+        "sessionMeanMps": {
+          "min": 0.33752,
+          "p05": 0.342,
+          "median": 0.5318,
+          "p95": 0.81305,
+          "max": 0.8575
+        },
+        "seconds": {
+          "1": {
+            "complete": 691,
+            "valid": 691,
+            "speedMps": {
+              "min": 0.01467,
+              "p05": 0.15264,
+              "median": 0.6241,
+              "p95": 0.95723,
+              "max": 1.12028
+            },
+            "slow": 293,
+            "straight": 544,
+            "slowStraight": 198,
+            "slowStraightSessions": 8
+          },
+          "5": {
+            "complete": 135,
+            "valid": 135,
+            "speedMps": {
+              "min": 0.03575,
+              "p05": 0.28121,
+              "median": 0.66186,
+              "p95": 0.8859,
+              "max": 0.99184
+            },
+            "slow": 51,
+            "straight": 41,
+            "slowStraight": 9,
+            "slowStraightSessions": 5
+          },
+          "10": {
+            "complete": 66,
+            "valid": 66,
+            "speedMps": {
+              "min": 0.16086,
+              "p05": 0.31582,
+              "median": 0.69297,
+              "p95": 0.87742,
+              "max": 0.94045
+            },
+            "slow": 23,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          },
+          "30": {
+            "complete": 20,
+            "valid": 20,
+            "speedMps": {
+              "min": 0.30547,
+              "p05": 0.31046,
+              "median": 0.70012,
+              "p95": 0.88378,
+              "max": 0.88796
+            },
+            "slow": 7,
+            "straight": 0,
+            "slowStraight": 0,
+            "slowStraightSessions": 0
+          }
+        }
+      }
+    }
+  },
+  "duplicateFullSessions": 0,
+  "duplicateAligned800RowBlocks": 0,
+  "source": {
+    "audit.py": "37ee872640b0ff7608fb0dbcd43e2720da6da2c6c2d45c92c8186c7d290543e4",
+    "wu.py": "57952af633f0d53c3644b04b4e6e30e4d1d05f38b8bebc4b7693e8d5d41c2e52",
+    "../carry/fetch.py": "79919374752fd54138763d26d39031a37841d8ab5d74583bc1cade587aa5589b",
+    "../graph_walker/pace.py": "6369b34dda14814e09b1653abe3693cb53e998652053c6c67d406077bbb98a55"
+  }
+}

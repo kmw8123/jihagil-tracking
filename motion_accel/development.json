@@ -1,0 +1,895 @@
+{
+  "graph": {
+    "intervalS": [
+      0.04,
+      10.18
+    ],
+    "models": {
+      "accel": {
+        "absoluteP90": 1.1783,
+        "macroMAE": 0.5558,
+        "missing": 1,
+        "n": 1034,
+        "scored": 64,
+        "signedMean": 0.0004,
+        "unlabelled": 0,
+        "walks": 64,
+        "within3": 1030,
+        "within5": 1033
+      },
+      "fixed": {
+        "absoluteP90": 1.2387,
+        "macroMAE": 0.5667,
+        "missing": 1,
+        "n": 1034,
+        "scored": 64,
+        "signedMean": 0.1945,
+        "unlabelled": 0,
+        "walks": 64,
+        "within3": 1028,
+        "within5": 1033
+      }
+    },
+    "sensors": {
+      "maxGapS": [
+        0.004833,
+        0.004848
+      ],
+      "medianNorm": [
+        9.554719,
+        9.776138
+      ],
+      "missingTicks": 64,
+      "samplesPerS": [
+        206.899101,
+        206.921981
+      ],
+      "ticks": 11932,
+      "walks": 64
+    }
+  },
+  "model": "f201ece6703e35bf3fba7046b400068437b8c295c5a89cb5a53f33fdb28c47fb",
+  "pilot": {
+    "checks": {
+      "accelGaps100ms": 10,
+      "bothIdleEnds": 0,
+      "jointEdges": 6,
+      "phoneIdleEnds": 0,
+      "referenceIdleEnds": 5,
+      "referenceNegative": 2
+    },
+    "endDifferenceS": [
+      -0.00767,
+      0.61333
+    ],
+    "firstActiveDifferenceS": [
+      -1.0,
+      -0.25
+    ],
+    "independentRecordsOpened": 0,
+    "lastActiveDifferenceS": [
+      -0.75,
+      1.25
+    ],
+    "modelAccuracyComputed": false,
+    "sensors": {
+      "maxGapS": [
+        0.062,
+        0.144
+      ],
+      "medianNorm": [
+        9.898253,
+        11.333586
+      ],
+      "missingTicks": 11,
+      "samplesPerS": [
+        49.782341,
+        49.800357
+      ],
+      "ticks": 9507,
+      "walks": 6
+    }
+  },
+  "source": {
+    "../carry/fetch.py": "79919374752fd54138763d26d39031a37841d8ab5d74583bc1cade587aa5589b",
+    "../graph_walker/data.py": "b25eea507d2781a1d7340bd820836897f87ed521bcc0341476ab0ce872c32d22",
+    "../graph_walker/dev.py": "dbb32562d0c141f2dd782abcb25168de4a4822aae3e58c7360721644c6407142",
+    "../graph_walker/fetch.py": "0fff67463ff4aeddf21dcef3c4e0dffcb6a7ade77bf6832cd6377e3fc7b0f151",
+    "../graph_walker/freeze.py": "f2057db69cf89d65aaf1670a2b9f2dc74a5a6222b6067b407665c4b7a021a22b",
+    "../graph_walker/pace.py": "6369b34dda14814e09b1653abe3693cb53e998652053c6c67d406077bbb98a55",
+    "../pace_sources/TOLIFE_PLAN.md": "531387f17e3ad9cbad96e0d4bc5832fec57c5d56f0c8108fc4c90b8073b186f5",
+    "../pace_sources/fetch_tolife.py": "08bf9aaa21145e95b8680c9a5f1eb046e4306b33f26d58d725dfbe0de2d01073",
+    "../pace_sources/tolife.py": "1ff553ab44b22e2baae2b8c8134d0ff982720c3ee1d75b053d426f219ca53050",
+    "../pace_sources/wu.py": "57952af633f0d53c3644b04b4e6e30e4d1d05f38b8bebc4b7693e8d5d41c2e52",
+    "../pace_transfer/check.py": "3a58b03539b77cc241434b517e1149d9702d85d9865e4524102750303df82956",
+    "../pace_transfer/distance.json": "910ff53983ccdb22b7fab030020e764e2fa58f0fed519da819ecc498b1c00061",
+    "../pace_transfer/model.py": "c3702ff9c5770f67eae294e87368c268b710b6c19f06ab9308e534daaaea3dd7",
+    "PLAN.md": "06896eb42d9c59b196a1621289641b361db5115d3cba6b5655a18dfd5f2c2479",
+    "evaluate.py": "20cb41c939efa5aab8c4ea011c0a6115f264e0d05d012b03ffcdf7f33e22bae6",
+    "model.py": "c5f266f9c84f3ee271d99732e082a0668dc9eb51ff751803de477649e4752cde",
+    "pilot.py": "270eb737a6a1809514b656ac97aeaa48d3f92c9ff4dae9fe52a143851bad26c4",
+    "run.py": "3f12aea927cd7bf257f7cf3aae165fe514e04a9122c25a9aa1af562e4bf4e911"
+  },
+  "training": {
+    "graph": {
+      "ticks": 10390,
+      "walks": 42,
+      "weight": 0.5
+    },
+    "wu": {
+      "ticks": 33396,
+      "walks": 73,
+      "weight": 0.5
+    }
+  },
+  "versions": [
+    "2.5.1",
+    "1.8.0"
+  ],
+  "wu": {
+    "drop": {
+      "maxGapS": [
+        1.002,
+        1.01
+      ],
+      "medianNorm": [
+        9.595284,
+        11.075381
+      ],
+      "missingTicks": 110,
+      "samplesPerS": [
+        191.140642,
+        198.633693
+      ],
+      "ticks": 8404,
+      "walks": 26
+    },
+    "models": {
+      "accel": {
+        "all": {
+          "10": {
+            "absoluteP90": 2.6824,
+            "macroMAE": 1.3677,
+            "missing": 0,
+            "n": 196,
+            "scored": 26,
+            "signedMean": 0.5931,
+            "unlabelled": 1,
+            "walks": 26,
+            "within3": 182,
+            "within5": 195
+          },
+          "30": {
+            "absoluteP90": 7.8383,
+            "macroMAE": 3.7651,
+            "missing": 0,
+            "n": 58,
+            "scored": 25,
+            "signedMean": 1.9467,
+            "unlabelled": 1,
+            "walks": 26,
+            "within3": 36,
+            "within5": 45
+          },
+          "5": {
+            "absoluteP90": 1.7257,
+            "macroMAE": 0.8283,
+            "missing": 0,
+            "n": 406,
+            "scored": 26,
+            "signedMean": 0.3074,
+            "unlabelled": 1,
+            "walks": 26,
+            "within3": 400,
+            "within5": 406
+          }
+        },
+        "fast": {
+          "10": {
+            "absoluteP90": 3.5128,
+            "macroMAE": 2.2249,
+            "missing": 0,
+            "n": 44,
+            "scored": 7,
+            "signedMean": 0.0029,
+            "unlabelled": 1,
+            "walks": 7,
+            "within3": 36,
+            "within5": 44
+          },
+          "30": {
+            "absoluteP90": 8.6723,
+            "macroMAE": 6.4856,
+            "missing": 0,
+            "n": 12,
+            "scored": 6,
+            "signedMean": 0.4556,
+            "unlabelled": 1,
+            "walks": 7,
+            "within3": 1,
+            "within5": 4
+          },
+          "5": {
+            "absoluteP90": 2.0728,
+            "macroMAE": 1.3439,
+            "missing": 0,
+            "n": 92,
+            "scored": 7,
+            "signedMean": 0.0307,
+            "unlabelled": 1,
+            "walks": 7,
+            "within3": 91,
+            "within5": 92
+          }
+        },
+        "hand": {
+          "10": {
+            "absoluteP90": 2.9982,
+            "macroMAE": 1.6283,
+            "missing": 0,
+            "n": 61,
+            "scored": 12,
+            "signedMean": -0.1073,
+            "unlabelled": 1,
+            "walks": 12,
+            "within3": 55,
+            "within5": 61
+          },
+          "30": {
+            "absoluteP90": 8.1801,
+            "macroMAE": 4.4005,
+            "missing": 0,
+            "n": 17,
+            "scored": 11,
+            "signedMean": 0.1073,
+            "unlabelled": 1,
+            "walks": 12,
+            "within3": 10,
+            "within5": 12
+          },
+          "5": {
+            "absoluteP90": 1.9132,
+            "macroMAE": 0.9699,
+            "missing": 0,
+            "n": 128,
+            "scored": 12,
+            "signedMean": -0.0328,
+            "unlabelled": 1,
+            "walks": 12,
+            "within3": 127,
+            "within5": 128
+          }
+        },
+        "normal": {
+          "10": {
+            "absoluteP90": 2.4316,
+            "macroMAE": 1.0897,
+            "missing": 0,
+            "n": 86,
+            "scored": 11,
+            "signedMean": 0.7782,
+            "unlabelled": 0,
+            "walks": 11,
+            "within3": 83,
+            "within5": 85
+          },
+          "30": {
+            "absoluteP90": 4.4664,
+            "macroMAE": 2.6808,
+            "missing": 0,
+            "n": 26,
+            "scored": 11,
+            "signedMean": 2.3804,
+            "unlabelled": 0,
+            "walks": 11,
+            "within3": 19,
+            "within5": 24
+          },
+          "5": {
+            "absoluteP90": 1.5841,
+            "macroMAE": 0.7091,
+            "missing": 0,
+            "n": 179,
+            "scored": 11,
+            "signedMean": 0.4025,
+            "unlabelled": 0,
+            "walks": 11,
+            "within3": 175,
+            "within5": 179
+          }
+        },
+        "pocket": {
+          "10": {
+            "absoluteP90": 2.552,
+            "macroMAE": 1.1444,
+            "missing": 0,
+            "n": 135,
+            "scored": 14,
+            "signedMean": 0.9095,
+            "unlabelled": 0,
+            "walks": 14,
+            "within3": 127,
+            "within5": 134
+          },
+          "30": {
+            "absoluteP90": 6.9578,
+            "macroMAE": 3.2658,
+            "missing": 0,
+            "n": 41,
+            "scored": 14,
+            "signedMean": 2.7094,
+            "unlabelled": 0,
+            "walks": 14,
+            "within3": 26,
+            "within5": 33
+          },
+          "5": {
+            "absoluteP90": 1.4488,
+            "macroMAE": 0.7069,
+            "missing": 0,
+            "n": 278,
+            "scored": 14,
+            "signedMean": 0.464,
+            "unlabelled": 0,
+            "walks": 14,
+            "within3": 273,
+            "within5": 278
+          }
+        },
+        "slow": {
+          "10": {
+            "absoluteP90": 1.5471,
+            "macroMAE": 1.0001,
+            "missing": 0,
+            "n": 66,
+            "scored": 8,
+            "signedMean": 0.7452,
+            "unlabelled": 0,
+            "walks": 8,
+            "within3": 63,
+            "within5": 66
+          },
+          "30": {
+            "absoluteP90": 5.5875,
+            "macroMAE": 3.2155,
+            "missing": 0,
+            "n": 20,
+            "scored": 8,
+            "signedMean": 2.2775,
+            "unlabelled": 0,
+            "walks": 8,
+            "within3": 16,
+            "within5": 17
+          },
+          "5": {
+            "absoluteP90": 0.8501,
+            "macroMAE": 0.5409,
+            "missing": 0,
+            "n": 135,
+            "scored": 8,
+            "signedMean": 0.3698,
+            "unlabelled": 0,
+            "walks": 8,
+            "within3": 134,
+            "within5": 135
+          }
+        }
+      },
+      "fixed": {
+        "all": {
+          "10": {
+            "absoluteP90": 7.2222,
+            "macroMAE": 3.6805,
+            "missing": 0,
+            "n": 196,
+            "scored": 26,
+            "signedMean": 3.4588,
+            "unlabelled": 1,
+            "walks": 26,
+            "within3": 87,
+            "within5": 153
+          },
+          "30": {
+            "absoluteP90": 22.2056,
+            "macroMAE": 11.2384,
+            "missing": 0,
+            "n": 58,
+            "scored": 25,
+            "signedMean": 10.4839,
+            "unlabelled": 1,
+            "walks": 26,
+            "within3": 6,
+            "within5": 14
+          },
+          "5": {
+            "absoluteP90": 3.7036,
+            "macroMAE": 1.9327,
+            "missing": 0,
+            "n": 406,
+            "scored": 26,
+            "signedMean": 1.747,
+            "unlabelled": 1,
+            "walks": 26,
+            "within3": 326,
+            "within5": 393
+          }
+        },
+        "fast": {
+          "10": {
+            "absoluteP90": 2.6355,
+            "macroMAE": 1.4885,
+            "missing": 0,
+            "n": 44,
+            "scored": 7,
+            "signedMean": 0.7374,
+            "unlabelled": 1,
+            "walks": 7,
+            "within3": 40,
+            "within5": 41
+          },
+          "30": {
+            "absoluteP90": 4.7864,
+            "macroMAE": 3.6142,
+            "missing": 0,
+            "n": 12,
+            "scored": 6,
+            "signedMean": 2.2276,
+            "unlabelled": 1,
+            "walks": 7,
+            "within3": 6,
+            "within5": 11
+          },
+          "5": {
+            "absoluteP90": 2.0763,
+            "macroMAE": 1.0659,
+            "missing": 0,
+            "n": 92,
+            "scored": 7,
+            "signedMean": 0.4336,
+            "unlabelled": 1,
+            "walks": 7,
+            "within3": 84,
+            "within5": 90
+          }
+        },
+        "hand": {
+          "10": {
+            "absoluteP90": 7.1494,
+            "macroMAE": 3.4552,
+            "missing": 0,
+            "n": 61,
+            "scored": 12,
+            "signedMean": 2.8143,
+            "unlabelled": 1,
+            "walks": 12,
+            "within3": 37,
+            "within5": 47
+          },
+          "30": {
+            "absoluteP90": 22.272,
+            "macroMAE": 10.8893,
+            "missing": 0,
+            "n": 17,
+            "scored": 11,
+            "signedMean": 8.7416,
+            "unlabelled": 1,
+            "walks": 12,
+            "within3": 2,
+            "within5": 6
+          },
+          "5": {
+            "absoluteP90": 3.6784,
+            "macroMAE": 1.8831,
+            "missing": 0,
+            "n": 128,
+            "scored": 12,
+            "signedMean": 1.4487,
+            "unlabelled": 1,
+            "walks": 12,
+            "within3": 96,
+            "within5": 127
+          }
+        },
+        "normal": {
+          "10": {
+            "absoluteP90": 5.9896,
+            "macroMAE": 3.812,
+            "missing": 0,
+            "n": 86,
+            "scored": 11,
+            "signedMean": 3.7169,
+            "unlabelled": 0,
+            "walks": 11,
+            "within3": 37,
+            "within5": 71
+          },
+          "30": {
+            "absoluteP90": 15.8609,
+            "macroMAE": 11.5079,
+            "missing": 0,
+            "n": 26,
+            "scored": 11,
+            "signedMean": 11.0123,
+            "unlabelled": 0,
+            "walks": 11,
+            "within3": 0,
+            "within5": 3
+          },
+          "5": {
+            "absoluteP90": 3.7074,
+            "macroMAE": 1.9199,
+            "missing": 0,
+            "n": 179,
+            "scored": 11,
+            "signedMean": 1.8684,
+            "unlabelled": 0,
+            "walks": 11,
+            "within3": 154,
+            "within5": 170
+          }
+        },
+        "pocket": {
+          "10": {
+            "absoluteP90": 7.2277,
+            "macroMAE": 3.8735,
+            "missing": 0,
+            "n": 135,
+            "scored": 14,
+            "signedMean": 3.7499,
+            "unlabelled": 0,
+            "walks": 14,
+            "within3": 50,
+            "within5": 106
+          },
+          "30": {
+            "absoluteP90": 22.149,
+            "macroMAE": 11.5127,
+            "missing": 0,
+            "n": 41,
+            "scored": 14,
+            "signedMean": 11.2063,
+            "unlabelled": 0,
+            "walks": 14,
+            "within3": 4,
+            "within5": 8
+          },
+          "5": {
+            "absoluteP90": 3.7466,
+            "macroMAE": 1.9752,
+            "missing": 0,
+            "n": 278,
+            "scored": 14,
+            "signedMean": 1.8843,
+            "unlabelled": 0,
+            "walks": 14,
+            "within3": 230,
+            "within5": 266
+          }
+        },
+        "slow": {
+          "10": {
+            "absoluteP90": 7.5859,
+            "macroMAE": 5.4175,
+            "missing": 0,
+            "n": 66,
+            "scored": 8,
+            "signedMean": 4.9367,
+            "unlabelled": 0,
+            "walks": 8,
+            "within3": 10,
+            "within5": 41
+          },
+          "30": {
+            "absoluteP90": 23.4078,
+            "macroMAE": 16.5861,
+            "missing": 0,
+            "n": 20,
+            "scored": 8,
+            "signedMean": 14.7508,
+            "unlabelled": 0,
+            "walks": 8,
+            "within3": 0,
+            "within5": 0
+          },
+          "5": {
+            "absoluteP90": 3.7903,
+            "macroMAE": 2.7087,
+            "missing": 0,
+            "n": 135,
+            "scored": 8,
+            "signedMean": 2.481,
+            "unlabelled": 0,
+            "walks": 8,
+            "within3": 88,
+            "within5": 133
+          }
+        }
+      },
+      "oneSecondGap": {
+        "all": {
+          "10": {
+            "absoluteP90": 2.5044,
+            "macroMAE": 1.1885,
+            "missing": 26,
+            "n": 196,
+            "scored": 26,
+            "signedMean": 0.4695,
+            "unlabelled": 1,
+            "walks": 26,
+            "within3": 161,
+            "within5": 170
+          },
+          "30": {
+            "absoluteP90": 6.7499,
+            "macroMAE": 2.5071,
+            "missing": 24,
+            "n": 58,
+            "scored": 18,
+            "signedMean": 1.7067,
+            "unlabelled": 1,
+            "walks": 26,
+            "within3": 25,
+            "within5": 28
+          },
+          "5": {
+            "absoluteP90": 1.5186,
+            "macroMAE": 0.7859,
+            "missing": 32,
+            "n": 406,
+            "scored": 26,
+            "signedMean": 0.2572,
+            "unlabelled": 1,
+            "walks": 26,
+            "within3": 373,
+            "within5": 374
+          }
+        },
+        "fast": {
+          "10": {
+            "absoluteP90": 3.4295,
+            "macroMAE": 2.0967,
+            "missing": 7,
+            "n": 44,
+            "scored": 7,
+            "signedMean": 0.1041,
+            "unlabelled": 1,
+            "walks": 7,
+            "within3": 30,
+            "within5": 37
+          },
+          "30": {
+            "absoluteP90": 7.4595,
+            "macroMAE": 5.3177,
+            "missing": 5,
+            "n": 12,
+            "scored": 4,
+            "signedMean": 1.7946,
+            "unlabelled": 1,
+            "walks": 7,
+            "within3": 1,
+            "within5": 2
+          },
+          "5": {
+            "absoluteP90": 2.0131,
+            "macroMAE": 1.3626,
+            "missing": 8,
+            "n": 92,
+            "scored": 7,
+            "signedMean": 0.0304,
+            "unlabelled": 1,
+            "walks": 7,
+            "within3": 83,
+            "within5": 84
+          }
+        },
+        "hand": {
+          "10": {
+            "absoluteP90": 2.8203,
+            "macroMAE": 1.4361,
+            "missing": 12,
+            "n": 61,
+            "scored": 12,
+            "signedMean": -0.2422,
+            "unlabelled": 1,
+            "walks": 12,
+            "within3": 44,
+            "within5": 49
+          },
+          "30": {
+            "absoluteP90": 4.6869,
+            "macroMAE": 2.1434,
+            "missing": 10,
+            "n": 17,
+            "scored": 4,
+            "signedMean": -1.0188,
+            "unlabelled": 1,
+            "walks": 12,
+            "within3": 6,
+            "within5": 6
+          },
+          "5": {
+            "absoluteP90": 1.7866,
+            "macroMAE": 0.9775,
+            "missing": 15,
+            "n": 128,
+            "scored": 12,
+            "signedMean": -0.0627,
+            "unlabelled": 1,
+            "walks": 12,
+            "within3": 112,
+            "within5": 113
+          }
+        },
+        "normal": {
+          "10": {
+            "absoluteP90": 2.2398,
+            "macroMAE": 0.8681,
+            "missing": 11,
+            "n": 86,
+            "scored": 11,
+            "signedMean": 0.576,
+            "unlabelled": 0,
+            "walks": 11,
+            "within3": 74,
+            "within5": 75
+          },
+          "30": {
+            "absoluteP90": 3.6169,
+            "macroMAE": 1.8015,
+            "missing": 11,
+            "n": 26,
+            "scored": 8,
+            "signedMean": 1.9864,
+            "unlabelled": 0,
+            "walks": 11,
+            "within3": 12,
+            "within5": 14
+          },
+          "5": {
+            "absoluteP90": 1.2929,
+            "macroMAE": 0.628,
+            "missing": 14,
+            "n": 179,
+            "scored": 11,
+            "signedMean": 0.3286,
+            "unlabelled": 0,
+            "walks": 11,
+            "within3": 165,
+            "within5": 165
+          }
+        },
+        "pocket": {
+          "10": {
+            "absoluteP90": 2.4173,
+            "macroMAE": 0.9763,
+            "missing": 14,
+            "n": 135,
+            "scored": 14,
+            "signedMean": 0.7577,
+            "unlabelled": 0,
+            "walks": 14,
+            "within3": 117,
+            "within5": 121
+          },
+          "30": {
+            "absoluteP90": 6.5419,
+            "macroMAE": 2.611,
+            "missing": 14,
+            "n": 41,
+            "scored": 14,
+            "signedMean": 2.4134,
+            "unlabelled": 0,
+            "walks": 14,
+            "within3": 19,
+            "within5": 22
+          },
+          "5": {
+            "absoluteP90": 1.3506,
+            "macroMAE": 0.6216,
+            "missing": 17,
+            "n": 278,
+            "scored": 14,
+            "signedMean": 0.3957,
+            "unlabelled": 0,
+            "walks": 14,
+            "within3": 261,
+            "within5": 261
+          }
+        },
+        "slow": {
+          "10": {
+            "absoluteP90": 1.0838,
+            "macroMAE": 0.8344,
+            "missing": 8,
+            "n": 66,
+            "scored": 8,
+            "signedMean": 0.565,
+            "unlabelled": 0,
+            "walks": 8,
+            "within3": 57,
+            "within5": 58
+          },
+          "30": {
+            "absoluteP90": 2.6841,
+            "macroMAE": 1.574,
+            "missing": 8,
+            "n": 20,
+            "scored": 6,
+            "signedMean": 1.3058,
+            "unlabelled": 0,
+            "walks": 8,
+            "within3": 12,
+            "within5": 12
+          },
+          "5": {
+            "absoluteP90": 0.7928,
+            "macroMAE": 0.4983,
+            "missing": 10,
+            "n": 135,
+            "scored": 8,
+            "signedMean": 0.3155,
+            "unlabelled": 0,
+            "walks": 8,
+            "within3": 125,
+            "within5": 125
+          }
+        }
+      }
+    },
+    "previousSixAxis": {
+      "10": {
+        "absoluteP90": 2.7248,
+        "macroMAE": 1.2397,
+        "missing": 0,
+        "n": 196,
+        "scored": 26,
+        "signedMean": 0.4108,
+        "unlabelled": 1,
+        "walks": 26,
+        "within3": 182,
+        "within5": 195
+      },
+      "30": {
+        "absoluteP90": 7.7218,
+        "macroMAE": 3.334,
+        "missing": 0,
+        "n": 58,
+        "scored": 25,
+        "signedMean": 1.3797,
+        "unlabelled": 1,
+        "walks": 26,
+        "within3": 38,
+        "within5": 48
+      },
+      "5": {
+        "absoluteP90": 1.6076,
+        "macroMAE": 0.7691,
+        "missing": 0,
+        "n": 406,
+        "scored": 26,
+        "signedMean": 0.2149,
+        "unlabelled": 1,
+        "walks": 26,
+        "within3": 404,
+        "within5": 406
+      }
+    },
+    "sensors": {
+      "maxGapS": [
+        0.006,
+        0.009
+      ],
+      "medianNorm": [
+        9.593292,
+        11.080726
+      ],
+      "missingTicks": 0,
+      "samplesPerS": [
+        200.0,
+        200.008696
+      ],
+      "ticks": 8404,
+      "walks": 26
+    }
+  }
+}
