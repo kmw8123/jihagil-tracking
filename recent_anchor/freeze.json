@@ -1,0 +1,64 @@
+{
+  "train": {
+    "records": 25,
+    "queries": 1551,
+    "pairs": 46479,
+    "features": 87,
+    "within3": 11314,
+    "between3and5": 6136
+  },
+  "signature": "9ad5c2eecf8341a48dee91a0ba31c55be35d20dc1156537d7fee241b6bc36437",
+  "source": {
+    "../recent_anchor/model.py": "97bfcc762ec143a295f77d3711ff131c9b27bc06f9e073d4fe9f76f9e09ff6e2",
+    "../recent_anchor/PLAN.md": "f2b3e4c344f73e7da9f8b5383705e7f4778ce6f8d300e6640f38a01643045f41",
+    "../recent_anchor/run.py": "ccc24f35164300ab19718b28e8c7b718ed01e0cde35e6e0ea27b4696ca71fd5a",
+    "../signal_sequence/pair.py": "fa3e70b33dd50a4932638d1d34abeccfc5b42454586df4ca87e3699f6ded29ef",
+    "../signal_sequence/history.py": "0f9409b88bf91e9511aba9bf56b6e567853b1f9ed7b8df194f11b4cb0e149124",
+    "../local_radio17/model.py": "ddab47755080e8d4d32d6cb0b24f56ca4a992433a74c49322b2786b0155eeeb2",
+    "controller.py": "b462494e0082f2890ec0d12b886b5a6ad3825a09c06d23e8dc093cd88e6ee078",
+    "../tracking/evaluate.py": "0e4d599bcac5b8396f377098c5946921a82ced1992c0300feb52f66f4fa132b0",
+    "../recovery_guard/freeze.json": "2c058fbf09bbf6a88f12f95ad8b23c0c81a5eedd2c21fd610dbe7630e059acd8",
+    "../deep_relock/freeze.json": "facce2f325bea8e360c34ea6f9e93e767ba2f34db5e6f11efc08cdfa1fd816c5",
+    "../floor_response/freeze.json": "afa16a696f4cbdea8472fb0b60d5f1a8996c068aa8a3491dfe87de34025b4c07",
+    "../route_transfer/site17.py": "5dd9f69612cb09cd57acd6c371447925861adb74485cb6143415ba001f6878d5"
+  },
+  "dev": 9,
+  "motion": {
+    "weak_hybrid": {
+      "ticks": 14739,
+      "gaps": 13,
+      "changed": 0,
+      "direct": 113,
+      "within_two": 462,
+      "long": 578
+    },
+    "now": {
+      "ticks": 14739,
+      "gaps": 13,
+      "changed": 13906,
+      "direct": 186,
+      "within_two": 552,
+      "long": 539
+    },
+    "recent": {
+      "ticks": 14739,
+      "gaps": 13,
+      "changed": 14213,
+      "direct": 173,
+      "within_two": 519,
+      "long": 491
+    },
+    "confirmed": {
+      "ticks": 14739,
+      "gaps": 13,
+      "changed": 9954,
+      "direct": 122,
+      "within_two": 466,
+      "long": 549
+    }
+  },
+  "versions": {
+    "numpy": "2.5.1",
+    "sklearn": "1.8.0"
+  }
+}
