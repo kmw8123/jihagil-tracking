@@ -4,7 +4,7 @@
 
 [공식 도면·점검 결과](station_system/GEOMETRY.md) · [78개 층의 2D·3D 정합](metro_pose/) · [승강기 탑승과 지도 연결](lift_link/) · [기압 기록이 부족할 때의 가속도 모델](lift_inertial/) · [수신 시각별 센서 결합](lift_causal/) · [승강기 문과 경보 시차](lift_map/ALIGNMENT.md) · [지나간 표식 복구](recent_anchor/) · [보행당 후보 2개 검증](twin_peak/) · [시간대별 후보 학습](motion_consensus/) · [102개 역 층 전환](floor_sync/) · [층 판정 시차와 흔들림](floor_agreement/) · [남영역 수정과 종로3가 시험](station_system/LANDING.md) · [신설동 출구 12곳](station_system/SINSEOL.md) · [승강기 수직 이동과 종로3가](station_system/THROUGH.md) · [큰 오차의 원인과 복구 실험](recovery_guard/) · [출발 지점 11건 재검증](blocked_motion/)
 
-[출입구부터 승차면까지 추적 실험](continuity/) · [앱의 층 반복과 이동 기록 복원](sample_recovery/)
+[PC 매 칸 재탐색 및 개찰 경계](route_refresh/) · [예외로 등록한 계단의 추적](tread_link/) · [출입구부터 승차면까지 추적 실험](continuity/) · [앱의 층 반복과 이동 기록 복원](sample_recovery/)
 
 ## 해외 개발 세트의 이전 결과
 
