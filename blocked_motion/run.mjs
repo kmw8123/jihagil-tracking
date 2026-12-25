@@ -24,7 +24,9 @@ const pins=signatures()
 // Original and post-Onsu label engine. Retain the strict per-station
 // comparison when replaying the historical probes on the updated engine.
 const engines=['e23aa99ec3b43120d99f5968c7d85870d412a8cabc0670d3704a0992aa4cab17',
-  'faf531cc60d742e7b4410d0a1b1d9e44c8ca64d2970c9b5cbac48c52e75e3656']
+  'faf531cc60d742e7b4410d0a1b1d9e44c8ca64d2970c9b5cbac48c52e75e3656',
+  // Paired-door cabin uses one axis for vertical motion. Routes are unchanged.
+  'c0b88bfc50f1cb270b71f9ddd3bf967b780d843e373817d8a83d219fe5fba77f']
 assert(engines.includes(pins.app['src/domain/physicalWalk.ts']))
 const stations=[]
 const failed=[]
