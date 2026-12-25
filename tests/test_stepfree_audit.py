@@ -2,7 +2,7 @@ import collections
 import json
 import unittest
 
-from stepfree_audit.report import HERE, KEYS, report
+from stepfree_audit.report import HERE, KEYS, report, face_match
 
 
 class StepFreeTest(unittest.TestCase):
@@ -18,9 +18,19 @@ class StepFreeTest(unittest.TestCase):
         rows = json.loads((HERE/'rows.json').read_text('utf8'))
         confirmed = [r for r in rows if r['reason'] == 'fixed']
         self.assertEqual(collections.Counter(r['station'] for r in confirmed),
-                         {'st-0150': 3, 'st-1821': 20})
-        self.assertEqual(len({r['route'] for r in confirmed}), 23)
-        self.assertEqual(sum(r.get('replay', False) for r in rows), 13)
+                         {'st-0150': 3, 'st-1821': 20, 'st-0412': 4})
+        self.assertEqual(len({r['route'] for r in confirmed}), 27)
+        changdong = [r for r in confirmed if r['station']=='st-0412']
+        self.assertTrue(all(r['exit']=='1' for r in changdong))
+        self.assertEqual(len({k for row in changdong for k in row['routes']}),6)
+        for r in changdong:
+            self.assertEqual(len(r['routes']),len(r['trains'].split(' / ')))
+            self.assertTrue(any('local' in k for k in r['routes']))
+            if r['line']=='1호선':
+                self.assertTrue(any('express' in k for k in r['routes']))
+        self.assertTrue(face_match('st-0412','1','노원',dict(line='line4',platform='노원')))
+        self.assertFalse(face_match('st-0412','2','노원',dict(line='line4',platform='노원')))
+        self.assertEqual(sum(r.get('replay', False) for r in rows), 9)
         # Moving the normal origin to the foot of the external stairs removed
         # the artificial indoor shortcut. Keep these six cases outstanding.
         door = [r for r in rows if r['station']=='st-1005' and r['exit']=='7']

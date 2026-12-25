@@ -14,6 +14,77 @@ def load(path):
     return json.loads(path.read_text('utf-8-sig'))
 
 
+def desktop(app, evidence):
+    """Verify exact route keys and visible checkpoints against both copies of the map."""
+    validation=load(evidence/'jongno3/stage/validation.json')
+    audit=load(evidence/'jongno3/stage/audit.json')
+    assert not audit['errors'] and audit['source']==validation['candidate']
+    assert all(r[k]['paid']==1 and (r[k]['rides']>0)==r['stepFree']
+               for r in validation['regression'] for k in ('normal','diverted'))
+    assert all(r['diverted']['off'] and not r['normal']['off'] for r in validation['regression'])
+    cd=load(evidence/'approach2/coverage.json')['1']
+    assert cd['previousMeshTest']['inSolid']>0 and cd['candidate']['inSolid']==0
+    assert cd['candidate']['inStair']==0 and cd['candidate']['ground']
+    tables={
+        'st-0412':('cd','survey',{
+            'cd-1-2-local-elevator':('2','방학','1F',3),
+            'cd-1-2-express-elevator':('2','도봉산','1F',3),
+            'cd-1-3-local-elevator':('3','녹천','1F',3),
+            'cd-1-3-express-elevator':('3','광운대','1F',3),
+            'cd-1-노원-local-elevator':('노원','노원','3F',2),
+            'cd-1-쌍문-local-elevator':('쌍문','쌍문','3F',2)}),
+        'st-0153':('jn','expansion',{
+            f'exp-153-{n}-line{line}-{i}':(stop,stop,{3:'B4',5:'B5'}[line],0)
+            for n in ('3','6','7','8') for line,i,stop in [
+                (3,66,'안국'),(3,71,'을지로3가'),(5,76,'광화문'),(5,81,'을지로4가')]})}
+    assert {(r['number'],r['next']) for r in validation['impacted']}=={
+        (k.split('-')[2],v[1]) for k,v in tables['st-0153'][2].items()}
+    assert len(tables['st-0412'][2])==cd['menus']
+    result={}
+    builds=set()
+    for sid,(run,group,expect) in tables.items():
+        entries=load(evidence/(run+'-window.json'))
+        rows={k.split('/',1)[1]:v for k,v in entries.items() if k.startswith(sid+'/')}
+        assert rows.keys()==expect.keys()
+        stamps={'/'.join(hashlib.sha256((app/base/'line1-physical'/sid/k).read_bytes()).hexdigest()
+                         for k in ('walk.json','scene.bin','surface.bin'))
+                for base in ('public','release/StationGuide/resources/app/dist')}
+        assert len(stamps)==1
+        if sid=='st-0153':
+            assert validation['candidate'] in stamps
+        for key,v in rows.items():
+            builds.add(v['build'])
+            assert v['key']==sid+'/'+key and v['stamp'] in stamps
+            assert v['ok'] and v['moved']>.1 and v['rideClock']=='60Hz accelerated'
+            assert [v[k]['paid'] for k in ('start','gate','end')]==[0,0,1]
+            assert all(v[k]['pixels']>0 for k in ('start','gate','end'))
+            platform,stop,floor,lifts=expect[key]
+            end=v['end']
+            assert end['arrived'] and not v['start']['arrived'] and not v['gate']['arrived']
+            assert end['floor']==floor and end['platform']==platform
+            assert end['sign'].split(' → ')[-1]==stop+'역'
+            assert ('급행' in end['label'])==('express' in key)
+            assert len(v['lifts'])==lifts
+            for ride in v['lifts']:
+                assert [p['ride'] for p in ride[:2]]==['ready','moving']
+                assert len(ride)==3 and ride[2]['ride'] in ('completed','approach')
+                assert ride[0]['floor']!=ride[2]['floor']
+            checkpoints=['start','gate','arrival']+['lift'+str(i) for i in range(lifts)]
+            assert set(v['shots'])=={f'{sid}-{key}-{s}.jpg' for s in checkpoints}
+            for shot in v['shots']:
+                picture=(evidence.parent/group/'single-screens'/shot).read_bytes()
+                assert picture.startswith(b'\xff\xd8') and picture.endswith(b'\xff\xd9')
+        result[sid]=dict(menus=len(rows),lifts=sum(len(v['lifts']) for v in rows.values()),
+                         screenshots=sum(len(v['shots']) for v in rows.values()),
+                         max_ms=max(v['ms'] for v in rows.values()),
+                         max_avatar_ms=max(v['avatarReadyMs'] for v in rows.values()))
+    assert len(builds)==1
+    parts=audit['summary'].values()
+    return dict(windows=result,jn_regression=len(validation['regression']),
+                geometry_checks=sum(r['count'] for r in parts),wall_hits=sum(r['wallHits'] for r in parts),
+                max_gap_m=max(r['maxGapM'] for r in parts),cd_in_solid=cd['candidate']['inSolid'])
+
+
 def build(app):
     evidence=app/'artifacts/line1/dec25'
     metro=evidence/'metro-index'
@@ -68,7 +139,7 @@ def build(app):
     summary=dict(original=drawings['summary'],matches=checked,
         platforms_named=sum(r['families'].get('psd',0) for r in models),
         kisa_drawing_only=drawings['comparison'])
-    return dict(placement=placement,official=summary,slope=grades,
+    return dict(desktop=desktop(app,evidence),placement=placement,official=summary,slope=grades,
                 seoul=checks,daebang_added_cells=[q['additionalSteps'] for q in normal['result']],
                 independent_walks=0)
 

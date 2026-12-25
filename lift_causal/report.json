@@ -1,0 +1,2568 @@
+{
+  "seal": {
+    "source": {
+      "PLAN.md": "cc5315c03a5786708c6cddecf7c67ffae4929dbee969bfe5b12ea220b01da959",
+      "clock.py": "5a38053a12d423106bd4bfb515513298df3a7be1998771a69dfc9d6af8fc309a",
+      "fusion.py": "c5b93adc9c6c238f60264521cd0d0120561fa0e3f4ef069ad65140b8fbb249ac",
+      "run.py": "bcbe86161fd018cb3395fd033c37971d1255d34a20514f87b1a476e19fe386df",
+      "../lift_inertial/freeze.json": "7ee20de56a8e479368d0d389f901f5df4308fd3ef498b4f9154a546fed097c9d",
+      "../lift_inertial/aggregate.json": "29770c284efc93ff4378ac2dd4b80bbba9b5cc1ffefb9223810067378db27612",
+      "../carry_pressure/portable.json": "876a369d403feb28352f42689211849ca9e8d962261a60bc483f6143f3e82416",
+      "../carry_pressure/export.py": "2b93cca18324fdaf84fcd610b34e4e6678b2f59c084efafc7f338de826745898"
+    },
+    "accelerometer": "b9166e65cc91834e0fb57849b4c88807755b07a6beebea2c8c397be5ecc1df99",
+    "pressure": "c683333ed50cc992c17b3c49863d3792d6e748df62e6705a0272f6671be83905",
+    "clock": "e69c02871a9806bedc31f739e73b9890083d5f54e422d5bfb005e45b0db5708c",
+    "signature": "f3cfc65f136355aa40667b21bdacc87312485de5b8885f538ed363e08f0d101b",
+    "prefix_checks": 8487,
+    "records": 943
+  },
+  "results": {
+    "observed": {
+      "all": {
+        "policies": {
+          "pressure": {
+            "totals": {
+              "elevator": 125,
+              "other": 818,
+              "false_alarm": 1,
+              "correct_direction_only": 58,
+              "opposite_at_least_once": 0,
+              "omitted": 67
+            },
+            "up": {
+              "n": 61,
+              "participants": 3,
+              "correct_direction_only": 29,
+              "opposite_at_least_once": 0,
+              "omitted": 32
+            },
+            "down": {
+              "n": 64,
+              "participants": 3,
+              "correct_direction_only": 29,
+              "opposite_at_least_once": 0,
+              "omitted": 35
+            },
+            "both": 0,
+            "other": {
+              "Downstairs": [
+                0,
+                161
+              ],
+              "LyingDown": [
+                0,
+                21
+              ],
+              "RampDown": [
+                0,
+                46
+              ],
+              "RampUp": [
+                0,
+                48
+              ],
+              "Running": [
+                0,
+                41
+              ],
+              "Sitting": [
+                1,
+                48
+              ],
+              "Standing": [
+                0,
+                44
+              ],
+              "Upstairs": [
+                0,
+                160
+              ],
+              "Walking": [
+                0,
+                249
+              ]
+            },
+            "first": {
+              "correct": 58,
+              "wrong": 0,
+              "omitted": 67
+            }
+          },
+          "immediate": {
+            "totals": {
+              "elevator": 125,
+              "other": 818,
+              "false_alarm": 12,
+              "correct_direction_only": 113,
+              "opposite_at_least_once": 8,
+              "omitted": 4
+            },
+            "up": {
+              "n": 61,
+              "participants": 3,
+              "correct_direction_only": 57,
+              "opposite_at_least_once": 4,
+              "omitted": 0
+            },
+            "down": {
+              "n": 64,
+              "participants": 3,
+              "correct_direction_only": 56,
+              "opposite_at_least_once": 4,
+              "omitted": 4
+            },
+            "both": 8,
+            "other": {
+              "Downstairs": [
+                0,
+                161
+              ],
+              "LyingDown": [
+                3,
+                21
+              ],
+              "RampDown": [
+                0,
+                46
+              ],
+              "RampUp": [
+                0,
+                48
+              ],
+              "Running": [
+                0,
+                41
+              ],
+              "Sitting": [
+                3,
+                48
+              ],
+              "Standing": [
+                6,
+                44
+              ],
+              "Upstairs": [
+                0,
+                160
+              ],
+              "Walking": [
+                0,
+                249
+              ]
+            },
+            "first": {
+              "correct": 113,
+              "wrong": 8,
+              "omitted": 4
+            }
+          },
+          "wait": {
+            "totals": {
+              "elevator": 125,
+              "other": 818,
+              "false_alarm": 1,
+              "correct_direction_only": 111,
+              "opposite_at_least_once": 2,
+              "omitted": 12
+            },
+            "up": {
+              "n": 61,
+              "participants": 3,
+              "correct_direction_only": 53,
+              "opposite_at_least_once": 1,
+              "omitted": 7
+            },
+            "down": {
+              "n": 64,
+              "participants": 3,
+              "correct_direction_only": 58,
+              "opposite_at_least_once": 1,
+              "omitted": 5
+            },
+            "both": 1,
+            "other": {
+              "Downstairs": [
+                0,
+                161
+              ],
+              "LyingDown": [
+                0,
+                21
+              ],
+              "RampDown": [
+                0,
+                46
+              ],
+              "RampUp": [
+                0,
+                48
+              ],
+              "Running": [
+                0,
+                41
+              ],
+              "Sitting": [
+                1,
+                48
+              ],
+              "Standing": [
+                0,
+                44
+              ],
+              "Upstairs": [
+                0,
+                160
+              ],
+              "Walking": [
+                0,
+                249
+              ]
+            },
+            "first": {
+              "correct": 111,
+              "wrong": 2,
+              "omitted": 12
+            }
+          }
+        },
+        "wait_minus": {
+          "pressure": {
+            "correct": {
+              "n": 125,
+              "gain": 53,
+              "lost": 0,
+              "people": 3,
+              "delta_pp": 42.4,
+              "interval_pp": [
+                0.0,
+                55.7895
+              ]
+            },
+            "opposite": {
+              "n": 125,
+              "gain": 2,
+              "lost": 0,
+              "people": 3,
+              "delta_pp": 1.6,
+              "interval_pp": [
+                0.0,
+                2.1053
+              ]
+            },
+            "other": {
+              "n": 818,
+              "gain": 0,
+              "lost": 0,
+              "people": 21,
+              "delta_pp": 0.0,
+              "interval_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "immediate": {
+            "correct": {
+              "n": 125,
+              "gain": 6,
+              "lost": 8,
+              "people": 3,
+              "delta_pp": -1.6,
+              "interval_pp": [
+                -2.1053,
+                0.0
+              ]
+            },
+            "opposite": {
+              "n": 125,
+              "gain": 0,
+              "lost": 6,
+              "people": 3,
+              "delta_pp": -4.8,
+              "interval_pp": [
+                -6.3158,
+                0.0
+              ]
+            },
+            "other": {
+              "n": 818,
+              "gain": 0,
+              "lost": 11,
+              "people": 21,
+              "delta_pp": -1.3447,
+              "interval_pp": [
+                -3.0675,
+                -0.2392
+              ]
+            }
+          }
+        },
+        "people": 21,
+        "riders": 3
+      },
+      "insufficient_pressure": {
+        "policies": {
+          "pressure": {
+            "totals": {
+              "elevator": 66,
+              "other": 434,
+              "false_alarm": 0,
+              "correct_direction_only": 0,
+              "opposite_at_least_once": 0,
+              "omitted": 66
+            },
+            "up": {
+              "n": 32,
+              "participants": 1,
+              "correct_direction_only": 0,
+              "opposite_at_least_once": 0,
+              "omitted": 32
+            },
+            "down": {
+              "n": 34,
+              "participants": 1,
+              "correct_direction_only": 0,
+              "opposite_at_least_once": 0,
+              "omitted": 34
+            },
+            "both": 0,
+            "other": {
+              "Downstairs": [
+                0,
+                113
+              ],
+              "LyingDown": [
+                0,
+                17
+              ],
+              "RampDown": [
+                0,
+                30
+              ],
+              "RampUp": [
+                0,
+                31
+              ],
+              "Running": [
+                0,
+                21
+              ],
+              "Sitting": [
+                0,
+                28
+              ],
+              "Standing": [
+                0,
+                29
+              ],
+              "Upstairs": [
+                0,
+                114
+              ],
+              "Walking": [
+                0,
+                51
+              ]
+            },
+            "first": {
+              "correct": 0,
+              "wrong": 0,
+              "omitted": 66
+            }
+          },
+          "immediate": {
+            "totals": {
+              "elevator": 66,
+              "other": 434,
+              "false_alarm": 11,
+              "correct_direction_only": 55,
+              "opposite_at_least_once": 8,
+              "omitted": 3
+            },
+            "up": {
+              "n": 32,
+              "participants": 1,
+              "correct_direction_only": 28,
+              "opposite_at_least_once": 4,
+              "omitted": 0
+            },
+            "down": {
+              "n": 34,
+              "participants": 1,
+              "correct_direction_only": 27,
+              "opposite_at_least_once": 4,
+              "omitted": 3
+            },
+            "both": 8,
+            "other": {
+              "Downstairs": [
+                0,
+                113
+              ],
+              "LyingDown": [
+                3,
+                17
+              ],
+              "RampDown": [
+                0,
+                30
+              ],
+              "RampUp": [
+                0,
+                31
+              ],
+              "Running": [
+                0,
+                21
+              ],
+              "Sitting": [
+                2,
+                28
+              ],
+              "Standing": [
+                6,
+                29
+              ],
+              "Upstairs": [
+                0,
+                114
+              ],
+              "Walking": [
+                0,
+                51
+              ]
+            },
+            "first": {
+              "correct": 55,
+              "wrong": 8,
+              "omitted": 3
+            }
+          },
+          "wait": {
+            "totals": {
+              "elevator": 66,
+              "other": 434,
+              "false_alarm": 0,
+              "correct_direction_only": 53,
+              "opposite_at_least_once": 2,
+              "omitted": 11
+            },
+            "up": {
+              "n": 32,
+              "participants": 1,
+              "correct_direction_only": 24,
+              "opposite_at_least_once": 1,
+              "omitted": 7
+            },
+            "down": {
+              "n": 34,
+              "participants": 1,
+              "correct_direction_only": 29,
+              "opposite_at_least_once": 1,
+              "omitted": 4
+            },
+            "both": 1,
+            "other": {
+              "Downstairs": [
+                0,
+                113
+              ],
+              "LyingDown": [
+                0,
+                17
+              ],
+              "RampDown": [
+                0,
+                30
+              ],
+              "RampUp": [
+                0,
+                31
+              ],
+              "Running": [
+                0,
+                21
+              ],
+              "Sitting": [
+                0,
+                28
+              ],
+              "Standing": [
+                0,
+                29
+              ],
+              "Upstairs": [
+                0,
+                114
+              ],
+              "Walking": [
+                0,
+                51
+              ]
+            },
+            "first": {
+              "correct": 53,
+              "wrong": 2,
+              "omitted": 11
+            }
+          }
+        },
+        "wait_minus": {
+          "pressure": {
+            "correct": {
+              "n": 66,
+              "gain": 53,
+              "lost": 0,
+              "people": 1,
+              "delta_pp": 80.303,
+              "interval_pp": [
+                80.303,
+                80.303
+              ]
+            },
+            "opposite": {
+              "n": 66,
+              "gain": 2,
+              "lost": 0,
+              "people": 1,
+              "delta_pp": 3.0303,
+              "interval_pp": [
+                3.0303,
+                3.0303
+              ]
+            },
+            "other": {
+              "n": 434,
+              "gain": 0,
+              "lost": 0,
+              "people": 11,
+              "delta_pp": 0.0,
+              "interval_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "immediate": {
+            "correct": {
+              "n": 66,
+              "gain": 6,
+              "lost": 8,
+              "people": 1,
+              "delta_pp": -3.0303,
+              "interval_pp": [
+                -3.0303,
+                -3.0303
+              ]
+            },
+            "opposite": {
+              "n": 66,
+              "gain": 0,
+              "lost": 6,
+              "people": 1,
+              "delta_pp": -9.0909,
+              "interval_pp": [
+                -9.0909,
+                -9.0909
+              ]
+            },
+            "other": {
+              "n": 434,
+              "gain": 0,
+              "lost": 11,
+              "people": 11,
+              "delta_pp": -2.5346,
+              "interval_pp": [
+                -5.0209,
+                -0.8696
+              ]
+            }
+          }
+        },
+        "people": 11,
+        "riders": 1
+      },
+      "with_pressure": {
+        "policies": {
+          "pressure": {
+            "totals": {
+              "elevator": 59,
+              "other": 384,
+              "false_alarm": 1,
+              "correct_direction_only": 58,
+              "opposite_at_least_once": 0,
+              "omitted": 1
+            },
+            "up": {
+              "n": 29,
+              "participants": 3,
+              "correct_direction_only": 29,
+              "opposite_at_least_once": 0,
+              "omitted": 0
+            },
+            "down": {
+              "n": 30,
+              "participants": 3,
+              "correct_direction_only": 29,
+              "opposite_at_least_once": 0,
+              "omitted": 1
+            },
+            "both": 0,
+            "other": {
+              "Downstairs": [
+                0,
+                48
+              ],
+              "LyingDown": [
+                0,
+                4
+              ],
+              "RampDown": [
+                0,
+                16
+              ],
+              "RampUp": [
+                0,
+                17
+              ],
+              "Running": [
+                0,
+                20
+              ],
+              "Sitting": [
+                1,
+                20
+              ],
+              "Standing": [
+                0,
+                15
+              ],
+              "Upstairs": [
+                0,
+                46
+              ],
+              "Walking": [
+                0,
+                198
+              ]
+            },
+            "first": {
+              "correct": 58,
+              "wrong": 0,
+              "omitted": 1
+            }
+          },
+          "immediate": {
+            "totals": {
+              "elevator": 59,
+              "other": 384,
+              "false_alarm": 1,
+              "correct_direction_only": 58,
+              "opposite_at_least_once": 0,
+              "omitted": 1
+            },
+            "up": {
+              "n": 29,
+              "participants": 3,
+              "correct_direction_only": 29,
+              "opposite_at_least_once": 0,
+              "omitted": 0
+            },
+            "down": {
+              "n": 30,
+              "participants": 3,
+              "correct_direction_only": 29,
+              "opposite_at_least_once": 0,
+              "omitted": 1
+            },
+            "both": 0,
+            "other": {
+              "Downstairs": [
+                0,
+                48
+              ],
+              "LyingDown": [
+                0,
+                4
+              ],
+              "RampDown": [
+                0,
+                16
+              ],
+              "RampUp": [
+                0,
+                17
+              ],
+              "Running": [
+                0,
+                20
+              ],
+              "Sitting": [
+                1,
+                20
+              ],
+              "Standing": [
+                0,
+                15
+              ],
+              "Upstairs": [
+                0,
+                46
+              ],
+              "Walking": [
+                0,
+                198
+              ]
+            },
+            "first": {
+              "correct": 58,
+              "wrong": 0,
+              "omitted": 1
+            }
+          },
+          "wait": {
+            "totals": {
+              "elevator": 59,
+              "other": 384,
+              "false_alarm": 1,
+              "correct_direction_only": 58,
+              "opposite_at_least_once": 0,
+              "omitted": 1
+            },
+            "up": {
+              "n": 29,
+              "participants": 3,
+              "correct_direction_only": 29,
+              "opposite_at_least_once": 0,
+              "omitted": 0
+            },
+            "down": {
+              "n": 30,
+              "participants": 3,
+              "correct_direction_only": 29,
+              "opposite_at_least_once": 0,
+              "omitted": 1
+            },
+            "both": 0,
+            "other": {
+              "Downstairs": [
+                0,
+                48
+              ],
+              "LyingDown": [
+                0,
+                4
+              ],
+              "RampDown": [
+                0,
+                16
+              ],
+              "RampUp": [
+                0,
+                17
+              ],
+              "Running": [
+                0,
+                20
+              ],
+              "Sitting": [
+                1,
+                20
+              ],
+              "Standing": [
+                0,
+                15
+              ],
+              "Upstairs": [
+                0,
+                46
+              ],
+              "Walking": [
+                0,
+                198
+              ]
+            },
+            "first": {
+              "correct": 58,
+              "wrong": 0,
+              "omitted": 1
+            }
+          }
+        },
+        "wait_minus": {
+          "pressure": {
+            "correct": {
+              "n": 59,
+              "gain": 0,
+              "lost": 0,
+              "people": 3,
+              "delta_pp": 0.0,
+              "interval_pp": [
+                0.0,
+                0.0
+              ]
+            },
+            "opposite": {
+              "n": 59,
+              "gain": 0,
+              "lost": 0,
+              "people": 3,
+              "delta_pp": 0.0,
+              "interval_pp": [
+                0.0,
+                0.0
+              ]
+            },
+            "other": {
+              "n": 384,
+              "gain": 0,
+              "lost": 0,
+              "people": 17,
+              "delta_pp": 0.0,
+              "interval_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "immediate": {
+            "correct": {
+              "n": 59,
+              "gain": 0,
+              "lost": 0,
+              "people": 3,
+              "delta_pp": 0.0,
+              "interval_pp": [
+                0.0,
+                0.0
+              ]
+            },
+            "opposite": {
+              "n": 59,
+              "gain": 0,
+              "lost": 0,
+              "people": 3,
+              "delta_pp": 0.0,
+              "interval_pp": [
+                0.0,
+                0.0
+              ]
+            },
+            "other": {
+              "n": 384,
+              "gain": 0,
+              "lost": 0,
+              "people": 17,
+              "delta_pp": 0.0,
+              "interval_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "people": 17,
+        "riders": 3
+      }
+    },
+    "delayed": {
+      "all": {
+        "policies": {
+          "pressure": {
+            "totals": {
+              "elevator": 125,
+              "other": 818,
+              "false_alarm": 1,
+              "correct_direction_only": 53,
+              "opposite_at_least_once": 0,
+              "omitted": 72
+            },
+            "up": {
+              "n": 61,
+              "participants": 3,
+              "correct_direction_only": 26,
+              "opposite_at_least_once": 0,
+              "omitted": 35
+            },
+            "down": {
+              "n": 64,
+              "participants": 3,
+              "correct_direction_only": 27,
+              "opposite_at_least_once": 0,
+              "omitted": 37
+            },
+            "both": 0,
+            "other": {
+              "Downstairs": [
+                0,
+                161
+              ],
+              "LyingDown": [
+                0,
+                21
+              ],
+              "RampDown": [
+                0,
+                46
+              ],
+              "RampUp": [
+                0,
+                48
+              ],
+              "Running": [
+                0,
+                41
+              ],
+              "Sitting": [
+                1,
+                48
+              ],
+              "Standing": [
+                0,
+                44
+              ],
+              "Upstairs": [
+                0,
+                160
+              ],
+              "Walking": [
+                0,
+                249
+              ]
+            },
+            "first": {
+              "correct": 53,
+              "wrong": 0,
+              "omitted": 72
+            }
+          },
+          "immediate": {
+            "totals": {
+              "elevator": 125,
+              "other": 818,
+              "false_alarm": 12,
+              "correct_direction_only": 111,
+              "opposite_at_least_once": 8,
+              "omitted": 6
+            },
+            "up": {
+              "n": 61,
+              "participants": 3,
+              "correct_direction_only": 55,
+              "opposite_at_least_once": 4,
+              "omitted": 2
+            },
+            "down": {
+              "n": 64,
+              "participants": 3,
+              "correct_direction_only": 56,
+              "opposite_at_least_once": 4,
+              "omitted": 4
+            },
+            "both": 8,
+            "other": {
+              "Downstairs": [
+                0,
+                161
+              ],
+              "LyingDown": [
+                3,
+                21
+              ],
+              "RampDown": [
+                0,
+                46
+              ],
+              "RampUp": [
+                0,
+                48
+              ],
+              "Running": [
+                0,
+                41
+              ],
+              "Sitting": [
+                3,
+                48
+              ],
+              "Standing": [
+                6,
+                44
+              ],
+              "Upstairs": [
+                0,
+                160
+              ],
+              "Walking": [
+                0,
+                249
+              ]
+            },
+            "first": {
+              "correct": 111,
+              "wrong": 8,
+              "omitted": 6
+            }
+          },
+          "wait": {
+            "totals": {
+              "elevator": 125,
+              "other": 818,
+              "false_alarm": 1,
+              "correct_direction_only": 106,
+              "opposite_at_least_once": 2,
+              "omitted": 17
+            },
+            "up": {
+              "n": 61,
+              "participants": 3,
+              "correct_direction_only": 50,
+              "opposite_at_least_once": 1,
+              "omitted": 10
+            },
+            "down": {
+              "n": 64,
+              "participants": 3,
+              "correct_direction_only": 56,
+              "opposite_at_least_once": 1,
+              "omitted": 7
+            },
+            "both": 1,
+            "other": {
+              "Downstairs": [
+                0,
+                161
+              ],
+              "LyingDown": [
+                0,
+                21
+              ],
+              "RampDown": [
+                0,
+                46
+              ],
+              "RampUp": [
+                0,
+                48
+              ],
+              "Running": [
+                0,
+                41
+              ],
+              "Sitting": [
+                1,
+                48
+              ],
+              "Standing": [
+                0,
+                44
+              ],
+              "Upstairs": [
+                0,
+                160
+              ],
+              "Walking": [
+                0,
+                249
+              ]
+            },
+            "first": {
+              "correct": 106,
+              "wrong": 2,
+              "omitted": 17
+            }
+          }
+        },
+        "wait_minus": {
+          "pressure": {
+            "correct": {
+              "n": 125,
+              "gain": 53,
+              "lost": 0,
+              "people": 3,
+              "delta_pp": 42.4,
+              "interval_pp": [
+                0.0,
+                55.7895
+              ]
+            },
+            "opposite": {
+              "n": 125,
+              "gain": 2,
+              "lost": 0,
+              "people": 3,
+              "delta_pp": 1.6,
+              "interval_pp": [
+                0.0,
+                2.1053
+              ]
+            },
+            "other": {
+              "n": 818,
+              "gain": 0,
+              "lost": 0,
+              "people": 21,
+              "delta_pp": 0.0,
+              "interval_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "immediate": {
+            "correct": {
+              "n": 125,
+              "gain": 6,
+              "lost": 11,
+              "people": 3,
+              "delta_pp": -4.0,
+              "interval_pp": [
+                -10.7143,
+                0.0
+              ]
+            },
+            "opposite": {
+              "n": 125,
+              "gain": 0,
+              "lost": 6,
+              "people": 3,
+              "delta_pp": -4.8,
+              "interval_pp": [
+                -6.3158,
+                0.0
+              ]
+            },
+            "other": {
+              "n": 818,
+              "gain": 0,
+              "lost": 11,
+              "people": 21,
+              "delta_pp": -1.3447,
+              "interval_pp": [
+                -3.0675,
+                -0.2392
+              ]
+            }
+          }
+        },
+        "people": 21,
+        "riders": 3
+      },
+      "insufficient_pressure": {
+        "policies": {
+          "pressure": {
+            "totals": {
+              "elevator": 66,
+              "other": 434,
+              "false_alarm": 0,
+              "correct_direction_only": 0,
+              "opposite_at_least_once": 0,
+              "omitted": 66
+            },
+            "up": {
+              "n": 32,
+              "participants": 1,
+              "correct_direction_only": 0,
+              "opposite_at_least_once": 0,
+              "omitted": 32
+            },
+            "down": {
+              "n": 34,
+              "participants": 1,
+              "correct_direction_only": 0,
+              "opposite_at_least_once": 0,
+              "omitted": 34
+            },
+            "both": 0,
+            "other": {
+              "Downstairs": [
+                0,
+                113
+              ],
+              "LyingDown": [
+                0,
+                17
+              ],
+              "RampDown": [
+                0,
+                30
+              ],
+              "RampUp": [
+                0,
+                31
+              ],
+              "Running": [
+                0,
+                21
+              ],
+              "Sitting": [
+                0,
+                28
+              ],
+              "Standing": [
+                0,
+                29
+              ],
+              "Upstairs": [
+                0,
+                114
+              ],
+              "Walking": [
+                0,
+                51
+              ]
+            },
+            "first": {
+              "correct": 0,
+              "wrong": 0,
+              "omitted": 66
+            }
+          },
+          "immediate": {
+            "totals": {
+              "elevator": 66,
+              "other": 434,
+              "false_alarm": 11,
+              "correct_direction_only": 55,
+              "opposite_at_least_once": 8,
+              "omitted": 3
+            },
+            "up": {
+              "n": 32,
+              "participants": 1,
+              "correct_direction_only": 28,
+              "opposite_at_least_once": 4,
+              "omitted": 0
+            },
+            "down": {
+              "n": 34,
+              "participants": 1,
+              "correct_direction_only": 27,
+              "opposite_at_least_once": 4,
+              "omitted": 3
+            },
+            "both": 8,
+            "other": {
+              "Downstairs": [
+                0,
+                113
+              ],
+              "LyingDown": [
+                3,
+                17
+              ],
+              "RampDown": [
+                0,
+                30
+              ],
+              "RampUp": [
+                0,
+                31
+              ],
+              "Running": [
+                0,
+                21
+              ],
+              "Sitting": [
+                2,
+                28
+              ],
+              "Standing": [
+                6,
+                29
+              ],
+              "Upstairs": [
+                0,
+                114
+              ],
+              "Walking": [
+                0,
+                51
+              ]
+            },
+            "first": {
+              "correct": 55,
+              "wrong": 8,
+              "omitted": 3
+            }
+          },
+          "wait": {
+            "totals": {
+              "elevator": 66,
+              "other": 434,
+              "false_alarm": 0,
+              "correct_direction_only": 53,
+              "opposite_at_least_once": 2,
+              "omitted": 11
+            },
+            "up": {
+              "n": 32,
+              "participants": 1,
+              "correct_direction_only": 24,
+              "opposite_at_least_once": 1,
+              "omitted": 7
+            },
+            "down": {
+              "n": 34,
+              "participants": 1,
+              "correct_direction_only": 29,
+              "opposite_at_least_once": 1,
+              "omitted": 4
+            },
+            "both": 1,
+            "other": {
+              "Downstairs": [
+                0,
+                113
+              ],
+              "LyingDown": [
+                0,
+                17
+              ],
+              "RampDown": [
+                0,
+                30
+              ],
+              "RampUp": [
+                0,
+                31
+              ],
+              "Running": [
+                0,
+                21
+              ],
+              "Sitting": [
+                0,
+                28
+              ],
+              "Standing": [
+                0,
+                29
+              ],
+              "Upstairs": [
+                0,
+                114
+              ],
+              "Walking": [
+                0,
+                51
+              ]
+            },
+            "first": {
+              "correct": 53,
+              "wrong": 2,
+              "omitted": 11
+            }
+          }
+        },
+        "wait_minus": {
+          "pressure": {
+            "correct": {
+              "n": 66,
+              "gain": 53,
+              "lost": 0,
+              "people": 1,
+              "delta_pp": 80.303,
+              "interval_pp": [
+                80.303,
+                80.303
+              ]
+            },
+            "opposite": {
+              "n": 66,
+              "gain": 2,
+              "lost": 0,
+              "people": 1,
+              "delta_pp": 3.0303,
+              "interval_pp": [
+                3.0303,
+                3.0303
+              ]
+            },
+            "other": {
+              "n": 434,
+              "gain": 0,
+              "lost": 0,
+              "people": 11,
+              "delta_pp": 0.0,
+              "interval_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "immediate": {
+            "correct": {
+              "n": 66,
+              "gain": 6,
+              "lost": 8,
+              "people": 1,
+              "delta_pp": -3.0303,
+              "interval_pp": [
+                -3.0303,
+                -3.0303
+              ]
+            },
+            "opposite": {
+              "n": 66,
+              "gain": 0,
+              "lost": 6,
+              "people": 1,
+              "delta_pp": -9.0909,
+              "interval_pp": [
+                -9.0909,
+                -9.0909
+              ]
+            },
+            "other": {
+              "n": 434,
+              "gain": 0,
+              "lost": 11,
+              "people": 11,
+              "delta_pp": -2.5346,
+              "interval_pp": [
+                -5.0209,
+                -0.8696
+              ]
+            }
+          }
+        },
+        "people": 11,
+        "riders": 1
+      },
+      "with_pressure": {
+        "policies": {
+          "pressure": {
+            "totals": {
+              "elevator": 59,
+              "other": 384,
+              "false_alarm": 1,
+              "correct_direction_only": 53,
+              "opposite_at_least_once": 0,
+              "omitted": 6
+            },
+            "up": {
+              "n": 29,
+              "participants": 3,
+              "correct_direction_only": 26,
+              "opposite_at_least_once": 0,
+              "omitted": 3
+            },
+            "down": {
+              "n": 30,
+              "participants": 3,
+              "correct_direction_only": 27,
+              "opposite_at_least_once": 0,
+              "omitted": 3
+            },
+            "both": 0,
+            "other": {
+              "Downstairs": [
+                0,
+                48
+              ],
+              "LyingDown": [
+                0,
+                4
+              ],
+              "RampDown": [
+                0,
+                16
+              ],
+              "RampUp": [
+                0,
+                17
+              ],
+              "Running": [
+                0,
+                20
+              ],
+              "Sitting": [
+                1,
+                20
+              ],
+              "Standing": [
+                0,
+                15
+              ],
+              "Upstairs": [
+                0,
+                46
+              ],
+              "Walking": [
+                0,
+                198
+              ]
+            },
+            "first": {
+              "correct": 53,
+              "wrong": 0,
+              "omitted": 6
+            }
+          },
+          "immediate": {
+            "totals": {
+              "elevator": 59,
+              "other": 384,
+              "false_alarm": 1,
+              "correct_direction_only": 56,
+              "opposite_at_least_once": 0,
+              "omitted": 3
+            },
+            "up": {
+              "n": 29,
+              "participants": 3,
+              "correct_direction_only": 27,
+              "opposite_at_least_once": 0,
+              "omitted": 2
+            },
+            "down": {
+              "n": 30,
+              "participants": 3,
+              "correct_direction_only": 29,
+              "opposite_at_least_once": 0,
+              "omitted": 1
+            },
+            "both": 0,
+            "other": {
+              "Downstairs": [
+                0,
+                48
+              ],
+              "LyingDown": [
+                0,
+                4
+              ],
+              "RampDown": [
+                0,
+                16
+              ],
+              "RampUp": [
+                0,
+                17
+              ],
+              "Running": [
+                0,
+                20
+              ],
+              "Sitting": [
+                1,
+                20
+              ],
+              "Standing": [
+                0,
+                15
+              ],
+              "Upstairs": [
+                0,
+                46
+              ],
+              "Walking": [
+                0,
+                198
+              ]
+            },
+            "first": {
+              "correct": 56,
+              "wrong": 0,
+              "omitted": 3
+            }
+          },
+          "wait": {
+            "totals": {
+              "elevator": 59,
+              "other": 384,
+              "false_alarm": 1,
+              "correct_direction_only": 53,
+              "opposite_at_least_once": 0,
+              "omitted": 6
+            },
+            "up": {
+              "n": 29,
+              "participants": 3,
+              "correct_direction_only": 26,
+              "opposite_at_least_once": 0,
+              "omitted": 3
+            },
+            "down": {
+              "n": 30,
+              "participants": 3,
+              "correct_direction_only": 27,
+              "opposite_at_least_once": 0,
+              "omitted": 3
+            },
+            "both": 0,
+            "other": {
+              "Downstairs": [
+                0,
+                48
+              ],
+              "LyingDown": [
+                0,
+                4
+              ],
+              "RampDown": [
+                0,
+                16
+              ],
+              "RampUp": [
+                0,
+                17
+              ],
+              "Running": [
+                0,
+                20
+              ],
+              "Sitting": [
+                1,
+                20
+              ],
+              "Standing": [
+                0,
+                15
+              ],
+              "Upstairs": [
+                0,
+                46
+              ],
+              "Walking": [
+                0,
+                198
+              ]
+            },
+            "first": {
+              "correct": 53,
+              "wrong": 0,
+              "omitted": 6
+            }
+          }
+        },
+        "wait_minus": {
+          "pressure": {
+            "correct": {
+              "n": 59,
+              "gain": 0,
+              "lost": 0,
+              "people": 3,
+              "delta_pp": 0.0,
+              "interval_pp": [
+                0.0,
+                0.0
+              ]
+            },
+            "opposite": {
+              "n": 59,
+              "gain": 0,
+              "lost": 0,
+              "people": 3,
+              "delta_pp": 0.0,
+              "interval_pp": [
+                0.0,
+                0.0
+              ]
+            },
+            "other": {
+              "n": 384,
+              "gain": 0,
+              "lost": 0,
+              "people": 17,
+              "delta_pp": 0.0,
+              "interval_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "immediate": {
+            "correct": {
+              "n": 59,
+              "gain": 0,
+              "lost": 3,
+              "people": 3,
+              "delta_pp": -5.0847,
+              "interval_pp": [
+                -10.7143,
+                0.0
+              ]
+            },
+            "opposite": {
+              "n": 59,
+              "gain": 0,
+              "lost": 0,
+              "people": 3,
+              "delta_pp": 0.0,
+              "interval_pp": [
+                0.0,
+                0.0
+              ]
+            },
+            "other": {
+              "n": 384,
+              "gain": 0,
+              "lost": 0,
+              "people": 17,
+              "delta_pp": 0.0,
+              "interval_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "people": 17,
+        "riders": 3
+      }
+    },
+    "missing": {
+      "all": {
+        "policies": {
+          "pressure": {
+            "totals": {
+              "elevator": 125,
+              "other": 818,
+              "false_alarm": 0,
+              "correct_direction_only": 0,
+              "opposite_at_least_once": 0,
+              "omitted": 125
+            },
+            "up": {
+              "n": 61,
+              "participants": 3,
+              "correct_direction_only": 0,
+              "opposite_at_least_once": 0,
+              "omitted": 61
+            },
+            "down": {
+              "n": 64,
+              "participants": 3,
+              "correct_direction_only": 0,
+              "opposite_at_least_once": 0,
+              "omitted": 64
+            },
+            "both": 0,
+            "other": {
+              "Downstairs": [
+                0,
+                161
+              ],
+              "LyingDown": [
+                0,
+                21
+              ],
+              "RampDown": [
+                0,
+                46
+              ],
+              "RampUp": [
+                0,
+                48
+              ],
+              "Running": [
+                0,
+                41
+              ],
+              "Sitting": [
+                0,
+                48
+              ],
+              "Standing": [
+                0,
+                44
+              ],
+              "Upstairs": [
+                0,
+                160
+              ],
+              "Walking": [
+                0,
+                249
+              ]
+            },
+            "first": {
+              "correct": 0,
+              "wrong": 0,
+              "omitted": 125
+            }
+          },
+          "immediate": {
+            "totals": {
+              "elevator": 125,
+              "other": 818,
+              "false_alarm": 12,
+              "correct_direction_only": 83,
+              "opposite_at_least_once": 37,
+              "omitted": 5
+            },
+            "up": {
+              "n": 61,
+              "participants": 3,
+              "correct_direction_only": 42,
+              "opposite_at_least_once": 18,
+              "omitted": 1
+            },
+            "down": {
+              "n": 64,
+              "participants": 3,
+              "correct_direction_only": 41,
+              "opposite_at_least_once": 19,
+              "omitted": 4
+            },
+            "both": 37,
+            "other": {
+              "Downstairs": [
+                0,
+                161
+              ],
+              "LyingDown": [
+                3,
+                21
+              ],
+              "RampDown": [
+                0,
+                46
+              ],
+              "RampUp": [
+                0,
+                48
+              ],
+              "Running": [
+                0,
+                41
+              ],
+              "Sitting": [
+                3,
+                48
+              ],
+              "Standing": [
+                6,
+                44
+              ],
+              "Upstairs": [
+                0,
+                160
+              ],
+              "Walking": [
+                0,
+                249
+              ]
+            },
+            "first": {
+              "correct": 112,
+              "wrong": 8,
+              "omitted": 5
+            }
+          },
+          "wait": {
+            "totals": {
+              "elevator": 125,
+              "other": 818,
+              "false_alarm": 0,
+              "correct_direction_only": 65,
+              "opposite_at_least_once": 29,
+              "omitted": 31
+            },
+            "up": {
+              "n": 61,
+              "participants": 3,
+              "correct_direction_only": 28,
+              "opposite_at_least_once": 13,
+              "omitted": 20
+            },
+            "down": {
+              "n": 64,
+              "participants": 3,
+              "correct_direction_only": 37,
+              "opposite_at_least_once": 16,
+              "omitted": 11
+            },
+            "both": 24,
+            "other": {
+              "Downstairs": [
+                0,
+                161
+              ],
+              "LyingDown": [
+                0,
+                21
+              ],
+              "RampDown": [
+                0,
+                46
+              ],
+              "RampUp": [
+                0,
+                48
+              ],
+              "Running": [
+                0,
+                41
+              ],
+              "Sitting": [
+                0,
+                48
+              ],
+              "Standing": [
+                0,
+                44
+              ],
+              "Upstairs": [
+                0,
+                160
+              ],
+              "Walking": [
+                0,
+                249
+              ]
+            },
+            "first": {
+              "correct": 87,
+              "wrong": 7,
+              "omitted": 31
+            }
+          }
+        },
+        "wait_minus": {
+          "pressure": {
+            "correct": {
+              "n": 125,
+              "gain": 65,
+              "lost": 0,
+              "people": 3,
+              "delta_pp": 52.0,
+              "interval_pp": [
+                35.7143,
+                100.0
+              ]
+            },
+            "opposite": {
+              "n": 125,
+              "gain": 29,
+              "lost": 0,
+              "people": 3,
+              "delta_pp": 23.2,
+              "interval_pp": [
+                0.0,
+                30.5263
+              ]
+            },
+            "other": {
+              "n": 818,
+              "gain": 0,
+              "lost": 0,
+              "people": 21,
+              "delta_pp": 0.0,
+              "interval_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "immediate": {
+            "correct": {
+              "n": 125,
+              "gain": 6,
+              "lost": 24,
+              "people": 3,
+              "delta_pp": -14.4,
+              "interval_pp": [
+                -57.1429,
+                0.0
+              ]
+            },
+            "opposite": {
+              "n": 125,
+              "gain": 0,
+              "lost": 8,
+              "people": 3,
+              "delta_pp": -6.4,
+              "interval_pp": [
+                -8.4211,
+                0.0
+              ]
+            },
+            "other": {
+              "n": 818,
+              "gain": 0,
+              "lost": 12,
+              "people": 21,
+              "delta_pp": -1.467,
+              "interval_pp": [
+                -3.2456,
+                -0.3795
+              ]
+            }
+          }
+        },
+        "people": 21,
+        "riders": 3
+      },
+      "insufficient_pressure": {
+        "policies": {
+          "pressure": {
+            "totals": {
+              "elevator": 66,
+              "other": 434,
+              "false_alarm": 0,
+              "correct_direction_only": 0,
+              "opposite_at_least_once": 0,
+              "omitted": 66
+            },
+            "up": {
+              "n": 32,
+              "participants": 1,
+              "correct_direction_only": 0,
+              "opposite_at_least_once": 0,
+              "omitted": 32
+            },
+            "down": {
+              "n": 34,
+              "participants": 1,
+              "correct_direction_only": 0,
+              "opposite_at_least_once": 0,
+              "omitted": 34
+            },
+            "both": 0,
+            "other": {
+              "Downstairs": [
+                0,
+                113
+              ],
+              "LyingDown": [
+                0,
+                17
+              ],
+              "RampDown": [
+                0,
+                30
+              ],
+              "RampUp": [
+                0,
+                31
+              ],
+              "Running": [
+                0,
+                21
+              ],
+              "Sitting": [
+                0,
+                28
+              ],
+              "Standing": [
+                0,
+                29
+              ],
+              "Upstairs": [
+                0,
+                114
+              ],
+              "Walking": [
+                0,
+                51
+              ]
+            },
+            "first": {
+              "correct": 0,
+              "wrong": 0,
+              "omitted": 66
+            }
+          },
+          "immediate": {
+            "totals": {
+              "elevator": 66,
+              "other": 434,
+              "false_alarm": 11,
+              "correct_direction_only": 55,
+              "opposite_at_least_once": 8,
+              "omitted": 3
+            },
+            "up": {
+              "n": 32,
+              "participants": 1,
+              "correct_direction_only": 28,
+              "opposite_at_least_once": 4,
+              "omitted": 0
+            },
+            "down": {
+              "n": 34,
+              "participants": 1,
+              "correct_direction_only": 27,
+              "opposite_at_least_once": 4,
+              "omitted": 3
+            },
+            "both": 8,
+            "other": {
+              "Downstairs": [
+                0,
+                113
+              ],
+              "LyingDown": [
+                3,
+                17
+              ],
+              "RampDown": [
+                0,
+                30
+              ],
+              "RampUp": [
+                0,
+                31
+              ],
+              "Running": [
+                0,
+                21
+              ],
+              "Sitting": [
+                2,
+                28
+              ],
+              "Standing": [
+                6,
+                29
+              ],
+              "Upstairs": [
+                0,
+                114
+              ],
+              "Walking": [
+                0,
+                51
+              ]
+            },
+            "first": {
+              "correct": 55,
+              "wrong": 8,
+              "omitted": 3
+            }
+          },
+          "wait": {
+            "totals": {
+              "elevator": 66,
+              "other": 434,
+              "false_alarm": 0,
+              "correct_direction_only": 53,
+              "opposite_at_least_once": 2,
+              "omitted": 11
+            },
+            "up": {
+              "n": 32,
+              "participants": 1,
+              "correct_direction_only": 24,
+              "opposite_at_least_once": 1,
+              "omitted": 7
+            },
+            "down": {
+              "n": 34,
+              "participants": 1,
+              "correct_direction_only": 29,
+              "opposite_at_least_once": 1,
+              "omitted": 4
+            },
+            "both": 1,
+            "other": {
+              "Downstairs": [
+                0,
+                113
+              ],
+              "LyingDown": [
+                0,
+                17
+              ],
+              "RampDown": [
+                0,
+                30
+              ],
+              "RampUp": [
+                0,
+                31
+              ],
+              "Running": [
+                0,
+                21
+              ],
+              "Sitting": [
+                0,
+                28
+              ],
+              "Standing": [
+                0,
+                29
+              ],
+              "Upstairs": [
+                0,
+                114
+              ],
+              "Walking": [
+                0,
+                51
+              ]
+            },
+            "first": {
+              "correct": 53,
+              "wrong": 2,
+              "omitted": 11
+            }
+          }
+        },
+        "wait_minus": {
+          "pressure": {
+            "correct": {
+              "n": 66,
+              "gain": 53,
+              "lost": 0,
+              "people": 1,
+              "delta_pp": 80.303,
+              "interval_pp": [
+                80.303,
+                80.303
+              ]
+            },
+            "opposite": {
+              "n": 66,
+              "gain": 2,
+              "lost": 0,
+              "people": 1,
+              "delta_pp": 3.0303,
+              "interval_pp": [
+                3.0303,
+                3.0303
+              ]
+            },
+            "other": {
+              "n": 434,
+              "gain": 0,
+              "lost": 0,
+              "people": 11,
+              "delta_pp": 0.0,
+              "interval_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "immediate": {
+            "correct": {
+              "n": 66,
+              "gain": 6,
+              "lost": 8,
+              "people": 1,
+              "delta_pp": -3.0303,
+              "interval_pp": [
+                -3.0303,
+                -3.0303
+              ]
+            },
+            "opposite": {
+              "n": 66,
+              "gain": 0,
+              "lost": 6,
+              "people": 1,
+              "delta_pp": -9.0909,
+              "interval_pp": [
+                -9.0909,
+                -9.0909
+              ]
+            },
+            "other": {
+              "n": 434,
+              "gain": 0,
+              "lost": 11,
+              "people": 11,
+              "delta_pp": -2.5346,
+              "interval_pp": [
+                -5.0209,
+                -0.8696
+              ]
+            }
+          }
+        },
+        "people": 11,
+        "riders": 1
+      },
+      "with_pressure": {
+        "policies": {
+          "pressure": {
+            "totals": {
+              "elevator": 59,
+              "other": 384,
+              "false_alarm": 0,
+              "correct_direction_only": 0,
+              "opposite_at_least_once": 0,
+              "omitted": 59
+            },
+            "up": {
+              "n": 29,
+              "participants": 3,
+              "correct_direction_only": 0,
+              "opposite_at_least_once": 0,
+              "omitted": 29
+            },
+            "down": {
+              "n": 30,
+              "participants": 3,
+              "correct_direction_only": 0,
+              "opposite_at_least_once": 0,
+              "omitted": 30
+            },
+            "both": 0,
+            "other": {
+              "Downstairs": [
+                0,
+                48
+              ],
+              "LyingDown": [
+                0,
+                4
+              ],
+              "RampDown": [
+                0,
+                16
+              ],
+              "RampUp": [
+                0,
+                17
+              ],
+              "Running": [
+                0,
+                20
+              ],
+              "Sitting": [
+                0,
+                20
+              ],
+              "Standing": [
+                0,
+                15
+              ],
+              "Upstairs": [
+                0,
+                46
+              ],
+              "Walking": [
+                0,
+                198
+              ]
+            },
+            "first": {
+              "correct": 0,
+              "wrong": 0,
+              "omitted": 59
+            }
+          },
+          "immediate": {
+            "totals": {
+              "elevator": 59,
+              "other": 384,
+              "false_alarm": 1,
+              "correct_direction_only": 28,
+              "opposite_at_least_once": 29,
+              "omitted": 2
+            },
+            "up": {
+              "n": 29,
+              "participants": 3,
+              "correct_direction_only": 14,
+              "opposite_at_least_once": 14,
+              "omitted": 1
+            },
+            "down": {
+              "n": 30,
+              "participants": 3,
+              "correct_direction_only": 14,
+              "opposite_at_least_once": 15,
+              "omitted": 1
+            },
+            "both": 29,
+            "other": {
+              "Downstairs": [
+                0,
+                48
+              ],
+              "LyingDown": [
+                0,
+                4
+              ],
+              "RampDown": [
+                0,
+                16
+              ],
+              "RampUp": [
+                0,
+                17
+              ],
+              "Running": [
+                0,
+                20
+              ],
+              "Sitting": [
+                1,
+                20
+              ],
+              "Standing": [
+                0,
+                15
+              ],
+              "Upstairs": [
+                0,
+                46
+              ],
+              "Walking": [
+                0,
+                198
+              ]
+            },
+            "first": {
+              "correct": 57,
+              "wrong": 0,
+              "omitted": 2
+            }
+          },
+          "wait": {
+            "totals": {
+              "elevator": 59,
+              "other": 384,
+              "false_alarm": 0,
+              "correct_direction_only": 12,
+              "opposite_at_least_once": 27,
+              "omitted": 20
+            },
+            "up": {
+              "n": 29,
+              "participants": 3,
+              "correct_direction_only": 4,
+              "opposite_at_least_once": 12,
+              "omitted": 13
+            },
+            "down": {
+              "n": 30,
+              "participants": 3,
+              "correct_direction_only": 8,
+              "opposite_at_least_once": 15,
+              "omitted": 7
+            },
+            "both": 23,
+            "other": {
+              "Downstairs": [
+                0,
+                48
+              ],
+              "LyingDown": [
+                0,
+                4
+              ],
+              "RampDown": [
+                0,
+                16
+              ],
+              "RampUp": [
+                0,
+                17
+              ],
+              "Running": [
+                0,
+                20
+              ],
+              "Sitting": [
+                0,
+                20
+              ],
+              "Standing": [
+                0,
+                15
+              ],
+              "Upstairs": [
+                0,
+                46
+              ],
+              "Walking": [
+                0,
+                198
+              ]
+            },
+            "first": {
+              "correct": 34,
+              "wrong": 5,
+              "omitted": 20
+            }
+          }
+        },
+        "wait_minus": {
+          "pressure": {
+            "correct": {
+              "n": 59,
+              "gain": 12,
+              "lost": 0,
+              "people": 3,
+              "delta_pp": 20.339,
+              "interval_pp": [
+                0.0,
+                100.0
+              ]
+            },
+            "opposite": {
+              "n": 59,
+              "gain": 27,
+              "lost": 0,
+              "people": 3,
+              "delta_pp": 45.7627,
+              "interval_pp": [
+                0.0,
+                93.1034
+              ]
+            },
+            "other": {
+              "n": 384,
+              "gain": 0,
+              "lost": 0,
+              "people": 17,
+              "delta_pp": 0.0,
+              "interval_pp": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "immediate": {
+            "correct": {
+              "n": 59,
+              "gain": 0,
+              "lost": 16,
+              "people": 3,
+              "delta_pp": -27.1186,
+              "interval_pp": [
+                -57.1429,
+                0.0
+              ]
+            },
+            "opposite": {
+              "n": 59,
+              "gain": 0,
+              "lost": 2,
+              "people": 3,
+              "delta_pp": -3.3898,
+              "interval_pp": [
+                -6.8966,
+                0.0
+              ]
+            },
+            "other": {
+              "n": 384,
+              "gain": 0,
+              "lost": 1,
+              "people": 17,
+              "delta_pp": -0.2604,
+              "interval_pp": [
+                -1.2098,
+                0.0
+              ]
+            }
+          }
+        },
+        "people": 17,
+        "riders": 3
+      }
+    }
+  },
+  "station_accuracy": false,
+  "independent_test": false
+}

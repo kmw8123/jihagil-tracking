@@ -2,7 +2,7 @@
 
 **[현재 개발 목표](GOAL.md)는 PC에서 선택 가능한 전 역을 기준으로 각 역에서 독립 실측한 동일 층·5m 이내 적중률 95% 이상이다.** [전체 역 상태표](station_system/STATUS.md)의 105개 역 모두 현장 시험 전이다. [지도와 추정기 연결](station_system/)을 632개 출발 위치에서 검사했다. [실측 채점](station_trial/)은 역별 미측정과 미달을 구별하고 누락을 실패로 센다. [두 역의 좌표 정합 감사](radio_alignment/)와 [선택형 Wi-Fi 기록기](recorder/WIFI.md)를 함께 관리한다.
 
-[공식 도면·점검 결과](station_system/GEOMETRY.md) · [승강기 탑승과 지도 연결](lift_link/) · [기압 기록이 부족할 때의 가속도 모델](lift_inertial/) · [큰 오차의 원인과 복구 실험](recovery_guard/) · [출발 지점 11건 재검증](blocked_motion/)
+[공식 도면·점검 결과](station_system/GEOMETRY.md) · [78개 층의 2D·3D 정합](metro_pose/) · [승강기 탑승과 지도 연결](lift_link/) · [기압 기록이 부족할 때의 가속도 모델](lift_inertial/) · [수신 시각별 센서 결합](lift_causal/) · [승강기 문과 경보 시차](lift_map/ALIGNMENT.md) · [큰 오차의 원인과 복구 실험](recovery_guard/) · [출발 지점 11건 재검증](blocked_motion/)
 
 ## 해외 개발 세트의 이전 결과
 

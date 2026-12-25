@@ -1,0 +1,873 @@
+{
+  "outcomes": {
+    "baseline": {
+      "ideal": {
+        "n": 125,
+        "arrived": 50,
+        "noSignal": 12,
+        "oppositeOnly": 1,
+        "afterLanding": 24,
+        "expired": 26,
+        "other": 12
+      },
+      "other": {
+        "n": 818,
+        "erroneous": 0
+      },
+      "fraction": {
+        "25": {
+          "n": 125,
+          "arrived": 31,
+          "up": 19,
+          "down": 12
+        },
+        "50": {
+          "n": 125,
+          "arrived": 42,
+          "up": 20,
+          "down": 22
+        },
+        "75": {
+          "n": 125,
+          "arrived": 42,
+          "up": 21,
+          "down": 21
+        },
+        "90": {
+          "n": 125,
+          "arrived": 39,
+          "up": 19,
+          "down": 20
+        }
+      },
+      "offset": {
+        "0": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 0,
+          "sourceObserved": 91,
+          "extendPositions": 111,
+          "pressureExtended": 58,
+          "inertialExtended": 53
+        },
+        "1": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 20,
+          "sourceObserved": 87,
+          "extendPositions": 111,
+          "pressureExtended": 58,
+          "inertialExtended": 53
+        },
+        "2": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 28,
+          "sourceObserved": 81,
+          "extendPositions": 111,
+          "pressureExtended": 58,
+          "inertialExtended": 53
+        },
+        "3": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 31,
+          "sourceObserved": 80,
+          "extendPositions": 111,
+          "pressureExtended": 58,
+          "inertialExtended": 53
+        },
+        "4": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 32,
+          "sourceObserved": 51,
+          "extendPositions": 60,
+          "pressureExtended": 58,
+          "inertialExtended": 2
+        },
+        "6": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 38,
+          "sourceObserved": 48,
+          "extendPositions": 54,
+          "pressureExtended": 52,
+          "inertialExtended": 2
+        },
+        "8": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 41,
+          "sourceObserved": 46,
+          "extendPositions": 50,
+          "pressureExtended": 48,
+          "inertialExtended": 2
+        },
+        "12": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 47,
+          "sourceObserved": 30,
+          "extendPositions": 35,
+          "pressureExtended": 33,
+          "inertialExtended": 2
+        },
+        "-4": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 29,
+          "afterRecording": 0,
+          "sourceObserved": 0,
+          "extendPositions": 0,
+          "pressureExtended": 0,
+          "inertialExtended": 0
+        },
+        "-2": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 0,
+          "sourceObserved": 0,
+          "extendPositions": 0,
+          "pressureExtended": 0,
+          "inertialExtended": 0
+        },
+        "-1": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 0,
+          "sourceObserved": 0,
+          "extendPositions": 0,
+          "pressureExtended": 0,
+          "inertialExtended": 0
+        },
+        "-0.5": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 0,
+          "sourceObserved": 0,
+          "extendPositions": 0,
+          "pressureExtended": 0,
+          "inertialExtended": 0
+        },
+        "0.5": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 13,
+          "sourceObserved": 89,
+          "extendPositions": 111,
+          "pressureExtended": 58,
+          "inertialExtended": 53
+        }
+      },
+      "carry": {
+        "leave": {
+          "n": 114,
+          "opens": 0,
+          "pressure": 0,
+          "inertial": 0
+        },
+        "opposite": {
+          "n": 114,
+          "opens": 0,
+          "pressure": 0,
+          "inertial": 0
+        },
+        "missing": {
+          "n": 114,
+          "opens": 0,
+          "pressure": 0,
+          "inertial": 0
+        },
+        "short2": {
+          "n": 114,
+          "opens": 114,
+          "pressure": 59,
+          "inertial": 55
+        },
+        "wait5": {
+          "n": 114,
+          "opens": 0,
+          "pressure": 0,
+          "inertial": 0
+        },
+        "wait8": {
+          "n": 114,
+          "opens": 0,
+          "pressure": 0,
+          "inertial": 0
+        },
+        "wait30": {
+          "n": 114,
+          "opens": 0,
+          "pressure": 0,
+          "inertial": 0
+        }
+      },
+      "falseEarly": {
+        "wrongXY": {
+          "n": 114,
+          "opens": 0,
+          "pressure": 0,
+          "inertial": 0
+        },
+        "wrongFloor": {
+          "n": 114,
+          "opens": 0,
+          "pressure": 0,
+          "inertial": 0
+        },
+        "stale": {
+          "n": 114,
+          "opens": 0,
+          "pressure": 0,
+          "inertial": 0
+        },
+        "bothWrong": {
+          "n": 114,
+          "opens": 0,
+          "pressure": 0,
+          "inertial": 0
+        }
+      }
+    },
+    "retain": {
+      "ideal": {
+        "n": 125,
+        "arrived": 53,
+        "noSignal": 12,
+        "oppositeOnly": 1,
+        "afterLanding": 21,
+        "expired": 26,
+        "other": 12
+      },
+      "other": {
+        "n": 818,
+        "erroneous": 0
+      },
+      "fraction": {
+        "25": {
+          "n": 125,
+          "arrived": 65,
+          "up": 29,
+          "down": 36
+        },
+        "50": {
+          "n": 125,
+          "arrived": 64,
+          "up": 32,
+          "down": 32
+        },
+        "75": {
+          "n": 125,
+          "arrived": 49,
+          "up": 25,
+          "down": 24
+        },
+        "90": {
+          "n": 125,
+          "arrived": 49,
+          "up": 29,
+          "down": 20
+        }
+      },
+      "offset": {
+        "0": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 0,
+          "sourceObserved": 91,
+          "extendPositions": 111,
+          "pressureExtended": 58,
+          "inertialExtended": 53
+        },
+        "1": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 20,
+          "sourceObserved": 87,
+          "extendPositions": 111,
+          "pressureExtended": 58,
+          "inertialExtended": 53
+        },
+        "2": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 28,
+          "sourceObserved": 81,
+          "extendPositions": 111,
+          "pressureExtended": 58,
+          "inertialExtended": 53
+        },
+        "3": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 31,
+          "sourceObserved": 80,
+          "extendPositions": 111,
+          "pressureExtended": 58,
+          "inertialExtended": 53
+        },
+        "4": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 32,
+          "sourceObserved": 51,
+          "extendPositions": 60,
+          "pressureExtended": 58,
+          "inertialExtended": 2
+        },
+        "6": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 38,
+          "sourceObserved": 48,
+          "extendPositions": 54,
+          "pressureExtended": 52,
+          "inertialExtended": 2
+        },
+        "8": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 41,
+          "sourceObserved": 46,
+          "extendPositions": 50,
+          "pressureExtended": 48,
+          "inertialExtended": 2
+        },
+        "12": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 47,
+          "sourceObserved": 30,
+          "extendPositions": 35,
+          "pressureExtended": 33,
+          "inertialExtended": 2
+        },
+        "-4": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 29,
+          "afterRecording": 0,
+          "sourceObserved": 0,
+          "extendPositions": 0,
+          "pressureExtended": 0,
+          "inertialExtended": 0
+        },
+        "-2": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 0,
+          "sourceObserved": 91,
+          "extendPositions": 91,
+          "pressureExtended": 58,
+          "inertialExtended": 33
+        },
+        "-1": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 0,
+          "sourceObserved": 91,
+          "extendPositions": 91,
+          "pressureExtended": 58,
+          "inertialExtended": 33
+        },
+        "-0.5": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 0,
+          "sourceObserved": 91,
+          "extendPositions": 111,
+          "pressureExtended": 58,
+          "inertialExtended": 53
+        },
+        "0.5": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 13,
+          "sourceObserved": 89,
+          "extendPositions": 111,
+          "pressureExtended": 58,
+          "inertialExtended": 53
+        }
+      },
+      "carry": {
+        "leave": {
+          "n": 114,
+          "opens": 0,
+          "pressure": 0,
+          "inertial": 0
+        },
+        "opposite": {
+          "n": 114,
+          "opens": 0,
+          "pressure": 0,
+          "inertial": 0
+        },
+        "missing": {
+          "n": 114,
+          "opens": 0,
+          "pressure": 0,
+          "inertial": 0
+        },
+        "short2": {
+          "n": 114,
+          "opens": 114,
+          "pressure": 59,
+          "inertial": 55
+        },
+        "wait5": {
+          "n": 114,
+          "opens": 0,
+          "pressure": 0,
+          "inertial": 0
+        },
+        "wait8": {
+          "n": 114,
+          "opens": 0,
+          "pressure": 0,
+          "inertial": 0
+        },
+        "wait30": {
+          "n": 114,
+          "opens": 0,
+          "pressure": 0,
+          "inertial": 0
+        }
+      },
+      "falseEarly": {
+        "wrongXY": {
+          "n": 114,
+          "opens": 0,
+          "pressure": 0,
+          "inertial": 0
+        },
+        "wrongFloor": {
+          "n": 114,
+          "opens": 0,
+          "pressure": 0,
+          "inertial": 0
+        },
+        "stale": {
+          "n": 114,
+          "opens": 0,
+          "pressure": 0,
+          "inertial": 0
+        },
+        "bothWrong": {
+          "n": 114,
+          "opens": 114,
+          "pressure": 59,
+          "inertial": 55
+        }
+      }
+    },
+    "guarded": {
+      "ideal": {
+        "n": 125,
+        "arrived": 53,
+        "noSignal": 12,
+        "oppositeOnly": 1,
+        "afterLanding": 21,
+        "expired": 26,
+        "other": 12
+      },
+      "other": {
+        "n": 818,
+        "erroneous": 0
+      },
+      "fraction": {
+        "25": {
+          "n": 125,
+          "arrived": 64,
+          "up": 29,
+          "down": 35
+        },
+        "50": {
+          "n": 125,
+          "arrived": 57,
+          "up": 30,
+          "down": 27
+        },
+        "75": {
+          "n": 125,
+          "arrived": 39,
+          "up": 18,
+          "down": 21
+        },
+        "90": {
+          "n": 125,
+          "arrived": 47,
+          "up": 28,
+          "down": 19
+        }
+      },
+      "offset": {
+        "0": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 0,
+          "sourceObserved": 91,
+          "extendPositions": 111,
+          "pressureExtended": 58,
+          "inertialExtended": 53
+        },
+        "1": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 20,
+          "sourceObserved": 87,
+          "extendPositions": 111,
+          "pressureExtended": 58,
+          "inertialExtended": 53
+        },
+        "2": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 28,
+          "sourceObserved": 54,
+          "extendPositions": 60,
+          "pressureExtended": 58,
+          "inertialExtended": 2
+        },
+        "3": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 31,
+          "sourceObserved": 53,
+          "extendPositions": 59,
+          "pressureExtended": 57,
+          "inertialExtended": 2
+        },
+        "4": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 32,
+          "sourceObserved": 49,
+          "extendPositions": 52,
+          "pressureExtended": 52,
+          "inertialExtended": 0
+        },
+        "6": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 38,
+          "sourceObserved": 47,
+          "extendPositions": 50,
+          "pressureExtended": 48,
+          "inertialExtended": 2
+        },
+        "8": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 41,
+          "sourceObserved": 45,
+          "extendPositions": 46,
+          "pressureExtended": 46,
+          "inertialExtended": 0
+        },
+        "12": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 47,
+          "sourceObserved": 29,
+          "extendPositions": 32,
+          "pressureExtended": 31,
+          "inertialExtended": 1
+        },
+        "-4": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 29,
+          "afterRecording": 0,
+          "sourceObserved": 0,
+          "extendPositions": 0,
+          "pressureExtended": 0,
+          "inertialExtended": 0
+        },
+        "-2": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 0,
+          "sourceObserved": 91,
+          "extendPositions": 91,
+          "pressureExtended": 58,
+          "inertialExtended": 33
+        },
+        "-1": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 0,
+          "sourceObserved": 91,
+          "extendPositions": 91,
+          "pressureExtended": 58,
+          "inertialExtended": 33
+        },
+        "-0.5": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 0,
+          "sourceObserved": 91,
+          "extendPositions": 111,
+          "pressureExtended": 58,
+          "inertialExtended": 53
+        },
+        "0.5": {
+          "n": 125,
+          "noSignal": 12,
+          "preStart": 0,
+          "afterRecording": 13,
+          "sourceObserved": 89,
+          "extendPositions": 111,
+          "pressureExtended": 58,
+          "inertialExtended": 53
+        }
+      },
+      "carry": {
+        "leave": {
+          "n": 114,
+          "opens": 0,
+          "pressure": 0,
+          "inertial": 0
+        },
+        "opposite": {
+          "n": 114,
+          "opens": 0,
+          "pressure": 0,
+          "inertial": 0
+        },
+        "missing": {
+          "n": 114,
+          "opens": 0,
+          "pressure": 0,
+          "inertial": 0
+        },
+        "short2": {
+          "n": 114,
+          "opens": 0,
+          "pressure": 0,
+          "inertial": 0
+        },
+        "wait5": {
+          "n": 114,
+          "opens": 0,
+          "pressure": 0,
+          "inertial": 0
+        },
+        "wait8": {
+          "n": 114,
+          "opens": 0,
+          "pressure": 0,
+          "inertial": 0
+        },
+        "wait30": {
+          "n": 114,
+          "opens": 0,
+          "pressure": 0,
+          "inertial": 0
+        }
+      },
+      "falseEarly": {
+        "wrongXY": {
+          "n": 114,
+          "opens": 0,
+          "pressure": 0,
+          "inertial": 0
+        },
+        "wrongFloor": {
+          "n": 114,
+          "opens": 0,
+          "pressure": 0,
+          "inertial": 0
+        },
+        "stale": {
+          "n": 114,
+          "opens": 0,
+          "pressure": 0,
+          "inertial": 0
+        },
+        "bothWrong": {
+          "n": 114,
+          "opens": 114,
+          "pressure": 59,
+          "inertial": 55
+        }
+      }
+    }
+  },
+  "map": {
+    "baseline": {
+      "pressure": 0,
+      "inertial": 0,
+      "expired": 0,
+      "mixed": 208
+    },
+    "retain": {
+      "pressure": 504,
+      "inertial": 504,
+      "expired": 0,
+      "mixed": 220
+    },
+    "guarded": {
+      "pressure": 504,
+      "inertial": 504,
+      "expired": 0,
+      "mixed": 220
+    }
+  },
+  "perStation": {
+    "st-0222": 30,
+    "st-0205": 12,
+    "st-0208": 24,
+    "st-1907": 2,
+    "st-1702": 10,
+    "st-1816": 4,
+    "st-1801": 4,
+    "st-1705": 3,
+    "st-1750": 4,
+    "st-1019": 0,
+    "st-1701": 0,
+    "st-1813": 2,
+    "st-1709": 3,
+    "st-1708": 7,
+    "st-1703": 4,
+    "st-1002": 0,
+    "st-1004": 8,
+    "st-1908": 2,
+    "st-1021": 8,
+    "st-1729": 4,
+    "st-1005": 10,
+    "st-1910": 2,
+    "st-1911": 2,
+    "st-1903": 10,
+    "st-1902": 3,
+    "st-1817": 2,
+    "st-1823": 4,
+    "st-1714": 4,
+    "st-0155": 5,
+    "st-1915": 4,
+    "st-1913": 0,
+    "st-0159": 4,
+    "st-1808": 3,
+    "st-1811": 3,
+    "st-1727": 4,
+    "st-1904": 2,
+    "st-1707": 4,
+    "st-1901": 4,
+    "st-1405": 2,
+    "st-1807": 4,
+    "st-1716": 4,
+    "st-1914": 2,
+    "st-1401": 4,
+    "st-1815": 4,
+    "st-1804": 4,
+    "st-1806": 5,
+    "st-1749": 2,
+    "st-0150": 12,
+    "st-1722": 4,
+    "st-1018": 4,
+    "st-1704": 0,
+    "st-1711": 4,
+    "st-1725": 4,
+    "st-1715": 3,
+    "st-1717": 2,
+    "st-1814": 11,
+    "st-1916": 2,
+    "st-1805": 5,
+    "st-1721": 5,
+    "st-1713": 12,
+    "st-0151": 5,
+    "st-1032": 7,
+    "st-1007": 9,
+    "st-0156": 6,
+    "st-1017": 1,
+    "st-1408": 2,
+    "st-1402": 2,
+    "st-1403": 2,
+    "st-1706": 4,
+    "st-1909": 2,
+    "st-1803": 4,
+    "st-1919": 4,
+    "st-1006": 8,
+    "st-1802": 4,
+    "st-1718": 4,
+    "st-1719": 4,
+    "st-1821": 8,
+    "st-1407": 3,
+    "st-1016": 0,
+    "st-1003": 4,
+    "st-1020": 8,
+    "st-1710": 4,
+    "st-1906": 11,
+    "st-1812": 4,
+    "st-1918": 3,
+    "st-0157": 3,
+    "st-1810": 4,
+    "st-0152": 4,
+    "st-0153": 3,
+    "st-0154": 3,
+    "st-1809": 12,
+    "st-1822": 4,
+    "st-1912": 2,
+    "st-1726": 4,
+    "st-1720": 4,
+    "st-0412": 17,
+    "st-1728": 4,
+    "st-0158": 0,
+    "st-1917": 2,
+    "st-1404": 2,
+    "st-1724": 4,
+    "st-1723": 3,
+    "st-1712": 4,
+    "st-1015": 4,
+    "st-1905": 8
+  },
+  "source": {
+    "align.py": "6d5b63db6350330e9b97f2c7cef645096898e1ea218abbd9e124fc0e121c2e13",
+    "align_eval.mjs": "a1144f5f3a12eb1a974ab7fddcb8af62a1a2ea2ec1d2933cf3a74cc0352775c2",
+    "aligned.mjs": "13f390cf856bc3b91a8b2c6949acc50bfbf646f174fb63c3581977887d79cfec",
+    "ALIGN_PLAN.md": "a70bc66c82178edab93651f35b217f694d7ed99f0be3acb51785845bdee16a52",
+    "report.json": "25f56288c53102e334e257b7f17418617289b1f2aa125c9970298ae70249dbac",
+    "trace.json": "4a08d4222ce5856b5762044c67b9be52c82abce2a832b3a2248495cf44ed1b39",
+    "timing.json": "13a915803cdc107bea7d38834ac99409eba37650adcf2bbb431a827821ea6c9b"
+  },
+  "alarm_digest": "bfbc73492d0d06aa6fd2ce0315f8107dcfa41f0aba0c51edb9ad49e3df186f03",
+  "field_walks": 0,
+  "station_accuracy": false,
+  "synthetic_positions": true
+}

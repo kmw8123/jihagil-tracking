@@ -33,6 +33,19 @@ for(const [id,m] of Object.entries(pending)){
  assert.equal(digest(dir),db[id].source,id+' stale engine');
  const book=db[id].rows.filter(t=>t.ok).map(t=>({...t,r:s.data.routes[t.id]}));
  assert(book.every(t=>t.r&&t.r.start&&t.r.target));
+ // Verify published routes from numbered origins in the new corridor
+ // map with the same no-bypass test used for experimental candidates.
+ const confirmations={};
+ if (id==='st-0412') {
+  const added=book.filter(t=>t.mode==='elevator' && t.exit==='1');
+  assert.equal(added.length,6);
+  for(const t of added){
+   const audit=check(s,t.r);
+   assert.equal(audit.bank,t.bank);
+   assert.equal(audit.rides,t.rides);
+   confirmations[t.id]=audit;
+  }
+ }
  const elev=book.filter(q=>q.mode==='elevator');
  const lifts=uniqBy(elev.flatMap(({r})=>[r.entryLift,r.bridgeLift,r.lift,...r.publicLifts??[],...r.paidLifts??[]]).filter(Boolean),l=>[l.upper,l.lower]);
  const pos=p=>s.nearest(p);
@@ -90,5 +103,5 @@ for(const [id,m] of Object.entries(pending)){
   }
   rows.push({ix,reason,before,behind,common,resumable,menuServices:unique(ends.map(b=>b.service)),hit,rejected:[...rejected]});
  }
- console.log(JSON.stringify({id,name:m.name,lifts:lifts.length,rows}));
+ console.log(JSON.stringify({id,name:m.name,lifts:lifts.length,rows,source:db[id].source,confirmations}));
 }
