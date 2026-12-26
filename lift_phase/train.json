@@ -1,0 +1,505 @@
+{
+  "version": {
+    "plan": "72a3f44d7c2b03a7f10be7c1fc4d13e6e110af0aa006a8cac44d8a670b5ecdb4",
+    "learner": "36f05341620e94c97a0e2722240bebe82a93cc2064bd181a844643dacd9ee917",
+    "study": "9eab713f82e60e01566b84e82e3d5fd86490730b986b2cd93780132229e39a5b",
+    "numpy": "2.5.1",
+    "sklearn": "1.8.0"
+  },
+  "input": "eeb7aa73a385d9c02c041e65ee91fcb55bedb2b5fc7cbbdc122df6b0ffbe7ca8",
+  "trainingOnly": true,
+  "fieldVerified": false,
+  "folds": [
+    {
+      "participants": 22,
+      "records": 932,
+      "models": [
+        {
+          "examples": [
+            8657,
+            477,
+            421,
+            59,
+            68
+          ],
+          "weights": "6cca18d3bdccb38f1bfcbf36bdfa1cb0126b447a5474b51c0a169af2c843a5f6"
+        },
+        {
+          "examples": [
+            7029,
+            296,
+            149,
+            35,
+            52
+          ],
+          "weights": "953f980a77e567097a71a7cf67d7edc592932fade7120d19b26931d9bed73bb8"
+        }
+      ]
+    },
+    {
+      "participants": 21,
+      "records": 158,
+      "models": [
+        {
+          "examples": [
+            15703,
+            1069,
+            1197,
+            175,
+            180
+          ],
+          "weights": "15c65c68b1c7ac01854e7ed367bfdb5e7999e9159b349fea2b0d35072e8d9836"
+        },
+        {
+          "examples": [
+            11432,
+            364,
+            410,
+            141,
+            151
+          ],
+          "weights": "ea8b8ac2eaa89806edb9df3220522d0989a04101e0b0806cf64d7ca3de973e3d"
+        }
+      ]
+    },
+    {
+      "participants": 20,
+      "records": 399,
+      "models": [
+        {
+          "examples": [
+            12928,
+            1118,
+            782,
+            138,
+            120
+          ],
+          "weights": "c9c799b2ded253553b28295ec63d553151bc8551bdc99aea35530477c5c7657a"
+        },
+        {
+          "examples": [
+            9453,
+            532,
+            261,
+            122,
+            99
+          ],
+          "weights": "cd371d56c5e9e91f5dbae6b0d984c59fecfd64ea782166a9d56528337608d5b9"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "choice": [
+        0.35,
+        0.35,
+        1
+      ],
+      "results": {
+        "reference": 157,
+        "referencePeople": 10,
+        "missingArrival": 47,
+        "totals": {
+          "hit": 67,
+          "opposite": 0,
+          "early": 28,
+          "outside": 0,
+          "held": 31,
+          "unverifiable": 31
+        },
+        "wrongArrival": 59,
+        "nonLifts": 1250,
+        "otherAlarms": 9,
+        "withoutReference": {
+          "same": 52,
+          "opposite": 2,
+          "held": 28
+        },
+        "belowHalf": 3,
+        "measured": 126,
+        "medianLag": 0.0,
+        "objective": -69
+      }
+    },
+    {
+      "choice": [
+        0.35,
+        0.35,
+        2
+      ],
+      "results": {
+        "reference": 157,
+        "referencePeople": 10,
+        "missingArrival": 47,
+        "totals": {
+          "hit": 90,
+          "opposite": 0,
+          "early": 3,
+          "outside": 0,
+          "held": 38,
+          "unverifiable": 26
+        },
+        "wrongArrival": 29,
+        "nonLifts": 1250,
+        "otherAlarms": 2,
+        "withoutReference": {
+          "same": 40,
+          "opposite": 2,
+          "held": 40
+        },
+        "belowHalf": 2,
+        "measured": 119,
+        "medianLag": 0.5,
+        "objective": 28
+      }
+    },
+    {
+      "choice": [
+        0.35,
+        0.5,
+        1
+      ],
+      "results": {
+        "reference": 157,
+        "referencePeople": 10,
+        "missingArrival": 47,
+        "totals": {
+          "hit": 75,
+          "opposite": 0,
+          "early": 17,
+          "outside": 0,
+          "held": 35,
+          "unverifiable": 30
+        },
+        "wrongArrival": 47,
+        "nonLifts": 1250,
+        "otherAlarms": 1,
+        "withoutReference": {
+          "same": 49,
+          "opposite": 1,
+          "held": 32
+        },
+        "belowHalf": 2,
+        "measured": 122,
+        "medianLag": 0.0,
+        "objective": -21
+      }
+    },
+    {
+      "choice": [
+        0.35,
+        0.5,
+        2
+      ],
+      "results": {
+        "reference": 157,
+        "referencePeople": 10,
+        "missingArrival": 47,
+        "totals": {
+          "hit": 84,
+          "opposite": 0,
+          "early": 2,
+          "outside": 0,
+          "held": 48,
+          "unverifiable": 23
+        },
+        "wrongArrival": 25,
+        "nonLifts": 1250,
+        "otherAlarms": 0,
+        "withoutReference": {
+          "same": 38,
+          "opposite": 1,
+          "held": 43
+        },
+        "belowHalf": 2,
+        "measured": 109,
+        "medianLag": 0.5,
+        "objective": 34
+      }
+    },
+    {
+      "choice": [
+        0.35,
+        0.65,
+        1
+      ],
+      "results": {
+        "reference": 157,
+        "referencePeople": 10,
+        "missingArrival": 47,
+        "totals": {
+          "hit": 75,
+          "opposite": 0,
+          "early": 10,
+          "outside": 0,
+          "held": 43,
+          "unverifiable": 29
+        },
+        "wrongArrival": 39,
+        "nonLifts": 1250,
+        "otherAlarms": 0,
+        "withoutReference": {
+          "same": 42,
+          "opposite": 1,
+          "held": 39
+        },
+        "belowHalf": 2,
+        "measured": 114,
+        "medianLag": 0.0,
+        "objective": -3
+      }
+    },
+    {
+      "choice": [
+        0.35,
+        0.65,
+        2
+      ],
+      "results": {
+        "reference": 157,
+        "referencePeople": 10,
+        "missingArrival": 47,
+        "totals": {
+          "hit": 80,
+          "opposite": 0,
+          "early": 2,
+          "outside": 0,
+          "held": 55,
+          "unverifiable": 20
+        },
+        "wrongArrival": 22,
+        "nonLifts": 1250,
+        "otherAlarms": 0,
+        "withoutReference": {
+          "same": 31,
+          "opposite": 1,
+          "held": 50
+        },
+        "belowHalf": 2,
+        "measured": 102,
+        "medianLag": 0.5,
+        "objective": 36
+      }
+    },
+    {
+      "choice": [
+        0.5,
+        0.35,
+        1
+      ],
+      "results": {
+        "reference": 157,
+        "referencePeople": 10,
+        "missingArrival": 47,
+        "totals": {
+          "hit": 66,
+          "opposite": 0,
+          "early": 25,
+          "outside": 0,
+          "held": 38,
+          "unverifiable": 28
+        },
+        "wrongArrival": 53,
+        "nonLifts": 1250,
+        "otherAlarms": 6,
+        "withoutReference": {
+          "same": 48,
+          "opposite": 2,
+          "held": 32
+        },
+        "belowHalf": 2,
+        "measured": 119,
+        "medianLag": 0.0,
+        "objective": -52
+      }
+    },
+    {
+      "choice": [
+        0.5,
+        0.35,
+        2
+      ],
+      "results": {
+        "reference": 157,
+        "referencePeople": 10,
+        "missingArrival": 47,
+        "totals": {
+          "hit": 86,
+          "opposite": 0,
+          "early": 3,
+          "outside": 0,
+          "held": 45,
+          "unverifiable": 23
+        },
+        "wrongArrival": 26,
+        "nonLifts": 1250,
+        "otherAlarms": 2,
+        "withoutReference": {
+          "same": 39,
+          "opposite": 2,
+          "held": 41
+        },
+        "belowHalf": 2,
+        "measured": 112,
+        "medianLag": 0.5,
+        "objective": 30
+      }
+    },
+    {
+      "choice": [
+        0.5,
+        0.5,
+        1
+      ],
+      "results": {
+        "reference": 157,
+        "referencePeople": 10,
+        "missingArrival": 47,
+        "totals": {
+          "hit": 71,
+          "opposite": 0,
+          "early": 17,
+          "outside": 0,
+          "held": 41,
+          "unverifiable": 28
+        },
+        "wrongArrival": 45,
+        "nonLifts": 1250,
+        "otherAlarms": 1,
+        "withoutReference": {
+          "same": 46,
+          "opposite": 1,
+          "held": 35
+        },
+        "belowHalf": 2,
+        "measured": 116,
+        "medianLag": 0.0,
+        "objective": -21
+      }
+    },
+    {
+      "choice": [
+        0.5,
+        0.5,
+        2
+      ],
+      "results": {
+        "reference": 157,
+        "referencePeople": 10,
+        "missingArrival": 47,
+        "totals": {
+          "hit": 81,
+          "opposite": 0,
+          "early": 2,
+          "outside": 0,
+          "held": 53,
+          "unverifiable": 21
+        },
+        "wrongArrival": 23,
+        "nonLifts": 1250,
+        "otherAlarms": 0,
+        "withoutReference": {
+          "same": 37,
+          "opposite": 1,
+          "held": 44
+        },
+        "belowHalf": 2,
+        "measured": 104,
+        "medianLag": 0.5,
+        "objective": 35
+      }
+    },
+    {
+      "choice": [
+        0.5,
+        0.65,
+        1
+      ],
+      "results": {
+        "reference": 157,
+        "referencePeople": 10,
+        "missingArrival": 47,
+        "totals": {
+          "hit": 72,
+          "opposite": 0,
+          "early": 10,
+          "outside": 0,
+          "held": 47,
+          "unverifiable": 28
+        },
+        "wrongArrival": 38,
+        "nonLifts": 1250,
+        "otherAlarms": 0,
+        "withoutReference": {
+          "same": 40,
+          "opposite": 1,
+          "held": 41
+        },
+        "belowHalf": 2,
+        "measured": 110,
+        "medianLag": 0.0,
+        "objective": -4
+      }
+    },
+    {
+      "choice": [
+        0.5,
+        0.65,
+        2
+      ],
+      "results": {
+        "reference": 157,
+        "referencePeople": 10,
+        "missingArrival": 47,
+        "totals": {
+          "hit": 77,
+          "opposite": 0,
+          "early": 2,
+          "outside": 0,
+          "held": 59,
+          "unverifiable": 19
+        },
+        "wrongArrival": 21,
+        "nonLifts": 1250,
+        "otherAlarms": 0,
+        "withoutReference": {
+          "same": 31,
+          "opposite": 1,
+          "held": 50
+        },
+        "belowHalf": 2,
+        "measured": 98,
+        "medianLag": 0.5,
+        "objective": 35
+      }
+    }
+  ],
+  "choice": [
+    0.35,
+    0.65,
+    2
+  ],
+  "models": [
+    {
+      "examples": [
+        18644,
+        1332,
+        1200,
+        186,
+        184
+      ],
+      "weights": "ed8fbf3bcf81c196d33bce79d6c3500810accda1837496a1988bc787f065c489"
+    },
+    {
+      "examples": [
+        13957,
+        596,
+        410,
+        149,
+        151
+      ],
+      "weights": "cb7ce82fe53f1868d2ad6fa5194eda2c9837d8c42d5c52144390883acc35350d"
+    }
+  ]
+}
