@@ -1,0 +1,95 @@
+{
+  "source": "41075f8580d70d61ee36f64bd65e073863958b3ee496b1bb5d8663bbf1e0f700",
+  "inputs": "092efe46b7dc6efa9bdc408747f2cafcd776f8589a04e06cf3ebe5aef8d9edbd",
+  "trained": {
+    "records": 46,
+    "participants": 8,
+    "trainingMedian": 15.2119,
+    "weights": "d06a1fd20a377a6e515dd512ea97a87297a438c497bdbc7a56ad29acae2d98a7",
+    "dimensions": 48
+  },
+  "folds": [
+    {
+      "records": 24,
+      "participants": 5,
+      "trainingMedian": 15.0271,
+      "weights": "6b047d547d04921950002d5a4c834761619d6256bc0553889853b2793ef1fe47",
+      "dimensions": 48
+    },
+    {
+      "records": 43,
+      "participants": 6,
+      "trainingMedian": 15.2159,
+      "weights": "818525dcaf4364c2d36343605be085f8000fab05b52985c70e67925095409156",
+      "dimensions": 48
+    },
+    {
+      "records": 25,
+      "participants": 5,
+      "trainingMedian": 15.2271,
+      "weights": "1ca24a69ec0ec9cf9210dcaa5467e9306a64408ef6a60a6c0225201c769087f0",
+      "dimensions": 48
+    }
+  ],
+  "diagnostic": {
+    "records": 1489,
+    "participants": 63,
+    "lifts": 239,
+    "liftPeople": 10,
+    "reasons": {
+      "eligible": 157,
+      "unstable": 78,
+      "unaligned": 3,
+      "absent": 1
+    },
+    "reference": 157,
+    "referencePeople": 10,
+    "correctFirst": 58,
+    "wrongFirst": 0,
+    "noFirst": 181,
+    "otherAlarms": 0,
+    "missingReferenceEstimates": 12,
+    "profile": {
+      "p10medianp90": [
+        5.636,
+        15.212,
+        15.775
+      ],
+      "distinctRoundedMetres": 13
+    },
+    "tests": {
+      "trainMedian": {
+        "estimated": 46,
+        "held": 111,
+        "opposite": 0,
+        "at90": 29,
+        "at150": 31,
+        "at300": 32,
+        "conditionalMedAE": 0.6527,
+        "macro90": 0.13669
+      },
+      "zeroVelocity": {
+        "estimated": 46,
+        "held": 111,
+        "opposite": 0,
+        "at90": 3,
+        "at150": 6,
+        "at300": 11,
+        "conditionalMedAE": 6.863,
+        "macro90": 0.054762
+      },
+      "extraTrees": {
+        "estimated": 46,
+        "held": 111,
+        "opposite": 0,
+        "at90": 12,
+        "at150": 17,
+        "at300": 25,
+        "conditionalMedAE": 2.4367,
+        "macro90": 0.062143
+      }
+    }
+  },
+  "independent": false,
+  "fieldVerified": false
+}
