@@ -1,0 +1,79 @@
+{
+  "seal": {
+    "clock": "e69c02871a9806bedc31f739e73b9890083d5f54e422d5bfb005e45b0db5708c",
+    "input": "10e63df7948b18dc58951112cade4a5a4d28d233b0d19a90da6ce2d27a7784cc",
+    "checks": 2829,
+    "signature": "808aa37f9f8aa61238b18d54f9f1441ec7446ae4155cbfdfd3b8eea33758287e",
+    "model": {
+      "weights": "bea641c58cec60a7f6cda8a38ca8c5d14f38ef81848556b106e93baf02b3aa40",
+      "features": 55,
+      "rows": 8009,
+      "positives": 709
+    },
+    "training": "88e8303f84c76b29aae9862291cd360b7a6fbc493514bda25172fc7b682dc90a",
+    "implementation": "1f69ee5f198de021db24ce3bee055064d765e45133555ca5abc790bf88fdc883"
+  },
+  "records": 943,
+  "participants": 21,
+  "riders": 3,
+  "split": "reused-development",
+  "independent": false,
+  "stationAccuracy": false,
+  "comparison": {
+    "observed": {
+      "previous": {
+        "elevator": 125,
+        "other": 818,
+        "false_alarm": 1,
+        "correct_direction_only": 111,
+        "opposite_at_least_once": 2,
+        "omitted": 12
+      },
+      "candidate": {
+        "correct": 101,
+        "opposite": 0,
+        "omitted": 24,
+        "false_alarm": 9,
+        "quiet": 809,
+        "utility": 11
+      }
+    },
+    "delayed": {
+      "previous": {
+        "elevator": 125,
+        "other": 818,
+        "false_alarm": 1,
+        "correct_direction_only": 106,
+        "opposite_at_least_once": 2,
+        "omitted": 17
+      },
+      "candidate": {
+        "correct": 96,
+        "opposite": 0,
+        "omitted": 29,
+        "false_alarm": 9,
+        "quiet": 809,
+        "utility": 6
+      }
+    },
+    "missing": {
+      "previous": {
+        "elevator": 125,
+        "other": 818,
+        "false_alarm": 0,
+        "correct_direction_only": 65,
+        "opposite_at_least_once": 29,
+        "omitted": 31
+      },
+      "candidate": {
+        "correct": 46,
+        "opposite": 29,
+        "omitted": 50,
+        "false_alarm": 11,
+        "quiet": 807,
+        "utility": -180
+      }
+    }
+  },
+  "replace": false
+}

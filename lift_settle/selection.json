@@ -1,0 +1,192 @@
+{
+  "source": {
+    "wave.py": "c81979a6df2e20c1224b3aecb77fd5daa5f26fab725064ec37f7e8caa7773400",
+    "train.py": "1fbd81b3a488004110cf7e696194ee5cad0663d313a60c087a561ee7157938b3",
+    "PLAN.md": "1e227c6c7cde705378f75aa71a1d99b33e7662fd2a7e50029d042315b60284cc",
+    "../lift_causal/fusion.py": "c5b93adc9c6c238f60264521cd0d0120561fa0e3f4ef069ad65140b8fbb249ac",
+    "../lift_inertial/model.py": "38900a9e2f9504407f5cae184c5ec5878f04d8c8129a5cf739245d3a8648f01d",
+    "../lift_inertial/cross.py": "26f529bf52b40bae1980e0086931bedadf61dd084181d4e2a03a4513b135d6c3"
+  },
+  "split": "train",
+  "input": "eeb7aa73a385d9c02c041e65ee91fcb55bedb2b5fc7cbbdc122df6b0ffbe7ca8",
+  "records": 1489,
+  "subjects": 63,
+  "folds": [
+    {
+      "people": 22,
+      "riders": 4,
+      "model": {
+        "weights": "ff08ae63e8fd1f7bf986b8c44635b3474295b002f8b6166cced5b2be974c766a",
+        "features": 55,
+        "rows": 3172,
+        "positives": 189
+      }
+    },
+    {
+      "people": 21,
+      "riders": 3,
+      "model": {
+        "weights": "c071326d9826d155d6b94e9a8ea89fbf38506487477cb60944cd664c5d51b5a0",
+        "features": 55,
+        "rows": 7102,
+        "positives": 696
+      }
+    },
+    {
+      "people": 20,
+      "riders": 3,
+      "model": {
+        "weights": "66e8bb38de9a7594e606c2da6a4d7d173fa6efcb3a58dd4b341f0eb1c7dff95c",
+        "features": 55,
+        "rows": 5744,
+        "positives": 533
+      }
+    }
+  ],
+  "baseline": {
+    "correct": 57,
+    "opposite": 0,
+    "omitted": 182,
+    "false_alarm": 0,
+    "quiet": 1250,
+    "utility": 57
+  },
+  "grid": [
+    {
+      "threshold": 0.65,
+      "streak": 2,
+      "correct": 33,
+      "opposite": 3,
+      "omitted": 203,
+      "false_alarm": 0,
+      "quiet": 1250,
+      "utility": 21
+    },
+    {
+      "threshold": 0.65,
+      "streak": 3,
+      "correct": 24,
+      "opposite": 3,
+      "omitted": 212,
+      "false_alarm": 0,
+      "quiet": 1250,
+      "utility": 12
+    },
+    {
+      "threshold": 0.65,
+      "streak": 4,
+      "correct": 21,
+      "opposite": 2,
+      "omitted": 216,
+      "false_alarm": 0,
+      "quiet": 1250,
+      "utility": 13
+    },
+    {
+      "threshold": 0.75,
+      "streak": 2,
+      "correct": 28,
+      "opposite": 3,
+      "omitted": 208,
+      "false_alarm": 0,
+      "quiet": 1250,
+      "utility": 16
+    },
+    {
+      "threshold": 0.75,
+      "streak": 3,
+      "correct": 21,
+      "opposite": 3,
+      "omitted": 215,
+      "false_alarm": 0,
+      "quiet": 1250,
+      "utility": 9
+    },
+    {
+      "threshold": 0.75,
+      "streak": 4,
+      "correct": 20,
+      "opposite": 1,
+      "omitted": 218,
+      "false_alarm": 0,
+      "quiet": 1250,
+      "utility": 16
+    },
+    {
+      "threshold": 0.85,
+      "streak": 2,
+      "correct": 20,
+      "opposite": 1,
+      "omitted": 218,
+      "false_alarm": 0,
+      "quiet": 1250,
+      "utility": 16
+    },
+    {
+      "threshold": 0.85,
+      "streak": 3,
+      "correct": 15,
+      "opposite": 1,
+      "omitted": 223,
+      "false_alarm": 0,
+      "quiet": 1250,
+      "utility": 11
+    },
+    {
+      "threshold": 0.85,
+      "streak": 4,
+      "correct": 14,
+      "opposite": 0,
+      "omitted": 225,
+      "false_alarm": 0,
+      "quiet": 1250,
+      "utility": 14
+    },
+    {
+      "threshold": 0.9,
+      "streak": 2,
+      "correct": 15,
+      "opposite": 1,
+      "omitted": 223,
+      "false_alarm": 0,
+      "quiet": 1250,
+      "utility": 11
+    },
+    {
+      "threshold": 0.9,
+      "streak": 3,
+      "correct": 11,
+      "opposite": 0,
+      "omitted": 228,
+      "false_alarm": 0,
+      "quiet": 1250,
+      "utility": 11
+    },
+    {
+      "threshold": 0.9,
+      "streak": 4,
+      "correct": 9,
+      "opposite": 0,
+      "omitted": 230,
+      "false_alarm": 0,
+      "quiet": 1250,
+      "utility": 9
+    }
+  ],
+  "selection": {
+    "threshold": 0.65,
+    "streak": 2,
+    "correct": 33,
+    "opposite": 3,
+    "omitted": 203,
+    "false_alarm": 0,
+    "quiet": 1250,
+    "utility": 21
+  },
+  "model": {
+    "weights": "bea641c58cec60a7f6cda8a38ca8c5d14f38ef81848556b106e93baf02b3aa40",
+    "features": 55,
+    "rows": 8009,
+    "positives": 709
+  }
+}
