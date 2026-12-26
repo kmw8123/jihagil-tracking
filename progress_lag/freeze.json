@@ -1,0 +1,44 @@
+{
+  "inputs": {
+    "PLAN.md": "aa283fb57c394a9d6052d5fa56e0dffb89474235e887109d495c3e662b84c68d",
+    "model.py": "cde968b2f2bd1127a47f9beada679f3489b3de479ab94c2038564cdab9597b76",
+    "replay.py": "8a6de594f18415d86f6e7700ca14855d999679cefa217228c00a60f3aa8e31cc",
+    "evaluate.py": "ca8e683f434394a3059916bdd048af8f2edd7a0627fdc6995ba40edf7e722fb0",
+    "../pace_transfer/model.py": "c3702ff9c5770f67eae294e87368c268b710b6c19f06ab9308e534daaaea3dd7",
+    "../pace_transfer/distance.json": "910ff53983ccdb22b7fab030020e764e2fa58f0fed519da819ecc498b1c00061",
+    "../pace_transfer/zone.json": "6b9105500222357ee7a7b86b4366d9a8088741c4a5ed0be5a29826b43a973ae0",
+    "../pace_sources/wu.py": "57952af633f0d53c3644b04b4e6e30e4d1d05f38b8bebc4b7693e8d5d41c2e52",
+    "../pace_blend/model.py": "fcbd1398bcef4f07f430d4ea57fd0c2254beb6a04a6c163e5a40bb48bf44c185",
+    "../graph_walker/pace.py": "6369b34dda14814e09b1653abe3693cb53e998652053c6c67d406077bbb98a55",
+    "../graph_walker/dev.py": "dbb32562d0c141f2dd782abcb25168de4a4822aae3e58c7360721644c6407142",
+    "../graph_walker/beam.py": "795b29e571f5a9ac1d3e80cddd24425d943696257433b20586018a715e974478",
+    "../graph_walker/display.py": "8805c6cf46ec4a34ea3baa21d23b73c0173a0c8a5dafad46ad59cb308955fef9",
+    "../graph_walker/follow.py": "08a2d3459539340eb496ec7fe046ecf26574707fe227ce27d55d81570ad4ed49",
+    "../bearing_axis/walks.py": "e9ab026e2e4f92ebcac17ee75a7e17177ee8238236a20df2b4f9c401380366bd",
+    "../bearing_axis/diagnose.py": "12a37bc8f6dc0f21faa02c273dc081f4ae9856447c69c99854c4921df59c913c",
+    "../pace_transfer/check.py": "3a58b03539b77cc241434b517e1149d9702d85d9865e4524102750303df82956"
+  },
+  "train": {
+    "training": {
+      "graph": 42,
+      "optical": 73,
+      "opticalPersons": 8
+    },
+    "windows": {
+      "graph": 2690,
+      "optical": 30871
+    },
+    "folds": [
+      "881eefec4f3a647490f87ed125cd4a4b65a4cdb18309f8368b49f55666584249",
+      "7575462b3f29ab6a664fa9810980e607dac7efcfd9e61f1ea3cc661904c0d6ce",
+      "5077e6f470200649330381211464c44ec7fafaec501c127f87ecbf582a705933",
+      "015e7152014c0f328521093192b656796be8f5281965217060498b295726c151"
+    ],
+    "prior": {
+      "original": "1480ab7b4d34ab1485ed4c940236cf42ff08fff886691fab27332025677aaee2",
+      "joint": "4ff9abbe29c2742eb05308ca5717ef83ae436d84725a3a58eea4296836cf31d1"
+    },
+    "parameters": 91,
+    "adjustment": "81e074a7f97aa568ee2625356de1c0695f955fdc738ec00f4655ccd9c27a061d"
+  }
+}
