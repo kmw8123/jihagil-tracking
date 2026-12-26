@@ -1,0 +1,47 @@
+{
+  "inputs": {
+    "PLAN.md": "668b275b00672d338e8c7b94f59766f4b11bad5207bd6e7c217ed25709555ab1",
+    "model.py": "5e85d6ae066d8fb6f2dc341d7cc09289602c9fddd5a5f8eff7520b14f4c420ae",
+    "run.py": "ad29e355904b08e6f45bb2ed063011ad524533f86e6d49574ac64bdddf6a34c3",
+    "inputs.py": "bbc12695c5463eb734c302cbdaf066c0632c72b53aa15be2a586c82524c4f8d4",
+    "../temporal_vote/freeze.json": "c0feeaecf012fa5dfdc620a3563275139658139d30856b5fe69019e3e11b50fe",
+    "../temporal_vote/scores.json": "ffd793e0dcde9d7aace6378c7044d2bb853588b48dbed92fa0eb4485d33599de",
+    "../perfloc_track/turns.py": "d5a49db5312840c357536ea49bf4ed7b8289b4c66c97f85ae660586b1cb78781",
+    "../perfloc_track/marks.py": "b0d842a25ae208e728ac6482288ccc3b1fed57dfa0910f7fa393ba6fbbd8eec2",
+    "../perfloc_track/raw.py": "2e46556e2b23c506651fc8aa88fcff67f2282897d6b39ba4f489fefc5ddb6eb3",
+    "../perfloc_track/scores.json": "29aa878fdbec4253bd3e4a93d8917a078cb21bfe9821d00ab4e1a8e7202ffd50",
+    "../perfloc_source/height.py": "4e836f660c3f00b0e6c17d349a9c6f28c08ba69195a595e7cf14fcba25ea9f2c",
+    "../tracking/motion.py": "214e2933225dd4000bcd910ebb5092fc58520e4ffb584163b2edb3f434c25afe",
+    "../tracking/filter.py": "6a119ea48ec5f3979ea011bcd6cc4c785adbc17c82dafef8bf48093ee09e9bca",
+    "../tracking/evaluate.py": "0e4d599bcac5b8396f377098c5946921a82ced1992c0300feb52f66f4fa132b0",
+    "../signal_match/train.py": "84b0d0138ead6a45ce25b040adefaa33e234caffc53e4f5330bfd2866388c061",
+    "../heading_drift/train.py": "47bd02bc88ee87318bc3992fd8684f508a95b01ef88a24b30607c31a83e2a41c",
+    "../multifloor_heading/track.py": "b029f6e59a4f8d2ed803ee40eace261486d58db67e0406cf7346d7180bcddaa0",
+    "../floor_integral/transfer.py": "647022b2a90a7429aeb1fa44599f155f6b8c93e1d06462ff87de4ad3765e6818"
+  },
+  "fit": {
+    "counts": {
+      "walks": 311,
+      "noPressure": 42
+    },
+    "conditions": {
+      "0": {
+        "used": 269,
+        "windows": 37532,
+        "trees": {
+          "pressure": "f84e79c26e5d5c6e828d7e74a45403c6ad6a3a7eaf03d07d10d4232204a59097",
+          "combined": "4cebbf21d46227a34847563fac15fd73ece89c05c715c003e66cc754ba045f79"
+        }
+      },
+      "4": {
+        "used": 269,
+        "windows": 37262,
+        "trees": {
+          "pressure": "cf7855664b7a6063d8f92eb2c7478bc27f0faa283a0d8687d997a2353ebd9060",
+          "combined": "fb20c242d4e1436d61174b1390a8857381b1acfb1888e2964e4d4b528e8f8fbf"
+        }
+      }
+    }
+  },
+  "sklearn": "1.8.0"
+}

@@ -1,6 +1,6 @@
 # 지하길 | 카메라 없는 실내 위치 추적
 
-[전체 구조](ARCHITECTURE.md) · [공통 위치 추정기](map_filter/) · [속도 오차와 표시 지연](progress_lag/) · [통로 방향과 누적 오차](bearing_axis/) · [평지 오경보와 지도 연계](stair_evidence/) · [휴대 방식 분리](stair_placement/) · [연속 보행 중 계단 방향과 오경보](lift_walk/) · [성환역 스크린도어 경계](platform_follow/) · [승강기 이동과 도착 분리](lift_phase/) · [관성 경보와 이동 높이 학습](lift_distance/) · [기압 없는 승강기와 복수 도착층](lift_context/) · [기압과 3D 문 위치 대조](door_pressure/) · [정지 직후 신호를 추가한 학습 비교](lift_settle/)
+[기압 지연과 층 복귀](height_window/) · [전체 구조](ARCHITECTURE.md) · [공통 위치 추정기](map_filter/) · [속도 오차와 표시 지연](progress_lag/) · [통로 방향과 누적 오차](bearing_axis/) · [평지 오경보와 지도 연계](stair_evidence/) · [휴대 방식 분리](stair_placement/) · [연속 보행 중 계단 방향과 오경보](lift_walk/) · [성환역 스크린도어 경계](platform_follow/) · [승강기 이동과 도착 분리](lift_phase/) · [관성 경보와 이동 높이 학습](lift_distance/) · [기압 없는 승강기와 복수 도착층](lift_context/) · [기압과 3D 문 위치 대조](door_pressure/) · [정지 직후 신호를 추가한 학습 비교](lift_settle/)
 
 **[현재 개발 목표](GOAL.md)는 PC에서 선택 가능한 전 역을 기준으로 각 역에서 독립 실측한 동일 층·5m 이내 적중률 95% 이상이다.** [전체 역 상태표](station_system/STATUS.md)의 105개 역 모두 현장 시험 전이다. [지도와 추정기 연결](station_system/)을 632개 출발 위치에서 검사했다. [실측 채점](station_trial/)은 역별 미측정과 미달을 구별하고 누락을 실패로 센다. [두 역의 좌표 정합 감사](radio_alignment/)와 [선택형 Wi-Fi 기록기](recorder/WIFI.md)를 함께 관리한다.
 
