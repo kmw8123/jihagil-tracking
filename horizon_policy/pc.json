@@ -1,0 +1,235 @@
+{
+  "synthetic": true,
+  "fieldVerified": false,
+  "deployed": false,
+  "source": {
+    "entry/summary": "3c183002dff89bdc963983cbcc27b46da55d75c838cf712fd34295a2b856362c",
+    "entry/verified": "fbed70463702b32cd692553d3ee5c6d2df7188b2ff98bfe9b2a9be8d5ed80aa6",
+    "landing/summary": "0e34ec91bca02a9d727301a83bc4ffebf9b1f06fa1e2a58c2de5a33b56287264",
+    "links/summary": "012f099a51e1e5be21bf6f2f972a4aefbdad05067b3dcc5aa3b045c6f0fd99a4"
+  },
+  "entry": {
+    "fixed": {
+      "original": {
+        "missed": 11,
+        "origins": 102,
+        "reachable": 102,
+        "started": 408,
+        "moving": 397,
+        "ticks": 10200,
+        "blocked": 2163,
+        "notGrounded": 0,
+        "unknownFloor": 0
+      },
+      "strict": {
+        "missed": 8,
+        "origins": 102,
+        "reachable": 102,
+        "started": 408,
+        "moving": 400,
+        "ticks": 10200,
+        "blocked": 2155,
+        "notGrounded": 0,
+        "unknownFloor": 0
+      },
+      "checked": {
+        "missed": 4,
+        "origins": 102,
+        "reachable": 102,
+        "started": 408,
+        "moving": 404,
+        "ticks": 10200,
+        "blocked": 2122,
+        "notGrounded": 0,
+        "unknownFloor": 0
+      }
+    },
+    "replay": {
+      "menus": 68,
+      "normal": 43,
+      "elevator": 25,
+      "changed": 20,
+      "unchanged": 48,
+      "steps": 151521,
+      "detourSteps": 151870,
+      "eachStep": 151213,
+      "backtrack": 0,
+      "paid": 68,
+      "rides": 52
+    },
+    "probe": {
+      "Before": {
+        "attempts": 1440,
+        "short": 1002,
+        "min_mm": 50
+      },
+      "After": {
+        "attempts": 1440,
+        "short": 0,
+        "min_mm": 500
+      }
+    },
+    "random": [
+      {
+        "Before": {
+          "paths": 2560,
+          "attempts": 245760,
+          "held": 51278,
+          "firstHalf": 620,
+          "stuck": 14,
+          "maxStepFreeRise_mm": 58
+        },
+        "After": {
+          "paths": 2560,
+          "attempts": 245760,
+          "held": 32684,
+          "firstHalf": 2560,
+          "stuck": 0,
+          "maxStepFreeRise_mm": 58
+        }
+      },
+      {
+        "Before": {
+          "paths": 2560,
+          "attempts": 245760,
+          "held": 51734,
+          "firstHalf": 618,
+          "stuck": 28,
+          "maxStepFreeRise_mm": 58
+        },
+        "After": {
+          "paths": 2560,
+          "attempts": 245760,
+          "held": 33544,
+          "firstHalf": 2560,
+          "stuck": 0,
+          "maxStepFreeRise_mm": 58
+        }
+      }
+    ]
+  },
+  "landing": {
+    "five": {
+      "ordinary": 148,
+      "steps": 222474,
+      "ordinaryGates": 148,
+      "ordinaryRides": 0,
+      "changedMenus": 73,
+      "newUnconfirmedVisits": 6046,
+      "before": 110,
+      "after": 25,
+      "removed": 85,
+      "directedPairs": 16,
+      "newWrong": 0,
+      "newFlat": 0,
+      "flatBefore": 30,
+      "flatAfter": 30,
+      "lift": 122,
+      "liftGates": 122,
+      "liftRides": 294,
+      "liftNewUnconfirmed": 0
+    },
+    "carriedForward": {
+      "before": 298,
+      "after": 213
+    },
+    "residual": {
+      "seoulRebuilt": 32,
+      "largeRise": 82,
+      "incompleteFace": 50,
+      "branchOrNoDrop": 49
+    },
+    "axes": {
+      "links": 144922,
+      "oneWay": 5
+    },
+    "diagonal": {
+      "diagonals": 140999,
+      "restricted": 5,
+      "unmatched": 0
+    }
+  },
+  "reader": {
+    "width": {
+      "bodyMm": 618.08,
+      "modelOpeningMm": 545.038,
+      "straightGridMm": 504.647,
+      "turnMm": 378.629,
+      "adjacentPostsMm": 817.556,
+      "closedCrosspieceMm": 772.137
+    },
+    "rows": [
+      {
+        "diameterMm": 350,
+        "priorWithoutCollision": 4,
+        "arrived": 4,
+        "rejected": 0,
+        "detour": 4,
+        "rolling": 4,
+        "verifiedMm": 378.628
+      },
+      {
+        "diameterMm": 400,
+        "priorWithoutCollision": 0,
+        "arrived": 4,
+        "rejected": 0,
+        "detour": 4,
+        "rolling": 4,
+        "verifiedMm": 504.646
+      },
+      {
+        "diameterMm": 500,
+        "priorWithoutCollision": 0,
+        "arrived": 4,
+        "rejected": 0,
+        "detour": 4,
+        "rolling": 4,
+        "verifiedMm": 504.646
+      },
+      {
+        "diameterMm": 505,
+        "priorWithoutCollision": 0,
+        "arrived": 0,
+        "rejected": 4,
+        "detour": 0,
+        "rolling": 0,
+        "verifiedMm": null
+      },
+      {
+        "diameterMm": 520,
+        "priorWithoutCollision": 0,
+        "arrived": 0,
+        "rejected": 4,
+        "detour": 0,
+        "rolling": 0,
+        "verifiedMm": null
+      },
+      {
+        "diameterMm": 550,
+        "priorWithoutCollision": 0,
+        "arrived": 0,
+        "rejected": 4,
+        "detour": 0,
+        "rolling": 0,
+        "verifiedMm": null
+      },
+      {
+        "diameterMm": 600,
+        "priorWithoutCollision": 0,
+        "arrived": 0,
+        "rejected": 4,
+        "detour": 0,
+        "rolling": 0,
+        "verifiedMm": null
+      }
+    ],
+    "baseline": {
+      "added": 4,
+      "registeredUnchanged": 15,
+      "replaySteps": 3676,
+      "partialSteps": 18480
+    },
+    "verifiedAdded": 0,
+    "geometries": 1
+  }
+}
