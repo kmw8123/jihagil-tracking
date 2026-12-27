@@ -1,0 +1,386 @@
+{
+  "lock": "10fe37dd2445586186473e7c44cdcb398bbeb34c33cfd9dcacb37fdb92fbea28",
+  "alarms": {
+    "short": {
+      "counts": {
+        "marks": 1034,
+        "unavailable": 0,
+        "failures": 30,
+        "trueAlerts": 8,
+        "falseAlerts": 13,
+        "misses": 22,
+        "correctSilence": 991,
+        "firstFailures": 12,
+        "firstAlerts": 4,
+        "continuingAlerts": 4,
+        "alertTicks": 253,
+        "alertRuns": 20,
+        "walksAlerted": 19,
+        "alertWalksWithoutFailure": 9
+      },
+      "recall": 26.667,
+      "precision": 38.095,
+      "onsetRecall": 33.333,
+      "falsePositiveRate": 1.295,
+      "averagePrecision": 0.24334,
+      "auc": 0.75457
+    },
+    "local": {
+      "counts": {
+        "marks": 1034,
+        "unavailable": 0,
+        "failures": 30,
+        "trueAlerts": 8,
+        "falseAlerts": 13,
+        "misses": 22,
+        "correctSilence": 991,
+        "firstFailures": 12,
+        "firstAlerts": 4,
+        "continuingAlerts": 4,
+        "alertTicks": 226,
+        "alertRuns": 71,
+        "walksAlerted": 30,
+        "alertWalksWithoutFailure": 19
+      },
+      "recall": 26.667,
+      "precision": 38.095,
+      "onsetRecall": 33.333,
+      "falsePositiveRate": 1.295,
+      "averagePrecision": 0.27029,
+      "auc": 0.77716
+    },
+    "long": {
+      "counts": {
+        "marks": 1034,
+        "unavailable": 13,
+        "failures": 30,
+        "trueAlerts": 1,
+        "falseAlerts": 7,
+        "misses": 29,
+        "correctSilence": 997,
+        "firstFailures": 12,
+        "firstAlerts": 0,
+        "continuingAlerts": 1,
+        "alertTicks": 110,
+        "alertRuns": 16,
+        "walksAlerted": 10,
+        "alertWalksWithoutFailure": 6
+      },
+      "recall": 3.333,
+      "precision": 12.5,
+      "onsetRecall": 0.0,
+      "falsePositiveRate": 0.697,
+      "averagePrecision": 0.08556,
+      "auc": 0.68689
+    }
+  },
+  "arms": {
+    "base": {
+      "display": {
+        "trips": 64,
+        "marks": 1034,
+        "hit3": 886,
+        "hit5": 1004,
+        "missing": 0,
+        "ends": 64,
+        "episodes": 12,
+        "recovered": 12,
+        "endErrorCm": 12464,
+        "endMissing": 0,
+        "frames": 11932,
+        "reached95": 52,
+        "after": 132,
+        "afterHit": 130,
+        "lostAtEnd": 0,
+        "lostWhole": 0,
+        "missingFrames": 0,
+        "fast": 0,
+        "starts": 0,
+        "affected": 0,
+        "aborted": 0,
+        "withheld": 0,
+        "completed": 0,
+        "truncated": 0,
+        "disconnected": 0
+      },
+      "paired": {
+        "improved": 0,
+        "stable": 64,
+        "worse": 0,
+        "walkBootstrapPoints": [
+          0.0,
+          0.0
+        ],
+        "3": {
+          "gained": 0,
+          "lost": 0
+        },
+        "5": {
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "errors": {
+        "behind": 17,
+        "cross": 4,
+        "ahead": 9
+      }
+    },
+    "positive": {
+      "display": {
+        "trips": 64,
+        "marks": 1034,
+        "hit3": 887,
+        "hit5": 1006,
+        "missing": 0,
+        "ends": 64,
+        "episodes": 15,
+        "recovered": 15,
+        "endErrorCm": 12800,
+        "endMissing": 0,
+        "frames": 11932,
+        "reached95": 52,
+        "after": 132,
+        "afterHit": 130,
+        "lostAtEnd": 0,
+        "lostWhole": 0,
+        "missingFrames": 0,
+        "fast": 0,
+        "starts": 1025,
+        "affected": 4067,
+        "aborted": 18,
+        "withheld": 765,
+        "completed": 1001,
+        "truncated": 6,
+        "disconnected": 0
+      },
+      "paired": {
+        "improved": 3,
+        "stable": 60,
+        "worse": 1,
+        "walkBootstrapPoints": [
+          -0.188,
+          0.576
+        ],
+        "3": {
+          "gained": 23,
+          "lost": 22
+        },
+        "5": {
+          "gained": 3,
+          "lost": 1
+        }
+      },
+      "errors": {
+        "behind": 14,
+        "cross": 4,
+        "ahead": 10
+      }
+    },
+    "gated": {
+      "display": {
+        "trips": 64,
+        "marks": 1034,
+        "hit3": 886,
+        "hit5": 1005,
+        "missing": 0,
+        "ends": 64,
+        "episodes": 12,
+        "recovered": 12,
+        "endErrorCm": 12464,
+        "endMissing": 0,
+        "frames": 11932,
+        "reached95": 52,
+        "after": 132,
+        "afterHit": 130,
+        "lostAtEnd": 0,
+        "lostWhole": 0,
+        "missingFrames": 0,
+        "fast": 0,
+        "starts": 10,
+        "affected": 40,
+        "aborted": 0,
+        "withheld": 10,
+        "completed": 10,
+        "truncated": 0,
+        "disconnected": 0
+      },
+      "paired": {
+        "improved": 1,
+        "stable": 63,
+        "worse": 0,
+        "walkBootstrapPoints": [
+          0.0,
+          0.316
+        ],
+        "3": {
+          "gained": 1,
+          "lost": 1
+        },
+        "5": {
+          "gained": 1,
+          "lost": 0
+        }
+      },
+      "errors": {
+        "behind": 16,
+        "cross": 4,
+        "ahead": 9
+      }
+    },
+    "direct": {
+      "display": {
+        "trips": 64,
+        "marks": 1034,
+        "hit3": 882,
+        "hit5": 998,
+        "missing": 0,
+        "ends": 64,
+        "episodes": 13,
+        "recovered": 13,
+        "endErrorCm": 12280,
+        "endMissing": 0,
+        "frames": 11932,
+        "reached95": 51,
+        "after": 132,
+        "afterHit": 129,
+        "lostAtEnd": 0,
+        "lostWhole": 0,
+        "missingFrames": 0,
+        "fast": 0,
+        "starts": 11,
+        "affected": 44,
+        "aborted": 0,
+        "withheld": 7,
+        "completed": 11,
+        "truncated": 0,
+        "disconnected": 0
+      },
+      "paired": {
+        "improved": 0,
+        "stable": 59,
+        "worse": 5,
+        "walkBootstrapPoints": [
+          -1.162,
+          -0.106
+        ],
+        "3": {
+          "gained": 1,
+          "lost": 5
+        },
+        "5": {
+          "gained": 0,
+          "lost": 6
+        }
+      },
+      "errors": {
+        "behind": 21,
+        "cross": 6,
+        "ahead": 9
+      }
+    }
+  },
+  "changes": {
+    "base": {
+      "recent": {
+        "marks": 0,
+        "displayDifference": 0
+      },
+      "other": {
+        "marks": 1034,
+        "displayDifference": 0,
+        "gain3": 0,
+        "lost3": 0,
+        "kept3": 886,
+        "neither3": 148,
+        "gain5": 0,
+        "lost5": 0,
+        "kept5": 1004,
+        "neither5": 30
+      }
+    },
+    "positive": {
+      "recent": {
+        "marks": 457,
+        "displayDifference": 407,
+        "gain3": 23,
+        "lost3": 21,
+        "kept3": 383,
+        "neither3": 30,
+        "gain5": 3,
+        "lost5": 1,
+        "kept5": 449,
+        "neither5": 4
+      },
+      "other": {
+        "marks": 577,
+        "displayDifference": 16,
+        "gain3": 0,
+        "lost3": 1,
+        "kept3": 481,
+        "neither3": 95,
+        "gain5": 0,
+        "lost5": 0,
+        "kept5": 554,
+        "neither5": 23
+      }
+    },
+    "gated": {
+      "recent": {
+        "marks": 6,
+        "displayDifference": 4,
+        "gain3": 1,
+        "lost3": 0,
+        "kept3": 2,
+        "neither3": 3,
+        "gain5": 1,
+        "lost5": 0,
+        "kept5": 4,
+        "neither5": 1
+      },
+      "other": {
+        "marks": 1028,
+        "displayDifference": 5,
+        "gain3": 0,
+        "lost3": 1,
+        "kept3": 883,
+        "neither3": 144,
+        "gain5": 0,
+        "lost5": 0,
+        "kept5": 1000,
+        "neither5": 28
+      }
+    },
+    "direct": {
+      "recent": {
+        "marks": 7,
+        "displayDifference": 5,
+        "gain3": 0,
+        "lost3": 0,
+        "kept3": 2,
+        "neither3": 5,
+        "gain5": 0,
+        "lost5": 1,
+        "kept5": 3,
+        "neither5": 3
+      },
+      "other": {
+        "marks": 1027,
+        "displayDifference": 18,
+        "gain3": 1,
+        "lost3": 5,
+        "kept3": 879,
+        "neither3": 142,
+        "gain5": 0,
+        "lost5": 5,
+        "kept5": 995,
+        "neither5": 27
+      }
+    }
+  },
+  "passed": true,
+  "adopted": false,
+  "testOpened": false,
+  "fieldVerified": false,
+  "reusedDevelopment": true
+}

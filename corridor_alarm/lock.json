@@ -1,0 +1,89 @@
+{
+  "source": {
+    "parent": {
+      "parent": {
+        "PLAN.md": "35b427d881a8ad6954b54334748d962ff300f5dba1d50b5b40b3b826008672f2",
+        "center.mjs": "38ec0119e237d9b8e8bb8c03db545a58213825687d5b40fdd642b0a7ba30eb6b",
+        "replay.mjs": "c814fd20762f250750364e3c58c2928253a1b414691145e27b0d9d84dedfa752",
+        "run.py": "c09a2e86caf6d7ca8124e1e39b4f1272bd5e1b7e6bf99751f88ba3b7e453b626",
+        "../map_filter/freeze.json": "e95d55e1ee56c824438ef2ab921721a79e39dcd89ab27c3e89354194c8c53cce",
+        "../map_filter/metrics.json": "0518f50a70c5a2f0b228ab0c55587d1c7688ef81751a37d92014510f50d4ebfc",
+        "../map_filter/stages.json": "375dd477f0a384cbf1d4bf7b5df8a5a71429a3a7f646f7c0072f476f3a201cf5",
+        "../lift_inertial/run.py": "be6ba34c16b4705e8db7a575ac4fcf4a87df1e4a7bcc800801f2130dbaffe4d0",
+        "RANK.md": "2431ef0c282c859908844764eb3bc063c5261dbce1c28dc0043cd88bbc38bbc7",
+        "rank.py": "6c863ccad8eb2088f8062678c3f9b765502ac603d39294f89a5ad066d8f53d67",
+        "rank_eval.py": "d373652c997bca57114a923d009f20b84564bc93dfeaaaf77aa7d544a7405ad4",
+        "../graph_walker/follow.py": "08a2d3459539340eb496ec7fe046ecf26574707fe227ce27d55d81570ad4ed49"
+      },
+      "files": {
+        "PLAN.md": "8b71bb1ebf04bb41086873c2cc123d27c6ced846632c1e158ba76b3d6d0e64c6",
+        "fit.py": "ca5070b90214c80175ff893c3fc5466332d336a75fde083fc427567aab7f03de",
+        "policy.py": "d7f6535735b0f7e4ae632730ccebab1c9ffe2544866349f3da2630862bbec9c8",
+        "pace.py": "ee0191b073da3cc713511f09c918468e23f06cdba54d702751b3083271671fe2",
+        "pace-lock.json": "bc2771a9f75ae3353abed0777488ea1b4ba567b81734f9f72854ed0742bbf4bc",
+        "trial.py": "bf50f444d6c67ddd3116e9474fca49e6c2d71b98215d7cc4be386f7feaa0cc63",
+        "../corridor_consensus/rank-lock.json": "633f942e8dc1505ebd1f1164f317209cbc2a1f4d86a1cff1fb06291b14dde542",
+        "../corridor_consensus/rank.json": "942f5db3d780db1156a159347897014277aa4f7e10fa3e532baf001672eac1b6"
+      }
+    },
+    "versions": [
+      "2.5.1",
+      "1.8.0"
+    ],
+    "hashes": {
+      "PLAN.md": "6444c2b42446a630110552fc36902a1165ae5957776590c9d1b1267b776f9a8f",
+      "features.py": "6b0cead0464e4b5b488846384499014746a6171d0823b4acd57bbd3495df19af",
+      "learn.py": "eff6ff2271edec3ce5e3c11623b332395593cf2c946506d96ad7fb1fbd58b2c2",
+      "live.py": "ad722c7efb90b7029543ca6dc2b49b4a9286f4ff34f06613d1c9bf2e01d37585",
+      "evaluate.py": "f465ed47959ebb6c8be03ead3377e0cbf7416a1d3dfecbe42d5f5e278c79abfa",
+      "../horizon_policy/lock.json": "3ef8ed995af07f1d6fbd3998c1aac6ae7867cc0c19c6227fced2f99481e7c7d2",
+      "../horizon_policy/report.json": "d883905a93e6d233b2c14b0bb9dec0f025f64105892be19e33278460f1e88527",
+      "../graph_walker/dev.py": "dbb32562d0c141f2dd782abcb25168de4a4822aae3e58c7360721644c6407142",
+      "../graph_walker/data.py": "b25eea507d2781a1d7340bd820836897f87ed521bcc0341476ab0ce872c32d22",
+      "../graph_walker/pace.py": "6369b34dda14814e09b1653abe3693cb53e998652053c6c67d406077bbb98a55",
+      "../graph_walker/display.py": "8805c6cf46ec4a34ea3baa21d23b73c0173a0c8a5dafad46ad59cb308955fef9",
+      "../graph_walker/beam.py": "795b29e571f5a9ac1d3e80cddd24425d943696257433b20586018a715e974478",
+      "../map_filter/evaluate.py": "cd89cd3dd84898d212b5f30ac848dacbde72276317e6edab106c2806dc603976",
+      "../bearing_axis/walks.py": "e9ab026e2e4f92ebcac17ee75a7e17177ee8238236a20df2b4f9c401380366bd",
+      "../corridor_consensus/rank.py": "6c863ccad8eb2088f8062678c3f9b765502ac603d39294f89a5ad066d8f53d67"
+    }
+  },
+  "coverage": {
+    "walks": 42,
+    "marks": 921
+  },
+  "training": {
+    "short": {
+      "walks": 42,
+      "usable": 919,
+      "failures": 34,
+      "width": 54
+    },
+    "local": {
+      "walks": 42,
+      "usable": 919,
+      "failures": 34,
+      "width": 18
+    },
+    "long": {
+      "walks": 42,
+      "usable": 909,
+      "failures": 34,
+      "width": 54
+    }
+  },
+  "alternatives": {
+    "pairs": 11837,
+    "improve": 80,
+    "harm": 798,
+    "unchanged": 10959,
+    "width": 92
+  },
+  "weights": {
+    "short": "63e1c1aacbc64ef286c642c65f03a47a3431f2d40fc3f9e02b51d1c91401296c",
+    "local": "b2b4e7a4bce27e7ba993419cda7951a1534ec9bdd888b27b750fe2da4d7c3a86",
+    "long": "2af2c56b830e3d06894b3510a8f3b8aa1da75a90ef7f794b78e9ecf70ea376c1",
+    "old": "10e181ee5d35748f19f9858b48ed4fcac1b1a1508a7c066ab52c447c5b67ffb0",
+    "direct": "5d75eeb708046d1a3c0084bf3dfac1c35cfbabd596a3e8110531215e0eb788c1"
+  }
+}

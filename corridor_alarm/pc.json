@@ -1,0 +1,151 @@
+{
+  "synthetic": true,
+  "fieldVerified": false,
+  "deployed": false,
+  "released": 0,
+  "source": {
+    "entry-precision": "1fa7320668be4c9a445d6e197a51b9723d18c280be7c7b2a37857ddc7729ab5d",
+    "landing-step": "83dbc6577d42d15bcdd97e3b21e790cc6c6a259f777f3df6e8c3aaac2d51cd76",
+    "reader-curve": "89a0513a0130dd1fb3aead02e8122a44151b0ccec7ca79691336e882d11bbebd"
+  },
+  "results": {
+    "entry-precision": {
+      "accepted": {
+        "origins": 102,
+        "started": 408,
+        "moving": 404,
+        "blocked": 2122,
+        "ticks": 10200
+      },
+      "remaining": 4,
+      "baseline": {
+        "n": 23,
+        "pass": 23,
+        "paid": 23,
+        "rides": 16,
+        "eachStep": 45156,
+        "direct": 45257,
+        "recovery": 45387
+      },
+      "rejected": {
+        "netBlocks": -10,
+        "worstDirection": 11,
+        "wouldMove": 405,
+        "tested": 15,
+        "passed": 15
+      }
+    },
+    "landing-step": {
+      "geometry": {
+        "stations": 9,
+        "regions": 17,
+        "candidateCells": 14386,
+        "checkedIncludingNeighbours": 14820,
+        "coveredSegmentsInBoth": 907
+      },
+      "directions": {
+        "cells": 195,
+        "axial": 890,
+        "diagonal": 952,
+        "before": 746,
+        "after": 0,
+        "newWrong": 0,
+        "newFlat": 0
+      },
+      "movement": {
+        "steps": 1842,
+        "ordinary": 1842,
+        "return": 1842,
+        "over65": 52,
+        "gateChanges": 0,
+        "newStepFreeCrossings": 0
+      },
+      "ordinary": {
+        "menus": 82,
+        "steps": 130316,
+        "gates": 82,
+        "rides": 0,
+        "arrivals": 82,
+        "affected": 35,
+        "previousUnknown": 85,
+        "extraUnknown": 345,
+        "totalUnknown": 430,
+        "newWrong": 0,
+        "newFlat": 0,
+        "before": 68,
+        "after": 26
+      },
+      "lift": {
+        "menus": 74,
+        "steps": 97999,
+        "gates": 74,
+        "rides": 146,
+        "arrivals": 74,
+        "affected": 2,
+        "previousUnknown": 6,
+        "extraUnknown": 4,
+        "totalUnknown": 10,
+        "newWrong": 0,
+        "newFlat": 0,
+        "before": 6,
+        "after": 2
+      },
+      "residual": {
+        "seoulRebuilt": 32,
+        "largeRise": 54,
+        "incompleteFace": 50,
+        "branchOrNoDrop": 35
+      },
+      "ordinary102": {
+        "before": 213,
+        "after": 171
+      }
+    },
+    "reader-curve": {
+      "checks": {
+        "studyMenus": 4,
+        "independentReaderGeometries": 1,
+        "adjustedGridSamples": 22,
+        "ordinaryUnchanged": 15,
+        "verifiedLocalTicks": 28644,
+        "rejectedAblations": 24,
+        "newLinks": 0,
+        "verifiedAdded": 0
+      },
+      "conditions": [
+        {
+          "diameterMm": 505,
+          "studyMenus": 4,
+          "arrived": 4,
+          "detour": 4,
+          "reverse": 4,
+          "reentry": 4,
+          "rolling": 4,
+          "paidForward": 4,
+          "rollingImmediateReversal": 0,
+          "originalDisplayed": 0,
+          "preservedDisplayed": 4,
+          "driftRecovered": 8,
+          "priorCollisionRoutes": 4,
+          "minClearanceDiameterMicrons": 511033
+        },
+        {
+          "diameterMm": 520,
+          "studyMenus": 4,
+          "arrived": 4,
+          "detour": 4,
+          "reverse": 4,
+          "reentry": 4,
+          "rolling": 4,
+          "paidForward": 4,
+          "rollingImmediateReversal": 0,
+          "originalDisplayed": 0,
+          "preservedDisplayed": 4,
+          "driftRecovered": 8,
+          "priorCollisionRoutes": 4,
+          "minClearanceDiameterMicrons": 525337
+        }
+      ]
+    }
+  }
+}
