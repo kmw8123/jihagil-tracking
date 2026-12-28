@@ -40,7 +40,7 @@
 
 최종 위치만 보면 83/134지만 도착 이후 반초 간격 2,183시점에서는 1,019시점만 정답이다. 이 시험에서 3m와 5m 성공은 같다. 남은 1,164시점은 모두 위치가 표시되지 않아 실패다. 94% 정차에서 오판이 줄었어도 입구 복귀를 확인한 것은 69건이며 41건은 끝에도 위치를 표시하지 못했다. 정상 도착 두 조건은 직전 방식에 비해 15건과 17건씩 잃었다. 새 방법을 연구 화면과 앱에 적용하지 않는다.
 
-반례 중 `fold`는 센서상 반쯤 간 뒤 별도 정차 없이 돌아오는 조건이다. 기존 기본 반례의 채점은 층 전환 여부다. 이 조건의 보조 열 `falseReturn`은 입구 재확인 자체를 표시하고 복귀 정답 시각을 대조하지 않으므로 오판 건수로 해석하지 않는다. 복귀 시각까지 대조한 조건은 `halfBack`, `nearBack`, `almost`다. 정상 왕복은 양방향을 실제로 두 번 전환한 경우만 성공이다.
+반례 중 `fold`는 센서상 반쯤 간 뒤 별도 정차 없이 돌아오는 조건이다. 기존 기본 반례의 채점은 층 전환 여부다. 이 조건의 보조 열 `falseReturn`은 입구 재확인 자체를 표시하고 복귀 정답 시각을 대조하지 않으므로 오판 건수로 해석하지 않는다. 이 항목의 정정값은 [즉시 복귀 재채점](fold.json)에서 확인한다. 116건을 다시 재생한 결과 재확인 2건 모두 실제 복귀 시각 뒤에 발생했다. 조기 복귀 오판은 0건이며 원래 층과 입구 5m 이내로 명시적 복귀를 확인한 경우는 2건이다. 나머지 114건도 성공으로 간주하지 않는다. 재채점은 원래의 116건과 중복되므로 추가 표본이 아니다. 정상 왕복은 양방향을 실제로 두 번 전환한 경우만 성공이다.
 
 ## 다시 실행하기
 
@@ -53,6 +53,7 @@ $pace = "$env:LOCALAPPDATA/Jihagil/graphwalker-20374956/stride-ffp1-wu-v1.bin"
 node landing_session/traverse/cache.mjs $project $pace
 node landing_session/traverse/compare.mjs $project $pace
 node landing_session/traverse/pairs.mjs $project $pace
+node landing_session/traverse/fold.mjs $project $pace
 node --test landing_session/traverse/traversal.test.mjs
 python -B -m unittest landing_session.traverse.test_report
 ```

@@ -13,7 +13,7 @@ def read(name):
 
 class TraversalTest(unittest.TestCase):
     def test_sources(self):
-        for name in ["report.json", "cache.json", "pairs.json"]:
+        for name in ["report.json", "cache.json", "pairs.json", "fold.json"]:
             row = read(name)
             self.assertTrue(row["synthetic"])
             self.assertFalse(row["fieldVerified"])
@@ -61,6 +61,15 @@ class TraversalTest(unittest.TestCase):
         self.assertGreater(t["biased"]["paired"]["lost"], 0)
         for name in ["flat", "opposite", "standing", "half", "fold", "earlyPlateau"]:
             self.assertEqual(t[name]["traverse"]["wrong"], 0)
+
+    def test_no_pause_return(self):
+        stations = read("fold.json")["stations"]
+        self.assertEqual(sum(row["n"] for row in stations.values()), 116)
+        self.assertEqual(sum(row["any"] for row in stations.values()), 2)
+        self.assertEqual(sum(row["early"] for row in stations.values()), 0)
+        self.assertEqual(sum(row["home"] for row in stations.values()), 2)
+        for key, row in stations.items():
+            self.assertEqual(row["any"], read("report.json")["stations"][key]["fold"]["traverse"]["rejoins"])
 
     def test_twins(self):
         t = read("pairs.json")["total"]
