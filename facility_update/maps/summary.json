@@ -1,0 +1,141 @@
+{
+  "schema": "local-facilities-1",
+  "measuredField": false,
+  "routeAuthorization": false,
+  "primary": {
+    "st-0222": {
+      "stations": 1,
+      "withEligible": 1,
+      "gate": {
+        "n": 72,
+        "eligible": 72
+      },
+      "stairs": {
+        "n": 22,
+        "eligible": 0
+      },
+      "elevator": {
+        "n": 30,
+        "eligible": 28
+      },
+      "escalator": {
+        "n": 44,
+        "eligible": 0
+      },
+      "holds": {
+        "inferred": 10,
+        "direction-unverified": 64,
+        "simulation-only": 58
+      },
+      "excluded": {
+        "sameFloor": 6
+      },
+      "boundaries": {},
+      "ineligibleEscalatorRecordsWithoutDirection": 44
+    },
+    "st-0205": {
+      "stations": 1,
+      "withEligible": 1,
+      "gate": {
+        "n": 10,
+        "eligible": 10
+      },
+      "stairs": {
+        "n": 46,
+        "eligible": 44
+      },
+      "elevator": {
+        "n": 12,
+        "eligible": 12
+      },
+      "escalator": {
+        "n": 14,
+        "eligible": 0
+      },
+      "holds": {
+        "direction-unverified": 14,
+        "to-unsupported": 2,
+        "from-unsupported": 2
+      },
+      "excluded": {},
+      "boundaries": {},
+      "ineligibleEscalatorRecordsWithoutDirection": 14
+    },
+    "st-0208": {
+      "stations": 1,
+      "withEligible": 1,
+      "gate": {
+        "n": 14,
+        "eligible": 14
+      },
+      "stairs": {
+        "n": 48,
+        "eligible": 48
+      },
+      "elevator": {
+        "n": 24,
+        "eligible": 24
+      },
+      "escalator": {
+        "n": 18,
+        "eligible": 0
+      },
+      "holds": {
+        "direction-unverified": 18
+      },
+      "excluded": {
+        "otherMovement": 2
+      },
+      "boundaries": {},
+      "ineligibleEscalatorRecordsWithoutDirection": 18
+    }
+  },
+  "pc": {
+    "stations": 102,
+    "withEligible": 102,
+    "gate": {
+      "n": 550,
+      "eligible": 544
+    },
+    "stairs": {
+      "n": 1754,
+      "eligible": 771
+    },
+    "elevator": {
+      "n": 438,
+      "eligible": 431
+    },
+    "escalator": {
+      "n": 419,
+      "eligible": 347
+    },
+    "holds": {
+      "same-floor": 792,
+      "height-or-floor-unresolved": 796,
+      "declared-floor-missing": 707,
+      "direction-unverified": 58,
+      "straight-probe-failed": 74,
+      "missing-cell": 15,
+      "model-floor-conflict": 155,
+      "unresolved-fare": 15,
+      "fare-conflict": 9,
+      "gate-probe-failed": 4,
+      "seoul-entry-stroke-4014-vs-6100mm": 2,
+      "floor-conflict": 2,
+      "changdong-line4-number-stroke-revision": 5
+    },
+    "excluded": {
+      "same_level": 54,
+      "sinseol-line2-exit9-both-under-maintenance": 1,
+      "facility-type-conflict": 3,
+      "jongno3-line5-stroke-conflict": 1
+    },
+    "boundaries": {
+      "closed-fare-return": 430,
+      "conditional-transfer-gate": 3
+    },
+    "ineligibleEscalatorRecordsWithoutDirection": 58
+  },
+  "pcChangedDigests": 0,
+  "pcSceneConflicts": 0
+}
