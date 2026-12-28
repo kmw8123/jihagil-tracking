@@ -2,6 +2,20 @@
 
 [목표](GOAL.md) · [실행 세션](app_stream/session.mjs) · [층 판정과 실험](landing_session/) · [역별 독립 시험](station_trial/) · [초기 비교 설계](ARCHITECTURE.md)
 
+## 기술 소개에 쓰는 이름
+
+**스마트폰 센서 융합 기반 보행자 추측항법(PDR)과 3D 실내 지도 매칭**을 연구한다. 가속도·회전·기압 등의 변화로 걸어간 거리와 방향, 높이 변화를 추정한다. 역의 3D 지도에서 실제로 걸을 수 있는 통로를 따라 여러 위치 후보를 비교하고 개찰구와 층간 시설의 통과 조건을 이용해 누적 오차를 보정한다.
+
+|구분|핵심 용어|지하길에서 하는 일|
+|---|---|---|
+|이동 추정|Sensor Fusion, Pedestrian Dead Reckoning (PDR)|반초 단위 이동량을 추정해 직전 위치에서 이어 간다.|
+|학습 모델|다층 퍼셉트론(MLP)|해외 실측 연구에서는 54개 입력, 은닉층 1개와 16개 유닛으로 속력을 추정한다.|
+|위치 후보 탐색|3D Map Matching, Beam Search|국내 지도 연구에서는 최대 40개 후보를 남기고 통로의 방향·거리·층을 비교한다.|
+|오차 보정|Landmark-based Correction|개찰선 통과나 승강기 진입과 착지 같은 사건으로 위치 후보를 좁힌다.|
+|구현 도구|Python, NumPy, SciPy, scikit-learn, JavaScript|실측 학습과 지도 재생 실험에 사용한다. 3D 앱은 TypeScript와 Three.js를 쓴다.|
+
+안드로이드 앱의 실시간 위치 수신과 캐릭터 이동은 현재 gpsSession과 GpsWalker가 담당한다. 이 표는 여러 연구 모듈을 포괄하며, 전체를 결합한 모델의 배포와 역별 성능 검증은 남아 있다. [거리 보정 실측](facility_update/distance_bias/README.md)과 [표시 위치 안정화 실험](facility_update/corridor_display/README.md)은 별도로 평가했다.
+
 ## 현재 연구에서 한 번의 위치 판단이 이루어지는 과정
 
 최근 비교에서는 [승강기에 도달하기 직전의 가설을 보존](facility_update/lift_history/README.md)해 층 이동 후 위치를 다시 찾았다. 두 역 앱 지도 합성에서 중앙 81.60→83.45%, 측면 76.82→79.92%다. [실제 승강기 관성 신호](facility_update/lift_imu_evidence/README.md)는 독립적으로 검사했으며 이 수치에 섞지 않았다. [강남의 서서 타는 에스컬레이터](facility_update/es_ride/README.md)는 촬영 당시 방향을 확인한 세 입구에서만 따로 평가했다.

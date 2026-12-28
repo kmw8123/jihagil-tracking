@@ -4,6 +4,9 @@
 
 ## 후속 연구
 
+- [실측 거리 배율 학습](distance_bias/README.md)에서 검증 5m 적중은 21→23점, 3m 적중은 9→5점이다. 두 역 합성의 [위치 표시 안정화](corridor_display/README.md)는 기존 교란에서 튐을 790→141회로 줄였지만 중앙 보행 적중이 줄었다. 두 변경 모두 배포를 보류했다.
+- [승강기 미인식 168회의 원인](lift_residual/README.md)과 [실측 제동 후 거리 복원](brake_return/README.md)을 구분했다. [1호선 102개 역의 개찰구와 층간 시설](transit_graph_audit/README.md)에서 지도상 연결 가능성을 별도로 확인했다.
+
 - **승강기에서 끊긴 위치 복구**는 [130건의 시작점](lift_loss_origin/README.md)을 구분하고, [등록된 입구](lift_reserve/README.md)와 [직전 2초의 접근 이력](lift_history/README.md)으로 다시 계산했다. 이전 두 역 합성 보행에서 승강기 미인식이 226→168회다. 새로 표시된 위치 중 561시점은 여전히 수평 5m를 벗어났다.
 - **실측과 지도 합성의 구분**을 위해 [관성 출발·제동](lift_imu_evidence/README.md)은 NIST와 AICOS-HAR에서 별도로 확인했다. 제동 필수 조건은 두 자료에서 각각 14/24와 12/125를 인식했다. 올바른 제동이 잡히면 강한 단서지만 의무 조건으로 쓰지 않는다.
 - **강남역 에스컬레이터**는 [촬영 당시 하행 표식 검산](es_inventory/README.md)을 거쳐 [서서 타는 경우와 착지 오차](es_ride/README.md)를 확인했다. 3개 입구를 반복한 합성 시험 결과이며 앱의 현재 운행 상태를 변경하지 않았다.
