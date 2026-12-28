@@ -4,6 +4,12 @@
 
 ## 후속 연구
 
+- **이동 중 위치가 보이는지 검사**해 [계단과 승강기의 전체 애니메이션](vertical_timeline/README.md)을 재구성했다. 새 [승강 중 표시](lift_transit/README.md)는 단발성 기압 변화에는 반응하지 않았지만, 탑승하지 않고 하강에 해당하는 기압 변화만 넣어도 잘못 표시되어 보류했다.
+
+- **등록 방향을 빠짐없이 센 비교**는 [동선과 시설 수](parallel_motion/README.md)를 분리하고 [통로 후보와 모퉁이 보정](corridor_turn/README.md)을 [전수 재생](direction_audit/README.md)했다. 두 역에서 수단을 섞지 않고 개찰 한 번을 거치는 281개 동선, 계단·승강기 46방향이 대상이다. [방향별 표](direction_audit/DIRECTIONS.md)와 [승강기에서 위치를 놓친 단계](lift_bottleneck/README.md)를 함께 확인한다. 중앙 80.68→81.60%, 측면 73.59→76.82%이나 동대문역사문화공원 중앙에서는 하락했다.
+- **기압 신호 단절과 계단 착지 지연**을 각각 [짧은 기압 누락](pressure_gap/README.md), [다른 승강기 경로](gap_recheck/README.md), [착지 전 회차](arrival_delay/README.md), [실측 연구의 속도 조건](stair_timing/README.md)에서 시험했다. 한 계단을 반복 통과한 성과를 모든 계단의 결과로 확대하지 않는다. [독립 지하철 자료 조사](transit_sources/README.md)에서는 현재 역별 목표에 사용할 수 있는 새 국내 공개 보행을 찾지 못했다.
+- **실측 모델 학습**은 세 건물의 측량 구간 1,606개에서 [이동 오차율을 예측](motion_uncertainty/README.md)하고 [두 보정 단계의 영향](drift_channels/README.md)을 분리했다. 2019 검증은 동층 5m 21→22/83, 2017 개발 회귀는 245→236/607이다. 대규모 오차와 적중률이 엇갈려 채택하지 않았다.
+
 - **두 환승역의 모든 통로를 이용한 새 후보**는 [끊긴 원인](after_stair/README.md)을 따라 [긴 통로 검사](corridor_graph/README.md)를 고치고 [계단·승강기 입구에서 여러 위치를 비교](approach_graph/README.md)했다. 같은 계단 모의 입력에서 6,740→13,260/16,156이지만, [착지 순간](flight_check/README.md)에는 0/36이었다. [기존 중간층 평가](turn_reference/README.md)와 같은 애니메이션으로 다시 채점했다.
 - **통로 한쪽을 걷는 반례**에서 [같은 입력 잡음의 손실](lateral_audit/README.md)을 측정하고 [개찰 보류와 전진 거리](path_uncertainty/README.md)를 분리했다. 어느 처리도 직진·측면·개찰을 함께 개선하지 못했다. [강남역의 일반 이동 48회](gangnam_check/README.md)는 앱 이동기 검증으로만 유지한다.
 - **기압이 빠졌을 때의 복구**는 [해외 실측의 도착층 근거](level_revisit/README.md)를 점검했다. 실제 도착층에 등록 무선 설비가 없는 15회 모두 다음 층 이동이나 기록 종료 전 복구하지 못했다.

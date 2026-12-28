@@ -17,6 +17,8 @@
 
 현재 우선순위는 [시설 통과로 누적된 위치 오차를 줄이는 실험](facility_update/README.md)이다. 아래의 앱 구현과 분리된 연구판이다. 출발점과 출발층은 알고 있으며 목적지·추천 경로·실제 통과 시각은 입력하지 않는다. 위치 추정기가 개찰구나 계단을 지났다고 판단할 때 실제로 그 흐름이 가능한지 보행 지도에서 검사한다.
 
+- [계단·승강기 46방향을 포함한 전수 비교](facility_update/direction_audit/README.md)는 같은 수단으로 이동하고 개찰을 한 번 통과하는 두 역의 앱 동선 281개를 재생했다. 모퉁이 근처에서 연결된 다음 통로로 진행하는 가설과 이전 통로에서 계속 걷는 가설을 함께 유지한다. 같은 층 5m는 중앙 81.60%, 측면 76.82%다. 동대문역사문화공원 중앙에서는 오히려 적중이 줄고 왕십리에서는 0.5초 사이 큰 표시 이동이 늘어 정식 배포하지 않았다. [방향별 실패](facility_update/direction_audit/DIRECTIONS.md), [승강기](facility_update/lift_bottleneck/README.md), [계단](facility_update/stair_timing/README.md), [기압 누락](facility_update/gap_recheck/README.md)의 지표는 각각 분모가 다르다.
+- 해외 세 건물 보행에서 최근 관성 이동의 오차를 추정하는 [회귀 모형](facility_update/motion_uncertainty/README.md)을 훈련했다. 위치 보정에 이를 넣으면 개발 5m가 245→236/607이어서 고정 오차 계수를 유지했다. [분리 비교](facility_update/drift_channels/README.md)에서 개별 관측의 수용·보정에 쓸 때 손실이 컸다.
 - [전체 통로 후보 비교](facility_update/corridor_graph/README.md)는 두 환승역에서 앱의 이동 규칙으로 확인한 통로를 이용한다. [계단과 승강기 입구 보정](facility_update/approach_graph/README.md)까지 추가하면 기존 동일 계단 자료의 동층 5m가 41.72%에서 82.07%로 오른다. 가장 큰 변화는 위치를 표시할 수 없던 시간이 줄었다는 점이다. 8개 동선에 잡음 4종을 적용한 앱 합성 시험이다. [측면 보행과 조기 개찰](facility_update/path_uncertainty/README.md) 및 [착지 지연](facility_update/flight_check/README.md) 문제가 남아서 앱에 배포하지 않았다.
 - 이 실험의 입력은 0.5초마다 수평 이동량과 기압이다. 모의 정지 상태의 이동량은 정확히 0이며 센서 누락과 출발점 오차에 취약하다. [실측 기압 누락 분석](facility_update/level_revisit/README.md)과 [강남역 계단·에스컬레이터 시험](facility_update/gangnam_check/README.md)은 각각 다른 실험이다. 어느 한쪽의 결과를 다른 쪽의 정확도로 사용하지 않는다.
 - 최근 실험에서 [직전 위치와 충돌하는 약한 관측 보류](facility_update/anchor_guard/README.md)는 해외 개발 동층 5m를 239곳에서 245곳으로 늘렸으나 큰 오차가 악화했다. [이전 관측 사이의 방향 차이를 학습](facility_update/anchor_turn/README.md)하면 247곳이지만 계단 관련 이득은 없었다. 개발 수치를 기준으로 앱에 배포하지 않았다.
