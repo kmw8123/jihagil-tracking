@@ -4,6 +4,10 @@
 
 ## 후속 연구
 
+- **승강기에서 끊긴 위치 복구**는 [130건의 시작점](lift_loss_origin/README.md)을 구분하고, [등록된 입구](lift_reserve/README.md)와 [직전 2초의 접근 이력](lift_history/README.md)으로 다시 계산했다. 이전 두 역 합성 보행에서 승강기 미인식이 226→168회다. 새로 표시된 위치 중 561시점은 여전히 수평 5m를 벗어났다.
+- **실측과 지도 합성의 구분**을 위해 [관성 출발·제동](lift_imu_evidence/README.md)은 NIST와 AICOS-HAR에서 별도로 확인했다. 제동 필수 조건은 두 자료에서 각각 14/24와 12/125를 인식했다. 올바른 제동이 잡히면 강한 단서지만 의무 조건으로 쓰지 않는다.
+- **강남역 에스컬레이터**는 [촬영 당시 하행 표식 검산](es_inventory/README.md)을 거쳐 [서서 타는 경우와 착지 오차](es_ride/README.md)를 확인했다. 3개 입구를 반복한 합성 시험 결과이며 앱의 현재 운행 상태를 변경하지 않았다.
+
 - **이동 중 위치가 보이는지 검사**해 [계단과 승강기의 전체 애니메이션](vertical_timeline/README.md)을 재구성했다. 새 [승강 중 표시](lift_transit/README.md)는 단발성 기압 변화에는 반응하지 않았지만, 탑승하지 않고 하강에 해당하는 기압 변화만 넣어도 잘못 표시되어 보류했다.
 
 - **등록 방향을 빠짐없이 센 비교**는 [동선과 시설 수](parallel_motion/README.md)를 분리하고 [통로 후보와 모퉁이 보정](corridor_turn/README.md)을 [전수 재생](direction_audit/README.md)했다. 두 역에서 수단을 섞지 않고 개찰 한 번을 거치는 281개 동선, 계단·승강기 46방향이 대상이다. [방향별 표](direction_audit/DIRECTIONS.md)와 [승강기에서 위치를 놓친 단계](lift_bottleneck/README.md)를 함께 확인한다. 중앙 80.68→81.60%, 측면 73.59→76.82%이나 동대문역사문화공원 중앙에서는 하락했다.

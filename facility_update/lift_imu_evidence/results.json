@@ -1,0 +1,319 @@
+{
+  "developmentOnly": true,
+  "independentTrial": false,
+  "fieldVerified": false,
+  "deployed": false,
+  "byCategory": {
+    "lift": {
+      "intervals": 24,
+      "pressure": {
+        "correctOnly": 12,
+        "oppositeOrFalse": 6,
+        "silent": 6,
+        "signals": 30,
+        "medianFromFirstMarkSeconds": 6.346,
+        "medianBeforeNextMarkSeconds": 9.37,
+        "withinFiveSeconds": 3
+      },
+      "pulse": {
+        "correctOnly": 4,
+        "oppositeOrFalse": 20,
+        "silent": 0,
+        "signals": 68,
+        "medianFromFirstMarkSeconds": 4.21,
+        "medianBeforeNextMarkSeconds": 15.216,
+        "withinFiveSeconds": 3
+      },
+      "departure": {
+        "correctOnly": 15,
+        "oppositeOrFalse": 0,
+        "silent": 9,
+        "signals": 16,
+        "medianFromFirstMarkSeconds": 6.948,
+        "medianBeforeNextMarkSeconds": 7.776,
+        "withinFiveSeconds": 1
+      },
+      "braking": {
+        "correctOnly": 14,
+        "oppositeOrFalse": 0,
+        "silent": 10,
+        "signals": 14,
+        "medianFromFirstMarkSeconds": 8.617,
+        "medianBeforeNextMarkSeconds": 6.217,
+        "withinFiveSeconds": 0
+      }
+    },
+    "adjacent": {
+      "intervals": 48,
+      "pressure": {
+        "correctOnly": 0,
+        "oppositeOrFalse": 6,
+        "silent": 42,
+        "signals": 8
+      },
+      "pulse": {
+        "correctOnly": 0,
+        "oppositeOrFalse": 13,
+        "silent": 35,
+        "signals": 19
+      },
+      "departure": {
+        "correctOnly": 0,
+        "oppositeOrFalse": 0,
+        "silent": 48,
+        "signals": 0
+      },
+      "braking": {
+        "correctOnly": 0,
+        "oppositeOrFalse": 0,
+        "silent": 48,
+        "signals": 0
+      }
+    },
+    "stairs": {
+      "intervals": 728,
+      "pressure": {
+        "correctOnly": 0,
+        "oppositeOrFalse": 266,
+        "silent": 462,
+        "signals": 336
+      },
+      "pulse": {
+        "correctOnly": 0,
+        "oppositeOrFalse": 55,
+        "silent": 673,
+        "signals": 90
+      },
+      "departure": {
+        "correctOnly": 0,
+        "oppositeOrFalse": 8,
+        "silent": 720,
+        "signals": 8
+      },
+      "braking": {
+        "correctOnly": 0,
+        "oppositeOrFalse": 0,
+        "silent": 728,
+        "signals": 0
+      }
+    },
+    "otherWalk": {
+      "intervals": 2688,
+      "pressure": {
+        "correctOnly": 0,
+        "oppositeOrFalse": 70,
+        "silent": 2618,
+        "signals": 79
+      },
+      "pulse": {
+        "correctOnly": 0,
+        "oppositeOrFalse": 119,
+        "silent": 2569,
+        "signals": 172
+      },
+      "departure": {
+        "correctOnly": 0,
+        "oppositeOrFalse": 1,
+        "silent": 2687,
+        "signals": 1
+      },
+      "braking": {
+        "correctOnly": 0,
+        "oppositeOrFalse": 0,
+        "silent": 2688,
+        "signals": 0
+      }
+    },
+    "cart": {
+      "intervals": 660,
+      "pressure": {
+        "correctOnly": 0,
+        "oppositeOrFalse": 20,
+        "silent": 640,
+        "signals": 21
+      },
+      "pulse": {
+        "correctOnly": 0,
+        "oppositeOrFalse": 24,
+        "silent": 636,
+        "signals": 46
+      },
+      "departure": {
+        "correctOnly": 0,
+        "oppositeOrFalse": 0,
+        "silent": 660,
+        "signals": 0
+      },
+      "braking": {
+        "correctOnly": 0,
+        "oppositeOrFalse": 0,
+        "silent": 660,
+        "signals": 0
+      }
+    }
+  },
+  "byPressure": {
+    "present": {
+      "intervals": 18,
+      "pressure": {
+        "correctOnly": 12,
+        "oppositeOrFalse": 6,
+        "silent": 0,
+        "signals": 30,
+        "medianFromFirstMarkSeconds": 6.346,
+        "medianBeforeNextMarkSeconds": 9.37,
+        "withinFiveSeconds": 3
+      },
+      "pulse": {
+        "correctOnly": 1,
+        "oppositeOrFalse": 17,
+        "silent": 0,
+        "signals": 47,
+        "medianFromFirstMarkSeconds": 4.206,
+        "medianBeforeNextMarkSeconds": 15.962,
+        "withinFiveSeconds": 1
+      },
+      "departure": {
+        "correctOnly": 15,
+        "oppositeOrFalse": 0,
+        "silent": 3,
+        "signals": 16,
+        "medianFromFirstMarkSeconds": 6.948,
+        "medianBeforeNextMarkSeconds": 7.776,
+        "withinFiveSeconds": 1
+      },
+      "braking": {
+        "correctOnly": 14,
+        "oppositeOrFalse": 0,
+        "silent": 4,
+        "signals": 14,
+        "medianFromFirstMarkSeconds": 8.617,
+        "medianBeforeNextMarkSeconds": 6.217,
+        "withinFiveSeconds": 0
+      }
+    },
+    "absent": {
+      "intervals": 6,
+      "pressure": {
+        "correctOnly": 0,
+        "oppositeOrFalse": 0,
+        "silent": 6,
+        "signals": 0
+      },
+      "pulse": {
+        "correctOnly": 3,
+        "oppositeOrFalse": 3,
+        "silent": 0,
+        "signals": 21,
+        "medianFromFirstMarkSeconds": 4.215,
+        "medianBeforeNextMarkSeconds": 14.47,
+        "withinFiveSeconds": 2
+      },
+      "departure": {
+        "correctOnly": 0,
+        "oppositeOrFalse": 0,
+        "silent": 6,
+        "signals": 0
+      },
+      "braking": {
+        "correctOnly": 0,
+        "oppositeOrFalse": 0,
+        "silent": 6,
+        "signals": 0
+      }
+    }
+  },
+  "byDirection": {
+    "up": {
+      "intervals": 12,
+      "pressure": {
+        "correctOnly": 4,
+        "oppositeOrFalse": 5,
+        "silent": 3,
+        "signals": 17,
+        "medianFromFirstMarkSeconds": 7.407,
+        "medianBeforeNextMarkSeconds": 6.95,
+        "withinFiveSeconds": 0
+      },
+      "pulse": {
+        "correctOnly": 0,
+        "oppositeOrFalse": 12,
+        "silent": 0,
+        "signals": 34
+      },
+      "departure": {
+        "correctOnly": 6,
+        "oppositeOrFalse": 0,
+        "silent": 6,
+        "signals": 6,
+        "medianFromFirstMarkSeconds": 7.076,
+        "medianBeforeNextMarkSeconds": 7.483,
+        "withinFiveSeconds": 0
+      },
+      "braking": {
+        "correctOnly": 6,
+        "oppositeOrFalse": 0,
+        "silent": 6,
+        "signals": 6,
+        "medianFromFirstMarkSeconds": 10.113,
+        "medianBeforeNextMarkSeconds": 5.609,
+        "withinFiveSeconds": 0
+      }
+    },
+    "down": {
+      "intervals": 12,
+      "pressure": {
+        "correctOnly": 8,
+        "oppositeOrFalse": 1,
+        "silent": 3,
+        "signals": 13,
+        "medianFromFirstMarkSeconds": 5.221,
+        "medianBeforeNextMarkSeconds": 10.247,
+        "withinFiveSeconds": 3
+      },
+      "pulse": {
+        "correctOnly": 4,
+        "oppositeOrFalse": 8,
+        "silent": 0,
+        "signals": 34,
+        "medianFromFirstMarkSeconds": 4.21,
+        "medianBeforeNextMarkSeconds": 15.216,
+        "withinFiveSeconds": 3
+      },
+      "departure": {
+        "correctOnly": 9,
+        "oppositeOrFalse": 0,
+        "silent": 3,
+        "signals": 10,
+        "medianFromFirstMarkSeconds": 6.948,
+        "medianBeforeNextMarkSeconds": 9.278,
+        "withinFiveSeconds": 1
+      },
+      "braking": {
+        "correctOnly": 8,
+        "oppositeOrFalse": 0,
+        "silent": 4,
+        "signals": 8,
+        "medianFromFirstMarkSeconds": 8.471,
+        "medianBeforeNextMarkSeconds": 6.249,
+        "withinFiveSeconds": 0
+      }
+    }
+  },
+  "syntheticPressureOnOtherActivities": {
+    "up": {
+      "blocks": 2074,
+      "pressure": 2074,
+      "pulse": 267,
+      "departure": 1,
+      "braking": 0
+    },
+    "down": {
+      "blocks": 2074,
+      "pressure": 2074,
+      "pulse": 267,
+      "departure": 139,
+      "braking": 0
+    }
+  }
+}
