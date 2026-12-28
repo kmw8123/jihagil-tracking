@@ -1,5 +1,6 @@
 import {Bridge,Comparator,planarUnit} from './receiver.mjs'
 import {levelCode} from '../station_system/tracking.mjs'
+import {decorate} from '../landing_session/walk.mjs'
 
 // All test UI, location callbacks and state disappear with the original GPS
 // subscription. No reference from the estimator back to the GPS walker.
@@ -29,8 +30,9 @@ export function comparison(token,config,model,project,view,host=window){
       const heading=angle*Math.PI/180
       const local=config.open()
       const unit=planarUnit(station,local.point,{name:config.floor,code:levelCode(config.floor)},local)
-      const {pace,weights}=model()
-      bridge=new Bridge({token,station,create:()=>({heading,unit,pace,weights})})
+      const {pace,weights,vertical}=model()
+      bridge=new Bridge({token,station,create:()=>({heading,unit,pace,weights}),
+        decorate:vertical&&config.links?(walk,s)=>decorate(walk,s,config,vertical):undefined})
       fixes=new Comparator(token,(lat,lon)=>project(config.key,lat,lon))
       native.start(token)
     }catch{close()}
@@ -50,7 +52,7 @@ export function comparison(token,config,model,project,view,host=window){
       if(bridge.closed){close();return}
       for(const row of rows){
         const remote=host.document.documentElement.dataset.walkTest==='true'
-        view.show({ms:row.ms,status:row.status,level:row.status==='mapped'?row.floor:null,
+        view.show({ms:row.ms,status:row.status,...(row.reason?{reason:row.reason}:{}),level:row.status==='mapped'?row.floor:null,
                    separation:fixes.difference(row,remote)})
       }
     }catch{

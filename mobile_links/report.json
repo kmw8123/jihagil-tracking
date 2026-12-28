@@ -1,0 +1,479 @@
+{
+  "synthetic": true,
+  "fieldVerified": false,
+  "deployed": false,
+  "tripCoverage": false,
+  "appVersionSpecific": true,
+  "source": {
+    "app": {
+      "public/position-lab-map.json": "25940d82ff3dbdd619511fcf853265d2210010e402cd1d0b9b17b46e3709d264",
+      "public/models/gangnam-isometric-catalog.json": "d2e5c69d44b3b601501ffb70fff36a11e863e4432277b7d47dd691d12de074ae",
+      "public/models/gangnam-facility-access.json": "74c6cedffd6083c852fd7b883c49d1696ae18a1fb8f7af3d4b8c3a39a40dcbf2",
+      "public/models/gangnam-display-surfaces.json": "14017fb369db21098a2c579092231b41059b78ae3e2797c196f75b7d38b89cad",
+      "public/models/gangnam-navmesh.bin": "0263f2c6174c5fbdb61e75d4e6315d33e375549f705f97913dcf5c42a1799442",
+      "src/data/stationSlopeStairs.json": "7a369f6a1c446723cbc90e49a250b5e24beb4eb23feddb0c68bf7346525d9c25",
+      "src/data/ddp.json": "b686dd6f92a599d58c79b0f30e7c011530e6c7421a6a684b40552b496e961447",
+      "src/data/wangsimni.json": "6738e7d7e7500ccb16ee2d6b745b25f75b409f5201cbe8dc3470875e0b5366c6",
+      "src/domain/interchange.ts": "825fd19262cb390472610c819d212b8f383af9ee0d4769c736dae765689744e1",
+      "src/domain/stationInteractionMap.ts": "b79edf3b570cff8f6cff71b36455e4a47f0185167de6f518d23863d65b86d07d",
+      "src/domain/stationDisplaySurfaces.ts": "4f962943c3dd59f5da041dd46d17b105e74f56d9590abe4185abd9d7a85d38c2",
+      "src/domain/stationFareZones.ts": "859c57803ab71f128019e5df515059e27759d910c6b1508254aa9838cf177100",
+      "src/domain/positionLab.ts": "4e75ebe3dd3392fe3b405b8688b89202455708f1a444e2b492440b1fb9c60351",
+      "src/domain/isometricCatalog.ts": "99163a902a4f1a6b60543b9273d7b2de8de90a1b1dfb7e8063a5371bc890c104",
+      "src/services/positionLabMovement.ts": "76b37dd6ff04e1906fb1f55e43b459071d215d6a273f6e7aba67c781a57e53aa",
+      "src/services/positionLabMovementClearance.ts": "1f5b1d458340d22ba8fc74c3e75f5ca9956ec4838cdc8e1ac097f73cf62e7e42",
+      "src/services/positionLabGateMovement.ts": "0e6b10b1d65e1e01c495b9bdb6b8b73ce0c1f0adb76c19fe643f22ea406f4d7b",
+      "src/services/modelNavigation.ts": "e28f8d448e269c712c2005020620ac9eb34d1f25c58379d42658f313a8674d4d",
+      "src/services/stationSidewalkMovement.ts": "9ba6f0f1bdd84b6a3b746101528b01a6ac03eecc1f6cf28f88a50aaddc1532bf",
+      "src/domain/positionLabTraversal.ts": "cc99a87e1b54354149e2c84adff9445ecc398fdd7c442c1f2fe63d3ec859ac72"
+    },
+    "analysis": {
+      "links.mjs": "91a8ccc824c1cc2176a454888f44dee3bfc93749e7ed4facc145501fc38c20bc",
+      "support.mjs": "0dee7a08bdea33f5077090e01f84c3cb27fa5a0c9e4fc6ad64bd0e8ebc2946be",
+      "load.mjs": "124f9adabc74013bd462d3170ee714b1f9e22fa9f60e383479c735f303b0ad12",
+      "audit.mjs": "7907506c6a6e6465de477326d15327aa0a169c56582039948e0f61a59b549dff",
+      "METHOD.md": "a85c0c169de4599dd8a85c1d0198e5c5890802bc81dee4fd218a6aaec213600b"
+    }
+  },
+  "stations": {
+    "ddp": {
+      "examined": 72,
+      "excluded": {},
+      "exits": {
+        "n": 14,
+        "grounded": 14,
+        "walk": 14
+      },
+      "distinctEndpoints": 71,
+      "endpointsWithoutWalk": 1,
+      "multiFloorOriginPoints": 1,
+      "ambiguousFrom": {
+        "escalator": 1,
+        "stairs": 1
+      },
+      "total": {
+        "links": 72,
+        "paid": 38,
+        "knownDirection": 58,
+        "repeatedGeometry": 0,
+        "simulationOnly": 0,
+        "provenance": {
+          "schematic": 72
+        },
+        "endpoints": 144,
+        "ground": 144,
+        "bothGrounded": 72,
+        "bothWalk": 68,
+        "bothAxis": 56,
+        "noAxis": 12,
+        "noAxisWalkBySource": {
+          "schematic": 4
+        },
+        "maxProjectionMm": 0,
+        "maxHeightSnapMm": 0
+      },
+      "kinds": {
+        "stairs": {
+          "links": 46,
+          "paid": 20,
+          "knownDirection": 46,
+          "repeatedGeometry": 0,
+          "simulationOnly": 0,
+          "provenance": {
+            "schematic": 46
+          },
+          "endpoints": 92,
+          "ground": 92,
+          "bothGrounded": 46,
+          "bothWalk": 44,
+          "bothAxis": 44,
+          "noAxis": 0,
+          "noAxisWalkBySource": {
+            "schematic": 2
+          },
+          "maxProjectionMm": 0,
+          "maxHeightSnapMm": 0
+        },
+        "escalator": {
+          "links": 14,
+          "paid": 10,
+          "knownDirection": 0,
+          "repeatedGeometry": 0,
+          "simulationOnly": 0,
+          "provenance": {
+            "schematic": 14
+          },
+          "endpoints": 28,
+          "ground": 28,
+          "bothGrounded": 14,
+          "bothWalk": 12,
+          "bothAxis": 12,
+          "noAxis": 0,
+          "noAxisWalkBySource": {
+            "schematic": 2
+          },
+          "maxProjectionMm": 0,
+          "maxHeightSnapMm": 0
+        },
+        "elevator": {
+          "links": 12,
+          "paid": 8,
+          "knownDirection": 12,
+          "repeatedGeometry": 0,
+          "simulationOnly": 0,
+          "provenance": {
+            "schematic": 12
+          },
+          "endpoints": 24,
+          "ground": 24,
+          "bothGrounded": 12,
+          "bothWalk": 12,
+          "bothAxis": 0,
+          "noAxis": 12,
+          "noAxisWalkBySource": {},
+          "maxProjectionMm": 0,
+          "maxHeightSnapMm": 0
+        }
+      },
+      "levels": {
+        "G": {
+          "samples": 32,
+          "maxOffsetMm": 0,
+          "nearestConflict": 0,
+          "nonNominal": 0
+        },
+        "B1": {
+          "samples": 54,
+          "maxOffsetMm": 0,
+          "nearestConflict": 0,
+          "nonNominal": 0
+        },
+        "B2": {
+          "samples": 30,
+          "maxOffsetMm": 0,
+          "nearestConflict": 0,
+          "nonNominal": 0
+        },
+        "B3": {
+          "samples": 14,
+          "maxOffsetMm": 0,
+          "nearestConflict": 0,
+          "nonNominal": 0
+        },
+        "B4": {
+          "samples": 8,
+          "maxOffsetMm": 0,
+          "nearestConflict": 0,
+          "nonNominal": 0
+        },
+        "B5": {
+          "samples": 6,
+          "maxOffsetMm": 0,
+          "nearestConflict": 0,
+          "nonNominal": 0
+        }
+      },
+      "unreachableByStraightProbe": [
+        {
+          "floor": "B4",
+          "paid": true,
+          "kind": "junction",
+          "adjacent": {
+            "escalator": 1,
+            "stairs": 1
+          }
+        }
+      ],
+      "outdoorWalkDirections": 0
+    },
+    "wangsimni": {
+      "examined": 92,
+      "excluded": {
+        "otherMovement_walk": 2
+      },
+      "exits": {
+        "n": 14,
+        "grounded": 14,
+        "walk": 14
+      },
+      "distinctEndpoints": 90,
+      "endpointsWithoutWalk": 0,
+      "multiFloorOriginPoints": 0,
+      "ambiguousFrom": {},
+      "total": {
+        "links": 90,
+        "paid": 54,
+        "knownDirection": 72,
+        "repeatedGeometry": 0,
+        "simulationOnly": 0,
+        "provenance": {
+          "schematic": 90
+        },
+        "endpoints": 180,
+        "ground": 180,
+        "bothGrounded": 90,
+        "bothWalk": 90,
+        "bothAxis": 66,
+        "noAxis": 24,
+        "noAxisWalkBySource": {},
+        "maxProjectionMm": 0,
+        "maxHeightSnapMm": 0
+      },
+      "kinds": {
+        "stairs": {
+          "links": 48,
+          "paid": 24,
+          "knownDirection": 48,
+          "repeatedGeometry": 0,
+          "simulationOnly": 0,
+          "provenance": {
+            "schematic": 48
+          },
+          "endpoints": 96,
+          "ground": 96,
+          "bothGrounded": 48,
+          "bothWalk": 48,
+          "bothAxis": 48,
+          "noAxis": 0,
+          "noAxisWalkBySource": {},
+          "maxProjectionMm": 0,
+          "maxHeightSnapMm": 0
+        },
+        "escalator": {
+          "links": 18,
+          "paid": 12,
+          "knownDirection": 0,
+          "repeatedGeometry": 0,
+          "simulationOnly": 0,
+          "provenance": {
+            "schematic": 18
+          },
+          "endpoints": 36,
+          "ground": 36,
+          "bothGrounded": 18,
+          "bothWalk": 18,
+          "bothAxis": 18,
+          "noAxis": 0,
+          "noAxisWalkBySource": {},
+          "maxProjectionMm": 0,
+          "maxHeightSnapMm": 0
+        },
+        "elevator": {
+          "links": 24,
+          "paid": 18,
+          "knownDirection": 24,
+          "repeatedGeometry": 0,
+          "simulationOnly": 0,
+          "provenance": {
+            "schematic": 24
+          },
+          "endpoints": 48,
+          "ground": 48,
+          "bothGrounded": 24,
+          "bothWalk": 24,
+          "bothAxis": 0,
+          "noAxis": 24,
+          "noAxisWalkBySource": {},
+          "maxProjectionMm": 0,
+          "maxHeightSnapMm": 0
+        }
+      },
+      "levels": {
+        "G": {
+          "samples": 52,
+          "maxOffsetMm": 0,
+          "nearestConflict": 0,
+          "nonNominal": 0
+        },
+        "2F": {
+          "samples": 14,
+          "maxOffsetMm": 0,
+          "nearestConflict": 0,
+          "nonNominal": 0
+        },
+        "B1": {
+          "samples": 58,
+          "maxOffsetMm": 0,
+          "nearestConflict": 0,
+          "nonNominal": 0
+        },
+        "B2": {
+          "samples": 24,
+          "maxOffsetMm": 0,
+          "nearestConflict": 0,
+          "nonNominal": 0
+        },
+        "B4": {
+          "samples": 20,
+          "maxOffsetMm": 0,
+          "nearestConflict": 0,
+          "nonNominal": 0
+        },
+        "B5": {
+          "samples": 12,
+          "maxOffsetMm": 0,
+          "nearestConflict": 0,
+          "nonNominal": 0
+        }
+      },
+      "unreachableByStraightProbe": [],
+      "outdoorWalkDirections": 2
+    },
+    "gangnam": {
+      "examined": 102,
+      "excluded": {
+        "sameFloor_elevator": 2,
+        "sameFloor_stairs": 4
+      },
+      "exits": {
+        "n": 12,
+        "grounded": 12,
+        "walk": 12
+      },
+      "distinctEndpoints": 96,
+      "endpointsWithoutWalk": 0,
+      "multiFloorOriginPoints": 6,
+      "ambiguousFrom": {
+        "elevator": 12
+      },
+      "total": {
+        "links": 96,
+        "paid": 44,
+        "knownDirection": 32,
+        "repeatedGeometry": 0,
+        "simulationOnly": 58,
+        "provenance": {
+          "inferred": 14,
+          "documented": 24,
+          "simulation": 58
+        },
+        "endpoints": 192,
+        "ground": 192,
+        "bothGrounded": 96,
+        "bothWalk": 96,
+        "bothAxis": 52,
+        "noAxis": 30,
+        "noAxisWalkBySource": {
+          "simulation": 14
+        },
+        "maxProjectionMm": 0,
+        "maxHeightSnapMm": 47
+      },
+      "kinds": {
+        "stairs": {
+          "links": 22,
+          "paid": 8,
+          "knownDirection": 2,
+          "repeatedGeometry": 0,
+          "simulationOnly": 20,
+          "provenance": {
+            "inferred": 2,
+            "simulation": 20
+          },
+          "endpoints": 44,
+          "ground": 44,
+          "bothGrounded": 22,
+          "bothWalk": 22,
+          "bothAxis": 8,
+          "noAxis": 0,
+          "noAxisWalkBySource": {
+            "simulation": 14
+          },
+          "maxProjectionMm": 0,
+          "maxHeightSnapMm": 40
+        },
+        "escalator": {
+          "links": 44,
+          "paid": 24,
+          "knownDirection": 0,
+          "repeatedGeometry": 0,
+          "simulationOnly": 38,
+          "provenance": {
+            "inferred": 6,
+            "simulation": 38
+          },
+          "endpoints": 88,
+          "ground": 88,
+          "bothGrounded": 44,
+          "bothWalk": 44,
+          "bothAxis": 44,
+          "noAxis": 0,
+          "noAxisWalkBySource": {},
+          "maxProjectionMm": 0,
+          "maxHeightSnapMm": 28
+        },
+        "elevator": {
+          "links": 30,
+          "paid": 12,
+          "knownDirection": 30,
+          "repeatedGeometry": 0,
+          "simulationOnly": 0,
+          "provenance": {
+            "inferred": 6,
+            "documented": 24
+          },
+          "endpoints": 60,
+          "ground": 60,
+          "bothGrounded": 30,
+          "bothWalk": 30,
+          "bothAxis": 0,
+          "noAxis": 30,
+          "noAxisWalkBySource": {},
+          "maxProjectionMm": 0,
+          "maxHeightSnapMm": 47
+        }
+      },
+      "levels": {
+        "G": {
+          "samples": 36,
+          "maxOffsetMm": 399,
+          "nearestConflict": 0,
+          "nonNominal": 6
+        },
+        "B1": {
+          "samples": 60,
+          "maxOffsetMm": 1700,
+          "nearestConflict": 0,
+          "nonNominal": 30
+        },
+        "B2": {
+          "samples": 24,
+          "maxOffsetMm": 29,
+          "nearestConflict": 0,
+          "nonNominal": 0
+        },
+        "B3": {
+          "samples": 52,
+          "maxOffsetMm": 118,
+          "nearestConflict": 0,
+          "nonNominal": 0
+        },
+        "B4": {
+          "samples": 20,
+          "maxOffsetMm": 20,
+          "nearestConflict": 0,
+          "nonNominal": 0
+        }
+      },
+      "raw": {
+        "original": 42,
+        "interactionEscalators": 38,
+        "merged": 102,
+        "unresolved": 0,
+        "registeredIntermediateStops": 4,
+        "completeConnectors": false,
+        "measured": false
+      }
+    }
+  },
+  "total": {
+    "examined": 266,
+    "links": 258,
+    "bothGrounded": 258,
+    "bothWalk": 254,
+    "bothAxis": 174,
+    "noAxis": 66,
+    "starts": 40,
+    "walkableStarts": 40
+  }
+}

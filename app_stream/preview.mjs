@@ -2,12 +2,16 @@
 import {comparison} from './session.mjs'
 import {TimeModel} from '../temporal_live/live.mjs'
 import {decode} from '../stride_bridge/live.mjs'
-import {paceBytes,timeSpec} from 'virtual:jihagil-weights'
+import {paceBytes,timeSpec,inertialBytes,pressureBytes} from 'virtual:jihagil-weights'
+import {loadVertical} from '../vertical_feed/live.mjs'
 import {geoToStation} from 'virtual:jihagil-geo'
 
+const bytes=k=>Uint8Array.from(atob(k),c=>c.charCodeAt(0))
+// A bad private model must never disable the primary GPS subscription.
+const vertical=await loadVertical(bytes(inertialBytes),bytes(pressureBytes)).catch(()=>null)
 let decoded
 function model(){
-  if(!decoded)decoded={weights:new TimeModel(timeSpec),pace:decode(Uint8Array.from(atob(paceBytes),c=>c.charCodeAt(0)))}
+  if(!decoded)decoded={weights:new TimeModel(timeSpec),pace:decode(bytes(paceBytes)),vertical}
   return decoded
 }
 
@@ -53,8 +57,9 @@ function view(){
         start(degrees)
       }
     },
-    show({level,ms,separation,status:state}){
-      const text=level??(state==='missing'?'신호 대기':state==='blocked'?'이동 차단':'위치 미확정')
+    show({level,ms,separation,status:state,reason}){
+      const why={unknown:'출발층 재설정 필요',unsupported:'시설 정보 부족',intermediate:'중간 정차 확인 중'}
+      const text=level??why[reason]??(state==='missing'?'신호 대기':state==='blocked'?'이동 차단':state==='level_pending'?'층 이동 확인 중':'위치 미확정')
       status.textContent='센서 '+text+' · '+(ms/1000).toFixed(1)+'초'+
          (separation===null?'':' · GPS 차이 '+separation.toFixed(1)+'m')
     },
@@ -62,6 +67,6 @@ function view(){
   }
 }
 export function attach(token,config){
-  if(!window.StationMotion||!config)return
+  if(!window.StationMotion||!config||!vertical)return
   return comparison(token,config,model,geoToStation,view())
 }

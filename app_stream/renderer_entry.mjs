@@ -1,5 +1,7 @@
 // Separate test entry point. The normal app build has no fixture or fake services.
 import {openGps} from '/src/services/gpsSession'
+import {exercise,sensorExercise} from '../landing_session/exercise.mjs'
+import {parsePositionLabMap} from '/src/domain/positionLab'
 import {stationToGeo} from '/src/domain/stationGeo'
 import {loadModelNavigator} from '/src/services/modelNavigation'
 import {parseIsometricCatalog} from '/src/domain/isometricCatalog'
@@ -18,7 +20,8 @@ const get=async k=>(await fetch('./'+k)).json()
 let progress='startup'
 async function units(){
  const navigator=await loadModelNavigator()
- const base=await get('position-lab-map.json')
+ const raw=await get('position-lab-map.json')
+ const base=gangnamMetadata(parsePositionLabMap(raw),raw)
  const b=await (await fetch('./models/gangnam-isometric-catalog.json')).arrayBuffer()
  const sum=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),x=>x.toString(16).padStart(2,'0')).join('')
  const original=parseIsometricCatalog(JSON.parse(new TextDecoder().decode(b)))
@@ -99,6 +102,11 @@ async function check(){
    subscription.close()
    ensure(!ui(),'Leaked UI')
  }
- console.log('AUDIT_DONE '+JSON.stringify(report))
+ progress='transfer matrix'
+ const transfers=exercise(places)
+ progress='raw sensor screen'
+ const save={...report}
+ const screens=await sensorExercise(places,openGps,emit,ui,()=>token)
+ console.log('AUDIT_DONE '+JSON.stringify({...save,...transfers,...screens}))
 }
 check().catch(e=>console.log('AUDIT_ERROR '+progress+' '+String(e.message).slice(0,135)))

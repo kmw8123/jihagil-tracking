@@ -5,12 +5,14 @@ function check(x){if(!x)throw RangeError('Unexpected motion packet')}
 
 export class Bridge{
   #token; #station; #factory; #device=null; #sealed=-1; #closed=false; #baro=false
-  constructor({token,station,create}){
+  #decorate
+  constructor({token,station,create,decorate}){
     check(Number.isSafeInteger(token)&&token>0&&typeof station==='string'&&station.length&&
       typeof create==='function')
     this.#token=token
     this.#station=station
     this.#factory=create
+    this.#decorate=decorate
   }
   get running(){return !!this.#device}
   get closed(){return this.#closed}
@@ -18,7 +20,9 @@ export class Bridge{
   end(){
     if(this.#closed)return
     this.#closed=true
+    this.#device?.walk.close?.()
     this.#device?.close()
+    this.#decorate=null
     this.#device=null
     this.#factory=null
   }
@@ -32,6 +36,7 @@ export class Bridge{
         this.#baro=packet.baro
         const session=this.#factory()
         this.#device=new DeviceWalk({station:this.#station,session,delayNs:10e6})
+        if(this.#decorate)this.#device.walk=this.#decorate(this.#device.walk,session)
         return []
       }
       const {untilNs,rows}=packet

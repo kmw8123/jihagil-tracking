@@ -10,28 +10,26 @@ const root=resolve(process.argv[2])
 const pace=readFileSync(process.argv[3])
 const time=readFileSync(path('../temporal_vote/time.json'),'utf8')
 const sha=bytes=>createHash('sha256').update(bytes).digest('hex')
+const resources=JSON.parse(readFileSync(path('../lift_causal/resources.json'),'utf8'))
+const weights=['inertial','pressure'].map(k=>{
+  const {name,sha256}=resources[k]
+  const b=readFileSync(join(process.env.JIHAGIL_DATA,'vertical_modes',name))
+  assert.equal(sha(b),sha256)
+  return k+'Bytes='+JSON.stringify(b.toString('base64'))
+}).join(',')
 assert.equal(sha(pace),JSON.parse(readFileSync(path('../pace_transfer/portable.json'),'utf8')).digest)
 const {build}=await import(pathToFileURL(join(root,'node_modules/vite/dist/node/index.js')))
 const files={}
 const gang=`
     const independent=researchMovement.current
     const point=[r.truth.x,r.truth.y,r.truth.z],floor=r.truth.floor,zone=r.fareZone
-    const compare={key:'gangnam',floor,open(){
-      if(!independent)throw Error('No map')
-      const own=independent()
-      const snap=own.reset([...point],floor)
-      if(!snap.grounded||snap.blocked)throw Error('Unsupported origin')
-      const q=gangnamSurface(own,map,catalog,zone)
-      return {point:snap.point,walk:q.surface.walk,paid:()=>q.state.zone}
-    }}
+    const compare=gangnamConfig({point,floor,paid:zone},independent,map,catalog,gangnamSurface,zoneAt)
 `
 const interchange=`
     const initial={...active.pose,p:[...active.pose.p]}
-    const compare={key:code,floor:initial.floor,open(){
-      const q=interchangeSurface(engine,initial)
-      return {point:initial.p,walk:q.surface.walk,paid:()=>q.state.paid}
-    }}
+    const compare=interchangeConfig(code,initial,engine,interchangeSurface)
 `
+const imports="import {gangnamConfig,interchangeConfig} from 'virtual:jihagil-landing';import {gangnamMetadata} from 'virtual:jihagil-links';import {stationFareZoneAt as zoneAt} from '/src/domain/stationFareZones';\n"
 const overlay={
  'services/prototypeGpsSource.ts':[
   ['onStatus?:(message:string)=>void','onStatus?:(message:string)=>void,openComparison?:(token:number)=>void|(()=>void)'],
@@ -44,6 +42,7 @@ const overlay={
   ['const session=env?openGps',interchange+'const session=env?openGps'],
   ['start,active.avoidSteps,setSignal):null','start,active.avoidSteps,setSignal,compare):null']],
  'PositionLab.tsx':[
+  ['.then(parsePositionLabMap)','.then(raw=>gangnamMetadata(parsePositionLabMap(raw),raw))'],
   ['const surfaceMovement=useRef','const researchMovement=useRef<null|(()=>SurfaceMovement)>(null);const surfaceMovement=useRef'],
   ['surfaceMovement.current=withStationFloorClearance(movement(),scene,m.connectors);',
    'researchMovement.current=()=>withStationFloorClearance(movement(),scene,m.connectors);surfaceMovement.current=researchMovement.current();'],
@@ -53,13 +52,15 @@ const overlay={
 const plugin={
  name:'isolated-walk-comparison',enforce:'pre',
  resolveId(id){
+   if(id==='virtual:jihagil-landing')return path('../landing_session/config.mjs')
+   if(id==='virtual:jihagil-links')return path('../mobile_links/links.mjs')
    if(id==='virtual:jihagil-preview')return path('preview.mjs')
    if(id==='virtual:jihagil-geo')return join(root,'src/domain/stationGeo.ts')
    if(id==='virtual:jihagil-weights')return '\0jihagil-weights'
  },
  load(id){
    if(id==='\0jihagil-weights')
-     return 'export const paceBytes='+JSON.stringify(pace.toString('base64'))+',timeSpec='+time
+     return 'export const '+weights+',paceBytes='+JSON.stringify(pace.toString('base64'))+',timeSpec='+time
  },
  transform(code,id){
    const k=relative(join(root,'src'),id).split(sep).join('/')
@@ -69,7 +70,7 @@ const plugin={
       assert.equal(code.split(needle).length,2,'Changed app hook '+k+' '+needle)
       code=code.replace(needle,()=>edit)
    }
-   return {code,map:null}
+   return {code:(k.endsWith('.tsx')?imports:'')+code,map:null}
  }
 }
 const result=await build({root,base:'./',configFile:false,publicDir:false,logLevel:'error',
@@ -84,7 +85,10 @@ assert(!has('node:fs')&&!has('node:crypto'))
 for(const k of Object.keys(files))assert.equal(files[k],sha(readFileSync(join(root,'src',k),'utf8').replaceAll('\r\n','\n')))
 const summary={files,pace:sha(pace),time:sha(time.replaceAll('\r\n','\n')),sources:{},
   chunks:chunks.length,buildOnly:true,packaged:false,device:false}
-for(const k of ['PLAN.md','receiver.mjs','session.mjs','preview.mjs','bundle.mjs','bundle.py'])
+for(const k of ['PLAN.md','receiver.mjs','session.mjs','preview.mjs','bundle.mjs','bundle.py',
+  '../landing_session/PLAN.md','../landing_session/landing.mjs','../landing_session/config.mjs',
+  '../landing_session/walk.mjs','../mobile_links/links.mjs','../mobile_links/support.mjs',
+  '../vertical_feed/live.mjs','../lift_causal/resources.json'])
  summary.sources[k]=sha(readFileSync(path(k),'utf8').replaceAll('\r\n','\n'))
 writeFileSync(path('bundle.json'),JSON.stringify(summary,null,2)+'\n')
 console.log('Isolated app renderer',chunks.length,'chunks,',Object.keys(files).length,'app hooks')
@@ -98,7 +102,7 @@ if(process.argv[4]){
   const testPlugin={
     name:'mock-native-host',enforce:'pre',
     transform(code,id){
-      if(id.replaceAll('\\','/')===entryFile)return code.replace('/*EXACT_GANGNAM*/',gang).replace('/*EXACT_INTERCHANGE*/',interchange)
+      if(id.replaceAll('\\','/')===entryFile)return imports+code.replace('/*EXACT_GANGNAM*/',gang).replace('/*EXACT_INTERCHANGE*/',interchange)
     }
   }
   const pieces=await build({root,configFile:false,base:'./',publicDir:false,logLevel:'error',
@@ -121,7 +125,7 @@ if(process.argv[4]){
   assert(Object.values(counts).every(x=>Number.isSafeInteger(x)&&x>=0))
   const sources={}
   for(const k of ['renderer_entry.mjs','ClockReplay.java','native/MotionClock.java',
-      'WEB_PLAN.md','bundle.json','web_test.py','renderer.cjs'])
+      'WEB_PLAN.md','bundle.json','web_test.py','renderer.cjs','../landing_session/exercise.mjs'])
     sources[k]=sha(readFileSync(path(k),'utf8').replaceAll('\r\n','\n'))
   writeFileSync(path('renderer.json'),JSON.stringify({sources,counts,hostJVM:true,
     simulatedInterface:true,realDevice:false,fieldVerified:false},null,2)+'\n')
