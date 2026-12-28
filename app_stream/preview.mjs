@@ -2,7 +2,7 @@
 import {comparison} from './session.mjs'
 import {TimeModel} from '../temporal_live/live.mjs'
 import {decode} from '../stride_bridge/live.mjs'
-import {paceBytes,timeSpec,inertialBytes,pressureBytes} from 'virtual:jihagil-weights'
+import {paceBytes,timeSpec,inertialBytes,pressureBytes,locomotion} from 'virtual:jihagil-weights'
 import {loadVertical} from '../vertical_feed/live.mjs'
 import {geoToStation} from 'virtual:jihagil-geo'
 
@@ -11,7 +11,7 @@ const bytes=k=>Uint8Array.from(atob(k),c=>c.charCodeAt(0))
 const vertical=await loadVertical(bytes(inertialBytes),bytes(pressureBytes)).catch(()=>null)
 let decoded
 function model(){
-  if(!decoded)decoded={weights:new TimeModel(timeSpec),pace:decode(bytes(paceBytes)),vertical}
+  if(!decoded)decoded={weights:new TimeModel(timeSpec),pace:decode(bytes(paceBytes)),vertical,locomotion}
   return decoded
 }
 

@@ -5,11 +5,16 @@ import {fileURLToPath,pathToFileURL} from 'node:url'
 import {resolve,join,relative,sep} from 'node:path'
 import {readFileSync,writeFileSync} from 'node:fs'
 import assert from 'node:assert/strict'
+import {verifyGangnam} from '../link_evidence/verify.mjs'
 const path=k=>fileURLToPath(new URL(k,import.meta.url))
 const root=resolve(process.argv[2])
+const evidence=await verifyGangnam(root)
+assert.deepEqual(evidence,JSON.parse(readFileSync(path('../link_evidence/evidence.json'),'utf8')))
 const pace=readFileSync(process.argv[3])
 const time=readFileSync(path('../temporal_vote/time.json'),'utf8')
 const sha=bytes=>createHash('sha256').update(bytes).digest('hex')
+const walking=readFileSync(join(process.env.JIHAGIL_DATA,'vertical_modes','landing-walk-4s-v1.json'))
+assert.equal(sha(walking),JSON.parse(readFileSync(path('../landing_session/walk-lock.json'),'utf8')).training.model)
 const resources=JSON.parse(readFileSync(path('../lift_causal/resources.json'),'utf8'))
 const weights=['inertial','pressure'].map(k=>{
   const {name,sha256}=resources[k]
@@ -24,12 +29,13 @@ const gang=`
     const independent=researchMovement.current
     const point=[r.truth.x,r.truth.y,r.truth.z],floor=r.truth.floor,zone=r.fareZone
     const compare=gangnamConfig({point,floor,paid:zone},independent,map,catalog,gangnamSurface,zoneAt)
+    bindDoors(compare,map)
 `
 const interchange=`
     const initial={...active.pose,p:[...active.pose.p]}
     const compare=interchangeConfig(code,initial,engine,interchangeSurface)
 `
-const imports="import {gangnamConfig,interchangeConfig} from 'virtual:jihagil-landing';import {gangnamMetadata} from 'virtual:jihagil-links';import {stationFareZoneAt as zoneAt} from '/src/domain/stationFareZones';\n"
+const imports="import {gangnamConfig,interchangeConfig} from 'virtual:jihagil-landing';import {gangnamMetadata} from 'virtual:jihagil-links';import {stationFareZoneAt as zoneAt} from '/src/domain/stationFareZones';import {prepareDoors,bindDoors} from 'virtual:jihagil-doors';\n"
 const overlay={
  'services/prototypeGpsSource.ts':[
   ['onStatus?:(message:string)=>void','onStatus?:(message:string)=>void,openComparison?:(token:number)=>void|(()=>void)'],
@@ -42,6 +48,8 @@ const overlay={
   ['const session=env?openGps',interchange+'const session=env?openGps'],
   ['start,active.avoidSteps,setSignal):null','start,active.avoidSteps,setSignal,compare):null']],
  'PositionLab.tsx':[
+  ['.then(([base,navigator,','.then(async ([base,navigator,'],
+  ['navigatorRef.current=navigator;','await prepareDoors(m,scene,zoneAt);if(!live)return;navigatorRef.current=navigator;'],
   ['.then(parsePositionLabMap)','.then(raw=>gangnamMetadata(parsePositionLabMap(raw),raw))'],
   ['const surfaceMovement=useRef','const researchMovement=useRef<null|(()=>SurfaceMovement)>(null);const surfaceMovement=useRef'],
   ['surfaceMovement.current=withStationFloorClearance(movement(),scene,m.connectors);',
@@ -52,6 +60,8 @@ const overlay={
 const plugin={
  name:'isolated-walk-comparison',enforce:'pre',
  resolveId(id){
+   if(id==='virtual:jihagil-doors')return path('anchors.mjs')
+   if(id==='virtual:jihagil-evidence')return '\0jihagil-evidence'
    if(id==='virtual:jihagil-landing')return path('../landing_session/config.mjs')
    if(id==='virtual:jihagil-links')return path('../mobile_links/links.mjs')
    if(id==='virtual:jihagil-preview')return path('preview.mjs')
@@ -59,8 +69,10 @@ const plugin={
    if(id==='virtual:jihagil-weights')return '\0jihagil-weights'
  },
  load(id){
+   if(id==='\0jihagil-evidence')return 'export default '+JSON.stringify(evidence)
    if(id==='\0jihagil-weights')
-     return 'export const '+weights+',paceBytes='+JSON.stringify(pace.toString('base64'))+',timeSpec='+time
+     return 'export const '+weights+',locomotion='+JSON.stringify(JSON.parse(walking))+
+       ',paceBytes='+JSON.stringify(pace.toString('base64'))+',timeSpec='+time
  },
  transform(code,id){
    const k=relative(join(root,'src'),id).split(sep).join('/')
@@ -88,6 +100,9 @@ const summary={files,pace:sha(pace),time:sha(time.replaceAll('\r\n','\n')),sourc
 for(const k of ['PLAN.md','receiver.mjs','session.mjs','preview.mjs','bundle.mjs','bundle.py',
   '../landing_session/PLAN.md','../landing_session/landing.mjs','../landing_session/config.mjs',
   '../landing_session/walk.mjs','../mobile_links/links.mjs','../mobile_links/support.mjs',
+  '../landing_session/locomotion.mjs','../landing_session/walk-lock.json','anchors.mjs',
+  '../landing_session/shortening.mjs','axis.mjs','AXIS.md',
+  '../link_evidence/view.mjs','../link_evidence/evidence.json','../link_evidence/verify.mjs',
   '../vertical_feed/live.mjs','../lift_causal/resources.json'])
  summary.sources[k]=sha(readFileSync(path(k),'utf8').replaceAll('\r\n','\n'))
 writeFileSync(path('bundle.json'),JSON.stringify(summary,null,2)+'\n')
@@ -125,7 +140,7 @@ if(process.argv[4]){
   assert(Object.values(counts).every(x=>Number.isSafeInteger(x)&&x>=0))
   const sources={}
   for(const k of ['renderer_entry.mjs','ClockReplay.java','native/MotionClock.java',
-      'WEB_PLAN.md','bundle.json','web_test.py','renderer.cjs','../landing_session/exercise.mjs'])
+      'WEB_PLAN.md','bundle.json','web_test.py','renderer.cjs','../landing_session/exercise.mjs','door_test.mjs'])
     sources[k]=sha(readFileSync(path(k),'utf8').replaceAll('\r\n','\n'))
   writeFileSync(path('renderer.json'),JSON.stringify({sources,counts,hostJVM:true,
     simulatedInterface:true,realDevice:false,fieldVerified:false},null,2)+'\n')

@@ -1,0 +1,467 @@
+{
+  "source": "NIST PerfLoc Four_Phones AS4 development",
+  "people": 1,
+  "walks": 1,
+  "field_verified": false,
+  "independent_test": false,
+  "archive_sha256": "782afd223d53e6e27002f24ac4c6f6c4bf442333b27632d642b1b35010f7c240",
+  "weights_sha256": "99ed91e242e73748b411be14fe5322c34571eef3f7c608a3793e5846467d48c0",
+  "source_sha256_lf": {
+    "ablate.py": "17132287421c4fb1758a1cf53a9ded8e6b5a5b01aec1106b67e9491fac37140d",
+    "ablate.mjs": "f77c249e32ae30d13a64d5939968530db8e1b51c03f83fdd404ca610870b2296"
+  },
+  "devices": {
+    "LG G4": {
+      "flights": 48,
+      "missing_ticks": 0,
+      "baseline_reproduced": true,
+      "reference": {
+        "median_m": 4.10902,
+        "sum_m": 197.66041
+      },
+      "length": {
+        "raw": {
+          "median_m": 8.18092,
+          "sum_m": 431.10985
+        },
+        "stop": {
+          "median_m": 8.18092,
+          "sum_m": 431.10985
+        },
+        "capped": {
+          "median_m": 8.18092,
+          "sum_m": 431.10985
+        },
+        "bounded": {
+          "median_m": 8.20354,
+          "sum_m": 439.41362
+        },
+        "full": {
+          "median_m": 7.95455,
+          "sum_m": 428.09558
+        },
+        "noFloor": {
+          "median_m": 7.91278,
+          "sum_m": 419.70518
+        },
+        "noStop": {
+          "median_m": 7.95455,
+          "sum_m": 428.09558
+        },
+        "noCap": {
+          "median_m": 7.95455,
+          "sum_m": 428.09558
+        }
+      },
+      "signed_error": {
+        "raw": {
+          "median_m": 4.02214,
+          "sum_m": 233.44944
+        },
+        "stop": {
+          "median_m": 4.02214,
+          "sum_m": 233.44944
+        },
+        "capped": {
+          "median_m": 4.02214,
+          "sum_m": 233.44944
+        },
+        "bounded": {
+          "median_m": 4.05906,
+          "sum_m": 241.75321
+        },
+        "full": {
+          "median_m": 3.81842,
+          "sum_m": 230.43517
+        },
+        "noFloor": {
+          "median_m": 3.79168,
+          "sum_m": 222.04477
+        },
+        "noStop": {
+          "median_m": 3.81842,
+          "sum_m": 230.43517
+        },
+        "noCap": {
+          "median_m": 3.81842,
+          "sum_m": 230.43517
+        }
+      },
+      "sequential_change": {
+        "stop": {
+          "median_m": 0.0,
+          "sum_m": 0.0
+        },
+        "upper": {
+          "median_m": 0.0,
+          "sum_m": 0.0
+        },
+        "lower": {
+          "median_m": 0.03067,
+          "sum_m": 8.30376
+        },
+        "smooth": {
+          "median_m": -0.28674,
+          "sum_m": -11.31804
+        }
+      },
+      "full_minus_disabled": {
+        "lower": {
+          "median_m": 0.03265,
+          "sum_m": 8.3904
+        },
+        "smooth": {
+          "median_m": -0.28674,
+          "sum_m": -11.31804
+        },
+        "stop": {
+          "median_m": 0.0,
+          "sum_m": 0.0
+        },
+        "upper": {
+          "median_m": 0.0,
+          "sum_m": 0.0
+        }
+      }
+    },
+    "Motorola Nexus 6": {
+      "flights": 48,
+      "missing_ticks": 0,
+      "baseline_reproduced": true,
+      "reference": {
+        "median_m": 4.10902,
+        "sum_m": 197.66041
+      },
+      "length": {
+        "raw": {
+          "median_m": 7.93391,
+          "sum_m": 392.4521
+        },
+        "stop": {
+          "median_m": 7.93391,
+          "sum_m": 387.20507
+        },
+        "capped": {
+          "median_m": 7.93391,
+          "sum_m": 387.20507
+        },
+        "bounded": {
+          "median_m": 8.11526,
+          "sum_m": 405.50018
+        },
+        "full": {
+          "median_m": 7.75422,
+          "sum_m": 392.83555
+        },
+        "noFloor": {
+          "median_m": 7.51637,
+          "sum_m": 373.71994
+        },
+        "noStop": {
+          "median_m": 7.75422,
+          "sum_m": 415.50229
+        },
+        "noCap": {
+          "median_m": 7.75422,
+          "sum_m": 392.83555
+        }
+      },
+      "signed_error": {
+        "raw": {
+          "median_m": 3.77622,
+          "sum_m": 194.7917
+        },
+        "stop": {
+          "median_m": 3.77622,
+          "sum_m": 189.54466
+        },
+        "capped": {
+          "median_m": 3.77622,
+          "sum_m": 189.54466
+        },
+        "bounded": {
+          "median_m": 3.9727,
+          "sum_m": 207.83977
+        },
+        "full": {
+          "median_m": 3.65301,
+          "sum_m": 195.17514
+        },
+        "noFloor": {
+          "median_m": 3.40046,
+          "sum_m": 176.05953
+        },
+        "noStop": {
+          "median_m": 3.65301,
+          "sum_m": 217.84188
+        },
+        "noCap": {
+          "median_m": 3.65301,
+          "sum_m": 195.17514
+        }
+      },
+      "sequential_change": {
+        "stop": {
+          "median_m": 0.0,
+          "sum_m": -5.24704
+        },
+        "upper": {
+          "median_m": 0.0,
+          "sum_m": 0.0
+        },
+        "lower": {
+          "median_m": 0.26917,
+          "sum_m": 18.29511
+        },
+        "smooth": {
+          "median_m": -0.32816,
+          "sum_m": -12.66462
+        }
+      },
+      "full_minus_disabled": {
+        "lower": {
+          "median_m": 0.29002,
+          "sum_m": 19.11562
+        },
+        "smooth": {
+          "median_m": -0.32816,
+          "sum_m": -12.66462
+        },
+        "stop": {
+          "median_m": 0.0,
+          "sum_m": -22.66674
+        },
+        "upper": {
+          "median_m": 0.0,
+          "sum_m": 0.0
+        }
+      }
+    },
+    "OnePlus 2": {
+      "flights": 48,
+      "missing_ticks": 0,
+      "baseline_reproduced": true,
+      "reference": {
+        "median_m": 4.10902,
+        "sum_m": 197.66041
+      },
+      "length": {
+        "raw": {
+          "median_m": 8.27913,
+          "sum_m": 438.37264
+        },
+        "stop": {
+          "median_m": 8.27913,
+          "sum_m": 438.37264
+        },
+        "capped": {
+          "median_m": 8.27913,
+          "sum_m": 438.37264
+        },
+        "bounded": {
+          "median_m": 8.27968,
+          "sum_m": 441.34347
+        },
+        "full": {
+          "median_m": 8.00795,
+          "sum_m": 430.52154
+        },
+        "noFloor": {
+          "median_m": 8.00397,
+          "sum_m": 427.53655
+        },
+        "noStop": {
+          "median_m": 8.00795,
+          "sum_m": 430.52154
+        },
+        "noCap": {
+          "median_m": 8.00795,
+          "sum_m": 430.52154
+        }
+      },
+      "signed_error": {
+        "raw": {
+          "median_m": 4.08499,
+          "sum_m": 240.71223
+        },
+        "stop": {
+          "median_m": 4.08499,
+          "sum_m": 240.71223
+        },
+        "capped": {
+          "median_m": 4.08499,
+          "sum_m": 240.71223
+        },
+        "bounded": {
+          "median_m": 4.0901,
+          "sum_m": 243.68306
+        },
+        "full": {
+          "median_m": 3.85923,
+          "sum_m": 232.86113
+        },
+        "noFloor": {
+          "median_m": 3.85421,
+          "sum_m": 229.87614
+        },
+        "noStop": {
+          "median_m": 3.85923,
+          "sum_m": 232.86113
+        },
+        "noCap": {
+          "median_m": 3.85923,
+          "sum_m": 232.86113
+        }
+      },
+      "sequential_change": {
+        "stop": {
+          "median_m": 0.0,
+          "sum_m": 0.0
+        },
+        "upper": {
+          "median_m": 0.0,
+          "sum_m": 0.0
+        },
+        "lower": {
+          "median_m": 0.00853,
+          "sum_m": 2.97083
+        },
+        "smooth": {
+          "median_m": -0.27279,
+          "sum_m": -10.82193
+        }
+      },
+      "full_minus_disabled": {
+        "lower": {
+          "median_m": 0.00854,
+          "sum_m": 2.98498
+        },
+        "smooth": {
+          "median_m": -0.27279,
+          "sum_m": -10.82193
+        },
+        "stop": {
+          "median_m": 0.0,
+          "sum_m": 0.0
+        },
+        "upper": {
+          "median_m": 0.0,
+          "sum_m": 0.0
+        }
+      }
+    },
+    "Samsung Galaxy S6": {
+      "flights": 48,
+      "missing_ticks": 0,
+      "baseline_reproduced": true,
+      "reference": {
+        "median_m": 4.10902,
+        "sum_m": 197.66041
+      },
+      "length": {
+        "raw": {
+          "median_m": 7.89981,
+          "sum_m": 395.36265
+        },
+        "stop": {
+          "median_m": 7.8578,
+          "sum_m": 388.44005
+        },
+        "capped": {
+          "median_m": 7.8578,
+          "sum_m": 388.44005
+        },
+        "bounded": {
+          "median_m": 8.15405,
+          "sum_m": 403.99907
+        },
+        "full": {
+          "median_m": 7.7254,
+          "sum_m": 390.13913
+        },
+        "noFloor": {
+          "median_m": 7.45801,
+          "sum_m": 373.46964
+        },
+        "noStop": {
+          "median_m": 7.75692,
+          "sum_m": 421.26126
+        },
+        "noCap": {
+          "median_m": 7.7254,
+          "sum_m": 390.13913
+        }
+      },
+      "signed_error": {
+        "raw": {
+          "median_m": 3.77339,
+          "sum_m": 197.70224
+        },
+        "stop": {
+          "median_m": 3.73578,
+          "sum_m": 190.77964
+        },
+        "capped": {
+          "median_m": 3.73578,
+          "sum_m": 190.77964
+        },
+        "bounded": {
+          "median_m": 3.94537,
+          "sum_m": 206.33867
+        },
+        "full": {
+          "median_m": 3.56022,
+          "sum_m": 192.47872
+        },
+        "noFloor": {
+          "median_m": 3.33305,
+          "sum_m": 175.80923
+        },
+        "noStop": {
+          "median_m": 3.61257,
+          "sum_m": 223.60086
+        },
+        "noCap": {
+          "median_m": 3.56022,
+          "sum_m": 192.47872
+        }
+      },
+      "sequential_change": {
+        "stop": {
+          "median_m": 0.0,
+          "sum_m": -6.9226
+        },
+        "upper": {
+          "median_m": 0.0,
+          "sum_m": 0.0
+        },
+        "lower": {
+          "median_m": 0.23796,
+          "sum_m": 15.55902
+        },
+        "smooth": {
+          "median_m": -0.35168,
+          "sum_m": -13.85995
+        }
+      },
+      "full_minus_disabled": {
+        "lower": {
+          "median_m": 0.27546,
+          "sum_m": 16.66948
+        },
+        "smooth": {
+          "median_m": -0.35168,
+          "sum_m": -13.85995
+        },
+        "stop": {
+          "median_m": 0.0,
+          "sum_m": -31.12214
+        },
+        "upper": {
+          "median_m": 0.0,
+          "sum_m": 0.0
+        }
+      }
+    }
+  }
+}

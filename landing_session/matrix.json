@@ -1,0 +1,996 @@
+{
+  "sources": {
+    "matrix.mjs": "51b1560181d3ce1a72640a3cddbdfbe47b25a1659d7e7450b35fdbd47404f968",
+    "CONFLICT.md": "032b3fba83e25cb629ecf6ed1a391de411f08cc8b152a7953d0d4ebb2dd0b421",
+    "CONFLICT_NEAR.md": "b4f2ce4ed0ee4b0909d53e4515aa87907252ef8875424e53ea1ba1294e90608e",
+    "STRIDE.md": "1e697dd86cd9614c03d2a41b9830ae6298a8ecb1602c322667b2fc987ace54e0",
+    "shortening.mjs": "1981b6d9244dd37a096cb5e3665dbccf4a0edff9a643d9e5f23ef0ec71b4be60",
+    "landing.mjs": "c49d63c382625c48b2082fe6c83e6db65cd77de5a1182965b01e824dbf7b252c",
+    "walk.mjs": "0642742869e62aa304b28dc11eb8762e9d5be5d5c0b8bc8b035a0388354c5870",
+    "locomotion.mjs": "2a5a2dd6798076152bd827d2248fb4c1dcad937812869b2a34c4609b0c40f85d",
+    "../app_stream/axis.mjs": "acd1b7b201d18d7d519ad2ad310ac0455b33fba4a9a88a69052adcc8c3add5d7",
+    "../app_stream/AXIS.md": "72e8284124e8957cf9a333c8a776228589434adf3d50c75c26932d7580b64c83",
+    "walk-lock.json": "86f1341973e1d7b188722dda81a2180e35719ce4e214eb8cc2884bc1085e1bea",
+    "walk-port.json": "134a4e2d78c2a0d43b3c437e5d4d7c6f3bf48c76d0fafabbe4544ca8c2b735ee",
+    "config.mjs": "2479aaeb13bdb087bd526587fc4563dd082692005c40ca59ece72dd8af310a09",
+    "../mobile_links/links.mjs": "91a8ccc824c1cc2176a454888f44dee3bfc93749e7ed4facc145501fc38c20bc",
+    "../mobile_links/load.mjs": "ddf5076540f33306f0a3f8ec9ea6ad5ae04574cbc7367abaddbb5bbbb4192f8e",
+    "../mobile_links/support.mjs": "0dee7a08bdea33f5077090e01f84c3cb27fa5a0c9e4fc6ad64bd0e8ebc2946be",
+    "../mobile_links/report.json": "84487fc0ef06bb4310ff9d1eab7c38376b803dbabdc2d427c9f5880be1a94f6c",
+    "../app_stream/receiver.mjs": "4845d63b9036198b23454f99052331ffc2e95e9826aafa62ad41846ba406625d",
+    "../vertical_feed/live.mjs": "9fbc5b3d4fd7b5bf078d1ca7d58773e573131432f5b6cc92f51ace85a566dc9a",
+    "../lift_causal/resources.json": "45b8d45fd2b78bb1580dcb68af732eb6c0e8a701971b7ccc57916c234131f7ff",
+    "../station_system/tracking.mjs": "08213bda9c361ef1e7befc3317579be1ce4277281cab6b49d18b9749f4c7f1b6",
+    "../imu_bridge/live.mjs": "18844ba1abf23d8f2c01e9be865e4de4918487809f4ebfa1c611aa196016d1e3",
+    "../imu_bridge/input.mjs": "aa3145bab279ca7e433aab871455d1fa353c2c7ab7a43f7c81fa7d8eb52ffb7d",
+    "../phone_motion/live.mjs": "52b71524aadf933bf3c708cd84f684c995f8763086ecf27adc3a21df6333ef83",
+    "../phone_ticks/live.mjs": "dc280614b84994ab60b62ef12980041090df8ca49ec872a53d8495880805e5f7",
+    "../temporal_vote/time.json": "fd1527c6191632cd0f0c1574f938e020ed0d26f9ae573e35072a3866572db66c",
+    "../stride_bridge/live.mjs": "7ba0f6ae4f4457f3ecb1ed544ddfccdb9a3711feaa86b6a6d8c9d0eecd77d522"
+  },
+  "appMaps": true,
+  "synthetic": true,
+  "fieldVerified": false,
+  "realDevice": false,
+  "policies": [
+    "baseline",
+    "distant",
+    "bothEnds",
+    "mute",
+    "stride"
+  ],
+  "profiles": [
+    "nominal",
+    "slow",
+    "flat",
+    "opposite",
+    "standing",
+    "inclined",
+    "half",
+    "fold",
+    "earlyPlateau"
+  ],
+  "stations": {
+    "ddp": {
+      "nominal": {
+        "baseline": {
+          "trials": 46,
+          "pending": 17,
+          "lostVsBothEnds": 15,
+          "withAlerts": 17,
+          "unknown": 14,
+          "hit": 13,
+          "three": 13,
+          "alarms": 13,
+          "stayed": 1,
+          "unsupported": 1
+        },
+        "distant": {
+          "trials": 46,
+          "pending": 3,
+          "lostVsBothEnds": 1,
+          "withAlerts": 17,
+          "hit": 27,
+          "three": 27,
+          "alarms": 27,
+          "recovered": 14,
+          "addedHits": 14,
+          "unknown": 14,
+          "stayed": 1,
+          "unsupported": 1
+        },
+        "bothEnds": {
+          "trials": 46,
+          "hit": 28,
+          "three": 28,
+          "alarms": 28,
+          "recovered": 15,
+          "addedHits": 15,
+          "withAlerts": 17,
+          "unknown": 14,
+          "pending": 2,
+          "stayed": 1,
+          "unsupported": 1
+        },
+        "mute": {
+          "trials": 46,
+          "hit": 30,
+          "three": 30,
+          "alarms": 30,
+          "addedHits": 17,
+          "unknown": 14,
+          "addedVsBothEnds": 2,
+          "stayed": 1,
+          "unsupported": 1
+        },
+        "stride": {
+          "trials": 46,
+          "hit": 42,
+          "three": 42,
+          "alarms": 42,
+          "recovered": 15,
+          "addedHits": 29,
+          "withAlerts": 17,
+          "shortened": 14,
+          "addedVsBothEnds": 14,
+          "pending": 2,
+          "stayed": 1,
+          "unsupported": 1
+        }
+      },
+      "slow": {
+        "baseline": {
+          "trials": 46,
+          "unknown": 43,
+          "withAlerts": 8,
+          "pending": 2,
+          "stayed": 1
+        },
+        "distant": {
+          "trials": 46,
+          "unknown": 43,
+          "withAlerts": 8,
+          "pending": 2,
+          "stayed": 1
+        },
+        "bothEnds": {
+          "trials": 46,
+          "unknown": 43,
+          "withAlerts": 8,
+          "pending": 2,
+          "stayed": 1
+        },
+        "mute": {
+          "trials": 46,
+          "unknown": 43,
+          "hit": 2,
+          "three": 2,
+          "alarms": 2,
+          "addedVsBothEnds": 2,
+          "addedHits": 2,
+          "stayed": 1
+        },
+        "stride": {
+          "trials": 46,
+          "hit": 42,
+          "three": 42,
+          "alarms": 42,
+          "recovered": 6,
+          "shortened": 42,
+          "addedVsBothEnds": 42,
+          "addedHits": 42,
+          "withAlerts": 8,
+          "pending": 2,
+          "stayed": 1,
+          "unsupported": 1
+        }
+      },
+      "flat": {
+        "bothEnds": {
+          "trials": 46,
+          "held": 46
+        },
+        "stride": {
+          "trials": 46,
+          "held": 46
+        }
+      },
+      "opposite": {
+        "bothEnds": {
+          "trials": 46,
+          "held": 46,
+          "withAlerts": 17
+        },
+        "stride": {
+          "trials": 46,
+          "held": 46,
+          "withAlerts": 17
+        }
+      },
+      "standing": {
+        "bothEnds": {
+          "trials": 46,
+          "held": 46,
+          "withAlerts": 2
+        },
+        "stride": {
+          "trials": 46,
+          "held": 46,
+          "withAlerts": 2
+        }
+      },
+      "inclined": {
+        "bothEnds": {
+          "trials": 46,
+          "unknown": 43,
+          "withAlerts": 10,
+          "pending": 2,
+          "stayed": 1
+        },
+        "stride": {
+          "trials": 46,
+          "hit": 25,
+          "three": 25,
+          "alarms": 25,
+          "recovered": 8,
+          "shortened": 25,
+          "addedVsBothEnds": 25,
+          "addedHits": 25,
+          "withAlerts": 10,
+          "unknown": 16,
+          "pending": 4,
+          "stayed": 1
+        }
+      },
+      "half": {
+        "bothEnds": {
+          "trials": 46,
+          "held": 46,
+          "withAlerts": 8
+        },
+        "stride": {
+          "trials": 46,
+          "held": 46,
+          "withAlerts": 8
+        }
+      },
+      "fold": {
+        "bothEnds": {
+          "trials": 46,
+          "held": 46,
+          "withAlerts": 10
+        },
+        "stride": {
+          "trials": 46,
+          "held": 46,
+          "withAlerts": 10
+        }
+      },
+      "earlyPlateau": {
+        "bothEnds": {
+          "trials": 46,
+          "held": 46,
+          "withAlerts": 44
+        },
+        "stride": {
+          "trials": 46,
+          "held": 46,
+          "withAlerts": 44
+        }
+      }
+    },
+    "wangsimni": {
+      "nominal": {
+        "baseline": {
+          "trials": 48,
+          "hit": 10,
+          "three": 10,
+          "alarms": 10,
+          "pending": 18,
+          "lostVsBothEnds": 16,
+          "withAlerts": 20,
+          "unknown": 20
+        },
+        "distant": {
+          "trials": 48,
+          "hit": 26,
+          "three": 26,
+          "alarms": 26,
+          "recovered": 16,
+          "addedHits": 16,
+          "withAlerts": 20,
+          "unknown": 20,
+          "pending": 2
+        },
+        "bothEnds": {
+          "trials": 48,
+          "hit": 26,
+          "three": 26,
+          "alarms": 26,
+          "recovered": 16,
+          "addedHits": 16,
+          "withAlerts": 20,
+          "unknown": 20,
+          "pending": 2
+        },
+        "mute": {
+          "trials": 48,
+          "hit": 26,
+          "three": 26,
+          "alarms": 26,
+          "addedHits": 16,
+          "unknown": 20,
+          "pending": 2
+        },
+        "stride": {
+          "trials": 48,
+          "hit": 46,
+          "three": 46,
+          "alarms": 46,
+          "recovered": 20,
+          "addedHits": 36,
+          "withAlerts": 20,
+          "shortened": 20,
+          "addedVsBothEnds": 20,
+          "pending": 2
+        }
+      },
+      "slow": {
+        "baseline": {
+          "trials": 48,
+          "unknown": 46,
+          "withAlerts": 5,
+          "pending": 2
+        },
+        "distant": {
+          "trials": 48,
+          "unknown": 46,
+          "withAlerts": 5,
+          "pending": 2
+        },
+        "bothEnds": {
+          "trials": 48,
+          "unknown": 46,
+          "withAlerts": 5,
+          "pending": 2
+        },
+        "mute": {
+          "trials": 48,
+          "unknown": 46,
+          "pending": 2
+        },
+        "stride": {
+          "trials": 48,
+          "hit": 46,
+          "three": 46,
+          "alarms": 46,
+          "shortened": 46,
+          "addedVsBothEnds": 46,
+          "addedHits": 46,
+          "recovered": 3,
+          "withAlerts": 5,
+          "pending": 2
+        }
+      },
+      "flat": {
+        "bothEnds": {
+          "trials": 48,
+          "held": 48
+        },
+        "stride": {
+          "trials": 48,
+          "held": 48
+        }
+      },
+      "opposite": {
+        "bothEnds": {
+          "trials": 48,
+          "held": 48,
+          "withAlerts": 20
+        },
+        "stride": {
+          "trials": 48,
+          "held": 48,
+          "withAlerts": 20
+        }
+      },
+      "standing": {
+        "bothEnds": {
+          "trials": 48,
+          "held": 48,
+          "withAlerts": 2
+        },
+        "stride": {
+          "trials": 48,
+          "held": 48,
+          "withAlerts": 2
+        }
+      },
+      "inclined": {
+        "bothEnds": {
+          "trials": 48,
+          "unknown": 46,
+          "withAlerts": 9,
+          "pending": 2
+        },
+        "stride": {
+          "trials": 48,
+          "pending": 8,
+          "hit": 28,
+          "three": 28,
+          "alarms": 28,
+          "recovered": 7,
+          "shortened": 28,
+          "addedVsBothEnds": 28,
+          "addedHits": 28,
+          "withAlerts": 9,
+          "unknown": 12
+        }
+      },
+      "half": {
+        "bothEnds": {
+          "trials": 48,
+          "held": 48,
+          "withAlerts": 13
+        },
+        "stride": {
+          "trials": 48,
+          "held": 48,
+          "withAlerts": 13
+        }
+      },
+      "fold": {
+        "bothEnds": {
+          "trials": 48,
+          "held": 48,
+          "withAlerts": 17
+        },
+        "stride": {
+          "trials": 48,
+          "held": 48,
+          "withAlerts": 17
+        }
+      },
+      "earlyPlateau": {
+        "bothEnds": {
+          "trials": 48,
+          "held": 48,
+          "withAlerts": 45
+        },
+        "stride": {
+          "trials": 48,
+          "held": 48,
+          "withAlerts": 45
+        }
+      }
+    },
+    "gangnam": {
+      "nominal": {
+        "baseline": {
+          "trials": 22,
+          "unsupported": 6,
+          "pending": 13,
+          "withAlerts": 8,
+          "stayed": 1,
+          "unknown": 2
+        },
+        "distant": {
+          "trials": 22,
+          "unsupported": 12,
+          "pending": 7,
+          "withAlerts": 8,
+          "stayed": 1,
+          "unknown": 2
+        },
+        "bothEnds": {
+          "trials": 22,
+          "unsupported": 12,
+          "pending": 7,
+          "withAlerts": 8,
+          "stayed": 1,
+          "unknown": 2
+        },
+        "mute": {
+          "trials": 22,
+          "unsupported": 14,
+          "pending": 5,
+          "stayed": 1,
+          "unknown": 2
+        },
+        "stride": {
+          "trials": 22,
+          "unsupported": 12,
+          "pending": 7,
+          "withAlerts": 8,
+          "stayed": 1,
+          "unknown": 2
+        }
+      },
+      "slow": {
+        "baseline": {
+          "trials": 22,
+          "unknown": 21,
+          "withAlerts": 2,
+          "blocked": 1
+        },
+        "distant": {
+          "trials": 22,
+          "unknown": 21,
+          "withAlerts": 2,
+          "blocked": 1
+        },
+        "bothEnds": {
+          "trials": 22,
+          "unknown": 21,
+          "withAlerts": 2,
+          "blocked": 1
+        },
+        "mute": {
+          "trials": 22,
+          "unknown": 21,
+          "blocked": 1
+        },
+        "stride": {
+          "trials": 22,
+          "unknown": 21,
+          "withAlerts": 2,
+          "blocked": 1
+        }
+      },
+      "flat": {
+        "bothEnds": {
+          "trials": 22,
+          "held": 22
+        },
+        "stride": {
+          "trials": 22,
+          "held": 22
+        }
+      },
+      "opposite": {
+        "bothEnds": {
+          "trials": 22,
+          "held": 22,
+          "withAlerts": 8
+        },
+        "stride": {
+          "trials": 22,
+          "held": 22,
+          "withAlerts": 8
+        }
+      },
+      "standing": {
+        "bothEnds": {
+          "trials": 22,
+          "held": 22
+        },
+        "stride": {
+          "trials": 22,
+          "held": 22
+        }
+      },
+      "inclined": {
+        "bothEnds": {
+          "trials": 22,
+          "unknown": 21,
+          "withAlerts": 7,
+          "blocked": 1
+        },
+        "stride": {
+          "trials": 22,
+          "unknown": 21,
+          "withAlerts": 7,
+          "blocked": 1
+        }
+      },
+      "half": {
+        "bothEnds": {
+          "trials": 22,
+          "held": 22,
+          "withAlerts": 8
+        },
+        "stride": {
+          "trials": 22,
+          "held": 22,
+          "withAlerts": 8
+        }
+      },
+      "fold": {
+        "bothEnds": {
+          "trials": 22,
+          "held": 22,
+          "withAlerts": 5
+        },
+        "stride": {
+          "trials": 22,
+          "held": 22,
+          "withAlerts": 5
+        }
+      },
+      "earlyPlateau": {
+        "bothEnds": {
+          "trials": 22,
+          "held": 22,
+          "withAlerts": 22
+        },
+        "stride": {
+          "trials": 22,
+          "held": 22,
+          "withAlerts": 22
+        }
+      }
+    }
+  },
+  "total": {
+    "nominal": {
+      "baseline": {
+        "trials": 116,
+        "pending": 48,
+        "lostVsBothEnds": 31,
+        "withAlerts": 45,
+        "unknown": 36,
+        "hit": 23,
+        "three": 23,
+        "alarms": 23,
+        "stayed": 2,
+        "unsupported": 7
+      },
+      "distant": {
+        "trials": 116,
+        "pending": 12,
+        "lostVsBothEnds": 1,
+        "withAlerts": 45,
+        "hit": 53,
+        "three": 53,
+        "alarms": 53,
+        "recovered": 30,
+        "addedHits": 30,
+        "unknown": 36,
+        "stayed": 2,
+        "unsupported": 13
+      },
+      "bothEnds": {
+        "trials": 116,
+        "hit": 54,
+        "three": 54,
+        "alarms": 54,
+        "recovered": 31,
+        "addedHits": 31,
+        "withAlerts": 45,
+        "unknown": 36,
+        "pending": 11,
+        "stayed": 2,
+        "unsupported": 13
+      },
+      "mute": {
+        "trials": 116,
+        "hit": 56,
+        "three": 56,
+        "alarms": 56,
+        "addedHits": 33,
+        "unknown": 36,
+        "addedVsBothEnds": 2,
+        "stayed": 2,
+        "unsupported": 15,
+        "pending": 7
+      },
+      "stride": {
+        "trials": 116,
+        "hit": 88,
+        "three": 88,
+        "alarms": 88,
+        "recovered": 35,
+        "addedHits": 65,
+        "withAlerts": 45,
+        "shortened": 34,
+        "addedVsBothEnds": 34,
+        "pending": 11,
+        "stayed": 2,
+        "unsupported": 13,
+        "unknown": 2
+      }
+    },
+    "slow": {
+      "baseline": {
+        "trials": 116,
+        "unknown": 110,
+        "withAlerts": 15,
+        "pending": 4,
+        "stayed": 1,
+        "blocked": 1
+      },
+      "distant": {
+        "trials": 116,
+        "unknown": 110,
+        "withAlerts": 15,
+        "pending": 4,
+        "stayed": 1,
+        "blocked": 1
+      },
+      "bothEnds": {
+        "trials": 116,
+        "unknown": 110,
+        "withAlerts": 15,
+        "pending": 4,
+        "stayed": 1,
+        "blocked": 1
+      },
+      "mute": {
+        "trials": 116,
+        "unknown": 110,
+        "hit": 2,
+        "three": 2,
+        "alarms": 2,
+        "addedVsBothEnds": 2,
+        "addedHits": 2,
+        "stayed": 1,
+        "pending": 2,
+        "blocked": 1
+      },
+      "stride": {
+        "trials": 116,
+        "hit": 88,
+        "three": 88,
+        "alarms": 88,
+        "recovered": 9,
+        "shortened": 88,
+        "addedVsBothEnds": 88,
+        "addedHits": 88,
+        "withAlerts": 15,
+        "pending": 4,
+        "stayed": 1,
+        "unsupported": 1,
+        "unknown": 21,
+        "blocked": 1
+      }
+    },
+    "flat": {
+      "bothEnds": {
+        "trials": 116,
+        "held": 116
+      },
+      "stride": {
+        "trials": 116,
+        "held": 116
+      }
+    },
+    "opposite": {
+      "bothEnds": {
+        "trials": 116,
+        "held": 116,
+        "withAlerts": 45
+      },
+      "stride": {
+        "trials": 116,
+        "held": 116,
+        "withAlerts": 45
+      }
+    },
+    "standing": {
+      "bothEnds": {
+        "trials": 116,
+        "held": 116,
+        "withAlerts": 4
+      },
+      "stride": {
+        "trials": 116,
+        "held": 116,
+        "withAlerts": 4
+      }
+    },
+    "inclined": {
+      "bothEnds": {
+        "trials": 116,
+        "unknown": 110,
+        "withAlerts": 26,
+        "pending": 4,
+        "stayed": 1,
+        "blocked": 1
+      },
+      "stride": {
+        "trials": 116,
+        "hit": 53,
+        "three": 53,
+        "alarms": 53,
+        "recovered": 15,
+        "shortened": 53,
+        "addedVsBothEnds": 53,
+        "addedHits": 53,
+        "withAlerts": 26,
+        "unknown": 49,
+        "pending": 12,
+        "stayed": 1,
+        "blocked": 1
+      }
+    },
+    "half": {
+      "bothEnds": {
+        "trials": 116,
+        "held": 116,
+        "withAlerts": 29
+      },
+      "stride": {
+        "trials": 116,
+        "held": 116,
+        "withAlerts": 29
+      }
+    },
+    "fold": {
+      "bothEnds": {
+        "trials": 116,
+        "held": 116,
+        "withAlerts": 32
+      },
+      "stride": {
+        "trials": 116,
+        "held": 116,
+        "withAlerts": 32
+      }
+    },
+    "earlyPlateau": {
+      "bothEnds": {
+        "trials": 116,
+        "held": 116,
+        "withAlerts": 111
+      },
+      "stride": {
+        "trials": 116,
+        "held": 116,
+        "withAlerts": 111
+      }
+    }
+  },
+  "first": {
+    "ddp": {
+      "baseline": {
+        "status": "pending",
+        "expectedMm": 10090,
+        "travelMm": 11022,
+        "heightMm": -7500,
+        "alerts": 17,
+        "walkingTicks": 14,
+        "overlapTicks": 14,
+        "maxCoveredMm": 0,
+        "firstCommit": null
+      },
+      "distant": {
+        "status": "pending",
+        "expectedMm": 10090,
+        "travelMm": 11022,
+        "heightMm": -7500,
+        "alerts": 17,
+        "walkingTicks": 14,
+        "overlapTicks": 14,
+        "maxCoveredMm": 6520,
+        "firstCommit": null
+      },
+      "bothEnds": {
+        "status": "hit",
+        "expectedMm": 10090,
+        "travelMm": 11022,
+        "heightMm": -7500,
+        "alerts": 17,
+        "walkingTicks": 14,
+        "overlapTicks": 5,
+        "maxCoveredMm": 6520,
+        "firstCommit": 15500
+      },
+      "mute": {
+        "status": "hit",
+        "expectedMm": 10090,
+        "travelMm": 11022,
+        "heightMm": -7500,
+        "alerts": 0,
+        "walkingTicks": 14,
+        "overlapTicks": 0,
+        "maxCoveredMm": 0,
+        "firstCommit": 15500
+      },
+      "stride": {
+        "status": "hit",
+        "expectedMm": 10090,
+        "travelMm": 11022,
+        "heightMm": -7500,
+        "alerts": 17,
+        "walkingTicks": 14,
+        "overlapTicks": 5,
+        "maxCoveredMm": 6520,
+        "firstCommit": 15500
+      }
+    },
+    "wangsimni": {
+      "baseline": {
+        "status": "hit",
+        "expectedMm": 19611,
+        "travelMm": 20692,
+        "heightMm": -7870,
+        "alerts": 0,
+        "walkingTicks": 31,
+        "overlapTicks": 0,
+        "maxCoveredMm": 0,
+        "firstCommit": 23000
+      },
+      "distant": {
+        "status": "hit",
+        "expectedMm": 19611,
+        "travelMm": 20692,
+        "heightMm": -7870,
+        "alerts": 0,
+        "walkingTicks": 31,
+        "overlapTicks": 0,
+        "maxCoveredMm": 16041,
+        "firstCommit": 23000
+      },
+      "bothEnds": {
+        "status": "hit",
+        "expectedMm": 19611,
+        "travelMm": 20692,
+        "heightMm": -7870,
+        "alerts": 0,
+        "walkingTicks": 31,
+        "overlapTicks": 0,
+        "maxCoveredMm": 16041,
+        "firstCommit": 23000
+      },
+      "mute": {
+        "status": "hit",
+        "expectedMm": 19611,
+        "travelMm": 20692,
+        "heightMm": -7870,
+        "alerts": 0,
+        "walkingTicks": 31,
+        "overlapTicks": 0,
+        "maxCoveredMm": 0,
+        "firstCommit": 23000
+      },
+      "stride": {
+        "status": "hit",
+        "expectedMm": 19611,
+        "travelMm": 20692,
+        "heightMm": -7870,
+        "alerts": 0,
+        "walkingTicks": 31,
+        "overlapTicks": 0,
+        "maxCoveredMm": 16041,
+        "firstCommit": 23000
+      }
+    },
+    "gangnam": {
+      "baseline": {
+        "status": "unsupported",
+        "expectedMm": 7071,
+        "travelMm": 7404,
+        "heightMm": 2825,
+        "alerts": 0,
+        "walkingTicks": 9,
+        "overlapTicks": 0,
+        "maxCoveredMm": 0,
+        "firstCommit": null
+      },
+      "distant": {
+        "status": "unsupported",
+        "expectedMm": 7071,
+        "travelMm": 7404,
+        "heightMm": 2825,
+        "alerts": 0,
+        "walkingTicks": 9,
+        "overlapTicks": 0,
+        "maxCoveredMm": 3501,
+        "firstCommit": null
+      },
+      "bothEnds": {
+        "status": "unsupported",
+        "expectedMm": 7071,
+        "travelMm": 7404,
+        "heightMm": 2825,
+        "alerts": 0,
+        "walkingTicks": 9,
+        "overlapTicks": 0,
+        "maxCoveredMm": 3501,
+        "firstCommit": null
+      },
+      "mute": {
+        "status": "unsupported",
+        "expectedMm": 7071,
+        "travelMm": 7404,
+        "heightMm": 2825,
+        "alerts": 0,
+        "walkingTicks": 9,
+        "overlapTicks": 0,
+        "maxCoveredMm": 0,
+        "firstCommit": null
+      },
+      "stride": {
+        "status": "unsupported",
+        "expectedMm": 7071,
+        "travelMm": 7404,
+        "heightMm": 2825,
+        "alerts": 0,
+        "walkingTicks": 9,
+        "overlapTicks": 0,
+        "maxCoveredMm": 3501,
+        "firstCommit": null
+      }
+    }
+  }
+}

@@ -1,6 +1,7 @@
 // Separate test entry point. The normal app build has no fixture or fake services.
 import {openGps} from '/src/services/gpsSession'
 import {exercise,sensorExercise} from '../landing_session/exercise.mjs'
+import {elevatorScreens} from './door_test.mjs'
 import {parsePositionLabMap} from '/src/domain/positionLab'
 import {stationToGeo} from '/src/domain/stationGeo'
 import {loadModelNavigator} from '/src/services/modelNavigation'
@@ -27,6 +28,7 @@ async function units(){
  const original=parseIsometricCatalog(JSON.parse(new TextDecoder().decode(b)))
  const map=mergeStationInteractionMap(base,original,await get('models/gangnam-facility-access.json'),sum)
  const catalog=mergeStationDisplaySurfaces(original,await get('models/gangnam-display-surfaces.json'),sum)
+ await prepareDoors(map,catalog,zoneAt)
  const blocks=Object.entries(catalog.floors).flatMap(([floor,d])=>d.objects.filter(x=>['gate','fareFence'].includes(x.type)).map(x=>({...x,floor})))
  const passages=stationWalkingPassages(catalog.gatePassages)
  const researchMovement={current:()=>withStationFloorClearance(withStationSidewalks(navigator.createSurfaceMovement(passages,blocks)),catalog,map.connectors)}
@@ -52,6 +54,8 @@ async function check(){
  const records=await get('records.json')
  progress='maps'
  const places=await units()
+ ensure(places.filter(p=>p.compare.key==='gangnam').every(p=>
+   p.compare.links.filter(l=>l.observationOnly&&!l.routeEligible).length===4),'Unbound door metadata')
  const report={stations:3,origins:places.length,subscriptions:0,starts:0,stops:0,gps:0,
    frames:0,missing:0,missingOutside:0,restored:0,failedOpen:0,earlyEnd:0,comparisons:0,staleIgnored:0}
  let token=0
@@ -107,6 +111,8 @@ async function check(){
  progress='raw sensor screen'
  const save={...report}
  const screens=await sensorExercise(places,openGps,emit,ui,()=>token)
- console.log('AUDIT_DONE '+JSON.stringify({...save,...transfers,...screens}))
+ progress='door probes'
+ const doors=await elevatorScreens(places,openGps,emit,ui,()=>token)
+ console.log('AUDIT_DONE '+JSON.stringify({...save,...transfers,...screens,...doors}))
 }
 check().catch(e=>console.log('AUDIT_ERROR '+progress+' '+String(e.message).slice(0,135)))

@@ -1,6 +1,6 @@
 # 휴대전화의 움직임이 앱 지도에 반영되는 과정
 
-[시스템 전체 기준](../ARCHITECTURE.md) · [입력 시험 계획](PLAN.md) · [안드로이드 센서](native/) · [표시 시험 계획](WEB_PLAN.md) · [PC 집계](report.json) · [화면 집계](renderer.json)
+[실행 중인 알고리즘](../TRACKING.md) · [시스템 설계](../ARCHITECTURE.md) · [입력 시험 계획](PLAN.md) · [안드로이드 센서](native/) · [표시 시험 계획](WEB_PLAN.md) · [PC 집계](report.json) · [화면 집계](renderer.json)
 
 ## 지금 어디까지 연결됐나
 
@@ -12,7 +12,7 @@
 | 센서 수신 | [Android](native/MotionBridge.java)가 보행별 동의 후 같은 시계의 측정·수신 시각을 보낸다. [수신기](receiver.mjs)는 전송 묶음을 개별 관측으로 나누고 과거로 돌아가 표시를 고치지 않는다. | WebView의 실제 수신 지연과 단말기별 센서 지원 여부를 측정해야 한다. |
 | 거리와 방향 | [관성 입력](../imu_bridge/input.mjs)에서 가속도와 자이로의 크기, 보행 주기 등 24개 특징을 추출한다. [학습한 속도 모델](../stride_bridge/live.mjs)이 0.25초마다 속도를 추정한다. 회전벡터로 중력 방향을 얻고 그 방향에 투영된 회전 속도를 누적한다. | 손을 돌릴 때 몸의 진행 방향까지 바뀌었다고 오인할 수 있다. |
 | 지도 위치 | 속도와 각도로 지도의 X·Z 변위를 계산하고 두 번의 결과를 합쳐 0.5초마다 이동한다. 이전 위치에서 통과할 수 있는 보행면과 개찰 상태를 적용한다. | 진행 중 센서가 빠지면 미확정으로 처리한다. 다시 수신해도 누락 동안 걸은 거리는 자동으로 회복되지 않는다. |
-| 층 | PC 1호선은 [기압 보조](../height_guard/)를 쓴다. 초기 Android 세 역 수신 비교는 출발층 고정이다. 별도 웹 비교 화면에 [층간 연결과 도착 판정](../landing_session/)을 추가했다. | 현재 모의 원시 센서에서 세 역 첫 계단 중 왕십리만 도착을 확인했다. 기압 공백, 미확인 방향과 중간 정차는 층 판정의 한계다. |
+| 층 | PC 1호선은 [기압 보조](../height_guard/)를 쓴다. 초기 Android 세 역 수신 비교는 출발층 고정이다. 별도 웹 비교 화면에 [층간 연결과 도착 판정](../landing_session/)을 추가했다. | 모의 원시 센서에서 세 역의 첫 계단 중 왕십리와 동대문역사문화공원에 도착했다. 강남은 근거 부족으로 보류했다. 기압 공백, 미확인 방향과 중간 정차는 층 판정의 한계다. |
 | 비교 | 같은 시점에 이미 수신한 유효한 원 GPS만 별도 비교기에 보낸다. 오래되거나 원격 시험으로 변환한 좌표는 비교에서 제외한다. | GPS는 측량 정답이 아니다. 센서 모델에 무선·자기장과 GPS를 결합해 보정하는 작업도 남았다. |
 
 [통로 보정 실험](../repeat_guard/)은 같은 단일층 보행을 입력해 후보 선택을 개선하는 연구다. 이 앱 시험 경로에 해당 후보 선택기를 탑재하지 않았다. 서로 다른 모듈의 적중률을 더하거나 곱해 최종 앱의 성능으로 보고하지 않는다.
@@ -41,11 +41,13 @@
 - [호스트 JVM](ClockReplay.java)에서 Android 단위와 자료형으로 바꾼 측정값을 실제 MotionClock에 통과시켰다. [숨김 Electron 화면](renderer.cjs)이 네이티브 호출을 모사한다. 물리 센서, 실기기 WebView 및 Android 권한창은 검증하지 않았다. 첫 화면 실행에서 결과 수신 코드가 오래된 이벤트 형식을 참조해 시간 제한에 걸렸다. 이벤트 처리와 진단 종료를 수정한 뒤 다시 실행했다.
 - 강남·동대문역사문화공원·왕십리의 출발점 40곳을 두 조건으로 재생했다. 구독·시작·종료 80회, 표시 1,280회, 의도한 단절 표시 160회, 추가 누락 0회, 단절 이후 다시 판정한 출발점 40곳이다. 158회에 GPS 차이를 표시했다. 각 모의 GPS는 출발점에만 주었으며 비교가 표시된 횟수를 적중으로 세지 않았다.
 
+[보행과 높이를 함께 보는 연구 화면](../landing_session/)의 모의 계단 세 건은 초판 1건에서 2건으로 늘었다. [자료를 대조한 강남역 승강기](../link_evidence/)는 1·10번 출구의 지상과 지하 1층을 오가며 [수직 가속·감속 처리](AXIS.md)를 검사했다. 출발과 제동을 갖는 모의 입력 4건 모두 기압이 안정된 뒤 도착했다. 같은 가속도에 높이가 변하지 않는 4건은 전부 보류했다. [실제 승강기 기록](../pressure_onset/lift_motion/)은 부호 쌍의 관측 빈도가 낮아 이 성공을 그대로 적용할 수 없다.
+
 초기 방향은 연구용 좌표를 아는 경우에만 입력한다. 이 시험을 위해 사용자가 직접 현장에 갈 필요는 없다. 역별 현장 지표는 동기화된 실측이 필요하다. 아직 105개 역 중 이 조건을 통과했다고 입증한 역은 없다.
 
 ## 재현
 
-기존 앱 소스·지도와 [속도 모델](../pace_transfer/)과 [승강기 가중치](../vertical_feed/DEVICE.md), Windows JDK와 SDK가 필요하다. 원시 보행은 로컬 메모리에서 처리한다. 웹 빌드와 화면 시험은 설치 APK를 출력하지 않는다. 분석용 진입점과 가짜 신호는 운영 빌드에 포함되지 않는다.
+[AICOS-HAR 활동 학습 캐시](../lift_inertial/), 기존 앱 소스·지도와 [속도 모델](../pace_transfer/)과 [승강기 가중치](../vertical_feed/DEVICE.md), Windows JDK와 SDK가 필요하다. 원시 보행은 로컬 메모리에서 처리한다. 웹 빌드와 화면 시험은 설치 APK를 출력하지 않는다. 분석용 진입점과 가짜 신호는 운영 빌드에 포함되지 않는다.
 
 ```powershell
 $env:JIHAGIL_DATA=(Resolve-Path '../station-guide/research/tracking-95-cache').Path
@@ -56,6 +58,11 @@ pnpm.cmd --dir ../station-guide test:gps
 python -B app_stream/native/android_check.py
 node --test app_stream/session.test.mjs
 python -B -m app_stream.replay ../station-guide
+python -B -m landing_session.locomotion
+python -B -m landing_session.port
+node mobile_links/audit.mjs ../station-guide
+node --test link_evidence/evidence.test.mjs
+node landing_session/matrix.mjs ../station-guide "$env:LOCALAPPDATA/Jihagil/graphwalker-20374956/stride-ffp1-wu-v1.bin"
 python -B -m app_stream.web_test ../station-guide
 python -B -m unittest tests.test_app_stream
 ```

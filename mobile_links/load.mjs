@@ -7,7 +7,7 @@ import {gangnamMetadata,gangnamInventory,interchangeInventory} from './links.mjs
 import {gangnamSupport,interchangeSupport} from './support.mjs'
 
 const sha=bytes=>createHash('sha256').update(bytes).digest('hex')
-export async function load(root,visitor){
+export async function load(root,visitor,session){
   const path=key=>join(resolve(root),key)
   const bytes=key=>readFileSync(path(key))
   const json=key=>JSON.parse(bytes(key))
@@ -18,11 +18,13 @@ export async function load(root,visitor){
   let nav
   try {
     const {compileStation}=await get('domain/interchange')
+    const surfaces=session?await get('services/gpsSurfaces'):null
     for(const name of ['ddp','wangsimni']){
       const data=json('src/data/'+name+'.json')
       const engine=compileStation(data)
       visitor(name,interchangeInventory(engine),end=>interchangeSupport(engine,end),data.levels,
         data.nodes.filter(n=>n.kind==='exit').map(n=>({floor:n.floor,paid:n.paid,point:engine.point(n)})),engine)
+      if(session)await session(name,{engine,surfaces})
     }
     const {parsePositionLabMap}=await get('domain/positionLab')
     const {mergeStationInteractionMap,stationWalkingPassages}=await get('domain/stationInteractionMap')
@@ -49,6 +51,8 @@ export async function load(root,visitor){
       end=>gangnamSupport(mover,end,stationFareZoneAt),map.floor_heights,
       raw.nodes.filter(n=>n.kind==='exit').map(n=>({floor:n.level,point:n.position,
         paid:stationFareZoneAt(n.level,n.position)})),null,{raw,registry,map})
+    if(session)await session('gangnam',{map,scene,stationFareZoneAt,surfaces,
+      make:()=>withStationFloorClearance(withStationSidewalks(nav.createSurfaceMovement(passages,blocks)),scene,map.connectors)})
   }finally{
     nav?.dispose()
     await server.close()

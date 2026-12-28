@@ -1,6 +1,7 @@
 import {Bridge,Comparator,planarUnit} from './receiver.mjs'
 import {levelCode} from '../station_system/tracking.mjs'
 import {decorate} from '../landing_session/walk.mjs'
+import {Axis} from './axis.mjs'
 
 // All test UI, location callbacks and state disappear with the original GPS
 // subscription. No reference from the estimator back to the GPS walker.
@@ -30,9 +31,11 @@ export function comparison(token,config,model,project,view,host=window){
       const heading=angle*Math.PI/180
       const local=config.open()
       const unit=planarUnit(station,local.point,{name:config.floor,code:levelCode(config.floor)},local)
-      const {pace,weights,vertical}=model()
+      const {pace,weights,vertical,locomotion}=model()
       bridge=new Bridge({token,station,create:()=>({heading,unit,pace,weights}),
-        decorate:vertical&&config.links?(walk,s)=>decorate(walk,s,config,vertical):undefined})
+        decorate:vertical&&config.links?(walk,s)=>decorate(walk,s,config,vertical,
+          {locomotion,policy:locomotion?'bothEnds':'baseline',stride:!!locomotion,
+            axis:locomotion?new Axis():null}):undefined})
       fixes=new Comparator(token,(lat,lon)=>project(config.key,lat,lon))
       native.start(token)
     }catch{close()}
