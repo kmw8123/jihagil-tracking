@@ -4,6 +4,10 @@
 
 ## 후속 연구
 
+- [개찰구 사건별 분석](gate_timing/README.md)과 [입구 방향 전환](gate_turn/README.md), [과거 입구 후보 복원](gate_memory/README.md)을 같은 보행에 적용했다. 거리 오차가 5m 안이어도 구역이 다르면 별도로 실패를 기록한다.
+- [승강기까지의 이동량과 방향](lift_distance/README.md)을 지도와 대조해 기존 교란의 접근 거리 실패 39회 중 32회를 복원했다. [실측 승강기 보정 병렬 후보](brake_branch/README.md)는 미국 관성 신호와 앱 지도 조건을 별도로 시험했다.
+- [1호선 계단의 첫 발판](transit_contact/README.md)을 실제 앱 엔진으로 다시 검사했다. 개찰구와 층간 시설 사이의 연결 조합이 1,789개에서 1,969개로 늘었다.
+
 - [실측 거리 배율 학습](distance_bias/README.md)에서 검증 5m 적중은 21→23점, 3m 적중은 9→5점이다. 두 역 합성의 [위치 표시 안정화](corridor_display/README.md)는 기존 교란에서 튐을 790→141회로 줄였지만 중앙 보행 적중이 줄었다. 두 변경 모두 배포를 보류했다.
 - [승강기 미인식 168회의 원인](lift_residual/README.md)과 [실측 제동 후 거리 복원](brake_return/README.md)을 구분했다. [1호선 102개 역의 개찰구와 층간 시설](transit_graph_audit/README.md)에서 지도상 연결 가능성을 별도로 확인했다.
 

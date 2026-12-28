@@ -1,0 +1,634 @@
+{
+  "developmentOnly": true,
+  "independentTrial": false,
+  "deployed": false,
+  "order": [
+    "walk",
+    "vertical",
+    "noDoor",
+    "departure",
+    "instant",
+    "slow"
+  ],
+  "result": {
+    "lift": {
+      "intervals": 24,
+      "frames": 780,
+      "meanDistanceErrorMetres": [
+        3.11523,
+        1.59749,
+        3.11523,
+        2.70985,
+        2.88289,
+        2.9039
+      ],
+      "medianDistanceErrorMetres": [
+        2.99648,
+        1.50193,
+        2.99648,
+        2.44736,
+        2.48818,
+        2.48941
+      ],
+      "aboveThreeMetres": [
+        12,
+        0,
+        12,
+        9,
+        10,
+        10
+      ],
+      "aboveFiveMetres": [
+        2,
+        0,
+        2,
+        1,
+        2,
+        2
+      ],
+      "jumpsAboveOnePointFiveMetres": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxJumpMetres": [
+        0.29299,
+        0.27253,
+        0.29299,
+        0.28863,
+        0.67777,
+        0.29299
+      ],
+      "improvedIntervals": [
+        0,
+        22,
+        0,
+        13,
+        13,
+        11
+      ],
+      "worseIntervals": [
+        0,
+        2,
+        0,
+        3,
+        1,
+        2
+      ],
+      "tailsWithoutOutput": 0,
+      "backwardTicks": [
+        0,
+        0,
+        0,
+        0,
+        9,
+        0
+      ],
+      "changedTicks": [
+        0,
+        283,
+        0,
+        53,
+        14,
+        36
+      ],
+      "totalMovementMetres": [
+        141.01783,
+        75.66574,
+        141.01783,
+        128.83699,
+        142.21333,
+        135.75358
+      ],
+      "meanFurthestMetres": [
+        3.44093,
+        1.85493,
+        3.44093,
+        3.02969,
+        3.21262,
+        3.22948
+      ],
+      "maxFurthestMetres": [
+        7.38774,
+        3.06183,
+        7.38774,
+        7.11986,
+        7.38774,
+        7.38774
+      ],
+      "adjustedTicks": 14,
+      "maxAdjustment": 0.903,
+      "three": {
+        "both": 12,
+        "onlyWalk": 0,
+        "onlyVertical": 12,
+        "neither": 0,
+        "success": [
+          12,
+          24,
+          12,
+          15,
+          14,
+          14
+        ],
+        "acquiredVsWalk": [
+          0,
+          12,
+          0,
+          3,
+          2,
+          2
+        ],
+        "lostVsWalk": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "five": {
+        "both": 22,
+        "onlyWalk": 0,
+        "onlyVertical": 2,
+        "neither": 0,
+        "success": [
+          22,
+          24,
+          22,
+          23,
+          22,
+          22
+        ],
+        "acquiredVsWalk": [
+          0,
+          2,
+          0,
+          1,
+          0,
+          0
+        ],
+        "lostVsWalk": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "events": {
+        "intervals": 24,
+        "start": {
+          "count": 16,
+          "activated": 15,
+          "firstCorrect": 15,
+          "anyOpposite": 0,
+          "falseOutside": 0,
+          "silent": 9,
+          "medianSecondsFromGridStart": 7.5
+        },
+        "brake": {
+          "count": 14,
+          "activated": 14,
+          "firstCorrect": 14,
+          "anyOpposite": 0,
+          "falseOutside": 0,
+          "silent": 10,
+          "medianSecondsFromGridStart": 9.0
+        }
+      }
+    },
+    "adjacent": {
+      "intervals": 48,
+      "frames": 572,
+      "meanDistanceErrorMetres": [
+        0.9301,
+        0.94686,
+        0.9301,
+        0.93902,
+        0.9301,
+        0.9301
+      ],
+      "medianDistanceErrorMetres": [
+        0.96396,
+        0.92778,
+        0.96396,
+        0.95611,
+        0.96396,
+        0.96396
+      ],
+      "aboveThreeMetres": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "aboveFiveMetres": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "jumpsAboveOnePointFiveMetres": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxJumpMetres": [
+        0.53615,
+        0.53615,
+        0.53615,
+        0.53615,
+        0.53615,
+        0.53615
+      ],
+      "improvedIntervals": [
+        0,
+        10,
+        0,
+        1,
+        0,
+        0
+      ],
+      "worseIntervals": [
+        0,
+        12,
+        0,
+        2,
+        0,
+        0
+      ],
+      "tailsWithoutOutput": 0,
+      "backwardTicks": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changedTicks": [
+        0,
+        44,
+        0,
+        6,
+        0,
+        0
+      ],
+      "totalMovementMetres": [
+        139.55852,
+        128.25601,
+        139.55852,
+        138.16387,
+        139.55852,
+        139.55852
+      ],
+      "meanFurthestMetres": [
+        2.21323,
+        2.11852,
+        2.21323,
+        2.20431,
+        2.21323,
+        2.21323
+      ],
+      "maxFurthestMetres": [
+        4.59259,
+        3.75368,
+        4.59259,
+        4.59259,
+        4.59259,
+        4.59259
+      ],
+      "adjustedTicks": 0,
+      "maxAdjustment": 0.0,
+      "three": {
+        "both": 48,
+        "onlyWalk": 0,
+        "onlyVertical": 0,
+        "neither": 0,
+        "success": [
+          48,
+          48,
+          48,
+          48,
+          48,
+          48
+        ],
+        "acquiredVsWalk": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "lostVsWalk": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "five": {
+        "both": 48,
+        "onlyWalk": 0,
+        "onlyVertical": 0,
+        "neither": 0,
+        "success": [
+          48,
+          48,
+          48,
+          48,
+          48,
+          48
+        ],
+        "acquiredVsWalk": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "lostVsWalk": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "events": {
+        "intervals": 48,
+        "start": {
+          "count": 0,
+          "activated": 0,
+          "firstCorrect": 0,
+          "anyOpposite": 0,
+          "falseOutside": 0,
+          "silent": 48,
+          "medianSecondsFromGridStart": null
+        },
+        "brake": {
+          "count": 0,
+          "activated": 0,
+          "firstCorrect": 0,
+          "anyOpposite": 0,
+          "falseOutside": 0,
+          "silent": 48,
+          "medianSecondsFromGridStart": null
+        }
+      }
+    },
+    "stairs": {
+      "intervals": 728,
+      "frames": 5772,
+      "meanDistanceErrorMetres": [
+        1.0216,
+        1.00416,
+        1.0216,
+        1.01968,
+        1.0216,
+        1.0216
+      ],
+      "medianDistanceErrorMetres": [
+        1.08045,
+        1.035,
+        1.08045,
+        1.0778,
+        1.08045,
+        1.08045
+      ],
+      "aboveThreeMetres": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "aboveFiveMetres": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "jumpsAboveOnePointFiveMetres": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxJumpMetres": [
+        0.60148,
+        0.60148,
+        0.60148,
+        0.60148,
+        0.60148,
+        0.60148
+      ],
+      "improvedIntervals": [
+        0,
+        37,
+        0,
+        1,
+        0,
+        0
+      ],
+      "worseIntervals": [
+        0,
+        7,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tailsWithoutOutput": 0,
+      "backwardTicks": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changedTicks": [
+        0,
+        366,
+        0,
+        16,
+        0,
+        0
+      ],
+      "totalMovementMetres": [
+        1998.87104,
+        1901.20255,
+        1998.87104,
+        1995.24795,
+        1998.87104,
+        1998.87104
+      ],
+      "meanFurthestMetres": [
+        2.42563,
+        2.32109,
+        2.42563,
+        2.4207,
+        2.42563,
+        2.42563
+      ],
+      "maxFurthestMetres": [
+        5.58698,
+        3.9977,
+        5.58698,
+        5.58698,
+        5.58698,
+        5.58698
+      ],
+      "adjustedTicks": 0,
+      "maxAdjustment": 0.0,
+      "three": {
+        "both": 728,
+        "onlyWalk": 0,
+        "onlyVertical": 0,
+        "neither": 0,
+        "success": [
+          728,
+          728,
+          728,
+          728,
+          728,
+          728
+        ],
+        "acquiredVsWalk": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "lostVsWalk": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "five": {
+        "both": 728,
+        "onlyWalk": 0,
+        "onlyVertical": 0,
+        "neither": 0,
+        "success": [
+          728,
+          728,
+          728,
+          728,
+          728,
+          728
+        ],
+        "acquiredVsWalk": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "lostVsWalk": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "events": {
+        "intervals": 728,
+        "start": {
+          "count": 8,
+          "activated": 8,
+          "firstCorrect": 0,
+          "anyOpposite": 0,
+          "falseOutside": 8,
+          "silent": 720,
+          "medianSecondsFromGridStart": 1.5
+        },
+        "brake": {
+          "count": 0,
+          "activated": 0,
+          "firstCorrect": 0,
+          "anyOpposite": 0,
+          "falseOutside": 0,
+          "silent": 728,
+          "medianSecondsFromGridStart": null
+        }
+      }
+    }
+  },
+  "scoring": "316c308b7e432fa727862cc5c94d1387f2bdc576d20b757699edea296169c24a",
+  "up": {
+    "intervals": 12,
+    "start": {
+      "count": 6,
+      "activated": 6,
+      "firstCorrect": 6,
+      "anyOpposite": 0,
+      "falseOutside": 0,
+      "silent": 6,
+      "medianSecondsFromGridStart": 7.25
+    },
+    "brake": {
+      "count": 6,
+      "activated": 6,
+      "firstCorrect": 6,
+      "anyOpposite": 0,
+      "falseOutside": 0,
+      "silent": 6,
+      "medianSecondsFromGridStart": 10.5
+    }
+  },
+  "down": {
+    "intervals": 12,
+    "start": {
+      "count": 10,
+      "activated": 9,
+      "firstCorrect": 9,
+      "anyOpposite": 0,
+      "falseOutside": 0,
+      "silent": 3,
+      "medianSecondsFromGridStart": 7.5
+    },
+    "brake": {
+      "count": 8,
+      "activated": 8,
+      "firstCorrect": 8,
+      "anyOpposite": 0,
+      "falseOutside": 0,
+      "silent": 4,
+      "medianSecondsFromGridStart": 9.0
+    }
+  }
+}

@@ -4,6 +4,10 @@
 
 ## 기술 소개에 쓰는 이름
 
+**기술 키워드**
+
+PDR, IMU Sensor Fusion, [NumPy(MLP)](unseen_site/model.py), SciPy, [scikit-learn(ExtraTreesRegressor)](facility_update/motion_fix/train.py), [3D Map Matching(Beam Search)](facility_update/corridor_turn/model.mjs), [Landmark-based Correction](facility_update/lift_distance/model.mjs), [Android SensorManager·LocationManager](recorder/src/kr/jihagil/recorder/Capture.java), Three.js, React Three Fiber, TypeScript
+
 **스마트폰 센서 융합 기반 보행자 추측항법(PDR)과 3D 실내 지도 매칭**을 연구한다. 가속도·회전·기압 등의 변화로 걸어간 거리와 방향, 높이 변화를 추정한다. 역의 3D 지도에서 실제로 걸을 수 있는 통로를 따라 여러 위치 후보를 비교하고 개찰구와 층간 시설의 통과 조건을 이용해 누적 오차를 보정한다.
 
 |구분|핵심 용어|지하길에서 하는 일|
@@ -18,7 +22,9 @@
 
 ## 현재 연구에서 한 번의 위치 판단이 이루어지는 과정
 
-최근 비교에서는 [승강기에 도달하기 직전의 가설을 보존](facility_update/lift_history/README.md)해 층 이동 후 위치를 다시 찾았다. 두 역 앱 지도 합성에서 중앙 81.60→83.45%, 측면 76.82→79.92%다. [실제 승강기 관성 신호](facility_update/lift_imu_evidence/README.md)는 독립적으로 검사했으며 이 수치에 섞지 않았다. [강남의 서서 타는 에스컬레이터](facility_update/es_ride/README.md)는 촬영 당시 방향을 확인한 세 입구에서만 따로 평가했다.
+[개찰구 통과 진단](facility_update/gate_timing/README.md)에서 승강기 복원 후 구역과 거리가 함께 어긋난 기존 교란 238시점 중 230개가 개찰을 놓친 보행 5회였다. [입구의 방향 전환](facility_update/gate_turn/README.md)과 [과거 입구 후보](facility_update/gate_memory/README.md)를 대조했다. 별도로 [승강기까지의 누적 이동량](facility_update/lift_distance/README.md)을 이용해 기존 교란에서 승강기 방향 인식이 736→812/904회로 늘었다. 두 가지 변경의 성과는 합산하지 않는다.
+
+이전 비교에서는 [승강기에 도달하기 직전의 가설을 보존](facility_update/lift_history/README.md)해 층 이동 후 위치를 다시 찾았다. 두 역 앱 지도 합성에서 중앙 81.60→83.45%, 측면 76.82→79.92%다. [실제 승강기 관성 신호](facility_update/lift_imu_evidence/README.md)는 독립적으로 검사했으며 이 수치에 섞지 않았다. [강남의 서서 타는 에스컬레이터](facility_update/es_ride/README.md)는 촬영 당시 방향을 확인한 세 입구에서만 따로 평가했다.
 
 현재 질문은 출구를 알고 시작한 뒤 어느 통로와 시설을 지나갔는지를 도착 정보 없이 판단할 수 있느냐다. 알려진 출발 지점과 시작층, 현재까지 받은 신호, 미리 준비한 지도만 사용한다. 추정기와 추천 경로 계산기는 별개다. 아래 내용은 연구용 후보까지 포함한다. 국내 105개 역 중 독립 보행 시험으로 목표를 통과한 역은 0곳이다.
 
