@@ -4,6 +4,12 @@
 
 ## 후속 연구
 
+- **실측 보행에서의 기여도**는 [보정을 하나씩 제거](anchor_guard/README.md)해 확인했다. 동층 5m는 2017 개발 표식 239→245/607이지만 오차 90백분위는 악화됐다. [두 번째 GPS로 재확인](repeated_fix/README.md)은 244건, [이전 구간에서 방향 오차 학습](anchor_turn/README.md)은 247건이었다. 방향 보정의 2건 개선은 모두 단층 건물에 있었고 3m는 악화했다. 별도 [국내 공개자료 조사](domestic_walk/README.md)도 진행했다.
+- **PC 지도 99역**에서 [방위 가정](bearing/README.md), [후보 소진](depletion/README.md), [승강기 복구](lift_anchor/README.md), [8초 이력](checkpoint/README.md), [짧은 불일치 보류](short_gap/README.md)를 비교했다. [개찰 확인](fare_uncertainty/README.md)을 보수적으로 하면 94역의 다른 합성 동선 181건에서 조기 알림이 5→1건이지만 최종 위치와 시설 순서 성공은 26→20건으로 줄었다.
+- **강남·동대문역사문화공원·왕십리**의 [앱 보행기](core_surface/README.md)에서 [연속 변위](core_recovery/README.md), [계단 통과 기억](core_landing/README.md), [평지와 계단 진입](flat_exit/README.md)을 비교했다. 무교란은 5건 모두 최종 위치와 통과 순서가 맞았고 교란은 5건 모두 실패했다. 각각 실제 지도에서 선택한 대표 동선의 합성 재생이다.
+
+- **[계단에 맞춰 진행 방향을 보정](stair_pair/README.md)**하고 [진입을 놓친 이유](stair_recovery/README.md)를 확인했다. 마지막에 [짧은 기압 이력으로 계단을 재검사](stair_memory/README.md)했다. 회차와 도착은 별도로 측정한다.
+
 - **앱에서 걸을 수 있는 99개 역의 대표 동선**을 [실제 이동 엔진](surface_set/README.md)으로 만들었다. 일반 99건과 승강기 우선 95건이다. [격자보다 짧은 이동](residual/README.md)과 [보행면을 따라가는 후보](terrain/README.md)를 실험했으며, [출구 통과 확인](exit_confirm/README.md)을 추가해 오차 없는 관측에서 승강기 조기 알림을 85건에서 0건으로 줄였다. 동선과 센서 입력은 합성이다.
 - **추적 중단 원인과 복구**를 분리했다. [처음 모든 후보가 사라진 191건](first_empty/README.md)을 진단한 후 [벽 접촉 처리](contact/README.md)와 [최근 4초 재검사](retrace/README.md)를 시험했다. 첫 교란에서 5m 적중률은 기준 24.37%, 접촉 처리 31.34%, 재검사 35.16%였다. 오판도 늘었다.
 - **[다른 경로 193건](next_paths/README.md)**에서 두 방법을 결합하니 동층 5m 적중률은 27.63→43.30%였다. 개찰 직전 정지 반례에서 2건은 오인했고 101건은 마지막 위치 미확정이었다. 같은 지도에서 합성한 개발용 비교다. [소진 사유](next_paths/diagnosis.json)를 재현하니 결합형 미확정 28,083시점 중 26,261시점은 후보가 하나도 남지 않은 상태였다.

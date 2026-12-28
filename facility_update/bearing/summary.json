@@ -1,0 +1,206 @@
+{
+  "synthetic": true,
+  "fieldVerified": false,
+  "seed": 4001,
+  "n": 193,
+  "stations": 99,
+  "checks": 386,
+  "totals": {
+    "joint_normal": {
+      "points": 26443,
+      "hit3": 9145,
+      "hit5": 10605,
+      "missed": 15305,
+      "wrongXY": 500,
+      "wrongFloor": 33,
+      "both": 0,
+      "loss": 336,
+      "back": 252,
+      "walks": 99,
+      "noCabinReference": 0,
+      "gate": 43,
+      "gateEarly": 0,
+      "rideEarly": 0,
+      "gateWrong": 0,
+      "falseRide": 0,
+      "end5": 15,
+      "paidEnd": 15,
+      "gateEnd": 15,
+      "fullEnd": 15,
+      "hasRides": 0,
+      "ordered": 0,
+      "orderedDenom": 0,
+      "proposedEscalators": 9,
+      "proposedStairs": 15
+    },
+    "bearing_normal": {
+      "points": 26443,
+      "hit3": 9002,
+      "hit5": 10095,
+      "missed": 15695,
+      "wrongXY": 621,
+      "wrongFloor": 32,
+      "both": 0,
+      "loss": 346,
+      "back": 261,
+      "walks": 99,
+      "noCabinReference": 0,
+      "gate": 42,
+      "gateEarly": 1,
+      "rideEarly": 0,
+      "gateWrong": 1,
+      "falseRide": 0,
+      "end5": 14,
+      "paidEnd": 14,
+      "gateEnd": 14,
+      "fullEnd": 14,
+      "hasRides": 0,
+      "ordered": 0,
+      "orderedDenom": 0,
+      "proposedEscalators": 9,
+      "proposedStairs": 13
+    },
+    "joint_elevator": {
+      "points": 26475,
+      "hit3": 11278,
+      "hit5": 13052,
+      "missed": 12778,
+      "wrongXY": 645,
+      "wrongFloor": 0,
+      "both": 0,
+      "loss": 249,
+      "back": 169,
+      "walks": 94,
+      "noCabinReference": 1720,
+      "gate": 26,
+      "gateEarly": 2,
+      "rideEarly": 0,
+      "gateWrong": 2,
+      "falseRide": 0,
+      "end5": 14,
+      "paidEnd": 14,
+      "gateEnd": 14,
+      "fullEnd": 14,
+      "hasRides": 94,
+      "ordered": 14,
+      "orderedDenom": 91,
+      "proposedEscalators": 0,
+      "proposedStairs": 0
+    },
+    "bearing_elevator": {
+      "points": 26475,
+      "hit3": 10281,
+      "hit5": 11827,
+      "missed": 14059,
+      "wrongXY": 589,
+      "wrongFloor": 0,
+      "both": 0,
+      "loss": 224,
+      "back": 141,
+      "walks": 94,
+      "noCabinReference": 1720,
+      "gate": 24,
+      "gateEarly": 1,
+      "rideEarly": 0,
+      "gateWrong": 1,
+      "falseRide": 0,
+      "end5": 11,
+      "paidEnd": 11,
+      "gateEnd": 11,
+      "fullEnd": 11,
+      "hasRides": 94,
+      "ordered": 11,
+      "orderedDenom": 91,
+      "proposedEscalators": 0,
+      "proposedStairs": 0
+    }
+  },
+  "comparison": {
+    "bearing_normal": {
+      "gained": 864,
+      "lost": 1374,
+      "improved": 30,
+      "worse": 36
+    },
+    "bearing_elevator": {
+      "gained": 566,
+      "lost": 1791,
+      "improved": 24,
+      "worse": 34
+    }
+  },
+  "stop": {
+    "joint_normal": {
+      "cases": 99,
+      "wrongGate": 0,
+      "paid": 0,
+      "error": 0,
+      "pending": 52,
+      "clearEnd": 47
+    },
+    "bearing_normal": {
+      "cases": 99,
+      "wrongGate": 1,
+      "paid": 1,
+      "error": 1,
+      "pending": 54,
+      "clearEnd": 44
+    },
+    "joint_elevator": {
+      "cases": 94,
+      "wrongGate": 2,
+      "paid": 2,
+      "error": 2,
+      "pending": 49,
+      "clearEnd": 43
+    },
+    "bearing_elevator": {
+      "cases": 94,
+      "wrongGate": 1,
+      "paid": 1,
+      "error": 1,
+      "pending": 55,
+      "clearEnd": 38
+    }
+  },
+  "empty": {
+    "joint_normal": {
+      "dead": 84
+    },
+    "bearing_normal": {
+      "dead": 85
+    },
+    "joint_elevator": {
+      "dead": 79
+    },
+    "bearing_elevator": {
+      "dead": 83
+    }
+  },
+  "early": {
+    "joint_elevator": [
+      "st-1811",
+      "st-1728"
+    ],
+    "bearing_elevator": [
+      "st-1811"
+    ],
+    "bearing_normal": [
+      "st-1805"
+    ]
+  },
+  "time": {
+    "joint": {
+      "n": 54638,
+      "meanMs": 0.934,
+      "p95Ms": 1.833,
+      "maxMs": 245.96
+    },
+    "bearing": {
+      "n": 54638,
+      "meanMs": 0.704,
+      "p95Ms": 1.384,
+      "maxMs": 183.023
+    }
+  }
+}

@@ -165,7 +165,7 @@ export function terrain(grid){
         if(p.ride)continue
         const choices=new Map()
         for(const t of cloud){
-          const v=advance(t.x,t.z,p.rx,p.rz,grid.pitch)
+          const v=(this.displace??advance)(t.x,t.z,p.rx,p.rz,grid.pitch)
           if(v.d>1.500001)continue
           const cost=.5*(sq(t.a-.7*p.a)+sq(t.k-.7*p.k))+.1*(sq(t.a)+sq(t.k))
           const k=Math.round(v.dx/grid.pitch)*128+Math.round(v.dz/grid.pitch)

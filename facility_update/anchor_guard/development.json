@@ -1,0 +1,208 @@
+{
+  "base": {
+    "episodes": {
+      "loss": 46,
+      "open_failure": 8,
+      "recovered": 38
+    },
+    "metrics": {
+      "both": 114,
+      "first_minute": 58,
+      "first_minute5": 34,
+      "floor": 472,
+      "floor_only": 21,
+      "hit3": 133,
+      "hit5": 239,
+      "median_m": 6.071,
+      "missing": 0,
+      "p90_m": 17.918,
+      "pct5": 39.374,
+      "points": 607,
+      "transition": 39,
+      "transition5": 10,
+      "walks": 9,
+      "xy_only": 233
+    },
+    "one_event": {
+      "gps": {
+        "accepted_ticks": 899,
+        "better_by_over_1m": 19,
+        "eligible": 555,
+        "horizontal_5_helped": 5,
+        "horizontal_5_hurt": 5,
+        "identical_1mm": 166,
+        "no_checkpoint": 344,
+        "recover_actual": 25,
+        "recover_eligible": 167,
+        "recover_omitted": 28,
+        "retain_actual": 90,
+        "retain_eligible": 120,
+        "retain_omitted": 89,
+        "same_3_helped": 3,
+        "same_3_hurt": 1,
+        "same_5_helped": 4,
+        "same_5_hurt": 5,
+        "unique_observed_markers": 266,
+        "worse_by_over_1m": 5
+      },
+      "radio": {
+        "accepted_ticks": 655,
+        "better_by_over_1m": 26,
+        "eligible": 406,
+        "horizontal_5_helped": 5,
+        "horizontal_5_hurt": 2,
+        "identical_1mm": 22,
+        "no_checkpoint": 249,
+        "recover_actual": 27,
+        "recover_eligible": 115,
+        "recover_omitted": 26,
+        "retain_actual": 78,
+        "retain_eligible": 104,
+        "retain_omitted": 78,
+        "same_3_helped": 16,
+        "same_3_hurt": 3,
+        "same_5_helped": 5,
+        "same_5_hurt": 2,
+        "unique_observed_markers": 160,
+        "worse_by_over_1m": 14
+      },
+      "stairs": {
+        "accepted_ticks": 15,
+        "better_by_over_1m": 12,
+        "eligible": 15,
+        "horizontal_5_helped": 5,
+        "horizontal_5_hurt": 0,
+        "identical_1mm": 0,
+        "recover_actual": 6,
+        "recover_eligible": 9,
+        "recover_omitted": 5,
+        "retain_actual": 0,
+        "retain_eligible": 2,
+        "retain_omitted": 0,
+        "same_3_helped": 4,
+        "same_3_hurt": 0,
+        "same_5_helped": 4,
+        "same_5_hurt": 0,
+        "unique_observed_markers": 15,
+        "worse_by_over_1m": 0
+      }
+    }
+  },
+  "criterion": true,
+  "development": true,
+  "field": false,
+  "guard": {
+    "episodes": {
+      "loss": 44,
+      "open_failure": 8,
+      "recovered": 36
+    },
+    "metrics": {
+      "both": 114,
+      "first_minute": 58,
+      "first_minute5": 34,
+      "floor": 472,
+      "floor_only": 21,
+      "hit3": 139,
+      "hit5": 245,
+      "median_m": 5.921,
+      "missing": 0,
+      "p90_m": 18.292,
+      "pct5": 40.362,
+      "points": 607,
+      "transition": 39,
+      "transition5": 11,
+      "walks": 9,
+      "xy_only": 227
+    },
+    "one_event": {
+      "gps": {
+        "accepted_ticks": 811,
+        "better_by_over_1m": 19,
+        "blocked_ticks": 199,
+        "eligible": 494,
+        "horizontal_5_helped": 5,
+        "horizontal_5_hurt": 5,
+        "identical_1mm": 118,
+        "no_checkpoint": 317,
+        "recover_actual": 18,
+        "recover_eligible": 136,
+        "recover_omitted": 21,
+        "retain_actual": 88,
+        "retain_eligible": 112,
+        "retain_omitted": 87,
+        "same_3_helped": 3,
+        "same_3_hurt": 1,
+        "same_5_helped": 4,
+        "same_5_hurt": 5,
+        "unique_observed_markers": 239,
+        "worse_by_over_1m": 5
+      },
+      "radio": {
+        "accepted_ticks": 628,
+        "better_by_over_1m": 26,
+        "blocked_ticks": 22,
+        "eligible": 395,
+        "horizontal_5_helped": 9,
+        "horizontal_5_hurt": 2,
+        "identical_1mm": 9,
+        "no_checkpoint": 233,
+        "recover_actual": 26,
+        "recover_eligible": 114,
+        "recover_omitted": 23,
+        "retain_actual": 77,
+        "retain_eligible": 103,
+        "retain_omitted": 77,
+        "same_3_helped": 16,
+        "same_3_hurt": 3,
+        "same_5_helped": 9,
+        "same_5_hurt": 2,
+        "unique_observed_markers": 159,
+        "worse_by_over_1m": 13
+      },
+      "stairs": {
+        "accepted_ticks": 15,
+        "better_by_over_1m": 11,
+        "eligible": 15,
+        "horizontal_5_helped": 5,
+        "horizontal_5_hurt": 0,
+        "identical_1mm": 0,
+        "recover_actual": 6,
+        "recover_eligible": 9,
+        "recover_omitted": 5,
+        "retain_actual": 0,
+        "retain_eligible": 2,
+        "retain_omitted": 0,
+        "same_3_helped": 5,
+        "same_3_hurt": 0,
+        "same_5_helped": 4,
+        "same_5_hurt": 0,
+        "unique_observed_markers": 15,
+        "worse_by_over_1m": 0
+      }
+    }
+  },
+  "independent": false,
+  "modalities": [
+    "gps",
+    "radio",
+    "stairs"
+  ],
+  "paired": {
+    "better_over_1m": 14,
+    "horizontal_5": {
+      "gain": 6,
+      "loss": 0
+    },
+    "same3": {
+      "gain": 6,
+      "loss": 0
+    },
+    "same5": {
+      "gain": 6,
+      "loss": 0
+    },
+    "worse_over_1m": 15
+  },
+  "seal": "85baeca587e540e0577976ec0210b81e3e51d6ef56edf3a4c87aadd185f6a49b"
+}

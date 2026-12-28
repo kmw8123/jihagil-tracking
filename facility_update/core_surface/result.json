@@ -1,0 +1,321 @@
+{
+  "synthetic": true,
+  "fieldVerified": false,
+  "seed": [
+    6101,
+    6105
+  ],
+  "sessions": {
+    "ddp": {
+      "elevator": {
+        "walks": 1,
+        "attempts": 1,
+        "held": {},
+        "steps": 1710,
+        "frames": 276,
+        "gate": 1,
+        "stairs": 0,
+        "elevator": 2,
+        "sections": 3,
+        "supported": 3,
+        "exactPaths": 3,
+        "crossings": 1,
+        "uniqueGates": 1
+      },
+      "stairs": {
+        "walks": 1,
+        "attempts": 1,
+        "held": {},
+        "steps": 1140,
+        "frames": 509,
+        "gate": 1,
+        "stairs": 2,
+        "elevator": 0,
+        "sections": 3,
+        "supported": 3,
+        "exactPaths": 3,
+        "crossings": 1,
+        "uniqueGates": 1
+      }
+    },
+    "wangsimni": {
+      "elevator": {
+        "walks": 1,
+        "attempts": 1,
+        "held": {},
+        "steps": 3516,
+        "frames": 276,
+        "gate": 1,
+        "stairs": 0,
+        "elevator": 2,
+        "sections": 3,
+        "supported": 3,
+        "exactPaths": 3,
+        "crossings": 1,
+        "uniqueGates": 1
+      },
+      "stairs": {
+        "walks": 1,
+        "attempts": 1,
+        "held": {},
+        "steps": 4044,
+        "frames": 568,
+        "gate": 1,
+        "stairs": 2,
+        "elevator": 0,
+        "sections": 3,
+        "supported": 3,
+        "exactPaths": 3,
+        "crossings": 1,
+        "uniqueGates": 1
+      }
+    },
+    "gangnam": {
+      "elevator": {
+        "walks": 1,
+        "attempts": 11,
+        "held": {
+          "unverified": 10
+        },
+        "steps": 1515,
+        "frames": 965,
+        "gate": 1,
+        "stairs": 0,
+        "elevator": 2,
+        "sections": 3,
+        "supported": 3,
+        "exactPaths": 3,
+        "crossings": 1,
+        "uniqueGates": 1
+      },
+      "stairs": {
+        "walks": 0,
+        "attempts": 0,
+        "held": {
+          "no-eligible-direction": 1
+        }
+      }
+    }
+  },
+  "scores": {
+    "ddp": {
+      "elevator": {
+        "clean": {
+          "ticks": {
+            "total": 320,
+            "hit3": 162,
+            "hit5": 235,
+            "missing": 67,
+            "noVerticalReference": 18
+          },
+          "final": {
+            "total": 1,
+            "missing": 1
+          },
+          "walks": 1,
+          "singleEntryBank": 1,
+          "identifiedRideWalks": 1,
+          "emptyAtSec": 124,
+          "emptyContext": "afterGate",
+          "vertical": 2,
+          "calls": 1,
+          "correct": 1
+        },
+        "drift": {
+          "ticks": {
+            "total": 320,
+            "hit3": 14,
+            "hit5": 14,
+            "missing": 288,
+            "noVerticalReference": 18
+          },
+          "final": {
+            "total": 1,
+            "missing": 1
+          },
+          "walks": 1,
+          "identifiedRideWalks": 1,
+          "emptyAtSec": 12,
+          "emptyContext": "beforeGate",
+          "vertical": 2,
+          "calls": 0,
+          "correct": 0
+        }
+      },
+      "stairs": {
+        "clean": {
+          "ticks": {
+            "total": 240,
+            "hit3": 7,
+            "hit5": 7,
+            "wrongFloor": 1,
+            "missing": 199,
+            "noVerticalReference": 33
+          },
+          "final": {
+            "total": 1,
+            "missing": 1
+          },
+          "walks": 1,
+          "emptyAtSec": 12,
+          "emptyContext": "beforeGate",
+          "vertical": 2,
+          "calls": 0,
+          "correct": 0
+        },
+        "drift": {
+          "ticks": {
+            "total": 240,
+            "hit3": 7,
+            "hit5": 7,
+            "wrongFloor": 1,
+            "missing": 199,
+            "noVerticalReference": 33
+          },
+          "final": {
+            "total": 1,
+            "missing": 1
+          },
+          "walks": 1,
+          "emptyAtSec": 12,
+          "emptyContext": "beforeGate",
+          "vertical": 2,
+          "calls": 0,
+          "correct": 0
+        }
+      }
+    },
+    "wangsimni": {
+      "elevator": {
+        "clean": {
+          "ticks": {
+            "total": 621,
+            "hit3": 406,
+            "hit5": 459,
+            "missing": 107,
+            "far": 37,
+            "paidError": 4,
+            "noVerticalReference": 18
+          },
+          "final": {
+            "total": 1,
+            "missing": 1
+          },
+          "walks": 1,
+          "identifiedRideWalks": 1,
+          "emptyAtSec": 253,
+          "emptyContext": "afterGate",
+          "vertical": 2,
+          "calls": 1,
+          "correct": 1
+        },
+        "drift": {
+          "ticks": {
+            "total": 621,
+            "hit3": 143,
+            "hit5": 242,
+            "missing": 356,
+            "far": 5,
+            "noVerticalReference": 18
+          },
+          "final": {
+            "total": 1,
+            "missing": 1
+          },
+          "walks": 1,
+          "identifiedRideWalks": 1,
+          "emptyAtSec": 125.5,
+          "emptyContext": "beforeGate",
+          "vertical": 2,
+          "calls": 0,
+          "correct": 0
+        }
+      },
+      "stairs": {
+        "clean": {
+          "ticks": {
+            "total": 728,
+            "hit3": 333,
+            "hit5": 333,
+            "missing": 358,
+            "noVerticalReference": 37
+          },
+          "final": {
+            "total": 1,
+            "missing": 1
+          },
+          "walks": 1,
+          "emptyAtSec": 166.5,
+          "emptyContext": "inTransition",
+          "vertical": 2,
+          "calls": 0,
+          "correct": 0
+        },
+        "drift": {
+          "ticks": {
+            "total": 728,
+            "hit3": 81,
+            "hit5": 179,
+            "far": 153,
+            "missing": 359,
+            "noVerticalReference": 37
+          },
+          "final": {
+            "total": 1,
+            "missing": 1
+          },
+          "walks": 1,
+          "emptyAtSec": 167,
+          "emptyContext": "inTransition",
+          "vertical": 2,
+          "calls": 0,
+          "correct": 0
+        }
+      }
+    },
+    "gangnam": {
+      "elevator": {
+        "clean": {
+          "ticks": {
+            "total": 821,
+            "hit3": 47,
+            "hit5": 47,
+            "missing": 710,
+            "noVerticalReference": 64
+          },
+          "final": {
+            "total": 1,
+            "missing": 1
+          },
+          "walks": 1,
+          "identifiedRideWalks": 1,
+          "emptyAtSec": 23.5,
+          "emptyContext": "beforeGate",
+          "vertical": 2,
+          "calls": 0,
+          "correct": 0
+        },
+        "drift": {
+          "ticks": {
+            "total": 821,
+            "hit3": 48,
+            "hit5": 48,
+            "missing": 709,
+            "noVerticalReference": 64
+          },
+          "final": {
+            "total": 1,
+            "missing": 1
+          },
+          "walks": 1,
+          "identifiedRideWalks": 1,
+          "emptyAtSec": 25,
+          "emptyContext": "beforeGate",
+          "vertical": 2,
+          "calls": 0,
+          "correct": 0
+        }
+      }
+    }
+  }
+}
