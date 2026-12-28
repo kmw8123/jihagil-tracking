@@ -1,0 +1,125 @@
+{
+  "post_result": true,
+  "independent_test": false,
+  "reproduced": true,
+  "source_sha256_lf": {
+    "audit.py": "9067a14eb58e7d548755b86a2e61682b874534ecc6ab7737b7dce6a5a69fa251",
+    "summary.json": "9c6d54cbfc7cb9ababf1cb11c2a33bf40c6fac12e795e479670a0f0d497f40cf"
+  },
+  "pair_diff": {
+    "same_direction": {
+      "total": 208,
+      "observed": 153,
+      "missing": 55,
+      "abs_diff_hPa": {
+        "mean": 0.0580708,
+        "median": 0.0450439,
+        "p95": 0.1586975,
+        "maximum": 0.2599487
+      }
+    },
+    "opposite_disjoint": {
+      "total": 260,
+      "observed": 189,
+      "missing": 71,
+      "abs_diff_hPa": {
+        "mean": 0.0564267,
+        "median": 0.0400391,
+        "p95": 0.1555603,
+        "maximum": 0.2349854
+      }
+    },
+    "opposite_shared": {
+      "total": 44,
+      "observed": 33,
+      "missing": 11,
+      "abs_diff_hPa": {
+        "mean": 0.0444484,
+        "median": 0.0466919,
+        "p95": 0.1200073,
+        "maximum": 0.1500244
+      }
+    },
+    "parallel_phones": {
+      "total": 288,
+      "observed": 141,
+      "missing": 147,
+      "abs_diff_hPa": {
+        "mean": 0.0396767,
+        "median": 0.0317688,
+        "p95": 0.085022,
+        "maximum": 0.1300049
+      }
+    }
+  },
+  "common_support": {
+    "strict": {
+      "total": 108,
+      "observed": 108,
+      "missing": 0,
+      "first": 0,
+      "applied": 108,
+      "stable": 24,
+      "stability_unknown": 0,
+      "won": 57,
+      "lost": 51,
+      "tied": 0,
+      "survey": {
+        "abs_m": {
+          "mean": 0.3673333,
+          "median": 0.2529125,
+          "p95": 1.1110208,
+          "maximum": 1.6818784
+        },
+        "within_040": 73,
+        "within_065": 92,
+        "height_pass": 72
+      },
+      "adjusted": {
+        "abs_m": {
+          "mean": 0.3823817,
+          "median": 0.3284426,
+          "p95": 1.1161814,
+          "maximum": 1.4987329
+        },
+        "within_040": 68,
+        "within_065": 85,
+        "height_pass": 66
+      }
+    },
+    "other_edge": {
+      "total": 108,
+      "observed": 108,
+      "missing": 0,
+      "first": 0,
+      "applied": 108,
+      "stable": 24,
+      "stability_unknown": 0,
+      "won": 55,
+      "lost": 53,
+      "tied": 0,
+      "survey": {
+        "abs_m": {
+          "mean": 0.3673333,
+          "median": 0.2529125,
+          "p95": 1.1110208,
+          "maximum": 1.6818784
+        },
+        "within_040": 73,
+        "within_065": 92,
+        "height_pass": 72
+      },
+      "adjusted": {
+        "abs_m": {
+          "mean": 0.3459309,
+          "median": 0.2161718,
+          "p95": 1.1251352,
+          "maximum": 1.521557
+        },
+        "within_040": 76,
+        "within_065": 91,
+        "height_pass": 79
+      }
+    }
+  }
+}
