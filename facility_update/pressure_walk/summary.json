@@ -1,0 +1,5181 @@
+{
+  "code": {
+    "../pressure_walk/PLAN.md": "3a43828f70daead1ba824df8b24c8c4925a1cc211fab352accdc0819778eac6a",
+    "../pressure_walk/run.mjs": "006608b4db890a46a1dd69cef53252696daf495d8d10fa7dded01955f97714e3",
+    "../pressure_walk/source.py": "6e8d2b05a679992928b5a97bf79d82a561e243833b1d9b3fe7796f8d6a7dbe5e",
+    "../pressure_walk/model.mjs": "05e368192e317a8321ca149c6166c9ea57c76c4fba89ae3e121c88f7ba128c47",
+    "all": {
+      "../hybrid_passage/PLAN.md": "aae2aa7731bb603887b4de436be1724aa5c1bab8f76baa52d4ba373eab6381a3",
+      "../hybrid_passage/run.mjs": "8d12751c409d4f54c19ecb4beb4073228f625114c118962de42602b68d41e733",
+      "../hybrid_passage/source.py": "ad28e5208116c5f692020aeb5a6e660db41e348e8d56d0c0e3e806a1d405529f",
+      "../hybrid_passage/model.mjs": "da859f211671edc5489597b774bc7b80e4b5659e3d4df8bb3a7166c198ae297b",
+      "joint": {
+        "../gate_memory/model.mjs": "04c91926cbae870746578c33e24617fe049d0198ad2b64d92a0a9f5d94c777b4",
+        "../gate_turn/model.mjs": "460183fb9b4a758c7291fb0e8e5e6500964b699b38b6646224ab24bd804c3e06",
+        "../lift_distance/model.mjs": "56e71654d84c552b39290a0b0844d1f466e43b316e10e59bb02ed0d52059c543",
+        "../lift_distance/run.mjs": "3ee0221112edeedb69ac489ba953b73aae9375aa74be8c3ae3eb2b039802ca7e",
+        "../lift_history/model.mjs": "4e000f8653fea3151cf823f26ba07eeaa7b67ca196e05f4017e1a797776a82b0",
+        "../lift_reserve/model.mjs": "cf948f9d68382fa6ea5d5e713b133c143e8ef0ecf5316ec0ea428a4b1c971740",
+        "../corridor_display/model.mjs": "66fab78a3cc92fe3586e170e0ea0b2baa5615044b4572666306cc5be24d32454",
+        "../gate_memory/run.mjs": "a6be0670c23d5e1322eb1c361315f1c7990bfdacaaa9628b82f430c8fc604432",
+        "../direction_audit/run.mjs": "104d996d8982496d27b11eece74d6606bcf8fd86702a5bde26a53844a2a15ed1",
+        "audit.mjs": "d11c2e04a4d651a50538e13f19c4bd5b1c38380c58db1c8ec409177500df68c3",
+        "../joint_passage/PLAN.md": "e46e0ccadaddf4704658bf247d7f2bb64f401e6ab8b384414f707f6e2078b16a",
+        "../joint_passage/run.mjs": "45504d84be4ad2241444e2bc34348aac27a5fe53bf43c524759576b75251d1a1",
+        "../joint_passage/model.mjs": "5d3837200528cfa83886097e706d37ace42a92ebbc96d10fa70c3109e2bf1ad5",
+        "reference": {
+          "PLAN.md": "10f828cd88419084270d08f132bfb31842286ff79dd59dda243f117b969e2254",
+          "run.mjs": "104d996d8982496d27b11eece74d6606bcf8fd86702a5bde26a53844a2a15ed1",
+          "../parallel_motion/inventory.json": "bb85f0580b28d166190ef5ce0a08d37dc3ecdd4a27911abd71b01bc58fc5e4b2",
+          "../core_surface/dataset.mjs": "737fa79c2fc5b66272a3aef465252ea2d49e78a067e0227ae52f6c322d87f978",
+          "../corridor_graph/map.mjs": "280865ed304a3daa950efb214f738a446ac845109b788c77e660f218d2f5ddc4",
+          "../corridor_graph/model.mjs": "e4f888b32f51e40f6e49f3553e05bb3de38092cb4a7d7149382dba03b6f8f376",
+          "../approach_graph/measure.mjs": "b7c464e16ad5f8a51de578b0d11f646959c77e6f9897fa32f1e57e15b62885b4",
+          "../approach_graph/offset.mjs": "7d10f5e61c2f028bea588696783b87d9711e9efc3e0df401433254986f36d209",
+          "../corridor_turn/model.mjs": "7b49e893489c07fc11afba8ee25a6ecadafb7c2599c3e714f62088a2be687165",
+          "../floor_bank/experiment.mjs": "2d79fbbd6945f15c299c401e87af18be83e75387150458b8b841b174af53d476",
+          "../calibration.json": "259aa81f4bcd9f9a74adcf08b46bb434249749b541507c2ac17accaccc7d2736",
+          "../terrain/measure.mjs": "e09faf33861cfe4b16f6f96960c97ae6b62c0cfa74c6290746b93d75007d1257"
+        }
+      }
+    }
+  },
+  "meta": {
+    "samples": 2881,
+    "points": 75,
+    "metres": 3.5366,
+    "fingerprint": "c2c39a325d61a9cd42972be8c3eb27f8a97b737c2b351e2a3789d1a2e10d77bb",
+    "limit": 0.42313947
+  },
+  "results": {
+    "clean": {
+      "groups": {
+        "ddp_elevator": {
+          "stats": {
+            "above45": 26576,
+            "above135": 6760,
+            "ticks": 60024
+          },
+          "raw": {
+            "t": {
+              "runs": 84,
+              "points": 60024,
+              "hit3": 25412,
+              "hit5": 25412,
+              "missed": 32848,
+              "absent": 1764,
+              "wrongXY": 0,
+              "wrongFloor": 0,
+              "both": 0,
+              "gate": 42,
+              "gateEarly": 0,
+              "gateWrong": 0,
+              "end5": 18,
+              "dead": 64,
+              "vertical": 196,
+              "calls": 75,
+              "correct": 75,
+              "early": 0,
+              "complete": 21,
+              "correct5s": 72,
+              "unmatched": 3,
+              "all": 18,
+              "jumps": 0,
+              "rides": 196,
+              "priorLoss": 72,
+              "onTime": 72,
+              "atLanding": 51,
+              "afterTwo": 68,
+              "afterFive": 62,
+              "unseen": 24,
+              "dropped": 551,
+              "recovered": 484,
+              "open": 67
+            },
+            "fare": {
+              "zone": 0,
+              "zoneRestored": 0,
+              "zoneNear": 0,
+              "lag": 0,
+              "lead": 0,
+              "correct": 42,
+              "missed": 42
+            },
+            "change": {
+              "gained": 0,
+              "lost": 0,
+              "better": 0,
+              "worse": 0,
+              "same": 84
+            }
+          },
+          "slow": {
+            "t": {
+              "runs": 84,
+              "points": 60024,
+              "hit3": 49191,
+              "hit5": 49191,
+              "missed": 9069,
+              "absent": 1764,
+              "wrongXY": 0,
+              "wrongFloor": 0,
+              "both": 0,
+              "gate": 71,
+              "gateEarly": 0,
+              "gateWrong": 0,
+              "end5": 60,
+              "dead": 25,
+              "vertical": 196,
+              "calls": 158,
+              "correct": 158,
+              "early": 0,
+              "complete": 64,
+              "correct5s": 156,
+              "unmatched": 2,
+              "all": 60,
+              "jumps": 0,
+              "rides": 196,
+              "priorLoss": 21,
+              "onTime": 156,
+              "atLanding": 112,
+              "afterTwo": 152,
+              "afterFive": 150,
+              "unseen": 24,
+              "dropped": 190,
+              "recovered": 166,
+              "open": 24
+            },
+            "fare": {
+              "zone": 0,
+              "zoneRestored": 0,
+              "zoneNear": 0,
+              "lag": 0,
+              "lead": 0,
+              "correct": 71,
+              "missed": 13
+            },
+            "change": {
+              "gained": 24922,
+              "lost": 1143,
+              "better": 75,
+              "worse": 4,
+              "same": 5
+            }
+          },
+          "fast": {
+            "t": {
+              "runs": 84,
+              "points": 60024,
+              "hit3": 51815,
+              "hit5": 51815,
+              "missed": 6445,
+              "absent": 1764,
+              "wrongXY": 0,
+              "wrongFloor": 0,
+              "both": 0,
+              "gate": 77,
+              "gateEarly": 0,
+              "gateWrong": 0,
+              "end5": 60,
+              "dead": 23,
+              "vertical": 196,
+              "calls": 163,
+              "correct": 163,
+              "early": 0,
+              "complete": 63,
+              "correct5s": 162,
+              "unmatched": 1,
+              "all": 60,
+              "jumps": 0,
+              "rides": 196,
+              "priorLoss": 15,
+              "onTime": 162,
+              "atLanding": 119,
+              "afterTwo": 157,
+              "afterFive": 154,
+              "unseen": 24,
+              "dropped": 95,
+              "recovered": 74,
+              "open": 21
+            },
+            "fare": {
+              "zone": 0,
+              "zoneRestored": 0,
+              "zoneNear": 0,
+              "lag": 0,
+              "lead": 0,
+              "correct": 77,
+              "missed": 7
+            },
+            "change": {
+              "gained": 27766,
+              "lost": 1363,
+              "better": 77,
+              "worse": 4,
+              "same": 3
+            }
+          }
+        },
+        "ddp_stairs": {
+          "stats": {
+            "above45": 5648,
+            "above135": 884,
+            "ticks": 15435
+          },
+          "raw": {
+            "t": {
+              "runs": 30,
+              "points": 15435,
+              "hit3": 8334,
+              "hit5": 8334,
+              "missed": 5613,
+              "absent": 1438,
+              "wrongXY": 0,
+              "wrongFloor": 50,
+              "both": 0,
+              "gate": 26,
+              "gateEarly": 0,
+              "gateWrong": 0,
+              "end5": 16,
+              "dead": 9,
+              "vertical": 66,
+              "calls": 53,
+              "correct": 53,
+              "early": 0,
+              "complete": 20,
+              "correct5s": 43,
+              "unmatched": 10,
+              "all": 16,
+              "jumps": 1,
+              "rides": 66,
+              "priorLoss": 5,
+              "onTime": 43,
+              "atLanding": 0,
+              "afterTwo": 34,
+              "afterFive": 39,
+              "unseen": 14,
+              "dropped": 215,
+              "recovered": 201,
+              "open": 14
+            },
+            "fare": {
+              "zone": 0,
+              "zoneRestored": 0,
+              "zoneNear": 0,
+              "lag": 0,
+              "lead": 0,
+              "missed": 4,
+              "correct": 26
+            },
+            "change": {
+              "gained": 0,
+              "lost": 0,
+              "better": 0,
+              "worse": 0,
+              "same": 30
+            }
+          },
+          "slow": {
+            "t": {
+              "runs": 30,
+              "points": 15435,
+              "hit3": 12439,
+              "hit5": 12439,
+              "missed": 1516,
+              "absent": 1438,
+              "wrongXY": 0,
+              "wrongFloor": 42,
+              "both": 0,
+              "gate": 29,
+              "gateEarly": 0,
+              "gateWrong": 0,
+              "end5": 25,
+              "dead": 3,
+              "vertical": 66,
+              "calls": 62,
+              "correct": 62,
+              "early": 0,
+              "complete": 27,
+              "correct5s": 56,
+              "unmatched": 6,
+              "all": 25,
+              "jumps": 0,
+              "rides": 66,
+              "priorLoss": 1,
+              "onTime": 56,
+              "atLanding": 0,
+              "afterTwo": 49,
+              "afterFive": 54,
+              "unseen": 14,
+              "dropped": 76,
+              "recovered": 71,
+              "open": 5
+            },
+            "fare": {
+              "zone": 0,
+              "zoneRestored": 0,
+              "zoneNear": 0,
+              "lag": 0,
+              "lead": 0,
+              "missed": 1,
+              "correct": 29
+            },
+            "change": {
+              "gained": 4349,
+              "lost": 244,
+              "better": 28,
+              "worse": 1,
+              "same": 1
+            }
+          },
+          "fast": {
+            "t": {
+              "runs": 30,
+              "points": 15435,
+              "hit3": 13201,
+              "hit5": 13201,
+              "missed": 764,
+              "absent": 1438,
+              "wrongXY": 0,
+              "wrongFloor": 32,
+              "both": 0,
+              "gate": 29,
+              "gateEarly": 0,
+              "gateWrong": 0,
+              "end5": 27,
+              "dead": 1,
+              "vertical": 66,
+              "calls": 63,
+              "correct": 63,
+              "early": 0,
+              "complete": 28,
+              "correct5s": 59,
+              "unmatched": 4,
+              "all": 27,
+              "jumps": 1,
+              "rides": 66,
+              "priorLoss": 1,
+              "onTime": 59,
+              "atLanding": 2,
+              "afterTwo": 49,
+              "afterFive": 56,
+              "unseen": 14,
+              "dropped": 50,
+              "recovered": 48,
+              "open": 2
+            },
+            "fare": {
+              "zone": 0,
+              "zoneRestored": 0,
+              "zoneNear": 0,
+              "lag": 0,
+              "lead": 0,
+              "missed": 1,
+              "correct": 29
+            },
+            "change": {
+              "gained": 4956,
+              "lost": 89,
+              "better": 28,
+              "worse": 1,
+              "same": 1
+            }
+          }
+        },
+        "wangsimni_elevator": {
+          "stats": {
+            "above45": 24090,
+            "above135": 5003,
+            "ticks": 61119
+          },
+          "raw": {
+            "t": {
+              "runs": 104,
+              "points": 61119,
+              "hit3": 31208,
+              "hit5": 31208,
+              "missed": 27607,
+              "absent": 2304,
+              "wrongXY": 0,
+              "wrongFloor": 0,
+              "both": 0,
+              "gate": 55,
+              "gateEarly": 0,
+              "gateWrong": 0,
+              "end5": 26,
+              "dead": 71,
+              "vertical": 256,
+              "calls": 109,
+              "correct": 109,
+              "early": 0,
+              "complete": 34,
+              "correct5s": 109,
+              "unmatched": 0,
+              "all": 26,
+              "jumps": 0,
+              "rides": 256,
+              "priorLoss": 96,
+              "onTime": 109,
+              "atLanding": 74,
+              "afterTwo": 101,
+              "afterFive": 99,
+              "unseen": 55,
+              "dropped": 542,
+              "recovered": 466,
+              "open": 76
+            },
+            "fare": {
+              "zone": 0,
+              "zoneRestored": 0,
+              "zoneNear": 0,
+              "lag": 0,
+              "lead": 0,
+              "missed": 49,
+              "correct": 55
+            },
+            "change": {
+              "gained": 0,
+              "lost": 0,
+              "better": 0,
+              "worse": 0,
+              "same": 104
+            }
+          },
+          "slow": {
+            "t": {
+              "runs": 104,
+              "points": 61119,
+              "hit3": 51337,
+              "hit5": 51337,
+              "missed": 7478,
+              "absent": 2304,
+              "wrongXY": 0,
+              "wrongFloor": 0,
+              "both": 0,
+              "gate": 93,
+              "gateEarly": 0,
+              "gateWrong": 0,
+              "end5": 76,
+              "dead": 29,
+              "vertical": 256,
+              "calls": 206,
+              "correct": 206,
+              "early": 0,
+              "complete": 78,
+              "correct5s": 206,
+              "unmatched": 0,
+              "all": 76,
+              "jumps": 0,
+              "rides": 256,
+              "priorLoss": 26,
+              "onTime": 206,
+              "atLanding": 149,
+              "afterTwo": 200,
+              "afterFive": 199,
+              "unseen": 55,
+              "dropped": 232,
+              "recovered": 206,
+              "open": 26
+            },
+            "fare": {
+              "zone": 0,
+              "zoneRestored": 0,
+              "zoneNear": 0,
+              "lag": 0,
+              "lead": 0,
+              "missed": 11,
+              "correct": 93
+            },
+            "change": {
+              "gained": 21737,
+              "lost": 1608,
+              "better": 92,
+              "worse": 10,
+              "same": 2
+            }
+          },
+          "fast": {
+            "t": {
+              "runs": 104,
+              "points": 61119,
+              "hit3": 50613,
+              "hit5": 50613,
+              "missed": 8202,
+              "absent": 2304,
+              "wrongXY": 0,
+              "wrongFloor": 0,
+              "both": 0,
+              "gate": 88,
+              "gateEarly": 0,
+              "gateWrong": 0,
+              "end5": 67,
+              "dead": 39,
+              "vertical": 256,
+              "calls": 185,
+              "correct": 185,
+              "early": 0,
+              "complete": 68,
+              "correct5s": 184,
+              "unmatched": 1,
+              "all": 67,
+              "jumps": 0,
+              "rides": 256,
+              "priorLoss": 39,
+              "onTime": 184,
+              "atLanding": 137,
+              "afterTwo": 179,
+              "afterFive": 181,
+              "unseen": 55,
+              "dropped": 139,
+              "recovered": 102,
+              "open": 37
+            },
+            "fare": {
+              "zone": 0,
+              "zoneRestored": 0,
+              "zoneNear": 0,
+              "lag": 0,
+              "lead": 0,
+              "missed": 16,
+              "correct": 88
+            },
+            "change": {
+              "gained": 20949,
+              "lost": 1544,
+              "better": 93,
+              "worse": 10,
+              "same": 1
+            }
+          }
+        },
+        "wangsimni_stairs": {
+          "stats": {
+            "above45": 11915,
+            "above135": 1210,
+            "ticks": 34498
+          },
+          "raw": {
+            "t": {
+              "runs": 63,
+              "points": 34498,
+              "hit3": 18879,
+              "hit5": 18879,
+              "missed": 12690,
+              "absent": 2847,
+              "wrongXY": 0,
+              "wrongFloor": 82,
+              "both": 0,
+              "gate": 46,
+              "gateEarly": 0,
+              "gateWrong": 0,
+              "end5": 23,
+              "dead": 20,
+              "vertical": 127,
+              "calls": 96,
+              "correct": 96,
+              "early": 0,
+              "complete": 34,
+              "correct5s": 72,
+              "unmatched": 24,
+              "all": 23,
+              "jumps": 1,
+              "rides": 127,
+              "priorLoss": 9,
+              "onTime": 72,
+              "atLanding": 2,
+              "afterTwo": 56,
+              "afterFive": 65,
+              "unseen": 44,
+              "dropped": 432,
+              "recovered": 395,
+              "open": 37
+            },
+            "fare": {
+              "zone": 0,
+              "zoneRestored": 0,
+              "zoneNear": 3,
+              "lag": 0,
+              "lead": 0,
+              "correct": 46,
+              "missed": 17
+            },
+            "change": {
+              "gained": 0,
+              "lost": 0,
+              "better": 0,
+              "worse": 0,
+              "same": 63
+            }
+          },
+          "slow": {
+            "t": {
+              "runs": 63,
+              "points": 34498,
+              "hit3": 27944,
+              "hit5": 27944,
+              "missed": 3651,
+              "absent": 2847,
+              "wrongXY": 0,
+              "wrongFloor": 56,
+              "both": 0,
+              "gate": 52,
+              "gateEarly": 0,
+              "gateWrong": 0,
+              "end5": 49,
+              "dead": 12,
+              "vertical": 127,
+              "calls": 112,
+              "correct": 112,
+              "early": 0,
+              "complete": 51,
+              "correct5s": 102,
+              "unmatched": 10,
+              "all": 49,
+              "jumps": 1,
+              "rides": 127,
+              "priorLoss": 2,
+              "onTime": 102,
+              "atLanding": 1,
+              "afterTwo": 90,
+              "afterFive": 98,
+              "unseen": 44,
+              "dropped": 146,
+              "recovered": 134,
+              "open": 12
+            },
+            "fare": {
+              "zone": 0,
+              "zoneRestored": 0,
+              "zoneNear": 3,
+              "lag": 0,
+              "lead": 0,
+              "correct": 52,
+              "missed": 11
+            },
+            "change": {
+              "gained": 9476,
+              "lost": 411,
+              "better": 60,
+              "worse": 2,
+              "same": 1
+            }
+          },
+          "fast": {
+            "t": {
+              "runs": 63,
+              "points": 34498,
+              "hit3": 28384,
+              "hit5": 28384,
+              "missed": 3209,
+              "absent": 2847,
+              "wrongXY": 0,
+              "wrongFloor": 58,
+              "both": 0,
+              "gate": 52,
+              "gateEarly": 0,
+              "gateWrong": 0,
+              "end5": 47,
+              "dead": 12,
+              "vertical": 127,
+              "calls": 112,
+              "correct": 112,
+              "early": 0,
+              "complete": 51,
+              "correct5s": 101,
+              "unmatched": 11,
+              "all": 47,
+              "jumps": 1,
+              "rides": 127,
+              "priorLoss": 2,
+              "onTime": 101,
+              "atLanding": 1,
+              "afterTwo": 87,
+              "afterFive": 94,
+              "unseen": 44,
+              "dropped": 96,
+              "recovered": 83,
+              "open": 13
+            },
+            "fare": {
+              "zone": 0,
+              "zoneRestored": 0,
+              "zoneNear": 3,
+              "lag": 0,
+              "lead": 0,
+              "correct": 52,
+              "missed": 11
+            },
+            "change": {
+              "gained": 9774,
+              "lost": 269,
+              "better": 59,
+              "worse": 3,
+              "same": 1
+            }
+          }
+        }
+      },
+      "sites": {
+        "ddp": {
+          "stats": {
+            "above45": 32224,
+            "above135": 7644,
+            "ticks": 75459
+          },
+          "raw": {
+            "t": {
+              "runs": 114,
+              "points": 75459,
+              "hit3": 33746,
+              "hit5": 33746,
+              "missed": 38461,
+              "absent": 3202,
+              "wrongXY": 0,
+              "wrongFloor": 50,
+              "both": 0,
+              "gate": 68,
+              "gateEarly": 0,
+              "gateWrong": 0,
+              "end5": 34,
+              "dead": 73,
+              "vertical": 262,
+              "calls": 128,
+              "correct": 128,
+              "early": 0,
+              "complete": 41,
+              "correct5s": 115,
+              "unmatched": 13,
+              "all": 34,
+              "jumps": 1,
+              "rides": 262,
+              "priorLoss": 77,
+              "onTime": 115,
+              "atLanding": 51,
+              "afterTwo": 102,
+              "afterFive": 101,
+              "unseen": 38,
+              "dropped": 766,
+              "recovered": 685,
+              "open": 81
+            },
+            "fare": {
+              "zone": 0,
+              "zoneRestored": 0,
+              "zoneNear": 0,
+              "lag": 0,
+              "lead": 0,
+              "correct": 68,
+              "missed": 46
+            },
+            "change": {
+              "gained": 0,
+              "lost": 0,
+              "better": 0,
+              "worse": 0,
+              "same": 114
+            }
+          },
+          "slow": {
+            "t": {
+              "runs": 114,
+              "points": 75459,
+              "hit3": 61630,
+              "hit5": 61630,
+              "missed": 10585,
+              "absent": 3202,
+              "wrongXY": 0,
+              "wrongFloor": 42,
+              "both": 0,
+              "gate": 100,
+              "gateEarly": 0,
+              "gateWrong": 0,
+              "end5": 85,
+              "dead": 28,
+              "vertical": 262,
+              "calls": 220,
+              "correct": 220,
+              "early": 0,
+              "complete": 91,
+              "correct5s": 212,
+              "unmatched": 8,
+              "all": 85,
+              "jumps": 0,
+              "rides": 262,
+              "priorLoss": 22,
+              "onTime": 212,
+              "atLanding": 112,
+              "afterTwo": 201,
+              "afterFive": 204,
+              "unseen": 38,
+              "dropped": 266,
+              "recovered": 237,
+              "open": 29
+            },
+            "fare": {
+              "zone": 0,
+              "zoneRestored": 0,
+              "zoneNear": 0,
+              "lag": 0,
+              "lead": 0,
+              "correct": 100,
+              "missed": 14
+            },
+            "change": {
+              "gained": 29271,
+              "lost": 1387,
+              "better": 103,
+              "worse": 5,
+              "same": 6
+            }
+          },
+          "fast": {
+            "t": {
+              "runs": 114,
+              "points": 75459,
+              "hit3": 65016,
+              "hit5": 65016,
+              "missed": 7209,
+              "absent": 3202,
+              "wrongXY": 0,
+              "wrongFloor": 32,
+              "both": 0,
+              "gate": 106,
+              "gateEarly": 0,
+              "gateWrong": 0,
+              "end5": 87,
+              "dead": 24,
+              "vertical": 262,
+              "calls": 226,
+              "correct": 226,
+              "early": 0,
+              "complete": 91,
+              "correct5s": 221,
+              "unmatched": 5,
+              "all": 87,
+              "jumps": 1,
+              "rides": 262,
+              "priorLoss": 16,
+              "onTime": 221,
+              "atLanding": 121,
+              "afterTwo": 206,
+              "afterFive": 210,
+              "unseen": 38,
+              "dropped": 145,
+              "recovered": 122,
+              "open": 23
+            },
+            "fare": {
+              "zone": 0,
+              "zoneRestored": 0,
+              "zoneNear": 0,
+              "lag": 0,
+              "lead": 0,
+              "correct": 106,
+              "missed": 8
+            },
+            "change": {
+              "gained": 32722,
+              "lost": 1452,
+              "better": 105,
+              "worse": 5,
+              "same": 4
+            }
+          }
+        },
+        "wangsimni": {
+          "stats": {
+            "above45": 36005,
+            "above135": 6213,
+            "ticks": 95617
+          },
+          "raw": {
+            "t": {
+              "runs": 167,
+              "points": 95617,
+              "hit3": 50087,
+              "hit5": 50087,
+              "missed": 40297,
+              "absent": 5151,
+              "wrongXY": 0,
+              "wrongFloor": 82,
+              "both": 0,
+              "gate": 101,
+              "gateEarly": 0,
+              "gateWrong": 0,
+              "end5": 49,
+              "dead": 91,
+              "vertical": 383,
+              "calls": 205,
+              "correct": 205,
+              "early": 0,
+              "complete": 68,
+              "correct5s": 181,
+              "unmatched": 24,
+              "all": 49,
+              "jumps": 1,
+              "rides": 383,
+              "priorLoss": 105,
+              "onTime": 181,
+              "atLanding": 76,
+              "afterTwo": 157,
+              "afterFive": 164,
+              "unseen": 99,
+              "dropped": 974,
+              "recovered": 861,
+              "open": 113
+            },
+            "fare": {
+              "zone": 0,
+              "zoneRestored": 0,
+              "zoneNear": 3,
+              "lag": 0,
+              "lead": 0,
+              "missed": 66,
+              "correct": 101
+            },
+            "change": {
+              "gained": 0,
+              "lost": 0,
+              "better": 0,
+              "worse": 0,
+              "same": 167
+            }
+          },
+          "slow": {
+            "t": {
+              "runs": 167,
+              "points": 95617,
+              "hit3": 79281,
+              "hit5": 79281,
+              "missed": 11129,
+              "absent": 5151,
+              "wrongXY": 0,
+              "wrongFloor": 56,
+              "both": 0,
+              "gate": 145,
+              "gateEarly": 0,
+              "gateWrong": 0,
+              "end5": 125,
+              "dead": 41,
+              "vertical": 383,
+              "calls": 318,
+              "correct": 318,
+              "early": 0,
+              "complete": 129,
+              "correct5s": 308,
+              "unmatched": 10,
+              "all": 125,
+              "jumps": 1,
+              "rides": 383,
+              "priorLoss": 28,
+              "onTime": 308,
+              "atLanding": 150,
+              "afterTwo": 290,
+              "afterFive": 297,
+              "unseen": 99,
+              "dropped": 378,
+              "recovered": 340,
+              "open": 38
+            },
+            "fare": {
+              "zone": 0,
+              "zoneRestored": 0,
+              "zoneNear": 3,
+              "lag": 0,
+              "lead": 0,
+              "missed": 22,
+              "correct": 145
+            },
+            "change": {
+              "gained": 31213,
+              "lost": 2019,
+              "better": 152,
+              "worse": 12,
+              "same": 3
+            }
+          },
+          "fast": {
+            "t": {
+              "runs": 167,
+              "points": 95617,
+              "hit3": 78997,
+              "hit5": 78997,
+              "missed": 11411,
+              "absent": 5151,
+              "wrongXY": 0,
+              "wrongFloor": 58,
+              "both": 0,
+              "gate": 140,
+              "gateEarly": 0,
+              "gateWrong": 0,
+              "end5": 114,
+              "dead": 51,
+              "vertical": 383,
+              "calls": 297,
+              "correct": 297,
+              "early": 0,
+              "complete": 119,
+              "correct5s": 285,
+              "unmatched": 12,
+              "all": 114,
+              "jumps": 1,
+              "rides": 383,
+              "priorLoss": 41,
+              "onTime": 285,
+              "atLanding": 138,
+              "afterTwo": 266,
+              "afterFive": 275,
+              "unseen": 99,
+              "dropped": 235,
+              "recovered": 185,
+              "open": 50
+            },
+            "fare": {
+              "zone": 0,
+              "zoneRestored": 0,
+              "zoneNear": 3,
+              "lag": 0,
+              "lead": 0,
+              "missed": 27,
+              "correct": 140
+            },
+            "change": {
+              "gained": 30723,
+              "lost": 1813,
+              "better": 152,
+              "worse": 13,
+              "same": 2
+            }
+          }
+        }
+      },
+      "all": {
+        "stats": {
+          "above45": 68229,
+          "above135": 13857,
+          "ticks": 171076
+        },
+        "raw": {
+          "t": {
+            "runs": 281,
+            "points": 171076,
+            "hit3": 83833,
+            "hit5": 83833,
+            "missed": 78758,
+            "absent": 8353,
+            "wrongXY": 0,
+            "wrongFloor": 132,
+            "both": 0,
+            "gate": 169,
+            "gateEarly": 0,
+            "gateWrong": 0,
+            "end5": 83,
+            "dead": 164,
+            "vertical": 645,
+            "calls": 333,
+            "correct": 333,
+            "early": 0,
+            "complete": 109,
+            "correct5s": 296,
+            "unmatched": 37,
+            "all": 83,
+            "jumps": 2,
+            "rides": 645,
+            "priorLoss": 182,
+            "onTime": 296,
+            "atLanding": 127,
+            "afterTwo": 259,
+            "afterFive": 265,
+            "unseen": 137,
+            "dropped": 1740,
+            "recovered": 1546,
+            "open": 194
+          },
+          "fare": {
+            "zone": 0,
+            "zoneRestored": 0,
+            "zoneNear": 3,
+            "lag": 0,
+            "lead": 0,
+            "correct": 169,
+            "missed": 112
+          },
+          "change": {
+            "gained": 0,
+            "lost": 0,
+            "better": 0,
+            "worse": 0,
+            "same": 281
+          }
+        },
+        "slow": {
+          "t": {
+            "runs": 281,
+            "points": 171076,
+            "hit3": 140911,
+            "hit5": 140911,
+            "missed": 21714,
+            "absent": 8353,
+            "wrongXY": 0,
+            "wrongFloor": 98,
+            "both": 0,
+            "gate": 245,
+            "gateEarly": 0,
+            "gateWrong": 0,
+            "end5": 210,
+            "dead": 69,
+            "vertical": 645,
+            "calls": 538,
+            "correct": 538,
+            "early": 0,
+            "complete": 220,
+            "correct5s": 520,
+            "unmatched": 18,
+            "all": 210,
+            "jumps": 1,
+            "rides": 645,
+            "priorLoss": 50,
+            "onTime": 520,
+            "atLanding": 262,
+            "afterTwo": 491,
+            "afterFive": 501,
+            "unseen": 137,
+            "dropped": 644,
+            "recovered": 577,
+            "open": 67
+          },
+          "fare": {
+            "zone": 0,
+            "zoneRestored": 0,
+            "zoneNear": 3,
+            "lag": 0,
+            "lead": 0,
+            "correct": 245,
+            "missed": 36
+          },
+          "change": {
+            "gained": 60484,
+            "lost": 3406,
+            "better": 255,
+            "worse": 17,
+            "same": 9
+          }
+        },
+        "fast": {
+          "t": {
+            "runs": 281,
+            "points": 171076,
+            "hit3": 144013,
+            "hit5": 144013,
+            "missed": 18620,
+            "absent": 8353,
+            "wrongXY": 0,
+            "wrongFloor": 90,
+            "both": 0,
+            "gate": 246,
+            "gateEarly": 0,
+            "gateWrong": 0,
+            "end5": 201,
+            "dead": 75,
+            "vertical": 645,
+            "calls": 523,
+            "correct": 523,
+            "early": 0,
+            "complete": 210,
+            "correct5s": 506,
+            "unmatched": 17,
+            "all": 201,
+            "jumps": 2,
+            "rides": 645,
+            "priorLoss": 57,
+            "onTime": 506,
+            "atLanding": 259,
+            "afterTwo": 472,
+            "afterFive": 485,
+            "unseen": 137,
+            "dropped": 380,
+            "recovered": 307,
+            "open": 73
+          },
+          "fare": {
+            "zone": 0,
+            "zoneRestored": 0,
+            "zoneNear": 3,
+            "lag": 0,
+            "lead": 0,
+            "correct": 246,
+            "missed": 35
+          },
+          "change": {
+            "gained": 63445,
+            "lost": 3265,
+            "better": 257,
+            "worse": 18,
+            "same": 6
+          }
+        }
+      },
+      "directions": {
+        "ddp_elevator/v0": {
+          "way": "down",
+          "raw": {
+            "rides": 60,
+            "priorLoss": 8,
+            "onTime": 29,
+            "atLanding": 18,
+            "afterTwo": 27,
+            "afterFive": 25,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 60,
+            "priorLoss": 0,
+            "onTime": 50,
+            "atLanding": 38,
+            "afterTwo": 49,
+            "afterFive": 47,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 60,
+            "priorLoss": 0,
+            "onTime": 53,
+            "atLanding": 38,
+            "afterTwo": 51,
+            "afterFive": 49,
+            "unseen": 0
+          }
+        },
+        "ddp_elevator/v1": {
+          "way": "down",
+          "raw": {
+            "rides": 14,
+            "priorLoss": 9,
+            "onTime": 3,
+            "atLanding": 3,
+            "afterTwo": 3,
+            "afterFive": 2,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 14,
+            "priorLoss": 1,
+            "onTime": 9,
+            "atLanding": 8,
+            "afterTwo": 8,
+            "afterFive": 8,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 14,
+            "priorLoss": 0,
+            "onTime": 10,
+            "atLanding": 9,
+            "afterTwo": 9,
+            "afterFive": 8,
+            "unseen": 0
+          }
+        },
+        "ddp_elevator/v5": {
+          "way": "down",
+          "raw": {
+            "rides": 24,
+            "priorLoss": 3,
+            "onTime": 14,
+            "atLanding": 10,
+            "afterTwo": 13,
+            "afterFive": 13,
+            "unseen": 24
+          },
+          "slow": {
+            "rides": 24,
+            "priorLoss": 0,
+            "onTime": 20,
+            "atLanding": 13,
+            "afterTwo": 20,
+            "afterFive": 19,
+            "unseen": 24
+          },
+          "fast": {
+            "rides": 24,
+            "priorLoss": 0,
+            "onTime": 24,
+            "atLanding": 15,
+            "afterTwo": 24,
+            "afterFive": 23,
+            "unseen": 24
+          }
+        },
+        "ddp_stairs/v0": {
+          "way": "down",
+          "raw": {
+            "rides": 4,
+            "priorLoss": 0,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 3,
+            "afterFive": 3,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 4,
+            "priorLoss": 0,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 3,
+            "afterFive": 3,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 4,
+            "priorLoss": 0,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 3,
+            "afterFive": 3,
+            "unseen": 0
+          }
+        },
+        "ddp_stairs/v1": {
+          "way": "down",
+          "raw": {
+            "rides": 11,
+            "priorLoss": 2,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 3,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 11,
+            "priorLoss": 1,
+            "onTime": 8,
+            "atLanding": 0,
+            "afterTwo": 8,
+            "afterFive": 7,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 11,
+            "priorLoss": 1,
+            "onTime": 9,
+            "atLanding": 1,
+            "afterTwo": 8,
+            "afterFive": 9,
+            "unseen": 0
+          }
+        },
+        "ddp_stairs/v4": {
+          "way": "down",
+          "raw": {
+            "rides": 4,
+            "priorLoss": 0,
+            "onTime": 4,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 4,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 4,
+            "priorLoss": 0,
+            "onTime": 4,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 4,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 4,
+            "priorLoss": 0,
+            "onTime": 4,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 4,
+            "unseen": 0
+          }
+        },
+        "ddp_stairs/v6": {
+          "way": "down",
+          "raw": {
+            "rides": 3,
+            "priorLoss": 0,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 3,
+            "afterFive": 2,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 3,
+            "priorLoss": 0,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 3,
+            "afterFive": 3,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 3,
+            "priorLoss": 0,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 3,
+            "afterFive": 3,
+            "unseen": 0
+          }
+        },
+        "ddp_stairs/v3": {
+          "way": "down",
+          "raw": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 4,
+            "atLanding": 0,
+            "afterTwo": 3,
+            "afterFive": 4,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 5,
+            "atLanding": 0,
+            "afterTwo": 5,
+            "afterFive": 5,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 6,
+            "atLanding": 1,
+            "afterTwo": 6,
+            "afterFive": 4,
+            "unseen": 0
+          }
+        },
+        "ddp_stairs/v8": {
+          "way": "down",
+          "raw": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 6,
+            "atLanding": 0,
+            "afterTwo": 4,
+            "afterFive": 5,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 6,
+            "atLanding": 0,
+            "afterTwo": 4,
+            "afterFive": 6,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 6,
+            "atLanding": 0,
+            "afterTwo": 4,
+            "afterFive": 6,
+            "unseen": 0
+          }
+        },
+        "ddp_stairs/v9": {
+          "way": "down",
+          "raw": {
+            "rides": 4,
+            "priorLoss": 1,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 3,
+            "unseen": 4
+          },
+          "slow": {
+            "rides": 4,
+            "priorLoss": 0,
+            "onTime": 4,
+            "atLanding": 0,
+            "afterTwo": 4,
+            "afterFive": 4,
+            "unseen": 4
+          },
+          "fast": {
+            "rides": 4,
+            "priorLoss": 0,
+            "onTime": 4,
+            "atLanding": 0,
+            "afterTwo": 4,
+            "afterFive": 4,
+            "unseen": 4
+          }
+        },
+        "ddp_stairs/v12": {
+          "way": "down",
+          "raw": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 2,
+            "unseen": 2
+          },
+          "slow": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 2,
+            "unseen": 2
+          },
+          "fast": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 2,
+            "unseen": 2
+          }
+        },
+        "wangsimni_elevator/v0": {
+          "way": "down",
+          "raw": {
+            "rides": 49,
+            "priorLoss": 9,
+            "onTime": 25,
+            "atLanding": 15,
+            "afterTwo": 22,
+            "afterFive": 23,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 49,
+            "priorLoss": 0,
+            "onTime": 44,
+            "atLanding": 28,
+            "afterTwo": 42,
+            "afterFive": 42,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 49,
+            "priorLoss": 0,
+            "onTime": 43,
+            "atLanding": 27,
+            "afterTwo": 41,
+            "afterFive": 43,
+            "unseen": 0
+          }
+        },
+        "wangsimni_elevator/v1": {
+          "way": "down",
+          "raw": {
+            "rides": 39,
+            "priorLoss": 17,
+            "onTime": 15,
+            "atLanding": 11,
+            "afterTwo": 14,
+            "afterFive": 12,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 39,
+            "priorLoss": 7,
+            "onTime": 30,
+            "atLanding": 26,
+            "afterTwo": 30,
+            "afterFive": 30,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 39,
+            "priorLoss": 7,
+            "onTime": 29,
+            "atLanding": 26,
+            "afterTwo": 28,
+            "afterFive": 28,
+            "unseen": 0
+          }
+        },
+        "wangsimni_elevator/v7": {
+          "way": "up",
+          "raw": {
+            "rides": 24,
+            "priorLoss": 7,
+            "onTime": 9,
+            "atLanding": 7,
+            "afterTwo": 8,
+            "afterFive": 7,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 24,
+            "priorLoss": 2,
+            "onTime": 18,
+            "atLanding": 13,
+            "afterTwo": 16,
+            "afterFive": 18,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 24,
+            "priorLoss": 2,
+            "onTime": 14,
+            "atLanding": 12,
+            "afterTwo": 14,
+            "afterFive": 14,
+            "unseen": 0
+          }
+        },
+        "wangsimni_elevator/v6": {
+          "way": "up",
+          "raw": {
+            "rides": 24,
+            "priorLoss": 16,
+            "onTime": 5,
+            "atLanding": 2,
+            "afterTwo": 5,
+            "afterFive": 5,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 24,
+            "priorLoss": 3,
+            "onTime": 18,
+            "atLanding": 10,
+            "afterTwo": 18,
+            "afterFive": 18,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 24,
+            "priorLoss": 6,
+            "onTime": 16,
+            "atLanding": 10,
+            "afterTwo": 15,
+            "afterFive": 15,
+            "unseen": 0
+          }
+        },
+        "wangsimni_elevator/v3": {
+          "way": "down",
+          "raw": {
+            "rides": 26,
+            "priorLoss": 16,
+            "onTime": 6,
+            "atLanding": 4,
+            "afterTwo": 5,
+            "afterFive": 6,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 26,
+            "priorLoss": 5,
+            "onTime": 18,
+            "atLanding": 15,
+            "afterTwo": 17,
+            "afterFive": 16,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 26,
+            "priorLoss": 8,
+            "onTime": 14,
+            "atLanding": 11,
+            "afterTwo": 13,
+            "afterFive": 13,
+            "unseen": 0
+          }
+        },
+        "wangsimni_elevator/v4": {
+          "way": "down",
+          "raw": {
+            "rides": 13,
+            "priorLoss": 10,
+            "onTime": 3,
+            "atLanding": 1,
+            "afterTwo": 3,
+            "afterFive": 3,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 13,
+            "priorLoss": 3,
+            "onTime": 9,
+            "atLanding": 7,
+            "afterTwo": 9,
+            "afterFive": 9,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 13,
+            "priorLoss": 6,
+            "onTime": 7,
+            "atLanding": 6,
+            "afterTwo": 7,
+            "afterFive": 7,
+            "unseen": 0
+          }
+        },
+        "wangsimni_elevator/v8": {
+          "way": "down",
+          "raw": {
+            "rides": 47,
+            "priorLoss": 5,
+            "onTime": 30,
+            "atLanding": 25,
+            "afterTwo": 29,
+            "afterFive": 27,
+            "unseen": 47
+          },
+          "slow": {
+            "rides": 47,
+            "priorLoss": 0,
+            "onTime": 41,
+            "atLanding": 31,
+            "afterTwo": 40,
+            "afterFive": 39,
+            "unseen": 47
+          },
+          "fast": {
+            "rides": 47,
+            "priorLoss": 0,
+            "onTime": 39,
+            "atLanding": 29,
+            "afterTwo": 39,
+            "afterFive": 39,
+            "unseen": 47
+          }
+        },
+        "wangsimni_elevator/v9": {
+          "way": "down",
+          "raw": {
+            "rides": 4,
+            "priorLoss": 0,
+            "onTime": 4,
+            "atLanding": 0,
+            "afterTwo": 4,
+            "afterFive": 4,
+            "unseen": 4
+          },
+          "slow": {
+            "rides": 4,
+            "priorLoss": 0,
+            "onTime": 4,
+            "atLanding": 0,
+            "afterTwo": 4,
+            "afterFive": 4,
+            "unseen": 4
+          },
+          "fast": {
+            "rides": 4,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 2,
+            "unseen": 4
+          }
+        },
+        "wangsimni_elevator/v11": {
+          "way": "down",
+          "raw": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 1,
+            "afterTwo": 1,
+            "afterFive": 2,
+            "unseen": 2
+          },
+          "slow": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 1,
+            "afterTwo": 2,
+            "afterFive": 2,
+            "unseen": 2
+          },
+          "fast": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 1,
+            "afterTwo": 2,
+            "afterFive": 2,
+            "unseen": 2
+          }
+        },
+        "wangsimni_stairs/v0": {
+          "way": "down",
+          "raw": {
+            "rides": 22,
+            "priorLoss": 0,
+            "onTime": 17,
+            "atLanding": 0,
+            "afterTwo": 12,
+            "afterFive": 15,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 22,
+            "priorLoss": 0,
+            "onTime": 20,
+            "atLanding": 0,
+            "afterTwo": 18,
+            "afterFive": 19,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 22,
+            "priorLoss": 0,
+            "onTime": 20,
+            "atLanding": 0,
+            "afterTwo": 17,
+            "afterFive": 18,
+            "unseen": 0
+          }
+        },
+        "wangsimni_stairs/v1": {
+          "way": "up",
+          "raw": {
+            "rides": 24,
+            "priorLoss": 3,
+            "onTime": 8,
+            "atLanding": 0,
+            "afterTwo": 5,
+            "afterFive": 7,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 24,
+            "priorLoss": 0,
+            "onTime": 22,
+            "atLanding": 0,
+            "afterTwo": 19,
+            "afterFive": 21,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 24,
+            "priorLoss": 0,
+            "onTime": 21,
+            "atLanding": 0,
+            "afterTwo": 20,
+            "afterFive": 18,
+            "unseen": 0
+          }
+        },
+        "wangsimni_stairs/v2": {
+          "way": "up",
+          "raw": {
+            "rides": 22,
+            "priorLoss": 4,
+            "onTime": 7,
+            "atLanding": 0,
+            "afterTwo": 5,
+            "afterFive": 5,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 22,
+            "priorLoss": 0,
+            "onTime": 20,
+            "atLanding": 0,
+            "afterTwo": 20,
+            "afterFive": 19,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 22,
+            "priorLoss": 0,
+            "onTime": 20,
+            "atLanding": 0,
+            "afterTwo": 18,
+            "afterFive": 19,
+            "unseen": 0
+          }
+        },
+        "wangsimni_stairs/v5": {
+          "way": "down",
+          "raw": {
+            "rides": 9,
+            "priorLoss": 0,
+            "onTime": 8,
+            "atLanding": 0,
+            "afterTwo": 6,
+            "afterFive": 8,
+            "unseen": 9
+          },
+          "slow": {
+            "rides": 9,
+            "priorLoss": 0,
+            "onTime": 8,
+            "atLanding": 0,
+            "afterTwo": 5,
+            "afterFive": 8,
+            "unseen": 9
+          },
+          "fast": {
+            "rides": 9,
+            "priorLoss": 0,
+            "onTime": 8,
+            "atLanding": 0,
+            "afterTwo": 5,
+            "afterFive": 8,
+            "unseen": 9
+          }
+        },
+        "wangsimni_stairs/v6": {
+          "way": "down",
+          "raw": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 6,
+            "atLanding": 2,
+            "afterTwo": 6,
+            "afterFive": 5,
+            "unseen": 6
+          },
+          "slow": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 5,
+            "atLanding": 1,
+            "afterTwo": 5,
+            "afterFive": 4,
+            "unseen": 6
+          },
+          "fast": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 5,
+            "atLanding": 1,
+            "afterTwo": 5,
+            "afterFive": 4,
+            "unseen": 6
+          }
+        },
+        "wangsimni_stairs/v8": {
+          "way": "down",
+          "raw": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 6,
+            "atLanding": 0,
+            "afterTwo": 4,
+            "afterFive": 6,
+            "unseen": 6
+          },
+          "slow": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 6,
+            "atLanding": 0,
+            "afterTwo": 4,
+            "afterFive": 6,
+            "unseen": 6
+          },
+          "fast": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 6,
+            "atLanding": 0,
+            "afterTwo": 4,
+            "afterFive": 6,
+            "unseen": 6
+          }
+        },
+        "wangsimni_stairs/v9": {
+          "way": "down",
+          "raw": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 3,
+            "afterFive": 3,
+            "unseen": 6
+          },
+          "slow": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 3,
+            "afterFive": 3,
+            "unseen": 6
+          },
+          "fast": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 3,
+            "afterFive": 3,
+            "unseen": 6
+          }
+        },
+        "wangsimni_stairs/v10": {
+          "way": "down",
+          "raw": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 6,
+            "atLanding": 0,
+            "afterTwo": 6,
+            "afterFive": 6,
+            "unseen": 6
+          },
+          "slow": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 6,
+            "atLanding": 0,
+            "afterTwo": 6,
+            "afterFive": 6,
+            "unseen": 6
+          },
+          "fast": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 6,
+            "atLanding": 0,
+            "afterTwo": 6,
+            "afterFive": 6,
+            "unseen": 6
+          }
+        },
+        "wangsimni_stairs/v11": {
+          "way": "down",
+          "raw": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 4,
+            "atLanding": 0,
+            "afterTwo": 4,
+            "afterFive": 4,
+            "unseen": 6
+          },
+          "slow": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 4,
+            "atLanding": 0,
+            "afterTwo": 4,
+            "afterFive": 4,
+            "unseen": 6
+          },
+          "fast": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 4,
+            "atLanding": 0,
+            "afterTwo": 4,
+            "afterFive": 4,
+            "unseen": 6
+          }
+        },
+        "ddp_elevator/v2": {
+          "way": "down",
+          "raw": {
+            "rides": 14,
+            "priorLoss": 6,
+            "onTime": 5,
+            "atLanding": 4,
+            "afterTwo": 5,
+            "afterFive": 3,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 14,
+            "priorLoss": 4,
+            "onTime": 9,
+            "atLanding": 6,
+            "afterTwo": 8,
+            "afterFive": 9,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 14,
+            "priorLoss": 2,
+            "onTime": 9,
+            "atLanding": 7,
+            "afterTwo": 9,
+            "afterFive": 9,
+            "unseen": 0
+          }
+        },
+        "ddp_stairs/v2": {
+          "way": "down",
+          "raw": {
+            "rides": 15,
+            "priorLoss": 2,
+            "onTime": 6,
+            "atLanding": 0,
+            "afterTwo": 6,
+            "afterFive": 5,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 15,
+            "priorLoss": 0,
+            "onTime": 12,
+            "atLanding": 0,
+            "afterTwo": 11,
+            "afterFive": 12,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 15,
+            "priorLoss": 0,
+            "onTime": 14,
+            "atLanding": 0,
+            "afterTwo": 11,
+            "afterFive": 14,
+            "unseen": 0
+          }
+        },
+        "wangsimni_elevator/v2": {
+          "way": "down",
+          "raw": {
+            "rides": 13,
+            "priorLoss": 5,
+            "onTime": 7,
+            "atLanding": 6,
+            "afterTwo": 7,
+            "afterFive": 7,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 13,
+            "priorLoss": 1,
+            "onTime": 12,
+            "atLanding": 9,
+            "afterTwo": 12,
+            "afterFive": 12,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 13,
+            "priorLoss": 4,
+            "onTime": 9,
+            "atLanding": 7,
+            "afterTwo": 9,
+            "afterFive": 9,
+            "unseen": 0
+          }
+        },
+        "wangsimni_elevator/v5": {
+          "way": "down",
+          "raw": {
+            "rides": 13,
+            "priorLoss": 10,
+            "onTime": 2,
+            "atLanding": 1,
+            "afterTwo": 2,
+            "afterFive": 2,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 13,
+            "priorLoss": 5,
+            "onTime": 8,
+            "atLanding": 8,
+            "afterTwo": 8,
+            "afterFive": 8,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 13,
+            "priorLoss": 6,
+            "onTime": 7,
+            "atLanding": 7,
+            "afterTwo": 7,
+            "afterFive": 7,
+            "unseen": 0
+          }
+        },
+        "wangsimni_stairs/v3": {
+          "way": "down",
+          "raw": {
+            "rides": 7,
+            "priorLoss": 1,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 0,
+            "afterFive": 2,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 7,
+            "priorLoss": 1,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 0,
+            "afterFive": 2,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 7,
+            "priorLoss": 1,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 0,
+            "afterFive": 2,
+            "unseen": 0
+          }
+        },
+        "wangsimni_stairs/v12": {
+          "way": "down",
+          "raw": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 2,
+            "unseen": 2
+          },
+          "slow": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 2,
+            "unseen": 2
+          },
+          "fast": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 2,
+            "unseen": 2
+          }
+        },
+        "wangsimni_stairs/v4": {
+          "way": "down",
+          "raw": {
+            "rides": 8,
+            "priorLoss": 1,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 1,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 8,
+            "priorLoss": 0,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 3,
+            "afterFive": 3,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 8,
+            "priorLoss": 0,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 3,
+            "unseen": 0
+          }
+        },
+        "ddp_elevator/v3": {
+          "way": "down",
+          "raw": {
+            "rides": 56,
+            "priorLoss": 28,
+            "onTime": 15,
+            "atLanding": 12,
+            "afterTwo": 15,
+            "afterFive": 13,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 56,
+            "priorLoss": 10,
+            "onTime": 45,
+            "atLanding": 32,
+            "afterTwo": 45,
+            "afterFive": 44,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 56,
+            "priorLoss": 7,
+            "onTime": 45,
+            "atLanding": 35,
+            "afterTwo": 45,
+            "afterFive": 44,
+            "unseen": 0
+          }
+        },
+        "ddp_stairs/v7": {
+          "way": "down",
+          "raw": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 2,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 2,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 2,
+            "unseen": 0
+          }
+        },
+        "ddp_stairs/v10": {
+          "way": "down",
+          "raw": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 1,
+            "atLanding": 0,
+            "afterTwo": 0,
+            "afterFive": 1,
+            "unseen": 2
+          },
+          "slow": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 1,
+            "atLanding": 0,
+            "afterTwo": 0,
+            "afterFive": 1,
+            "unseen": 2
+          },
+          "fast": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 1,
+            "atLanding": 0,
+            "afterTwo": 0,
+            "afterFive": 1,
+            "unseen": 2
+          }
+        },
+        "ddp_stairs/v13": {
+          "way": "down",
+          "raw": {
+            "rides": 4,
+            "priorLoss": 0,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 3,
+            "afterFive": 2,
+            "unseen": 4
+          },
+          "slow": {
+            "rides": 4,
+            "priorLoss": 0,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 3,
+            "afterFive": 2,
+            "unseen": 4
+          },
+          "fast": {
+            "rides": 4,
+            "priorLoss": 0,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 3,
+            "afterFive": 2,
+            "unseen": 4
+          }
+        },
+        "wangsimni_stairs/v7": {
+          "way": "down",
+          "raw": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 1,
+            "atLanding": 0,
+            "afterTwo": 1,
+            "afterFive": 1,
+            "unseen": 2
+          },
+          "slow": {
+            "rides": 2,
+            "priorLoss": 1,
+            "onTime": 1,
+            "atLanding": 0,
+            "afterTwo": 1,
+            "afterFive": 1,
+            "unseen": 2
+          },
+          "fast": {
+            "rides": 2,
+            "priorLoss": 1,
+            "onTime": 1,
+            "atLanding": 0,
+            "afterTwo": 1,
+            "afterFive": 1,
+            "unseen": 2
+          }
+        },
+        "ddp_elevator/v4": {
+          "way": "down",
+          "raw": {
+            "rides": 28,
+            "priorLoss": 18,
+            "onTime": 6,
+            "atLanding": 4,
+            "afterTwo": 5,
+            "afterFive": 6,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 28,
+            "priorLoss": 6,
+            "onTime": 23,
+            "atLanding": 15,
+            "afterTwo": 22,
+            "afterFive": 23,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 28,
+            "priorLoss": 6,
+            "onTime": 21,
+            "atLanding": 15,
+            "afterTwo": 19,
+            "afterFive": 21,
+            "unseen": 0
+          }
+        },
+        "ddp_stairs/v5": {
+          "way": "down",
+          "raw": {
+            "rides": 1,
+            "priorLoss": 0,
+            "onTime": 1,
+            "atLanding": 0,
+            "afterTwo": 1,
+            "afterFive": 1,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 1,
+            "priorLoss": 0,
+            "onTime": 1,
+            "atLanding": 0,
+            "afterTwo": 1,
+            "afterFive": 1,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 1,
+            "priorLoss": 0,
+            "onTime": 0,
+            "atLanding": 0,
+            "afterTwo": 0,
+            "afterFive": 0,
+            "unseen": 0
+          }
+        },
+        "ddp_stairs/v11": {
+          "way": "down",
+          "raw": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 1,
+            "afterFive": 2,
+            "unseen": 2
+          },
+          "slow": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 1,
+            "afterFive": 2,
+            "unseen": 2
+          },
+          "fast": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 1,
+            "afterFive": 2,
+            "unseen": 2
+          }
+        },
+        "wangsimni_elevator/v10": {
+          "way": "down",
+          "raw": {
+            "rides": 2,
+            "priorLoss": 1,
+            "onTime": 1,
+            "atLanding": 1,
+            "afterTwo": 1,
+            "afterFive": 1,
+            "unseen": 2
+          },
+          "slow": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 1,
+            "afterTwo": 2,
+            "afterFive": 1,
+            "unseen": 2
+          },
+          "fast": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 1,
+            "afterTwo": 2,
+            "afterFive": 2,
+            "unseen": 2
+          }
+        },
+        "wangsimni_stairs/v13": {
+          "way": "down",
+          "raw": {
+            "rides": 1,
+            "priorLoss": 0,
+            "onTime": 0,
+            "atLanding": 0,
+            "afterTwo": 0,
+            "afterFive": 0,
+            "unseen": 1
+          },
+          "slow": {
+            "rides": 1,
+            "priorLoss": 0,
+            "onTime": 0,
+            "atLanding": 0,
+            "afterTwo": 0,
+            "afterFive": 0,
+            "unseen": 1
+          },
+          "fast": {
+            "rides": 1,
+            "priorLoss": 0,
+            "onTime": 0,
+            "atLanding": 0,
+            "afterTwo": 0,
+            "afterFive": 0,
+            "unseen": 1
+          }
+        }
+      }
+    },
+    "noisy": {
+      "groups": {
+        "ddp_elevator": {
+          "stats": {
+            "above45": 26576,
+            "above135": 6760,
+            "ticks": 60024
+          },
+          "raw": {
+            "t": {
+              "runs": 84,
+              "points": 60024,
+              "hit3": 22810,
+              "hit5": 24218,
+              "missed": 33661,
+              "absent": 1764,
+              "wrongXY": 381,
+              "wrongFloor": 0,
+              "both": 0,
+              "gate": 35,
+              "gateEarly": 0,
+              "gateWrong": 0,
+              "end5": 15,
+              "dead": 68,
+              "vertical": 196,
+              "calls": 68,
+              "correct": 68,
+              "early": 0,
+              "complete": 18,
+              "correct5s": 66,
+              "unmatched": 2,
+              "all": 15,
+              "jumps": 29,
+              "rides": 196,
+              "priorLoss": 80,
+              "onTime": 66,
+              "atLanding": 45,
+              "afterTwo": 63,
+              "afterFive": 58,
+              "unseen": 24,
+              "dropped": 529,
+              "recovered": 459,
+              "open": 70
+            },
+            "fare": {
+              "zone": 114,
+              "zoneRestored": 66,
+              "zoneNear": 4,
+              "lag": 114,
+              "lead": 0,
+              "correct": 35,
+              "missed": 49
+            },
+            "change": {
+              "gained": 0,
+              "lost": 0,
+              "better": 0,
+              "worse": 0,
+              "same": 84
+            }
+          },
+          "slow": {
+            "t": {
+              "runs": 84,
+              "points": 60024,
+              "hit3": 42992,
+              "hit5": 46888,
+              "missed": 9912,
+              "absent": 1764,
+              "wrongXY": 1460,
+              "wrongFloor": 0,
+              "both": 0,
+              "gate": 67,
+              "gateEarly": 0,
+              "gateWrong": 0,
+              "end5": 53,
+              "dead": 35,
+              "vertical": 196,
+              "calls": 152,
+              "correct": 152,
+              "early": 0,
+              "complete": 59,
+              "correct5s": 150,
+              "unmatched": 2,
+              "all": 53,
+              "jumps": 94,
+              "rides": 196,
+              "priorLoss": 32,
+              "onTime": 150,
+              "atLanding": 101,
+              "afterTwo": 148,
+              "afterFive": 145,
+              "unseen": 24,
+              "dropped": 216,
+              "recovered": 185,
+              "open": 31
+            },
+            "fare": {
+              "zone": 217,
+              "zoneRestored": 133,
+              "zoneNear": 7,
+              "lag": 217,
+              "lead": 0,
+              "correct": 67,
+              "missed": 17
+            },
+            "change": {
+              "gained": 23651,
+              "lost": 981,
+              "better": 76,
+              "worse": 3,
+              "same": 5
+            }
+          },
+          "fast": {
+            "t": {
+              "runs": 84,
+              "points": 60024,
+              "hit3": 42934,
+              "hit5": 46611,
+              "missed": 10090,
+              "absent": 1764,
+              "wrongXY": 1559,
+              "wrongFloor": 0,
+              "both": 0,
+              "gate": 68,
+              "gateEarly": 0,
+              "gateWrong": 0,
+              "end5": 48,
+              "dead": 40,
+              "vertical": 196,
+              "calls": 143,
+              "correct": 143,
+              "early": 0,
+              "complete": 51,
+              "correct5s": 142,
+              "unmatched": 1,
+              "all": 48,
+              "jumps": 96,
+              "rides": 196,
+              "priorLoss": 32,
+              "onTime": 142,
+              "atLanding": 104,
+              "afterTwo": 140,
+              "afterFive": 135,
+              "unseen": 24,
+              "dropped": 134,
+              "recovered": 100,
+              "open": 34
+            },
+            "fare": {
+              "zone": 275,
+              "zoneRestored": 138,
+              "zoneNear": 8,
+              "lag": 275,
+              "lead": 0,
+              "correct": 68,
+              "missed": 16
+            },
+            "change": {
+              "gained": 24304,
+              "lost": 1911,
+              "better": 75,
+              "worse": 6,
+              "same": 3
+            }
+          }
+        },
+        "ddp_stairs": {
+          "stats": {
+            "above45": 5648,
+            "above135": 884,
+            "ticks": 15435
+          },
+          "raw": {
+            "t": {
+              "runs": 30,
+              "points": 15435,
+              "hit3": 7589,
+              "hit5": 8260,
+              "missed": 5624,
+              "absent": 1438,
+              "wrongXY": 54,
+              "wrongFloor": 59,
+              "both": 0,
+              "gate": 26,
+              "gateEarly": 0,
+              "gateWrong": 0,
+              "end5": 16,
+              "dead": 9,
+              "vertical": 66,
+              "calls": 53,
+              "correct": 53,
+              "early": 0,
+              "complete": 20,
+              "correct5s": 43,
+              "unmatched": 10,
+              "all": 16,
+              "jumps": 18,
+              "rides": 66,
+              "priorLoss": 5,
+              "onTime": 43,
+              "atLanding": 0,
+              "afterTwo": 35,
+              "afterFive": 39,
+              "unseen": 14,
+              "dropped": 215,
+              "recovered": 201,
+              "open": 14
+            },
+            "fare": {
+              "zone": 0,
+              "zoneRestored": 0,
+              "zoneNear": 15,
+              "lag": 0,
+              "lead": 0,
+              "missed": 4,
+              "correct": 26
+            },
+            "change": {
+              "gained": 0,
+              "lost": 0,
+              "better": 0,
+              "worse": 0,
+              "same": 30
+            }
+          },
+          "slow": {
+            "t": {
+              "runs": 30,
+              "points": 15435,
+              "hit3": 11542,
+              "hit5": 12258,
+              "missed": 1531,
+              "absent": 1438,
+              "wrongXY": 157,
+              "wrongFloor": 51,
+              "both": 0,
+              "gate": 29,
+              "gateEarly": 0,
+              "gateWrong": 0,
+              "end5": 24,
+              "dead": 3,
+              "vertical": 66,
+              "calls": 62,
+              "correct": 62,
+              "early": 0,
+              "complete": 27,
+              "correct5s": 55,
+              "unmatched": 7,
+              "all": 24,
+              "jumps": 28,
+              "rides": 66,
+              "priorLoss": 1,
+              "onTime": 55,
+              "atLanding": 0,
+              "afterTwo": 49,
+              "afterFive": 53,
+              "unseen": 14,
+              "dropped": 78,
+              "recovered": 73,
+              "open": 5
+            },
+            "fare": {
+              "zone": 0,
+              "zoneRestored": 0,
+              "zoneNear": 16,
+              "lag": 0,
+              "lead": 0,
+              "missed": 1,
+              "correct": 29
+            },
+            "change": {
+              "gained": 4293,
+              "lost": 295,
+              "better": 26,
+              "worse": 1,
+              "same": 3
+            }
+          },
+          "fast": {
+            "t": {
+              "runs": 30,
+              "points": 15435,
+              "hit3": 11838,
+              "hit5": 12703,
+              "missed": 1064,
+              "absent": 1438,
+              "wrongXY": 183,
+              "wrongFloor": 47,
+              "both": 0,
+              "gate": 29,
+              "gateEarly": 0,
+              "gateWrong": 0,
+              "end5": 25,
+              "dead": 3,
+              "vertical": 66,
+              "calls": 61,
+              "correct": 61,
+              "early": 0,
+              "complete": 26,
+              "correct5s": 57,
+              "unmatched": 4,
+              "all": 25,
+              "jumps": 34,
+              "rides": 66,
+              "priorLoss": 2,
+              "onTime": 57,
+              "atLanding": 1,
+              "afterTwo": 49,
+              "afterFive": 55,
+              "unseen": 14,
+              "dropped": 55,
+              "recovered": 51,
+              "open": 4
+            },
+            "fare": {
+              "zone": 0,
+              "zoneRestored": 0,
+              "zoneNear": 16,
+              "lag": 0,
+              "lead": 0,
+              "missed": 1,
+              "correct": 29
+            },
+            "change": {
+              "gained": 4732,
+              "lost": 289,
+              "better": 27,
+              "worse": 2,
+              "same": 1
+            }
+          }
+        },
+        "wangsimni_elevator": {
+          "stats": {
+            "above45": 24090,
+            "above135": 5003,
+            "ticks": 61119
+          },
+          "raw": {
+            "t": {
+              "runs": 104,
+              "points": 61119,
+              "hit3": 28327,
+              "hit5": 30139,
+              "missed": 28027,
+              "absent": 2304,
+              "wrongXY": 649,
+              "wrongFloor": 0,
+              "both": 0,
+              "gate": 52,
+              "gateEarly": 0,
+              "gateWrong": 0,
+              "end5": 25,
+              "dead": 76,
+              "vertical": 256,
+              "calls": 105,
+              "correct": 105,
+              "early": 0,
+              "complete": 33,
+              "correct5s": 105,
+              "unmatched": 0,
+              "all": 25,
+              "jumps": 63,
+              "rides": 256,
+              "priorLoss": 107,
+              "onTime": 105,
+              "atLanding": 67,
+              "afterTwo": 98,
+              "afterFive": 97,
+              "unseen": 55,
+              "dropped": 512,
+              "recovered": 435,
+              "open": 77
+            },
+            "fare": {
+              "zone": 1,
+              "zoneRestored": 0,
+              "zoneNear": 19,
+              "lag": 1,
+              "lead": 0,
+              "missed": 52,
+              "correct": 52
+            },
+            "change": {
+              "gained": 0,
+              "lost": 0,
+              "better": 0,
+              "worse": 0,
+              "same": 104
+            }
+          },
+          "slow": {
+            "t": {
+              "runs": 104,
+              "points": 61119,
+              "hit3": 46525,
+              "hit5": 49637,
+              "missed": 7971,
+              "absent": 2304,
+              "wrongXY": 1207,
+              "wrongFloor": 0,
+              "both": 0,
+              "gate": 93,
+              "gateEarly": 0,
+              "gateWrong": 0,
+              "end5": 70,
+              "dead": 47,
+              "vertical": 256,
+              "calls": 198,
+              "correct": 198,
+              "early": 0,
+              "complete": 73,
+              "correct5s": 198,
+              "unmatched": 0,
+              "all": 70,
+              "jumps": 122,
+              "rides": 256,
+              "priorLoss": 51,
+              "onTime": 198,
+              "atLanding": 134,
+              "afterTwo": 190,
+              "afterFive": 191,
+              "unseen": 55,
+              "dropped": 253,
+              "recovered": 221,
+              "open": 32
+            },
+            "fare": {
+              "zone": 23,
+              "zoneRestored": 0,
+              "zoneNear": 34,
+              "lag": 23,
+              "lead": 0,
+              "missed": 11,
+              "correct": 93
+            },
+            "change": {
+              "gained": 20997,
+              "lost": 1499,
+              "better": 93,
+              "worse": 8,
+              "same": 3
+            }
+          },
+          "fast": {
+            "t": {
+              "runs": 104,
+              "points": 61119,
+              "hit3": 44781,
+              "hit5": 48070,
+              "missed": 9494,
+              "absent": 2304,
+              "wrongXY": 1251,
+              "wrongFloor": 0,
+              "both": 0,
+              "gate": 85,
+              "gateEarly": 0,
+              "gateWrong": 0,
+              "end5": 61,
+              "dead": 55,
+              "vertical": 256,
+              "calls": 175,
+              "correct": 175,
+              "early": 0,
+              "complete": 63,
+              "correct5s": 175,
+              "unmatched": 0,
+              "all": 61,
+              "jumps": 119,
+              "rides": 256,
+              "priorLoss": 61,
+              "onTime": 175,
+              "atLanding": 119,
+              "afterTwo": 170,
+              "afterFive": 173,
+              "unseen": 55,
+              "dropped": 155,
+              "recovered": 112,
+              "open": 43
+            },
+            "fare": {
+              "zone": 23,
+              "zoneRestored": 0,
+              "zoneNear": 32,
+              "lag": 23,
+              "lead": 0,
+              "missed": 19,
+              "correct": 85
+            },
+            "change": {
+              "gained": 19627,
+              "lost": 1696,
+              "better": 92,
+              "worse": 11,
+              "same": 1
+            }
+          }
+        },
+        "wangsimni_stairs": {
+          "stats": {
+            "above45": 11915,
+            "above135": 1210,
+            "ticks": 34498
+          },
+          "raw": {
+            "t": {
+              "runs": 63,
+              "points": 34498,
+              "hit3": 15573,
+              "hit5": 16857,
+              "missed": 13890,
+              "absent": 2847,
+              "wrongXY": 841,
+              "wrongFloor": 63,
+              "both": 0,
+              "gate": 38,
+              "gateEarly": 4,
+              "gateWrong": 4,
+              "end5": 18,
+              "dead": 31,
+              "vertical": 127,
+              "calls": 86,
+              "correct": 86,
+              "early": 0,
+              "complete": 28,
+              "correct5s": 64,
+              "unmatched": 22,
+              "all": 18,
+              "jumps": 50,
+              "rides": 127,
+              "priorLoss": 13,
+              "onTime": 64,
+              "atLanding": 1,
+              "afterTwo": 49,
+              "afterFive": 58,
+              "unseen": 44,
+              "dropped": 395,
+              "recovered": 352,
+              "open": 43
+            },
+            "fare": {
+              "zone": 67,
+              "zoneRestored": 0,
+              "zoneNear": 29,
+              "lag": 33,
+              "lead": 34,
+              "missed": 21,
+              "early": 2,
+              "correct": 38,
+              "wrongBank": 1,
+              "multiple": 1
+            },
+            "change": {
+              "gained": 0,
+              "lost": 0,
+              "better": 0,
+              "worse": 0,
+              "same": 63
+            }
+          },
+          "slow": {
+            "t": {
+              "runs": 63,
+              "points": 34498,
+              "hit3": 22663,
+              "hit5": 25140,
+              "missed": 5195,
+              "absent": 2847,
+              "wrongXY": 1260,
+              "wrongFloor": 56,
+              "both": 0,
+              "gate": 45,
+              "gateEarly": 4,
+              "gateWrong": 4,
+              "end5": 39,
+              "dead": 22,
+              "vertical": 127,
+              "calls": 99,
+              "correct": 99,
+              "early": 0,
+              "complete": 41,
+              "correct5s": 88,
+              "unmatched": 11,
+              "all": 38,
+              "jumps": 91,
+              "rides": 127,
+              "priorLoss": 5,
+              "onTime": 88,
+              "atLanding": 0,
+              "afterTwo": 78,
+              "afterFive": 85,
+              "unseen": 44,
+              "dropped": 155,
+              "recovered": 133,
+              "open": 22
+            },
+            "fare": {
+              "zone": 144,
+              "zoneRestored": 0,
+              "zoneNear": 50,
+              "lag": 70,
+              "lead": 74,
+              "missed": 14,
+              "early": 2,
+              "correct": 45,
+              "wrongBank": 1,
+              "multiple": 1
+            },
+            "change": {
+              "gained": 8680,
+              "lost": 397,
+              "better": 58,
+              "worse": 4,
+              "same": 1
+            }
+          },
+          "fast": {
+            "t": {
+              "runs": 63,
+              "points": 34498,
+              "hit3": 22972,
+              "hit5": 25554,
+              "missed": 4770,
+              "absent": 2847,
+              "wrongXY": 1267,
+              "wrongFloor": 60,
+              "both": 0,
+              "gate": 45,
+              "gateEarly": 4,
+              "gateWrong": 4,
+              "end5": 37,
+              "dead": 21,
+              "vertical": 127,
+              "calls": 99,
+              "correct": 99,
+              "early": 0,
+              "complete": 41,
+              "correct5s": 88,
+              "unmatched": 11,
+              "all": 36,
+              "jumps": 91,
+              "rides": 127,
+              "priorLoss": 5,
+              "onTime": 88,
+              "atLanding": 0,
+              "afterTwo": 74,
+              "afterFive": 84,
+              "unseen": 44,
+              "dropped": 113,
+              "recovered": 90,
+              "open": 23
+            },
+            "fare": {
+              "zone": 152,
+              "zoneRestored": 0,
+              "zoneNear": 48,
+              "lag": 72,
+              "lead": 80,
+              "missed": 14,
+              "early": 2,
+              "correct": 45,
+              "wrongBank": 1,
+              "multiple": 1
+            },
+            "change": {
+              "gained": 8971,
+              "lost": 274,
+              "better": 58,
+              "worse": 3,
+              "same": 2
+            }
+          }
+        }
+      },
+      "sites": {
+        "ddp": {
+          "stats": {
+            "above45": 32224,
+            "above135": 7644,
+            "ticks": 75459
+          },
+          "raw": {
+            "t": {
+              "runs": 114,
+              "points": 75459,
+              "hit3": 30399,
+              "hit5": 32478,
+              "missed": 39285,
+              "absent": 3202,
+              "wrongXY": 435,
+              "wrongFloor": 59,
+              "both": 0,
+              "gate": 61,
+              "gateEarly": 0,
+              "gateWrong": 0,
+              "end5": 31,
+              "dead": 77,
+              "vertical": 262,
+              "calls": 121,
+              "correct": 121,
+              "early": 0,
+              "complete": 38,
+              "correct5s": 109,
+              "unmatched": 12,
+              "all": 31,
+              "jumps": 47,
+              "rides": 262,
+              "priorLoss": 85,
+              "onTime": 109,
+              "atLanding": 45,
+              "afterTwo": 98,
+              "afterFive": 97,
+              "unseen": 38,
+              "dropped": 744,
+              "recovered": 660,
+              "open": 84
+            },
+            "fare": {
+              "zone": 114,
+              "zoneRestored": 66,
+              "zoneNear": 19,
+              "lag": 114,
+              "lead": 0,
+              "correct": 61,
+              "missed": 53
+            },
+            "change": {
+              "gained": 0,
+              "lost": 0,
+              "better": 0,
+              "worse": 0,
+              "same": 114
+            }
+          },
+          "slow": {
+            "t": {
+              "runs": 114,
+              "points": 75459,
+              "hit3": 54534,
+              "hit5": 59146,
+              "missed": 11443,
+              "absent": 3202,
+              "wrongXY": 1617,
+              "wrongFloor": 51,
+              "both": 0,
+              "gate": 96,
+              "gateEarly": 0,
+              "gateWrong": 0,
+              "end5": 77,
+              "dead": 38,
+              "vertical": 262,
+              "calls": 214,
+              "correct": 214,
+              "early": 0,
+              "complete": 86,
+              "correct5s": 205,
+              "unmatched": 9,
+              "all": 77,
+              "jumps": 122,
+              "rides": 262,
+              "priorLoss": 33,
+              "onTime": 205,
+              "atLanding": 101,
+              "afterTwo": 197,
+              "afterFive": 198,
+              "unseen": 38,
+              "dropped": 294,
+              "recovered": 258,
+              "open": 36
+            },
+            "fare": {
+              "zone": 217,
+              "zoneRestored": 133,
+              "zoneNear": 23,
+              "lag": 217,
+              "lead": 0,
+              "correct": 96,
+              "missed": 18
+            },
+            "change": {
+              "gained": 27944,
+              "lost": 1276,
+              "better": 102,
+              "worse": 4,
+              "same": 8
+            }
+          },
+          "fast": {
+            "t": {
+              "runs": 114,
+              "points": 75459,
+              "hit3": 54772,
+              "hit5": 59314,
+              "missed": 11154,
+              "absent": 3202,
+              "wrongXY": 1742,
+              "wrongFloor": 47,
+              "both": 0,
+              "gate": 97,
+              "gateEarly": 0,
+              "gateWrong": 0,
+              "end5": 73,
+              "dead": 43,
+              "vertical": 262,
+              "calls": 204,
+              "correct": 204,
+              "early": 0,
+              "complete": 77,
+              "correct5s": 199,
+              "unmatched": 5,
+              "all": 73,
+              "jumps": 130,
+              "rides": 262,
+              "priorLoss": 34,
+              "onTime": 199,
+              "atLanding": 105,
+              "afterTwo": 189,
+              "afterFive": 190,
+              "unseen": 38,
+              "dropped": 189,
+              "recovered": 151,
+              "open": 38
+            },
+            "fare": {
+              "zone": 275,
+              "zoneRestored": 138,
+              "zoneNear": 24,
+              "lag": 275,
+              "lead": 0,
+              "correct": 97,
+              "missed": 17
+            },
+            "change": {
+              "gained": 29036,
+              "lost": 2200,
+              "better": 102,
+              "worse": 8,
+              "same": 4
+            }
+          }
+        },
+        "wangsimni": {
+          "stats": {
+            "above45": 36005,
+            "above135": 6213,
+            "ticks": 95617
+          },
+          "raw": {
+            "t": {
+              "runs": 167,
+              "points": 95617,
+              "hit3": 43900,
+              "hit5": 46996,
+              "missed": 41917,
+              "absent": 5151,
+              "wrongXY": 1490,
+              "wrongFloor": 63,
+              "both": 0,
+              "gate": 90,
+              "gateEarly": 4,
+              "gateWrong": 4,
+              "end5": 43,
+              "dead": 107,
+              "vertical": 383,
+              "calls": 191,
+              "correct": 191,
+              "early": 0,
+              "complete": 61,
+              "correct5s": 169,
+              "unmatched": 22,
+              "all": 43,
+              "jumps": 113,
+              "rides": 383,
+              "priorLoss": 120,
+              "onTime": 169,
+              "atLanding": 68,
+              "afterTwo": 147,
+              "afterFive": 155,
+              "unseen": 99,
+              "dropped": 907,
+              "recovered": 787,
+              "open": 120
+            },
+            "fare": {
+              "zone": 68,
+              "zoneRestored": 0,
+              "zoneNear": 48,
+              "lag": 34,
+              "lead": 34,
+              "missed": 73,
+              "correct": 90,
+              "early": 2,
+              "wrongBank": 1,
+              "multiple": 1
+            },
+            "change": {
+              "gained": 0,
+              "lost": 0,
+              "better": 0,
+              "worse": 0,
+              "same": 167
+            }
+          },
+          "slow": {
+            "t": {
+              "runs": 167,
+              "points": 95617,
+              "hit3": 69188,
+              "hit5": 74777,
+              "missed": 13166,
+              "absent": 5151,
+              "wrongXY": 2467,
+              "wrongFloor": 56,
+              "both": 0,
+              "gate": 138,
+              "gateEarly": 4,
+              "gateWrong": 4,
+              "end5": 109,
+              "dead": 69,
+              "vertical": 383,
+              "calls": 297,
+              "correct": 297,
+              "early": 0,
+              "complete": 114,
+              "correct5s": 286,
+              "unmatched": 11,
+              "all": 108,
+              "jumps": 213,
+              "rides": 383,
+              "priorLoss": 56,
+              "onTime": 286,
+              "atLanding": 134,
+              "afterTwo": 268,
+              "afterFive": 276,
+              "unseen": 99,
+              "dropped": 408,
+              "recovered": 354,
+              "open": 54
+            },
+            "fare": {
+              "zone": 167,
+              "zoneRestored": 0,
+              "zoneNear": 84,
+              "lag": 93,
+              "lead": 74,
+              "missed": 25,
+              "correct": 138,
+              "early": 2,
+              "wrongBank": 1,
+              "multiple": 1
+            },
+            "change": {
+              "gained": 29677,
+              "lost": 1896,
+              "better": 151,
+              "worse": 12,
+              "same": 4
+            }
+          },
+          "fast": {
+            "t": {
+              "runs": 167,
+              "points": 95617,
+              "hit3": 67753,
+              "hit5": 73624,
+              "missed": 14264,
+              "absent": 5151,
+              "wrongXY": 2518,
+              "wrongFloor": 60,
+              "both": 0,
+              "gate": 130,
+              "gateEarly": 4,
+              "gateWrong": 4,
+              "end5": 98,
+              "dead": 76,
+              "vertical": 383,
+              "calls": 274,
+              "correct": 274,
+              "early": 0,
+              "complete": 104,
+              "correct5s": 263,
+              "unmatched": 11,
+              "all": 97,
+              "jumps": 210,
+              "rides": 383,
+              "priorLoss": 66,
+              "onTime": 263,
+              "atLanding": 119,
+              "afterTwo": 244,
+              "afterFive": 257,
+              "unseen": 99,
+              "dropped": 268,
+              "recovered": 202,
+              "open": 66
+            },
+            "fare": {
+              "zone": 175,
+              "zoneRestored": 0,
+              "zoneNear": 80,
+              "lag": 95,
+              "lead": 80,
+              "missed": 33,
+              "correct": 130,
+              "early": 2,
+              "wrongBank": 1,
+              "multiple": 1
+            },
+            "change": {
+              "gained": 28598,
+              "lost": 1970,
+              "better": 150,
+              "worse": 14,
+              "same": 3
+            }
+          }
+        }
+      },
+      "all": {
+        "stats": {
+          "above45": 68229,
+          "above135": 13857,
+          "ticks": 171076
+        },
+        "raw": {
+          "t": {
+            "runs": 281,
+            "points": 171076,
+            "hit3": 74299,
+            "hit5": 79474,
+            "missed": 81202,
+            "absent": 8353,
+            "wrongXY": 1925,
+            "wrongFloor": 122,
+            "both": 0,
+            "gate": 151,
+            "gateEarly": 4,
+            "gateWrong": 4,
+            "end5": 74,
+            "dead": 184,
+            "vertical": 645,
+            "calls": 312,
+            "correct": 312,
+            "early": 0,
+            "complete": 99,
+            "correct5s": 278,
+            "unmatched": 34,
+            "all": 74,
+            "jumps": 160,
+            "rides": 645,
+            "priorLoss": 205,
+            "onTime": 278,
+            "atLanding": 113,
+            "afterTwo": 245,
+            "afterFive": 252,
+            "unseen": 137,
+            "dropped": 1651,
+            "recovered": 1447,
+            "open": 204
+          },
+          "fare": {
+            "zone": 182,
+            "zoneRestored": 66,
+            "zoneNear": 67,
+            "lag": 148,
+            "lead": 34,
+            "correct": 151,
+            "missed": 126,
+            "early": 2,
+            "wrongBank": 1,
+            "multiple": 1
+          },
+          "change": {
+            "gained": 0,
+            "lost": 0,
+            "better": 0,
+            "worse": 0,
+            "same": 281
+          }
+        },
+        "slow": {
+          "t": {
+            "runs": 281,
+            "points": 171076,
+            "hit3": 123722,
+            "hit5": 133923,
+            "missed": 24609,
+            "absent": 8353,
+            "wrongXY": 4084,
+            "wrongFloor": 107,
+            "both": 0,
+            "gate": 234,
+            "gateEarly": 4,
+            "gateWrong": 4,
+            "end5": 186,
+            "dead": 107,
+            "vertical": 645,
+            "calls": 511,
+            "correct": 511,
+            "early": 0,
+            "complete": 200,
+            "correct5s": 491,
+            "unmatched": 20,
+            "all": 185,
+            "jumps": 335,
+            "rides": 645,
+            "priorLoss": 89,
+            "onTime": 491,
+            "atLanding": 235,
+            "afterTwo": 465,
+            "afterFive": 474,
+            "unseen": 137,
+            "dropped": 702,
+            "recovered": 612,
+            "open": 90
+          },
+          "fare": {
+            "zone": 384,
+            "zoneRestored": 133,
+            "zoneNear": 107,
+            "lag": 310,
+            "lead": 74,
+            "correct": 234,
+            "missed": 43,
+            "early": 2,
+            "wrongBank": 1,
+            "multiple": 1
+          },
+          "change": {
+            "gained": 57621,
+            "lost": 3172,
+            "better": 253,
+            "worse": 16,
+            "same": 12
+          }
+        },
+        "fast": {
+          "t": {
+            "runs": 281,
+            "points": 171076,
+            "hit3": 122525,
+            "hit5": 132938,
+            "missed": 25418,
+            "absent": 8353,
+            "wrongXY": 4260,
+            "wrongFloor": 107,
+            "both": 0,
+            "gate": 227,
+            "gateEarly": 4,
+            "gateWrong": 4,
+            "end5": 171,
+            "dead": 119,
+            "vertical": 645,
+            "calls": 478,
+            "correct": 478,
+            "early": 0,
+            "complete": 181,
+            "correct5s": 462,
+            "unmatched": 16,
+            "all": 170,
+            "jumps": 340,
+            "rides": 645,
+            "priorLoss": 100,
+            "onTime": 462,
+            "atLanding": 224,
+            "afterTwo": 433,
+            "afterFive": 447,
+            "unseen": 137,
+            "dropped": 457,
+            "recovered": 353,
+            "open": 104
+          },
+          "fare": {
+            "zone": 450,
+            "zoneRestored": 138,
+            "zoneNear": 104,
+            "lag": 370,
+            "lead": 80,
+            "correct": 227,
+            "missed": 50,
+            "early": 2,
+            "wrongBank": 1,
+            "multiple": 1
+          },
+          "change": {
+            "gained": 57634,
+            "lost": 4170,
+            "better": 252,
+            "worse": 22,
+            "same": 7
+          }
+        }
+      },
+      "directions": {
+        "ddp_elevator/v0": {
+          "way": "down",
+          "raw": {
+            "rides": 60,
+            "priorLoss": 8,
+            "onTime": 28,
+            "atLanding": 17,
+            "afterTwo": 26,
+            "afterFive": 24,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 60,
+            "priorLoss": 0,
+            "onTime": 51,
+            "atLanding": 34,
+            "afterTwo": 50,
+            "afterFive": 49,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 60,
+            "priorLoss": 0,
+            "onTime": 52,
+            "atLanding": 35,
+            "afterTwo": 51,
+            "afterFive": 48,
+            "unseen": 0
+          }
+        },
+        "ddp_elevator/v1": {
+          "way": "down",
+          "raw": {
+            "rides": 14,
+            "priorLoss": 9,
+            "onTime": 2,
+            "atLanding": 1,
+            "afterTwo": 2,
+            "afterFive": 2,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 14,
+            "priorLoss": 2,
+            "onTime": 8,
+            "atLanding": 5,
+            "afterTwo": 8,
+            "afterFive": 6,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 14,
+            "priorLoss": 1,
+            "onTime": 9,
+            "atLanding": 7,
+            "afterTwo": 9,
+            "afterFive": 9,
+            "unseen": 0
+          }
+        },
+        "ddp_elevator/v5": {
+          "way": "down",
+          "raw": {
+            "rides": 24,
+            "priorLoss": 3,
+            "onTime": 14,
+            "atLanding": 10,
+            "afterTwo": 13,
+            "afterFive": 13,
+            "unseen": 24
+          },
+          "slow": {
+            "rides": 24,
+            "priorLoss": 0,
+            "onTime": 21,
+            "atLanding": 13,
+            "afterTwo": 21,
+            "afterFive": 20,
+            "unseen": 24
+          },
+          "fast": {
+            "rides": 24,
+            "priorLoss": 0,
+            "onTime": 22,
+            "atLanding": 17,
+            "afterTwo": 22,
+            "afterFive": 21,
+            "unseen": 24
+          }
+        },
+        "ddp_stairs/v0": {
+          "way": "down",
+          "raw": {
+            "rides": 4,
+            "priorLoss": 0,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 3,
+            "afterFive": 3,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 4,
+            "priorLoss": 0,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 3,
+            "afterFive": 3,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 4,
+            "priorLoss": 0,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 3,
+            "afterFive": 3,
+            "unseen": 0
+          }
+        },
+        "ddp_stairs/v1": {
+          "way": "down",
+          "raw": {
+            "rides": 11,
+            "priorLoss": 2,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 3,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 11,
+            "priorLoss": 1,
+            "onTime": 9,
+            "atLanding": 0,
+            "afterTwo": 8,
+            "afterFive": 8,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 11,
+            "priorLoss": 1,
+            "onTime": 9,
+            "atLanding": 1,
+            "afterTwo": 7,
+            "afterFive": 9,
+            "unseen": 0
+          }
+        },
+        "ddp_stairs/v4": {
+          "way": "down",
+          "raw": {
+            "rides": 4,
+            "priorLoss": 0,
+            "onTime": 4,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 4,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 4,
+            "priorLoss": 0,
+            "onTime": 4,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 4,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 4,
+            "priorLoss": 0,
+            "onTime": 4,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 4,
+            "unseen": 0
+          }
+        },
+        "ddp_stairs/v6": {
+          "way": "down",
+          "raw": {
+            "rides": 3,
+            "priorLoss": 0,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 3,
+            "afterFive": 2,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 3,
+            "priorLoss": 0,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 3,
+            "afterFive": 3,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 3,
+            "priorLoss": 0,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 3,
+            "afterFive": 3,
+            "unseen": 0
+          }
+        },
+        "ddp_stairs/v3": {
+          "way": "down",
+          "raw": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 4,
+            "atLanding": 0,
+            "afterTwo": 3,
+            "afterFive": 4,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 5,
+            "atLanding": 0,
+            "afterTwo": 5,
+            "afterFive": 5,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 6,
+            "priorLoss": 1,
+            "onTime": 5,
+            "atLanding": 0,
+            "afterTwo": 5,
+            "afterFive": 4,
+            "unseen": 0
+          }
+        },
+        "ddp_stairs/v8": {
+          "way": "down",
+          "raw": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 6,
+            "atLanding": 0,
+            "afterTwo": 5,
+            "afterFive": 5,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 6,
+            "atLanding": 0,
+            "afterTwo": 5,
+            "afterFive": 6,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 6,
+            "atLanding": 0,
+            "afterTwo": 5,
+            "afterFive": 6,
+            "unseen": 0
+          }
+        },
+        "ddp_stairs/v9": {
+          "way": "down",
+          "raw": {
+            "rides": 4,
+            "priorLoss": 1,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 3,
+            "unseen": 4
+          },
+          "slow": {
+            "rides": 4,
+            "priorLoss": 0,
+            "onTime": 4,
+            "atLanding": 0,
+            "afterTwo": 4,
+            "afterFive": 4,
+            "unseen": 4
+          },
+          "fast": {
+            "rides": 4,
+            "priorLoss": 0,
+            "onTime": 4,
+            "atLanding": 0,
+            "afterTwo": 4,
+            "afterFive": 4,
+            "unseen": 4
+          }
+        },
+        "ddp_stairs/v12": {
+          "way": "down",
+          "raw": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 2,
+            "unseen": 2
+          },
+          "slow": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 2,
+            "unseen": 2
+          },
+          "fast": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 2,
+            "unseen": 2
+          }
+        },
+        "wangsimni_elevator/v0": {
+          "way": "down",
+          "raw": {
+            "rides": 49,
+            "priorLoss": 9,
+            "onTime": 24,
+            "atLanding": 13,
+            "afterTwo": 22,
+            "afterFive": 22,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 49,
+            "priorLoss": 0,
+            "onTime": 43,
+            "atLanding": 26,
+            "afterTwo": 40,
+            "afterFive": 41,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 49,
+            "priorLoss": 0,
+            "onTime": 40,
+            "atLanding": 24,
+            "afterTwo": 39,
+            "afterFive": 40,
+            "unseen": 0
+          }
+        },
+        "wangsimni_elevator/v1": {
+          "way": "down",
+          "raw": {
+            "rides": 39,
+            "priorLoss": 22,
+            "onTime": 14,
+            "atLanding": 10,
+            "afterTwo": 13,
+            "afterFive": 12,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 39,
+            "priorLoss": 14,
+            "onTime": 28,
+            "atLanding": 23,
+            "afterTwo": 28,
+            "afterFive": 28,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 39,
+            "priorLoss": 14,
+            "onTime": 27,
+            "atLanding": 23,
+            "afterTwo": 26,
+            "afterFive": 26,
+            "unseen": 0
+          }
+        },
+        "wangsimni_elevator/v7": {
+          "way": "up",
+          "raw": {
+            "rides": 24,
+            "priorLoss": 8,
+            "onTime": 9,
+            "atLanding": 7,
+            "afterTwo": 8,
+            "afterFive": 7,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 24,
+            "priorLoss": 4,
+            "onTime": 16,
+            "atLanding": 12,
+            "afterTwo": 14,
+            "afterFive": 16,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 24,
+            "priorLoss": 5,
+            "onTime": 14,
+            "atLanding": 11,
+            "afterTwo": 13,
+            "afterFive": 14,
+            "unseen": 0
+          }
+        },
+        "wangsimni_elevator/v6": {
+          "way": "up",
+          "raw": {
+            "rides": 24,
+            "priorLoss": 18,
+            "onTime": 4,
+            "atLanding": 2,
+            "afterTwo": 4,
+            "afterFive": 4,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 24,
+            "priorLoss": 6,
+            "onTime": 18,
+            "atLanding": 9,
+            "afterTwo": 18,
+            "afterFive": 18,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 24,
+            "priorLoss": 9,
+            "onTime": 13,
+            "atLanding": 7,
+            "afterTwo": 13,
+            "afterFive": 13,
+            "unseen": 0
+          }
+        },
+        "wangsimni_elevator/v3": {
+          "way": "down",
+          "raw": {
+            "rides": 26,
+            "priorLoss": 18,
+            "onTime": 6,
+            "atLanding": 4,
+            "afterTwo": 5,
+            "afterFive": 6,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 26,
+            "priorLoss": 10,
+            "onTime": 16,
+            "atLanding": 12,
+            "afterTwo": 15,
+            "afterFive": 14,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 26,
+            "priorLoss": 12,
+            "onTime": 13,
+            "atLanding": 9,
+            "afterTwo": 12,
+            "afterFive": 13,
+            "unseen": 0
+          }
+        },
+        "wangsimni_elevator/v4": {
+          "way": "down",
+          "raw": {
+            "rides": 13,
+            "priorLoss": 11,
+            "onTime": 3,
+            "atLanding": 1,
+            "afterTwo": 3,
+            "afterFive": 3,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 13,
+            "priorLoss": 6,
+            "onTime": 7,
+            "atLanding": 7,
+            "afterTwo": 7,
+            "afterFive": 7,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 13,
+            "priorLoss": 7,
+            "onTime": 8,
+            "atLanding": 6,
+            "afterTwo": 7,
+            "afterFive": 8,
+            "unseen": 0
+          }
+        },
+        "wangsimni_elevator/v8": {
+          "way": "down",
+          "raw": {
+            "rides": 47,
+            "priorLoss": 5,
+            "onTime": 29,
+            "atLanding": 21,
+            "afterTwo": 28,
+            "afterFive": 27,
+            "unseen": 47
+          },
+          "slow": {
+            "rides": 47,
+            "priorLoss": 0,
+            "onTime": 43,
+            "atLanding": 27,
+            "afterTwo": 41,
+            "afterFive": 41,
+            "unseen": 47
+          },
+          "fast": {
+            "rides": 47,
+            "priorLoss": 0,
+            "onTime": 40,
+            "atLanding": 25,
+            "afterTwo": 40,
+            "afterFive": 39,
+            "unseen": 47
+          }
+        },
+        "wangsimni_elevator/v9": {
+          "way": "down",
+          "raw": {
+            "rides": 4,
+            "priorLoss": 0,
+            "onTime": 4,
+            "atLanding": 0,
+            "afterTwo": 4,
+            "afterFive": 4,
+            "unseen": 4
+          },
+          "slow": {
+            "rides": 4,
+            "priorLoss": 0,
+            "onTime": 4,
+            "atLanding": 0,
+            "afterTwo": 4,
+            "afterFive": 4,
+            "unseen": 4
+          },
+          "fast": {
+            "rides": 4,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 2,
+            "unseen": 4
+          }
+        },
+        "wangsimni_elevator/v11": {
+          "way": "down",
+          "raw": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 1,
+            "afterTwo": 1,
+            "afterFive": 2,
+            "unseen": 2
+          },
+          "slow": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 1,
+            "afterTwo": 2,
+            "afterFive": 2,
+            "unseen": 2
+          },
+          "fast": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 1,
+            "afterTwo": 2,
+            "afterFive": 2,
+            "unseen": 2
+          }
+        },
+        "wangsimni_stairs/v0": {
+          "way": "down",
+          "raw": {
+            "rides": 22,
+            "priorLoss": 0,
+            "onTime": 14,
+            "atLanding": 0,
+            "afterTwo": 9,
+            "afterFive": 12,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 22,
+            "priorLoss": 0,
+            "onTime": 17,
+            "atLanding": 0,
+            "afterTwo": 15,
+            "afterFive": 16,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 22,
+            "priorLoss": 0,
+            "onTime": 17,
+            "atLanding": 0,
+            "afterTwo": 13,
+            "afterFive": 16,
+            "unseen": 0
+          }
+        },
+        "wangsimni_stairs/v1": {
+          "way": "up",
+          "raw": {
+            "rides": 24,
+            "priorLoss": 7,
+            "onTime": 5,
+            "atLanding": 0,
+            "afterTwo": 3,
+            "afterFive": 4,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 24,
+            "priorLoss": 3,
+            "onTime": 15,
+            "atLanding": 0,
+            "afterTwo": 13,
+            "afterFive": 15,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 24,
+            "priorLoss": 3,
+            "onTime": 14,
+            "atLanding": 0,
+            "afterTwo": 13,
+            "afterFive": 13,
+            "unseen": 0
+          }
+        },
+        "wangsimni_stairs/v2": {
+          "way": "up",
+          "raw": {
+            "rides": 22,
+            "priorLoss": 4,
+            "onTime": 5,
+            "atLanding": 0,
+            "afterTwo": 3,
+            "afterFive": 4,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 22,
+            "priorLoss": 0,
+            "onTime": 17,
+            "atLanding": 0,
+            "afterTwo": 17,
+            "afterFive": 16,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 22,
+            "priorLoss": 0,
+            "onTime": 17,
+            "atLanding": 0,
+            "afterTwo": 16,
+            "afterFive": 16,
+            "unseen": 0
+          }
+        },
+        "wangsimni_stairs/v5": {
+          "way": "down",
+          "raw": {
+            "rides": 9,
+            "priorLoss": 0,
+            "onTime": 8,
+            "atLanding": 0,
+            "afterTwo": 6,
+            "afterFive": 8,
+            "unseen": 9
+          },
+          "slow": {
+            "rides": 9,
+            "priorLoss": 0,
+            "onTime": 7,
+            "atLanding": 0,
+            "afterTwo": 5,
+            "afterFive": 7,
+            "unseen": 9
+          },
+          "fast": {
+            "rides": 9,
+            "priorLoss": 0,
+            "onTime": 8,
+            "atLanding": 0,
+            "afterTwo": 5,
+            "afterFive": 8,
+            "unseen": 9
+          }
+        },
+        "wangsimni_stairs/v6": {
+          "way": "down",
+          "raw": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 6,
+            "atLanding": 1,
+            "afterTwo": 6,
+            "afterFive": 5,
+            "unseen": 6
+          },
+          "slow": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 5,
+            "atLanding": 0,
+            "afterTwo": 5,
+            "afterFive": 4,
+            "unseen": 6
+          },
+          "fast": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 5,
+            "atLanding": 0,
+            "afterTwo": 5,
+            "afterFive": 4,
+            "unseen": 6
+          }
+        },
+        "wangsimni_stairs/v8": {
+          "way": "down",
+          "raw": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 6,
+            "atLanding": 0,
+            "afterTwo": 4,
+            "afterFive": 6,
+            "unseen": 6
+          },
+          "slow": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 6,
+            "atLanding": 0,
+            "afterTwo": 4,
+            "afterFive": 6,
+            "unseen": 6
+          },
+          "fast": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 6,
+            "atLanding": 0,
+            "afterTwo": 4,
+            "afterFive": 6,
+            "unseen": 6
+          }
+        },
+        "wangsimni_stairs/v9": {
+          "way": "down",
+          "raw": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 3,
+            "afterFive": 3,
+            "unseen": 6
+          },
+          "slow": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 3,
+            "afterFive": 3,
+            "unseen": 6
+          },
+          "fast": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 3,
+            "afterFive": 3,
+            "unseen": 6
+          }
+        },
+        "wangsimni_stairs/v10": {
+          "way": "down",
+          "raw": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 6,
+            "atLanding": 0,
+            "afterTwo": 6,
+            "afterFive": 6,
+            "unseen": 6
+          },
+          "slow": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 6,
+            "atLanding": 0,
+            "afterTwo": 6,
+            "afterFive": 6,
+            "unseen": 6
+          },
+          "fast": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 6,
+            "atLanding": 0,
+            "afterTwo": 6,
+            "afterFive": 6,
+            "unseen": 6
+          }
+        },
+        "wangsimni_stairs/v11": {
+          "way": "down",
+          "raw": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 4,
+            "atLanding": 0,
+            "afterTwo": 4,
+            "afterFive": 4,
+            "unseen": 6
+          },
+          "slow": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 4,
+            "atLanding": 0,
+            "afterTwo": 4,
+            "afterFive": 4,
+            "unseen": 6
+          },
+          "fast": {
+            "rides": 6,
+            "priorLoss": 0,
+            "onTime": 4,
+            "atLanding": 0,
+            "afterTwo": 4,
+            "afterFive": 4,
+            "unseen": 6
+          }
+        },
+        "ddp_elevator/v2": {
+          "way": "down",
+          "raw": {
+            "rides": 14,
+            "priorLoss": 6,
+            "onTime": 5,
+            "atLanding": 4,
+            "afterTwo": 5,
+            "afterFive": 3,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 14,
+            "priorLoss": 5,
+            "onTime": 10,
+            "atLanding": 7,
+            "afterTwo": 9,
+            "afterFive": 10,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 14,
+            "priorLoss": 5,
+            "onTime": 8,
+            "atLanding": 7,
+            "afterTwo": 8,
+            "afterFive": 8,
+            "unseen": 0
+          }
+        },
+        "ddp_stairs/v2": {
+          "way": "down",
+          "raw": {
+            "rides": 15,
+            "priorLoss": 2,
+            "onTime": 6,
+            "atLanding": 0,
+            "afterTwo": 6,
+            "afterFive": 5,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 15,
+            "priorLoss": 0,
+            "onTime": 11,
+            "atLanding": 0,
+            "afterTwo": 11,
+            "afterFive": 11,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 15,
+            "priorLoss": 0,
+            "onTime": 13,
+            "atLanding": 0,
+            "afterTwo": 12,
+            "afterFive": 13,
+            "unseen": 0
+          }
+        },
+        "wangsimni_elevator/v2": {
+          "way": "down",
+          "raw": {
+            "rides": 13,
+            "priorLoss": 5,
+            "onTime": 7,
+            "atLanding": 6,
+            "afterTwo": 7,
+            "afterFive": 7,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 13,
+            "priorLoss": 2,
+            "onTime": 12,
+            "atLanding": 9,
+            "afterTwo": 12,
+            "afterFive": 12,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 13,
+            "priorLoss": 4,
+            "onTime": 9,
+            "atLanding": 7,
+            "afterTwo": 9,
+            "afterFive": 9,
+            "unseen": 0
+          }
+        },
+        "wangsimni_elevator/v5": {
+          "way": "down",
+          "raw": {
+            "rides": 13,
+            "priorLoss": 10,
+            "onTime": 2,
+            "atLanding": 1,
+            "afterTwo": 2,
+            "afterFive": 2,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 13,
+            "priorLoss": 9,
+            "onTime": 7,
+            "atLanding": 7,
+            "afterTwo": 7,
+            "afterFive": 7,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 13,
+            "priorLoss": 10,
+            "onTime": 5,
+            "atLanding": 5,
+            "afterTwo": 5,
+            "afterFive": 5,
+            "unseen": 0
+          }
+        },
+        "wangsimni_stairs/v3": {
+          "way": "down",
+          "raw": {
+            "rides": 7,
+            "priorLoss": 1,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 0,
+            "afterFive": 2,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 7,
+            "priorLoss": 1,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 0,
+            "afterFive": 2,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 7,
+            "priorLoss": 1,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 0,
+            "afterFive": 2,
+            "unseen": 0
+          }
+        },
+        "wangsimni_stairs/v12": {
+          "way": "down",
+          "raw": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 2,
+            "unseen": 2
+          },
+          "slow": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 2,
+            "unseen": 2
+          },
+          "fast": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 2,
+            "unseen": 2
+          }
+        },
+        "wangsimni_stairs/v4": {
+          "way": "down",
+          "raw": {
+            "rides": 8,
+            "priorLoss": 1,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 1,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 8,
+            "priorLoss": 0,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 3,
+            "afterFive": 3,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 8,
+            "priorLoss": 0,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 3,
+            "unseen": 0
+          }
+        },
+        "ddp_elevator/v3": {
+          "way": "down",
+          "raw": {
+            "rides": 56,
+            "priorLoss": 33,
+            "onTime": 12,
+            "atLanding": 10,
+            "afterTwo": 12,
+            "afterFive": 11,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 56,
+            "priorLoss": 15,
+            "onTime": 40,
+            "atLanding": 28,
+            "afterTwo": 40,
+            "afterFive": 40,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 56,
+            "priorLoss": 12,
+            "onTime": 37,
+            "atLanding": 28,
+            "afterTwo": 36,
+            "afterFive": 35,
+            "unseen": 0
+          }
+        },
+        "ddp_stairs/v7": {
+          "way": "down",
+          "raw": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 2,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 2,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 2,
+            "afterFive": 2,
+            "unseen": 0
+          }
+        },
+        "ddp_stairs/v10": {
+          "way": "down",
+          "raw": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 1,
+            "atLanding": 0,
+            "afterTwo": 0,
+            "afterFive": 1,
+            "unseen": 2
+          },
+          "slow": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 1,
+            "atLanding": 0,
+            "afterTwo": 0,
+            "afterFive": 1,
+            "unseen": 2
+          },
+          "fast": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 1,
+            "atLanding": 0,
+            "afterTwo": 0,
+            "afterFive": 1,
+            "unseen": 2
+          }
+        },
+        "ddp_stairs/v13": {
+          "way": "down",
+          "raw": {
+            "rides": 4,
+            "priorLoss": 0,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 3,
+            "afterFive": 2,
+            "unseen": 4
+          },
+          "slow": {
+            "rides": 4,
+            "priorLoss": 0,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 3,
+            "afterFive": 2,
+            "unseen": 4
+          },
+          "fast": {
+            "rides": 4,
+            "priorLoss": 0,
+            "onTime": 3,
+            "atLanding": 0,
+            "afterTwo": 3,
+            "afterFive": 2,
+            "unseen": 4
+          }
+        },
+        "wangsimni_stairs/v7": {
+          "way": "down",
+          "raw": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 1,
+            "atLanding": 0,
+            "afterTwo": 1,
+            "afterFive": 1,
+            "unseen": 2
+          },
+          "slow": {
+            "rides": 2,
+            "priorLoss": 1,
+            "onTime": 1,
+            "atLanding": 0,
+            "afterTwo": 1,
+            "afterFive": 1,
+            "unseen": 2
+          },
+          "fast": {
+            "rides": 2,
+            "priorLoss": 1,
+            "onTime": 1,
+            "atLanding": 0,
+            "afterTwo": 1,
+            "afterFive": 1,
+            "unseen": 2
+          }
+        },
+        "ddp_elevator/v4": {
+          "way": "down",
+          "raw": {
+            "rides": 28,
+            "priorLoss": 21,
+            "onTime": 5,
+            "atLanding": 3,
+            "afterTwo": 5,
+            "afterFive": 5,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 28,
+            "priorLoss": 10,
+            "onTime": 20,
+            "atLanding": 14,
+            "afterTwo": 20,
+            "afterFive": 20,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 28,
+            "priorLoss": 14,
+            "onTime": 14,
+            "atLanding": 10,
+            "afterTwo": 14,
+            "afterFive": 14,
+            "unseen": 0
+          }
+        },
+        "ddp_stairs/v5": {
+          "way": "down",
+          "raw": {
+            "rides": 1,
+            "priorLoss": 0,
+            "onTime": 1,
+            "atLanding": 0,
+            "afterTwo": 1,
+            "afterFive": 1,
+            "unseen": 0
+          },
+          "slow": {
+            "rides": 1,
+            "priorLoss": 0,
+            "onTime": 0,
+            "atLanding": 0,
+            "afterTwo": 0,
+            "afterFive": 0,
+            "unseen": 0
+          },
+          "fast": {
+            "rides": 1,
+            "priorLoss": 0,
+            "onTime": 0,
+            "atLanding": 0,
+            "afterTwo": 0,
+            "afterFive": 0,
+            "unseen": 0
+          }
+        },
+        "ddp_stairs/v11": {
+          "way": "down",
+          "raw": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 1,
+            "afterFive": 2,
+            "unseen": 2
+          },
+          "slow": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 1,
+            "afterFive": 2,
+            "unseen": 2
+          },
+          "fast": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 0,
+            "afterTwo": 1,
+            "afterFive": 2,
+            "unseen": 2
+          }
+        },
+        "wangsimni_elevator/v10": {
+          "way": "down",
+          "raw": {
+            "rides": 2,
+            "priorLoss": 1,
+            "onTime": 1,
+            "atLanding": 1,
+            "afterTwo": 1,
+            "afterFive": 1,
+            "unseen": 2
+          },
+          "slow": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 1,
+            "afterTwo": 2,
+            "afterFive": 1,
+            "unseen": 2
+          },
+          "fast": {
+            "rides": 2,
+            "priorLoss": 0,
+            "onTime": 2,
+            "atLanding": 1,
+            "afterTwo": 2,
+            "afterFive": 2,
+            "unseen": 2
+          }
+        },
+        "wangsimni_stairs/v13": {
+          "way": "down",
+          "raw": {
+            "rides": 1,
+            "priorLoss": 0,
+            "onTime": 0,
+            "atLanding": 0,
+            "afterTwo": 0,
+            "afterFive": 0,
+            "unseen": 1
+          },
+          "slow": {
+            "rides": 1,
+            "priorLoss": 0,
+            "onTime": 0,
+            "atLanding": 0,
+            "afterTwo": 0,
+            "afterFive": 0,
+            "unseen": 1
+          },
+          "fast": {
+            "rides": 1,
+            "priorLoss": 0,
+            "onTime": 0,
+            "atLanding": 0,
+            "afterTwo": 0,
+            "afterFive": 0,
+            "unseen": 1
+          }
+        }
+      }
+    }
+  },
+  "synthetic": true,
+  "fieldVerified": false
+}

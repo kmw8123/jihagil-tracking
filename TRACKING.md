@@ -22,6 +22,10 @@ PDR, IMU Sensor Fusion, [NumPy(MLP)](unseen_site/model.py), SciPy, [scikit-learn
 
 ## 현재 연구에서 한 번의 위치 판단이 이루어지는 과정
 
+현재 연구용 추정기는 [개찰구 접근 이력과 승강기까지 걸은 거리](facility_update/joint_passage/README.md)를 하나의 후보 집합에서 관리한다. 같은 두 역의 합성 입력으로 비교한 동층 5m 적중은 기존 교란 81.69→85.17%, 추가 교란 83.24→85.91%다. 실제 압력 변화에는 더 약하다. [짧은 실측 구간](facility_update/hybrid_passage/README.md)과 [연속 기록](facility_update/pressure_walk/README.md)을 따로 재생했고, 후자의 수평 교란 조건에서 평지의 기준 기압을 천천히 갱신해 46.46→78.28%가 됐다. 위치 미표시가 줄었으나 표시한 위치 중 수평 오판은 늘었다.
+
+승강기에서는 [수평 걸음을 잘못 감지하는 문제](facility_update/lift_input/README.md)와 [하차 통로를 잘못 고르는 문제](facility_update/lift_exit/README.md)를 따로 평가한다. [1호선 앱 보행 재생](facility_update/transit_walk/README.md)은 개찰구 통과와 승차면 도착을 확인한 검사다. 국내 역별 위치 추적 실측은 0/105곳이며 앱 기본 모델은 유지한다.
+
 [개찰구 통과 진단](facility_update/gate_timing/README.md)에서 승강기 복원 후 구역과 거리가 함께 어긋난 기존 교란 238시점 중 230개가 개찰을 놓친 보행 5회였다. [입구의 방향 전환](facility_update/gate_turn/README.md)과 [과거 입구 후보](facility_update/gate_memory/README.md)를 대조했다. 별도로 [승강기까지의 누적 이동량](facility_update/lift_distance/README.md)을 이용해 기존 교란에서 승강기 방향 인식이 736→812/904회로 늘었다. 두 가지 변경의 성과는 합산하지 않는다.
 
 이전 비교에서는 [승강기에 도달하기 직전의 가설을 보존](facility_update/lift_history/README.md)해 층 이동 후 위치를 다시 찾았다. 두 역 앱 지도 합성에서 중앙 81.60→83.45%, 측면 76.82→79.92%다. [실제 승강기 관성 신호](facility_update/lift_imu_evidence/README.md)는 독립적으로 검사했으며 이 수치에 섞지 않았다. [강남의 서서 타는 에스컬레이터](facility_update/es_ride/README.md)는 촬영 당시 방향을 확인한 세 입구에서만 따로 평가했다.

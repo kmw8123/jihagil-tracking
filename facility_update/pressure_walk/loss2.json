@@ -1,0 +1,147 @@
+{
+  "code": {
+    "../pressure_walk/loss.mjs": "ba5fee971dd5805078c396a91972813c716ccbd0c13951ffa03405a9dbb8db19",
+    "experiment": {
+      "../pressure_walk/PLAN.md": "3a43828f70daead1ba824df8b24c8c4925a1cc211fab352accdc0819778eac6a",
+      "../pressure_walk/run.mjs": "006608b4db890a46a1dd69cef53252696daf495d8d10fa7dded01955f97714e3",
+      "../pressure_walk/source.py": "6e8d2b05a679992928b5a97bf79d82a561e243833b1d9b3fe7796f8d6a7dbe5e",
+      "../pressure_walk/model.mjs": "05e368192e317a8321ca149c6166c9ea57c76c4fba89ae3e121c88f7ba128c47",
+      "all": {
+        "../hybrid_passage/PLAN.md": "aae2aa7731bb603887b4de436be1724aa5c1bab8f76baa52d4ba373eab6381a3",
+        "../hybrid_passage/run.mjs": "8d12751c409d4f54c19ecb4beb4073228f625114c118962de42602b68d41e733",
+        "../hybrid_passage/source.py": "ad28e5208116c5f692020aeb5a6e660db41e348e8d56d0c0e3e806a1d405529f",
+        "../hybrid_passage/model.mjs": "da859f211671edc5489597b774bc7b80e4b5659e3d4df8bb3a7166c198ae297b",
+        "joint": {
+          "../gate_memory/model.mjs": "04c91926cbae870746578c33e24617fe049d0198ad2b64d92a0a9f5d94c777b4",
+          "../gate_turn/model.mjs": "460183fb9b4a758c7291fb0e8e5e6500964b699b38b6646224ab24bd804c3e06",
+          "../lift_distance/model.mjs": "56e71654d84c552b39290a0b0844d1f466e43b316e10e59bb02ed0d52059c543",
+          "../lift_distance/run.mjs": "3ee0221112edeedb69ac489ba953b73aae9375aa74be8c3ae3eb2b039802ca7e",
+          "../lift_history/model.mjs": "4e000f8653fea3151cf823f26ba07eeaa7b67ca196e05f4017e1a797776a82b0",
+          "../lift_reserve/model.mjs": "cf948f9d68382fa6ea5d5e713b133c143e8ef0ecf5316ec0ea428a4b1c971740",
+          "../corridor_display/model.mjs": "66fab78a3cc92fe3586e170e0ea0b2baa5615044b4572666306cc5be24d32454",
+          "../gate_memory/run.mjs": "a6be0670c23d5e1322eb1c361315f1c7990bfdacaaa9628b82f430c8fc604432",
+          "../direction_audit/run.mjs": "104d996d8982496d27b11eece74d6606bcf8fd86702a5bde26a53844a2a15ed1",
+          "audit.mjs": "d11c2e04a4d651a50538e13f19c4bd5b1c38380c58db1c8ec409177500df68c3",
+          "../joint_passage/PLAN.md": "e46e0ccadaddf4704658bf247d7f2bb64f401e6ab8b384414f707f6e2078b16a",
+          "../joint_passage/run.mjs": "45504d84be4ad2241444e2bc34348aac27a5fe53bf43c524759576b75251d1a1",
+          "../joint_passage/model.mjs": "5d3837200528cfa83886097e706d37ace42a92ebbc96d10fa70c3109e2bf1ad5",
+          "reference": {
+            "PLAN.md": "10f828cd88419084270d08f132bfb31842286ff79dd59dda243f117b969e2254",
+            "run.mjs": "104d996d8982496d27b11eece74d6606bcf8fd86702a5bde26a53844a2a15ed1",
+            "../parallel_motion/inventory.json": "bb85f0580b28d166190ef5ce0a08d37dc3ecdd4a27911abd71b01bc58fc5e4b2",
+            "../core_surface/dataset.mjs": "737fa79c2fc5b66272a3aef465252ea2d49e78a067e0227ae52f6c322d87f978",
+            "../corridor_graph/map.mjs": "280865ed304a3daa950efb214f738a446ac845109b788c77e660f218d2f5ddc4",
+            "../corridor_graph/model.mjs": "e4f888b32f51e40f6e49f3553e05bb3de38092cb4a7d7149382dba03b6f8f376",
+            "../approach_graph/measure.mjs": "b7c464e16ad5f8a51de578b0d11f646959c77e6f9897fa32f1e57e15b62885b4",
+            "../approach_graph/offset.mjs": "7d10f5e61c2f028bea588696783b87d9711e9efc3e0df401433254986f36d209",
+            "../corridor_turn/model.mjs": "7b49e893489c07fc11afba8ee25a6ecadafb7c2599c3e714f62088a2be687165",
+            "../floor_bank/experiment.mjs": "2d79fbbd6945f15c299c401e87af18be83e75387150458b8b841b174af53d476",
+            "../calibration.json": "259aa81f4bcd9f9a74adcf08b46bb434249749b541507c2ac17accaccc7d2736",
+            "../terrain/measure.mjs": "e09faf33861cfe4b16f6f96960c97ae6b62c0cfa74c6290746b93d75007d1257"
+          }
+        }
+      }
+    }
+  },
+  "synthetic": true,
+  "fieldVerified": false,
+  "i": 2,
+  "cases": [
+    {
+      "key": "ddp_elevator",
+      "seq": 56,
+      "index": 56,
+      "gained": 0,
+      "lost": 191,
+      "failures": {
+        "missing": 191
+      },
+      "phase": "beforeRide",
+      "halfTicksSinceUpdate": 11,
+      "raw": {
+        "hit": 297,
+        "onTime": 2,
+        "finish": 1,
+        "unresolved": 1
+      },
+      "slow": {
+        "hit": 106,
+        "onTime": 0,
+        "finish": 0,
+        "unresolved": 1
+      }
+    },
+    {
+      "key": "ddp_stairs",
+      "seq": 2,
+      "index": 86,
+      "gained": 0,
+      "lost": 42,
+      "failures": {
+        "missing": 42
+      },
+      "phase": "beforeRide",
+      "halfTicksSinceUpdate": 4,
+      "raw": {
+        "hit": 125,
+        "onTime": 2,
+        "finish": 1,
+        "unresolved": 0
+      },
+      "slow": {
+        "hit": 83,
+        "onTime": 1,
+        "finish": 0,
+        "unresolved": 1
+      }
+    },
+    {
+      "key": "wangsimni_elevator",
+      "seq": 62,
+      "index": 176,
+      "gained": 13,
+      "lost": 293,
+      "failures": {
+        "missing": 293
+      },
+      "phase": "beforeRide",
+      "halfTicksSinceUpdate": 2,
+      "raw": {
+        "hit": 592,
+        "onTime": 2,
+        "finish": 1,
+        "unresolved": 0
+      },
+      "slow": {
+        "hit": 312,
+        "onTime": 0,
+        "finish": 0,
+        "unresolved": 1
+      }
+    },
+    {
+      "key": "wangsimni_stairs",
+      "seq": 24,
+      "index": 242,
+      "gained": 9,
+      "lost": 12,
+      "failures": {
+        "missing": 12
+      },
+      "phase": "beforeRide",
+      "halfTicksSinceUpdate": 3,
+      "raw": {
+        "hit": 243,
+        "onTime": 2,
+        "finish": 1,
+        "unresolved": 0
+      },
+      "slow": {
+        "hit": 240,
+        "onTime": 2,
+        "finish": 1,
+        "unresolved": 0
+      }
+    }
+  ]
+}
