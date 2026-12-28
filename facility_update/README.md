@@ -7,6 +7,8 @@
 - 실제 앱 지도와 합성 보행으로 [개찰구 통과와 도착 지점 복구](consensus/README.md), [위치 표시의 지연](early/README.md)을 검증했다.
 - 해외 실측의 동일 607개 표식으로 [관측 누락](observability/README.md)과 [수평 위치 후보](support/README.md)를 분석했다. [도착 후 보정](settled/README.md)과 [방향·거리 보정](velocity/README.md)에서 동층 5m가 낮아져 기존 비교 모델을 유지했다. [가속도만 사용하는 실험](accel/README.md)은 층 이동 방향과 누적 층을 따로 측정했다.
 
+- [통로 후보 유지와 별도 건물 검증](branches/README.md)은 768개 후보 중 하나라도 정답 가까이에 남았는지와 실제 화면에서 맞힌 수를 분리해 비교했다. 초기 난수 5개를 모두 보고하며 2017년 개발 건물과 2019년 검증 건물의 점수를 합치지 않는다.
+
 ## 무엇을 위치의 근거로 삼는가
 
 사용자가 실제로 걷는 방향·거리와 지도의 출입 가능한 구조를 함께 본다. 앱이 추천한 길은 실제로 걸은 길의 증거가 될 수 없다. 현재 위치에서 갈 수 있는 개찰구 여러 곳을 동시에 평가하고, 잘못된 방향, 벽을 통과한 후보, 유료 영역 전환이 없는 후보를 제외한다. 다른 통로도 가능하면 보정을 보류한다. 압력 변화의 부호와 크기, 실제로 걸은 수평 거리, 출발층의 입구 접근과 도착층의 이어지는 보행이 일치해야 층 이동을 확정한다.
@@ -107,8 +109,21 @@ node --single-threaded facility_update/posthoc.mjs
 node --single-threaded facility_update/cabin_run.mjs
 ```
 
+## 연구 결과를 다시 확인하는 방법
+
+연구 저장소에서 아래 검사를 실행한다. 앱 보행 엔진이 있는 환경에서는 처음 네 줄을 포함한다. 앱과 자료가 없는 환경은 해당 네 줄을 생략하면 로컬 지도와의 교차 검사가 제외된다. 센서 모델의 학습과 실측 재생은 각 실험 문서의 별도 절차를 따른다.
+
+```powershell
+$env:FACILITY_PROBE_REAL='1'
+$env:FACILITY_GAPS_REAL='1'
+$env:FACILITY_LANDING_REAL='1'
+$env:GOMAXPROCS='1'
+node --single-threaded --test --test-concurrency=1 facility_update/maps/maps.test.mjs facility_update/model.test.mjs facility_update/strict_probe.test.mjs facility_update/chain_scenes.test.mjs facility_update/cabin.test.mjs facility_update/consensus/model.test.mjs facility_update/consensus/pause.test.mjs facility_update/consensus/gaps.test.mjs facility_update/consensus/landing.test.mjs facility_update/early/model.test.mjs
+python -B -m unittest unseen_site.test_unseen facility_update.ipin.test_ipin facility_update.ipin.test_diagnose facility_update.test_report facility_update.test_posthoc facility_update.settled.test_settled facility_update.settled.test_posthoc facility_update.velocity.test_velocity facility_update.consensus.test_totals facility_update.early.test_report facility_update.observability.test_observe facility_update.accel.test_accel facility_update.support.test_support facility_update.branches.test_branches facility_update.branches.test_radio facility_update.branches.test_validate
+```
+
 ## 다음 검증의 우선순위
 
 1. 실제 보행에서 전체 실패 461곳 중 326곳은 층을 맞히고 수평만 틀렸다. 출발 방향과 해당 건물의 고정 신호가 없는 구간, 보행 전환 시 휴대폰 방향과 사람의 진행 방향 차이를 분리한다. 특히 보정 후 위치를 다른 통로로 넘기지 않도록 경계 통과 근거를 점검한다.
-2. 실제 층 변화 직후 첫 표식을 우선 보호한다. 기압이 변하기 시작한 시각에 수평 위치를 바꾸는 방식과 이동이 끝난 뒤 후보를 합치는 방식을 비교한다. 뒤늦게 도착한 관측으로 이전의 누락을 고쳐 쓰지 않는다.
+2. 층 변경 후 첫 표식에서 기압이 있으면 낮은 높이 변화만으로 층을 바꾸지 않고 입구 접근과 통행 가능성이 함께 맞는지 확인한다. 기압이 없으면 가속도 단독 사건으로 층을 바꾸지 않는다. 뒤늦게 도착한 관측으로 이전의 누락을 고쳐 쓰지 않는다.
 3. 공개 훈련·검증 건물에서 모델을 확정한 뒤 한 번도 쓰지 않은 별도 건물로 검증한다. 국내 역에 대한 통과 선언에는 앱 좌표에 맞는 별도의 실측 참값이 있어야 한다. 역별 원시 센서 시계와 층·표식 통과 시각이 동기화된 보행 자료가 없으면 미평가로 남긴다. 정적인 신호 자료는 보조 자료로만 사용한다.
