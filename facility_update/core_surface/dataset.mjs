@@ -190,7 +190,7 @@ function controls(probe,sections,events){
   return out
 }
 
-export async function visitCore(onTrace,{limit=1,bridgeOptions,allow=()=>true}={}){
+export async function visitCore(onTrace,{limit=1,bridgeOptions,allow=()=>true,compileStation}={}){
   const maps=await mobile(root),api=await helpers(),summary={}
   await load(root,()=>{},async(key,c)=>{
     const inventory=maps.find(m=>m.key===key)
@@ -198,6 +198,12 @@ export async function visitCore(onTrace,{limit=1,bridgeOptions,allow=()=>true}={
       gangnamConfig(inventory.links[0].from,c.make,c.map,c.scene,c.surfaces.gangnamSurface,c.stationFareZoneAt)
     const rawProbe=strictMobile(cfg,inventory)
     const world={c,api,cfg,inventory,rawProbe}
+    let graph
+    if(compileStation&&c.engine){
+      const p=c.engine.pose(c.engine.starts[0])
+      const source=bridge(world,{point:p.p,floor:p.floor,paid:p.paid},bridgeOptions)
+      graph=compileStation(c,api,source.map,source.probe)
+    }
     const out=summary[key]={}
     for(const kind of ['elevator','stairs']){
       if(!allow(key,kind))continue
@@ -217,7 +223,7 @@ export async function visitCore(onTrace,{limit=1,bridgeOptions,allow=()=>true}={
         const checks=controls(probe,row.sections,row.events)
         delete row.sections
         for(const [k,v] of Object.entries(checks))bump(r,k,v)
-        await onTrace({grid,map,probe,mode:kind,...row})
+        await onTrace({grid,map,probe,mode:kind,...row,...(graph?{graph}:{})})
         if(++r.walks===limit)break
       }
     }

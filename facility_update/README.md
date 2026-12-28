@@ -4,6 +4,10 @@
 
 ## 후속 연구
 
+- **두 환승역의 모든 통로를 이용한 새 후보**는 [끊긴 원인](after_stair/README.md)을 따라 [긴 통로 검사](corridor_graph/README.md)를 고치고 [계단·승강기 입구에서 여러 위치를 비교](approach_graph/README.md)했다. 같은 계단 모의 입력에서 6,740→13,260/16,156이지만, [착지 순간](flight_check/README.md)에는 0/36이었다. [기존 중간층 평가](turn_reference/README.md)와 같은 애니메이션으로 다시 채점했다.
+- **통로 한쪽을 걷는 반례**에서 [같은 입력 잡음의 손실](lateral_audit/README.md)을 측정하고 [개찰 보류와 전진 거리](path_uncertainty/README.md)를 분리했다. 어느 처리도 직진·측면·개찰을 함께 개선하지 못했다. [강남역의 일반 이동 48회](gangnam_check/README.md)는 앱 이동기 검증으로만 유지한다.
+- **기압이 빠졌을 때의 복구**는 [해외 실측의 도착층 근거](level_revisit/README.md)를 점검했다. 실제 도착층에 등록 무선 설비가 없는 15회 모두 다음 층 이동이나 기록 종료 전 복구하지 못했다.
+
 - **실측 보행에서의 기여도**는 [보정을 하나씩 제거](anchor_guard/README.md)해 확인했다. 동층 5m는 2017 개발 표식 239→245/607이지만 오차 90백분위는 악화됐다. [두 번째 GPS로 재확인](repeated_fix/README.md)은 244건, [이전 구간에서 방향 오차 학습](anchor_turn/README.md)은 247건이었다. 방향 보정의 2건 개선은 모두 단층 건물에 있었고 3m는 악화했다. 별도 [국내 공개자료 조사](domestic_walk/README.md)도 진행했다.
 - **PC 지도 99역**에서 [방위 가정](bearing/README.md), [후보 소진](depletion/README.md), [승강기 복구](lift_anchor/README.md), [8초 이력](checkpoint/README.md), [짧은 불일치 보류](short_gap/README.md)를 비교했다. [개찰 확인](fare_uncertainty/README.md)을 보수적으로 하면 94역의 다른 합성 동선 181건에서 조기 알림이 5→1건이지만 최종 위치와 시설 순서 성공은 26→20건으로 줄었다.
 - **강남·동대문역사문화공원·왕십리**의 [앱 보행기](core_surface/README.md)에서 [연속 변위](core_recovery/README.md), [계단 통과 기억](core_landing/README.md), [평지와 계단 진입](flat_exit/README.md)을 비교했다. 무교란은 5건 모두 최종 위치와 통과 순서가 맞았고 교란은 5건 모두 실패했다. 각각 실제 지도에서 선택한 대표 동선의 합성 재생이다.

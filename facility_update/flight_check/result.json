@@ -1,0 +1,627 @@
+{
+  "synthetic": true,
+  "fieldVerified": false,
+  "matchedReports": 16,
+  "unique": {
+    "paths": 8,
+    "flights": 18,
+    "frames": 5266
+  },
+  "strict": {
+    "points": 8078,
+    "hit3": 6276,
+    "hit5": 6629,
+    "missed": 624,
+    "absent": 684,
+    "wrongXY": 130,
+    "wrongFloor": 11,
+    "both": 0,
+    "vertical": 36,
+    "correct5s": 32,
+    "early": 0,
+    "unmatched": 0,
+    "all": 11
+  },
+  "ceiling": {
+    "total": 8078,
+    "absent": 684,
+    "ceiling": 7394,
+    "ceilingPct": 91.5326,
+    "threshold": 7675,
+    "deficit": 281
+  },
+  "total": {
+    "walks": 16,
+    "points": 8078,
+    "flights": 36,
+    "down": 28,
+    "entry": {
+      "total": 36,
+      "sameFloor5": 33,
+      "supportedPose": 22,
+      "errors": {
+        "horizontalM": {
+          "n": 35,
+          "mean": 1.005,
+          "p50": 0,
+          "p90": 1.725
+        },
+        "heightM": {
+          "n": 35,
+          "mean": 0.017,
+          "p50": 0,
+          "p90": 0
+        }
+      },
+      "missing": 1
+    },
+    "exit": {
+      "total": 36,
+      "sameFloor5": 0,
+      "supportedPose": 0,
+      "errors": {
+        "horizontalM": {
+          "n": 11,
+          "mean": 0.261,
+          "p50": 0.277,
+          "p90": 0.42
+        },
+        "heightM": {
+          "n": 11,
+          "mean": 0.136,
+          "p50": 0.141,
+          "p90": 0.233
+        }
+      },
+      "missing": 25
+    },
+    "display": {
+      "total": 684,
+      "horizontal3": 589,
+      "horizontal5": 589,
+      "height05": 589,
+      "xy5Height05": 587,
+      "errors": {
+        "horizontalM": {
+          "n": 591,
+          "mean": 0.319,
+          "p50": 0.203,
+          "p90": 0.592
+        },
+        "heightM": {
+          "n": 591,
+          "mean": 0.126,
+          "p50": 0.1,
+          "p90": 0.271
+        },
+        "progressPP": {
+          "n": 587,
+          "mean": 1.957,
+          "p50": 1.627,
+          "p90": 4.118
+        },
+        "alongM": {
+          "n": 587,
+          "mean": 0.31,
+          "p50": 0.232,
+          "p90": 0.634
+        }
+      },
+      "matched": 587,
+      "progress10PP": 587,
+      "joint": 585,
+      "missing": 93,
+      "noFlight": 4
+    },
+    "first": {
+      "total": 208,
+      "horizontal3": 184,
+      "horizontal5": 184,
+      "height05": 186,
+      "xy5Height05": 184,
+      "errors": {
+        "horizontalM": {
+          "n": 186,
+          "mean": 0.326,
+          "p50": 0.126,
+          "p90": 0.49
+        },
+        "heightM": {
+          "n": 186,
+          "mean": 0.094,
+          "p50": 0.055,
+          "p90": 0.237
+        },
+        "progressPP": {
+          "n": 182,
+          "mean": 1.344,
+          "p50": 0.901,
+          "p90": 3.044
+        },
+        "alongM": {
+          "n": 182,
+          "mean": 0.216,
+          "p50": 0.134,
+          "p90": 0.48
+        }
+      },
+      "matched": 182,
+      "progress10PP": 182,
+      "joint": 182,
+      "missing": 22,
+      "noFlight": 4
+    },
+    "middle": {
+      "total": 244,
+      "horizontal3": 215,
+      "horizontal5": 215,
+      "height05": 215,
+      "xy5Height05": 215,
+      "errors": {
+        "horizontalM": {
+          "n": 215,
+          "mean": 0.324,
+          "p50": 0.251,
+          "p90": 0.647
+        },
+        "heightM": {
+          "n": 215,
+          "mean": 0.144,
+          "p50": 0.135,
+          "p90": 0.272
+        },
+        "progressPP": {
+          "n": 215,
+          "mean": 2.268,
+          "p50": 1.855,
+          "p90": 4.446
+        },
+        "alongM": {
+          "n": 215,
+          "mean": 0.362,
+          "p50": 0.308,
+          "p90": 0.689
+        }
+      },
+      "matched": 215,
+      "progress10PP": 215,
+      "joint": 215,
+      "missing": 29
+    },
+    "last": {
+      "total": 232,
+      "horizontal3": 190,
+      "horizontal5": 190,
+      "height05": 188,
+      "xy5Height05": 188,
+      "errors": {
+        "horizontalM": {
+          "n": 190,
+          "mean": 0.307,
+          "p50": 0.221,
+          "p90": 0.606
+        },
+        "heightM": {
+          "n": 190,
+          "mean": 0.135,
+          "p50": 0.111,
+          "p90": 0.295
+        },
+        "progressPP": {
+          "n": 190,
+          "mean": 2.194,
+          "p50": 1.869,
+          "p90": 4.511
+        },
+        "alongM": {
+          "n": 190,
+          "mean": 0.343,
+          "p50": 0.265,
+          "p90": 0.648
+        }
+      },
+      "matched": 190,
+      "progress10PP": 190,
+      "joint": 188,
+      "missing": 42
+    },
+    "reportedOnLabeledFrame": 16,
+    "up": 8
+  },
+  "byMap": {
+    "ddp": {
+      "walks": 8,
+      "points": 2216,
+      "flights": 20,
+      "down": 20,
+      "entry": {
+        "total": 20,
+        "sameFloor5": 20,
+        "supportedPose": 19,
+        "errors": {
+          "horizontalM": {
+            "n": 20,
+            "mean": 0.049,
+            "p50": 0,
+            "p90": 0.025
+          },
+          "heightM": {
+            "n": 20,
+            "mean": 0,
+            "p50": 0,
+            "p90": 0
+          }
+        }
+      },
+      "exit": {
+        "total": 20,
+        "sameFloor5": 0,
+        "supportedPose": 0,
+        "errors": {
+          "horizontalM": {
+            "n": 8,
+            "mean": 0.286,
+            "p50": 0.277,
+            "p90": 0.42
+          },
+          "heightM": {
+            "n": 8,
+            "mean": 0.151,
+            "p50": 0.151,
+            "p90": 0.233
+          }
+        },
+        "missing": 12
+      },
+      "display": {
+        "total": 388,
+        "horizontal3": 375,
+        "horizontal5": 375,
+        "height05": 375,
+        "xy5Height05": 375,
+        "errors": {
+          "horizontalM": {
+            "n": 375,
+            "mean": 0.323,
+            "p50": 0.221,
+            "p90": 0.685
+          },
+          "heightM": {
+            "n": 375,
+            "mean": 0.12,
+            "p50": 0.091,
+            "p90": 0.252
+          },
+          "progressPP": {
+            "n": 374,
+            "mean": 2.115,
+            "p50": 1.75,
+            "p90": 4.446
+          },
+          "alongM": {
+            "n": 374,
+            "mean": 0.348,
+            "p50": 0.259,
+            "p90": 0.731
+          }
+        },
+        "matched": 374,
+        "progress10PP": 374,
+        "joint": 374,
+        "missing": 13,
+        "noFlight": 1
+      },
+      "first": {
+        "total": 120,
+        "horizontal3": 118,
+        "horizontal5": 118,
+        "height05": 118,
+        "xy5Height05": 118,
+        "errors": {
+          "horizontalM": {
+            "n": 118,
+            "mean": 0.2,
+            "p50": 0.126,
+            "p90": 0.387
+          },
+          "heightM": {
+            "n": 118,
+            "mean": 0.077,
+            "p50": 0.046,
+            "p90": 0.197
+          },
+          "progressPP": {
+            "n": 117,
+            "mean": 1.282,
+            "p50": 0.901,
+            "p90": 2.866
+          },
+          "alongM": {
+            "n": 117,
+            "mean": 0.213,
+            "p50": 0.14,
+            "p90": 0.417
+          }
+        },
+        "matched": 117,
+        "progress10PP": 117,
+        "joint": 117,
+        "missing": 2,
+        "noFlight": 1
+      },
+      "middle": {
+        "total": 140,
+        "horizontal3": 139,
+        "horizontal5": 139,
+        "height05": 139,
+        "xy5Height05": 139,
+        "errors": {
+          "horizontalM": {
+            "n": 139,
+            "mean": 0.376,
+            "p50": 0.294,
+            "p90": 0.964
+          },
+          "heightM": {
+            "n": 139,
+            "mean": 0.14,
+            "p50": 0.13,
+            "p90": 0.265
+          },
+          "progressPP": {
+            "n": 139,
+            "mean": 2.45,
+            "p50": 1.886,
+            "p90": 4.578
+          },
+          "alongM": {
+            "n": 139,
+            "mean": 0.407,
+            "p50": 0.345,
+            "p90": 0.986
+          }
+        },
+        "matched": 139,
+        "progress10PP": 139,
+        "joint": 139,
+        "missing": 1
+      },
+      "last": {
+        "total": 128,
+        "horizontal3": 118,
+        "horizontal5": 118,
+        "height05": 118,
+        "xy5Height05": 118,
+        "errors": {
+          "horizontalM": {
+            "n": 118,
+            "mean": 0.383,
+            "p50": 0.296,
+            "p90": 0.766
+          },
+          "heightM": {
+            "n": 118,
+            "mean": 0.14,
+            "p50": 0.122,
+            "p90": 0.291
+          },
+          "progressPP": {
+            "n": 118,
+            "mean": 2.545,
+            "p50": 2.233,
+            "p90": 4.584
+          },
+          "alongM": {
+            "n": 118,
+            "mean": 0.413,
+            "p50": 0.34,
+            "p90": 0.783
+          }
+        },
+        "matched": 118,
+        "progress10PP": 118,
+        "joint": 118,
+        "missing": 10
+      },
+      "reportedOnLabeledFrame": 8
+    },
+    "wangsimni": {
+      "walks": 8,
+      "points": 5862,
+      "flights": 16,
+      "down": 8,
+      "entry": {
+        "total": 16,
+        "sameFloor5": 13,
+        "supportedPose": 3,
+        "errors": {
+          "horizontalM": {
+            "n": 15,
+            "mean": 2.279,
+            "p50": 0.564,
+            "p90": 2.732
+          },
+          "heightM": {
+            "n": 15,
+            "mean": 0.039,
+            "p50": 0,
+            "p90": 0
+          }
+        },
+        "missing": 1
+      },
+      "exit": {
+        "total": 16,
+        "missing": 13,
+        "sameFloor5": 0,
+        "supportedPose": 0,
+        "errors": {
+          "horizontalM": {
+            "n": 3,
+            "mean": 0.193,
+            "p50": 0.206,
+            "p90": 0.206
+          },
+          "heightM": {
+            "n": 3,
+            "mean": 0.095,
+            "p50": 0.102,
+            "p90": 0.102
+          }
+        }
+      },
+      "display": {
+        "total": 296,
+        "horizontal3": 214,
+        "horizontal5": 214,
+        "height05": 214,
+        "xy5Height05": 212,
+        "errors": {
+          "horizontalM": {
+            "n": 216,
+            "mean": 0.314,
+            "p50": 0.152,
+            "p90": 0.489
+          },
+          "heightM": {
+            "n": 216,
+            "mean": 0.135,
+            "p50": 0.114,
+            "p90": 0.287
+          },
+          "progressPP": {
+            "n": 213,
+            "mean": 1.681,
+            "p50": 1.449,
+            "p90": 3.502
+          },
+          "alongM": {
+            "n": 213,
+            "mean": 0.244,
+            "p50": 0.193,
+            "p90": 0.554
+          }
+        },
+        "matched": 213,
+        "progress10PP": 213,
+        "joint": 211,
+        "missing": 80,
+        "noFlight": 3
+      },
+      "first": {
+        "total": 88,
+        "horizontal3": 66,
+        "horizontal5": 66,
+        "height05": 68,
+        "xy5Height05": 66,
+        "errors": {
+          "horizontalM": {
+            "n": 68,
+            "mean": 0.545,
+            "p50": 0.109,
+            "p90": 0.559
+          },
+          "heightM": {
+            "n": 68,
+            "mean": 0.124,
+            "p50": 0.083,
+            "p90": 0.277
+          },
+          "progressPP": {
+            "n": 65,
+            "mean": 1.456,
+            "p50": 1.013,
+            "p90": 3.216
+          },
+          "alongM": {
+            "n": 65,
+            "mean": 0.22,
+            "p50": 0.126,
+            "p90": 0.54
+          }
+        },
+        "matched": 65,
+        "progress10PP": 65,
+        "joint": 65,
+        "missing": 20,
+        "noFlight": 3
+      },
+      "middle": {
+        "total": 104,
+        "horizontal3": 76,
+        "horizontal5": 76,
+        "height05": 76,
+        "xy5Height05": 76,
+        "errors": {
+          "horizontalM": {
+            "n": 76,
+            "mean": 0.229,
+            "p50": 0.238,
+            "p90": 0.425
+          },
+          "heightM": {
+            "n": 76,
+            "mean": 0.152,
+            "p50": 0.143,
+            "p90": 0.273
+          },
+          "progressPP": {
+            "n": 76,
+            "mean": 1.933,
+            "p50": 1.817,
+            "p90": 3.474
+          },
+          "alongM": {
+            "n": 76,
+            "mean": 0.279,
+            "p50": 0.277,
+            "p90": 0.52
+          }
+        },
+        "matched": 76,
+        "progress10PP": 76,
+        "joint": 76,
+        "missing": 28
+      },
+      "last": {
+        "total": 104,
+        "horizontal3": 72,
+        "horizontal5": 72,
+        "height05": 70,
+        "xy5Height05": 70,
+        "errors": {
+          "horizontalM": {
+            "n": 72,
+            "mean": 0.184,
+            "p50": 0.127,
+            "p90": 0.463
+          },
+          "heightM": {
+            "n": 72,
+            "mean": 0.127,
+            "p50": 0.089,
+            "p90": 0.288
+          },
+          "progressPP": {
+            "n": 72,
+            "mean": 1.619,
+            "p50": 1.132,
+            "p90": 3.655
+          },
+          "alongM": {
+            "n": 72,
+            "mean": 0.228,
+            "p50": 0.157,
+            "p90": 0.594
+          }
+        },
+        "matched": 72,
+        "progress10PP": 72,
+        "joint": 70,
+        "missing": 32
+      },
+      "up": 8,
+      "reportedOnLabeledFrame": 8
+    }
+  }
+}
