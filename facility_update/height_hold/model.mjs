@@ -2,8 +2,8 @@ import {bank} from '../floor_bank/bank.mjs'
 
 // Keep hypotheses alive for a single uncertain tick. No event can be emitted
 // or inferred retroactively. Only ordinary descendants count on the next tick.
-export function oneTick(grid,cert){
-  return class Deferred extends bank(grid,cert){
+export function oneTick(grid,cert,Base=bank(grid,cert)){
+  return class Deferred extends Base{
     extend(p,v,h,next){
       const reason=super.extend(p,v,h,next)
       if((reason==='height'||reason==='stationaryHeight')&&!p.ride)

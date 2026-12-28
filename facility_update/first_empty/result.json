@@ -1,0 +1,765 @@
+{
+  "synthetic": true,
+  "seedStart": 65,
+  "seedEnd": 258,
+  "baselineMatched": true,
+  "termination": {
+    "clean_normal": {
+      "empty": 4,
+      "beforeGate": 2,
+      "zero": 1396
+    },
+    "drift_normal": {
+      "empty": 97,
+      "beforeGate": 59,
+      "zero": 20159
+    },
+    "motion_normal": {
+      "empty": 97,
+      "beforeGate": 52,
+      "zero": 19367
+    },
+    "baro_normal": {
+      "empty": 15,
+      "beforeGate": 9,
+      "zero": 3895
+    },
+    "clean_elevator": {
+      "empty": 7,
+      "beforeGate": 3,
+      "zero": 1779
+    },
+    "drift_elevator": {
+      "empty": 94,
+      "beforeGate": 57,
+      "zero": 19603
+    },
+    "motion_elevator": {
+      "empty": 93,
+      "beforeGate": 55,
+      "zero": 19253
+    },
+    "baro_elevator": {
+      "empty": 21,
+      "beforeGate": 11,
+      "zero": 5831
+    }
+  },
+  "cross": {
+    "1111": 11,
+    "0110": 155,
+    "0111": 24,
+    "0000": 3,
+    "0101": 1
+  },
+  "causes": {
+    "clean_normal": {
+      "width": {
+        "2": 2,
+        "6": 2
+      },
+      "all": {
+        "grid": 3,
+        "gate+grid": 1
+      },
+      "context": {
+        "sameLabelRise": 3,
+        "flat": 1
+      },
+      "fare": {
+        "after": 2,
+        "before": 2
+      },
+      "lift": {
+        "none": 4
+      },
+      "gateRange": {
+        "afterFar": 1,
+        "afterNear": 1,
+        "beforeFar": 2
+      },
+      "best": {
+        "grid": 4
+      },
+      "contextCause": {
+        "sameLabelRise/grid": 3,
+        "flat/gate+grid": 1
+      },
+      "priorGate": {
+        "paid": 1,
+        "outside": 3
+      },
+      "priorRide": {
+        "outside": 4
+      },
+      "bestM": {
+        "0.15": 1,
+        "0.5": 3
+      },
+      "minM": {
+        "0.15": 1,
+        "0.5": 3
+      },
+      "priorFareMatch": {
+        "true": 3,
+        "false": 1
+      },
+      "priorLevelMatch": {
+        "true": 3,
+        "false": 1
+      },
+      "byParent": {
+        "grid": 15,
+        "gate+grid": 1
+      },
+      "mvs": {
+        "grid.verticalGap": 68,
+        "grid.partial": 16,
+        "gate.unverified": 3
+      },
+      "metrics": {
+        "timeSeconds": {
+          "n": 4,
+          "p10": 5.5,
+          "p50": 9.5,
+          "p90": 53
+        },
+        "walkedM": {
+          "n": 4,
+          "p10": 2.25,
+          "p50": 7.2,
+          "p90": 53.55
+        },
+        "cumulativeNoise": {
+          "n": 4,
+          "p10": 0,
+          "p50": 0,
+          "p90": 0
+        },
+        "bestM": {
+          "n": 4,
+          "p10": 0,
+          "p50": 0.15,
+          "p90": 0.335
+        },
+        "minM": {
+          "n": 4,
+          "p10": 0,
+          "p50": 0.15,
+          "p90": 0.212
+        },
+        "priorHeightError": {
+          "n": 4,
+          "p10": 0,
+          "p50": 0,
+          "p90": 0.306
+        }
+      }
+    },
+    "clean": {
+      "width": {
+        "2": 2,
+        "6": 9
+      },
+      "all": {
+        "height": 7,
+        "grid": 3,
+        "gate+grid": 1
+      },
+      "context": {
+        "cabin": 7,
+        "sameLabelRise": 3,
+        "flat": 1
+      },
+      "fare": {
+        "before": 5,
+        "after": 6
+      },
+      "lift": {
+        "inside": 7,
+        "none": 4
+      },
+      "gateRange": {
+        "beforeFar": 5,
+        "afterFar": 5,
+        "afterNear": 1
+      },
+      "best": {
+        "height": 7,
+        "grid": 4
+      },
+      "contextCause": {
+        "cabin/height": 7,
+        "sameLabelRise/grid": 3,
+        "flat/gate+grid": 1
+      },
+      "priorGate": {
+        "outside": 6,
+        "paid": 5
+      },
+      "priorRide": {
+        "outside": 11
+      },
+      "byParent": {
+        "height": 42,
+        "grid": 15,
+        "gate+grid": 1
+      },
+      "mvs": {
+        "height.large": 42,
+        "grid.verticalGap": 68,
+        "grid.partial": 16,
+        "gate.unverified": 3
+      },
+      "cabins": {
+        "noCompatibleFloor": 12,
+        "pending": 18,
+        "flightConflict": 12
+      },
+      "metrics": {
+        "timeSeconds": {
+          "n": 11,
+          "p10": 9.5,
+          "p50": 69,
+          "p90": 206
+        },
+        "walkedM": {
+          "n": 11,
+          "p10": 7.2,
+          "p50": 55.65,
+          "p90": 201.15
+        },
+        "cumulativeNoise": {
+          "n": 11,
+          "p10": 0,
+          "p50": 0,
+          "p90": 0
+        },
+        "bestM": {
+          "n": 4,
+          "p10": 0,
+          "p50": 0.15,
+          "p90": 0.335
+        },
+        "minM": {
+          "n": 4,
+          "p10": 0,
+          "p50": 0.15,
+          "p90": 0.212
+        },
+        "priorHeightError": {
+          "n": 4,
+          "p10": 0,
+          "p50": 0,
+          "p90": 0.306
+        }
+      },
+      "bestM": {
+        "0.15": 1,
+        "0.5": 3
+      },
+      "minM": {
+        "0.15": 1,
+        "0.5": 3
+      },
+      "priorFareMatch": {
+        "true": 3,
+        "false": 1
+      },
+      "priorLevelMatch": {
+        "true": 3,
+        "false": 1
+      }
+    },
+    "drift_normal": {
+      "width": {
+        "1": 13,
+        "2": 4,
+        "3": 6,
+        "4": 6,
+        "5": 2,
+        "6": 66
+      },
+      "all": {
+        "grid": 51,
+        "grid+height": 27,
+        "height": 19
+      },
+      "context": {
+        "flat": 53,
+        "sameLabelRise": 43,
+        "change": 1
+      },
+      "fare": {
+        "after": 38,
+        "before": 59
+      },
+      "lift": {
+        "none": 97
+      },
+      "gateRange": {
+        "afterFar": 32,
+        "beforeFar": 56,
+        "afterNear": 6,
+        "beforeNear": 3
+      },
+      "best": {
+        "grid": 52,
+        "height": 29,
+        "grid+height": 16
+      },
+      "contextCause": {
+        "flat/grid": 43,
+        "flat/grid+height": 4,
+        "sameLabelRise/height": 13,
+        "sameLabelRise/grid": 7,
+        "flat/height": 6,
+        "sameLabelRise/grid+height": 23,
+        "change/grid": 1
+      },
+      "priorGate": {
+        "paid": 26,
+        "outside": 68,
+        "pending": 3
+      },
+      "priorRide": {
+        "outside": 97
+      },
+      "bestM": {
+        "1": 25,
+        "2": 27,
+        "5": 29,
+        "0.15": 6,
+        "over": 6,
+        "0.5": 4
+      },
+      "minM": {
+        "1": 25,
+        "2": 27,
+        "5": 25,
+        "0.5": 8,
+        "0.15": 6,
+        "over": 6
+      },
+      "priorFareMatch": {
+        "true": 88,
+        "false": 9
+      },
+      "priorLevelMatch": {
+        "true": 97
+      },
+      "byParent": {
+        "grid": 244,
+        "height": 155,
+        "grid+height": 70
+      },
+      "mvs": {
+        "grid.partial": 1499,
+        "height.large": 920,
+        "grid.stopped": 3,
+        "height.repeated": 161,
+        "grid.verticalGap": 1
+      },
+      "metrics": {
+        "timeSeconds": {
+          "n": 97,
+          "p10": 6.5,
+          "p50": 23,
+          "p90": 69
+        },
+        "walkedM": {
+          "n": 97,
+          "p10": 3.6,
+          "p50": 22.05,
+          "p90": 75.9
+        },
+        "cumulativeNoise": {
+          "n": 97,
+          "p10": 0.549,
+          "p50": 1.726,
+          "p90": 3.849
+        },
+        "bestM": {
+          "n": 97,
+          "p10": 0.474,
+          "p50": 1.383,
+          "p90": 3.824
+        },
+        "minM": {
+          "n": 97,
+          "p10": 0.45,
+          "p50": 1.209,
+          "p90": 3.628
+        },
+        "priorHeightError": {
+          "n": 97,
+          "p10": 0.018,
+          "p50": 0.112,
+          "p90": 0.377
+        }
+      },
+      "cabins": {
+        "rise": 2,
+        "noCompatibleFloor": 1,
+        "distance": 1
+      }
+    },
+    "drift": {
+      "width": {
+        "1": 28,
+        "2": 8,
+        "3": 9,
+        "4": 12,
+        "5": 8,
+        "6": 126
+      },
+      "all": {
+        "grid": 113,
+        "height": 50,
+        "grid+height": 27,
+        "lift": 1
+      },
+      "context": {
+        "flat": 117,
+        "cabin": 26,
+        "sameLabelRise": 45,
+        "gate": 2,
+        "change": 1
+      },
+      "fare": {
+        "after": 73,
+        "before": 116,
+        "at": 2
+      },
+      "lift": {
+        "none": 98,
+        "before": 46,
+        "inside": 26,
+        "after": 21
+      },
+      "gateRange": {
+        "afterFar": 60,
+        "afterNear": 13,
+        "beforeFar": 112,
+        "at": 2,
+        "beforeNear": 4
+      },
+      "best": {
+        "grid": 114,
+        "height": 60,
+        "grid+height": 16,
+        "lift": 1
+      },
+      "contextCause": {
+        "flat/grid": 101,
+        "cabin/height": 26,
+        "flat/grid+height": 4,
+        "sameLabelRise/height": 13,
+        "sameLabelRise/grid": 9,
+        "flat/height": 11,
+        "sameLabelRise/grid+height": 23,
+        "gate/grid": 2,
+        "change/grid": 1,
+        "flat/lift": 1
+      },
+      "priorGate": {
+        "paid": 40,
+        "outside": 144,
+        "pending": 7
+      },
+      "priorRide": {
+        "outside": 190,
+        "inside": 1
+      },
+      "bestM": {
+        "1": 33,
+        "2": 47,
+        "5": 53,
+        "over": 14,
+        "0.15": 10,
+        "0.5": 8
+      },
+      "minM": {
+        "1": 36,
+        "2": 43,
+        "5": 50,
+        "over": 13,
+        "0.5": 13,
+        "0.15": 10
+      },
+      "priorFareMatch": {
+        "true": 145,
+        "false": 20
+      },
+      "priorLevelMatch": {
+        "true": 164,
+        "false": 1
+      },
+      "byParent": {
+        "grid": 519,
+        "height": 320,
+        "grid+height": 70,
+        "lift": 6
+      },
+      "mvs": {
+        "grid.partial": 2995,
+        "height.large": 1078,
+        "grid.stopped": 7,
+        "height.repeated": 191,
+        "grid.verticalGap": 1,
+        "lift.motionDuringRide": 6
+      },
+      "metrics": {
+        "timeSeconds": {
+          "n": 191,
+          "p10": 7.5,
+          "p50": 31.5,
+          "p90": 77.5
+        },
+        "walkedM": {
+          "n": 191,
+          "p10": 3.6,
+          "p50": 29.4,
+          "p90": 78.75
+        },
+        "cumulativeNoise": {
+          "n": 191,
+          "p10": 0.616,
+          "p50": 2.302,
+          "p90": 5.275
+        },
+        "bestM": {
+          "n": 165,
+          "p10": 0.474,
+          "p50": 1.544,
+          "p90": 4.601
+        },
+        "minM": {
+          "n": 165,
+          "p10": 0.335,
+          "p50": 1.5,
+          "p90": 4.327
+        },
+        "priorHeightError": {
+          "n": 165,
+          "p10": 0.011,
+          "p50": 0.089,
+          "p90": 0.349
+        }
+      },
+      "cabins": {
+        "distance": 112,
+        "noCompatibleFloor": 35,
+        "pending": 13,
+        "rise": 3
+      }
+    },
+    "clean_elevator": {
+      "width": {
+        "6": 7
+      },
+      "all": {
+        "height": 7
+      },
+      "context": {
+        "cabin": 7
+      },
+      "fare": {
+        "before": 3,
+        "after": 4
+      },
+      "lift": {
+        "inside": 7
+      },
+      "gateRange": {
+        "beforeFar": 3,
+        "afterFar": 4
+      },
+      "best": {
+        "height": 7
+      },
+      "contextCause": {
+        "cabin/height": 7
+      },
+      "priorGate": {
+        "outside": 3,
+        "paid": 4
+      },
+      "priorRide": {
+        "outside": 7
+      },
+      "byParent": {
+        "height": 42
+      },
+      "mvs": {
+        "height.large": 42
+      },
+      "cabins": {
+        "noCompatibleFloor": 12,
+        "pending": 18,
+        "flightConflict": 12
+      },
+      "metrics": {
+        "timeSeconds": {
+          "n": 7,
+          "p10": 32.5,
+          "p50": 75.5,
+          "p90": 206
+        },
+        "walkedM": {
+          "n": 7,
+          "p10": 15.9,
+          "p50": 82.5,
+          "p90": 201.15
+        },
+        "cumulativeNoise": {
+          "n": 7,
+          "p10": 0,
+          "p50": 0,
+          "p90": 0
+        }
+      }
+    },
+    "drift_elevator": {
+      "width": {
+        "1": 15,
+        "2": 4,
+        "3": 3,
+        "4": 6,
+        "5": 6,
+        "6": 60
+      },
+      "all": {
+        "grid": 62,
+        "height": 31,
+        "lift": 1
+      },
+      "context": {
+        "flat": 64,
+        "cabin": 26,
+        "gate": 2,
+        "sameLabelRise": 2
+      },
+      "fare": {
+        "after": 35,
+        "before": 57,
+        "at": 2
+      },
+      "lift": {
+        "before": 46,
+        "inside": 26,
+        "after": 21,
+        "none": 1
+      },
+      "gateRange": {
+        "afterNear": 7,
+        "afterFar": 28,
+        "beforeFar": 56,
+        "at": 2,
+        "beforeNear": 1
+      },
+      "best": {
+        "grid": 62,
+        "height": 31,
+        "lift": 1
+      },
+      "contextCause": {
+        "flat/grid": 58,
+        "cabin/height": 26,
+        "gate/grid": 2,
+        "flat/height": 5,
+        "sameLabelRise/grid": 2,
+        "flat/lift": 1
+      },
+      "priorGate": {
+        "outside": 76,
+        "paid": 14,
+        "pending": 4
+      },
+      "priorRide": {
+        "outside": 93,
+        "inside": 1
+      },
+      "bestM": {
+        "1": 8,
+        "2": 20,
+        "5": 24,
+        "over": 8,
+        "0.5": 4,
+        "0.15": 4
+      },
+      "minM": {
+        "1": 11,
+        "2": 16,
+        "5": 25,
+        "over": 7,
+        "0.5": 5,
+        "0.15": 4
+      },
+      "priorFareMatch": {
+        "false": 11,
+        "true": 57
+      },
+      "priorLevelMatch": {
+        "true": 67,
+        "false": 1
+      },
+      "byParent": {
+        "grid": 275,
+        "height": 165,
+        "lift": 6
+      },
+      "mvs": {
+        "grid.partial": 1496,
+        "height.large": 158,
+        "height.repeated": 30,
+        "grid.stopped": 4,
+        "lift.motionDuringRide": 6
+      },
+      "metrics": {
+        "timeSeconds": {
+          "n": 94,
+          "p10": 8,
+          "p50": 37,
+          "p90": 87
+        },
+        "walkedM": {
+          "n": 94,
+          "p10": 4.8,
+          "p50": 37.8,
+          "p90": 81.6
+        },
+        "cumulativeNoise": {
+          "n": 94,
+          "p10": 0.616,
+          "p50": 2.885,
+          "p90": 5.632
+        },
+        "bestM": {
+          "n": 68,
+          "p10": 0.474,
+          "p50": 1.879,
+          "p90": 5.042
+        },
+        "minM": {
+          "n": 68,
+          "p10": 0.3,
+          "p50": 1.622,
+          "p90": 4.968
+        },
+        "priorHeightError": {
+          "n": 68,
+          "p10": 0.006,
+          "p50": 0.063,
+          "p90": 0.216
+        }
+      },
+      "cabins": {
+        "distance": 111,
+        "noCompatibleFloor": 34,
+        "pending": 13,
+        "rise": 1
+      }
+    }
+  }
+}

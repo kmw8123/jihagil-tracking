@@ -1,0 +1,186 @@
+{
+  "synthetic": true,
+  "fieldWalks": 0,
+  "perMode": 1,
+  "adapter": {
+    "menu": 105,
+    "mobile": 3,
+    "previous": 3,
+    "scope": 99,
+    "stations": {
+      "visited": 99,
+      "app-plan": 67,
+      "both": 95,
+      "smap-available": 32,
+      "one": 4
+    },
+    "inventory": {
+      "gate": 99,
+      "gateEligible": 99,
+      "stairs": 88,
+      "stairsEligible": 78,
+      "escalator": 72,
+      "escalatorEligible": 64,
+      "elevator": 94,
+      "elevatorEligible": 94
+    },
+    "records": {
+      "raw": 3580,
+      "published": 3580,
+      "closed": 12
+    },
+    "normal": {
+      "stations": 99,
+      "records": 1904,
+      "attempts": 99,
+      "walked": 99,
+      "steps": 88898,
+      "flightPair": 5,
+      "nonLiftHeightSteps": 15052,
+      "treadSupported": 56,
+      "walkFloorChange": 97,
+      "escalatorPair": 3,
+      "nonLiftHeightWalks": 97,
+      "strictGateAndRides": 98,
+      "rides": 0,
+      "pairedRides": 0,
+      "pairedGate": 98,
+      "passedStations": 99,
+      "stairsPair": 2,
+      "treadWalks": 1
+    },
+    "elevator": {
+      "stations": 95,
+      "records": 1664,
+      "attempts": 95,
+      "walked": 95,
+      "steps": 85305,
+      "nonLiftHeightSteps": 1190,
+      "treadSupported": 0,
+      "strictGateAndRides": 92,
+      "rode": 94,
+      "rides": 174,
+      "pairedRides": 171,
+      "pairedGate": 95,
+      "passedStations": 95,
+      "nonLiftHeightWalks": 16,
+      "walkFloorChange": 2,
+      "levelAtSameHeight": 1
+    },
+    "failures": {},
+    "material": {
+      "missing": 66,
+      "mismatch": 9,
+      "processed": 24,
+      "tread": 1
+    }
+  },
+  "models": {
+    "Consensus": {
+      "normal": {
+        "ticks": {
+          "total": 26404,
+          "hit3": 8274,
+          "hit5": 8563,
+          "paidError": 1934,
+          "missing": 17067,
+          "wrongFloor": 22,
+          "far": 752
+        },
+        "final": {
+          "total": 99,
+          "missing": 89,
+          "hit3": 10,
+          "hit5": 10,
+          "paidError": 2
+        },
+        "walks": 99,
+        "singleEntryBank": 24
+      },
+      "elevator": {
+        "ticks": {
+          "total": 28354,
+          "hit3": 19989,
+          "hit5": 19989,
+          "paidError": 1849,
+          "noCabinReference": 1740,
+          "missing": 6456,
+          "wrongFloor": 169
+        },
+        "final": {
+          "total": 95,
+          "missing": 56,
+          "hit3": 39,
+          "hit5": 39,
+          "paidError": 1
+        },
+        "walks": 95,
+        "identifiedRideWalks": 91,
+        "singleEntryBank": 39,
+        "orderedRides": 38
+      }
+    },
+    "materialConsensus": {
+      "normal": {
+        "ticks": {
+          "total": 177,
+          "hit3": 16,
+          "hit5": 16,
+          "missing": 161
+        },
+        "final": {
+          "total": 1,
+          "missing": 1
+        },
+        "walks": 1
+      },
+      "elevator": {
+        "ticks": {
+          "total": 522,
+          "hit3": 445,
+          "hit5": 445,
+          "missing": 67,
+          "noCabinReference": 10
+        },
+        "final": {
+          "total": 1,
+          "missing": 1
+        },
+        "walks": 1,
+        "identifiedRideWalks": 1
+      }
+    },
+    "heightHold": {
+      "normal": {
+        "ticks": {
+          "total": 177,
+          "hit3": 112,
+          "hit5": 112,
+          "missing": 65
+        },
+        "final": {
+          "total": 1,
+          "hit3": 1,
+          "hit5": 1
+        },
+        "walks": 1,
+        "singleEntryBank": 1
+      },
+      "elevator": {
+        "ticks": {
+          "total": 522,
+          "hit3": 16,
+          "hit5": 16,
+          "missing": 496,
+          "noCabinReference": 10
+        },
+        "final": {
+          "total": 1,
+          "missing": 1
+        },
+        "walks": 1,
+        "identifiedRideWalks": 1
+      }
+    }
+  }
+}
