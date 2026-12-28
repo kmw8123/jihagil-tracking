@@ -1,0 +1,47 @@
+{
+  "params": {
+    "n_estimators": 128,
+    "max_depth": 8,
+    "min_samples_leaf": 8,
+    "max_features": "sqrt",
+    "random_state": 203,
+    "n_jobs": 1
+  },
+  "source": {
+    "PLAN.md": "10e7584ddd6145a0ebd7cf1034e8e302b7c3a16ec19d180f3b188fe19a98e0c1",
+    "fetch.py": "da9d2448eaba8b6bbc430aa392330885e2fa9b924dccaadcad96ad987486a009",
+    "fit.py": "6f9784a902166433d604c08e0bd7ce0af40c94eb37071d36f41a81f4e92baf8c",
+    "../manifest.py": "b76e3c7c7e5eff211d7583d10bbd1d452dbcc8b55f599d1dd781f7513c7d182d",
+    "../manifest.json": "a507ab7b5decf198e86e38d084403ccc387c4ab90ce30a878d8580d7c9517638"
+  },
+  "split": "d74e783f4af6ed4331bca813da19d2aaa0f97061f11ee1c98272ce86d5764eb0",
+  "models": {
+    "inertial": {
+      "count": 4356,
+      "width": 39,
+      "model": "6a38c2f7056ce204430ef20ff6b995d1a8075ab2f66b82d8a592aed8583f6dca"
+    },
+    "pressure": {
+      "count": 4356,
+      "width": 10,
+      "model": "2ce26d54d3fe9d58b5d27837464a1633d20bce11f7f8db4b9721f44e73dc5dbb"
+    },
+    "joint": {
+      "count": 4356,
+      "width": 49,
+      "model": "a60c8bc83cc5d0c050d510df93f35e5defe298cc3cf8c293d7f5c566c494f447"
+    }
+  },
+  "sklearn": "1.8.0",
+  "numpy": "2.5.1",
+  "train": {
+    "input_sha256": "8f9e5582a40d711f2db3f5fad31997c33b73daa0cb3c525edc596e09f4cb87e1",
+    "files": 78,
+    "windows": 4798,
+    "people": 23,
+    "imu": 4356,
+    "pressure": 4356
+  },
+  "held_out_opened": false,
+  "field_verified": false
+}

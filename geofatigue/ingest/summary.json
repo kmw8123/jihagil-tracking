@@ -1,0 +1,186 @@
+{
+  "schema": 1,
+  "parser_sha256_lf": "ad7caea7a1bdea4b3807086cd8897c380b27fe42e0f93eef5374f73752641371",
+  "input_set_sha256": "de69e86a4ac985760395ae5dcc3b19196c44f2f9adcfbbd0a761a9d1512d7529",
+  "research_only": true,
+  "ground_truth": false,
+  "sensor_timestamps_verified": false,
+  "converted_for_tracking": false,
+  "model_training": false,
+  "device_verified": false,
+  "aggregate": {
+    "files": 3,
+    "rows": 386285,
+    "adjacent_pairs": 386282,
+    "nonfinite": 0,
+    "duplicate_or_reversed": 0,
+    "interval_ms": [
+      7.0,
+      10.0,
+      12.0
+    ],
+    "gaps_over_200ms": 11,
+    "same_adjacent": {
+      "gF": 23841,
+      "a": 29662,
+      "w": 22114,
+      "pressure": 383138,
+      "angles": 29685
+    },
+    "pressure": {
+      "numeric_distribution": [
+        890.254059,
+        890.504456,
+        890.902557
+      ],
+      "as_hpa_in_envelope": 386285,
+      "as_pa_in_envelope": 0,
+      "changed_rows": 3144,
+      "between_changes_ms": [
+        1059.0,
+        1068.0,
+        2129.0
+      ],
+      "closed_half_seconds": 7762,
+      "with_any_row": 7748,
+      "with_value_change": 3140
+    },
+    "gF_hypotheses": {
+      "gF_only": {
+        "norm": [
+          0.680718,
+          1.007387,
+          1.52891
+        ],
+        "norm_sd": 0.377606,
+        "error_to_vertical": [
+          0.115283,
+          0.345887,
+          0.855354
+        ],
+        "corr_xyz": [
+          0.596184,
+          0.926138,
+          0.586463
+        ]
+      },
+      "gF_plus_a_over_g": {
+        "norm": [
+          0.976997,
+          1.000003,
+          1.027887
+        ],
+        "norm_sd": 0.079262,
+        "error_to_vertical": [
+          0.018809,
+          0.057176,
+          0.152089
+        ],
+        "corr_xyz": [
+          0.975185,
+          0.995548,
+          0.953754
+        ]
+      },
+      "gF_minus_a_over_g": {
+        "norm": [
+          0.643135,
+          1.099135,
+          2.244995
+        ],
+        "norm_sd": 0.730854,
+        "error_to_vertical": [
+          0.23821,
+          0.696672,
+          1.706212
+        ],
+        "corr_xyz": [
+          0.251593,
+          0.789306,
+          0.269581
+        ]
+      }
+    },
+    "linear_norm": [
+      1.216451,
+      3.49602,
+      8.431863
+    ],
+    "w_norm": [
+      0.576221,
+      1.419283,
+      2.613138
+    ],
+    "angle_abs_p99": [
+      173.9,
+      87.65,
+      154.14
+    ],
+    "axis_comparison": {
+      "5": {
+        "accepted": 77242,
+        "excluded": 13,
+        "corr_xyz": [
+          0.802633,
+          0.876388,
+          0.76629
+        ],
+        "vector_error": {
+          "w_as_rad_s": [
+            0.005725,
+            0.022785,
+            0.056691
+          ],
+          "w_as_deg_s": [
+            0.016497,
+            0.050139,
+            0.111848
+          ],
+          "no_rotation": [
+            0.016798,
+            0.050954,
+            0.113699
+          ],
+          "reversed": [
+            0.03301,
+            0.102774,
+            0.225225
+          ]
+        },
+        "full_angle_excess_over_90deg": 4340
+      },
+      "10": {
+        "accepted": 38614,
+        "excluded": 13,
+        "corr_xyz": [
+          0.892139,
+          0.903297,
+          0.86917
+        ],
+        "vector_error": {
+          "w_as_rad_s": [
+            0.009491,
+            0.037462,
+            0.092456
+          ],
+          "w_as_deg_s": [
+            0.033362,
+            0.097523,
+            0.218044
+          ],
+          "no_rotation": [
+            0.034034,
+            0.099084,
+            0.221578
+          ],
+          "reversed": [
+            0.06686,
+            0.198196,
+            0.43942
+          ]
+        },
+        "full_angle_excess_over_90deg": 2178
+      }
+    }
+  }
+}

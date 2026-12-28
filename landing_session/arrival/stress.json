@@ -1,0 +1,648 @@
+{
+  "synthetic": true,
+  "fieldVerified": false,
+  "deployed": false,
+  "source": {
+    "PLAN.md": "87b497c54311d416e43ddeaf6e3e238613ab9cef4aea29a57e1576e183e7e610",
+    "CONFIRM.md": "2fdf58e2c3b318c4eb91f35e5186a3f2451f6025308ab9b193115b70ba6b59d3",
+    "confirm.mjs": "0c3871118a749e52d6eed0b84988ccd7924cfc5f8fc19350913156b3eb8affe5",
+    "LATE.md": "3598b003bc08130ef0bde4015a040c5705bf6b0070de4e98b1578f454aa29aff",
+    "late.mjs": "363b6431ca30cfd36e5a40157f64f466733c4410742efe0fb6029dfdd4da7186",
+    "arrival.mjs": "d244761b8a15211ed6627f98f68abd54536a6bf0ea66ff54e45ffdd1c3f9b06e",
+    "session.mjs": "bff3c92bcb37900700b3a97c7069bd31f74c6bd855466eff4dbd1c53f8b8008e",
+    "harness.mjs": "37df3695fba933dc02cd8487021867e76862e27b9f8b47e0f7587c8ab90830b7",
+    "../velocity/guarded.json": "faca118f6a95e4d624ecfeee3fca421c275813f2740c1cf9092db3bad67491bb",
+    "../velocity/context.mjs": "f5e3bcb4ca24459b3248d5e90ef979250d94e821ec7298eca177ebaa2a76c43c",
+    "../velocity/speed.mjs": "322b7ae295a32044b9c742ea2b5690c67ce66b5d7c5b618cb77a0f0f24d2c3db",
+    "../velocity/station.mjs": "f2553bb4d74164af026b3ed07bab30e39529d170a051ea620eebf5a69a41a7d8",
+    "../../temporal_vote/time.json": "fd1527c6191632cd0f0c1574f938e020ed0d26f9ae573e35072a3866572db66c",
+    "stress.mjs": "e1e20a4508dda44cf59c311fac0877aa900b3d3299132bb8902fbdf6f90c24d5",
+    "scenes.mjs": "2c372fd077413c96f947bb9a7525dfc232b7bcba71e61f09179f068d6d92b843",
+    "STRESS.md": "141e8b9d8549467354351a08a2e25cc4c8f911885e20537418c16b867a163416"
+  },
+  "models": {
+    "pace": "99ed91e242e73748b411be14fe5322c34571eef3f7c608a3793e5846467d48c0",
+    "walk": "80b31cdce45fc097b4d6c6c3a0e12564ab16d9e59381009b474128d57a983f58",
+    "slope": "df0e2015fc7754e3cd06e3a334a275c50259baf963169d52fb827bf95a9cfc4f",
+    "causal": "3377b4493c7e3dac4490949cbe66f64b0f1c219135a49a80ff8c25dcaa58dacb",
+    "pressure": "c683333ed50cc992c17b3c49863d3792d6e748df62e6705a0272f6671be83905"
+  },
+  "stations": {
+    "ddp": {
+      "lower": {
+        "base": {
+          "n": 46,
+          "paired": 46,
+          "first": 0,
+          "early": 0,
+          "changed": 0,
+          "wrong": 0,
+          "hit": 0,
+          "hitPaired": 0,
+          "three": 0,
+          "missing": 46
+        },
+        "plus": {
+          "n": 46,
+          "paired": 46,
+          "first": 0,
+          "early": 0,
+          "changed": 0,
+          "wrong": 0,
+          "hit": 0,
+          "hitPaired": 0,
+          "three": 0,
+          "missing": 46
+        },
+        "confirm": {
+          "n": 46,
+          "paired": 46,
+          "first": 0,
+          "early": 0,
+          "changed": 0,
+          "wrong": 0,
+          "hit": 0,
+          "hitPaired": 0,
+          "three": 0,
+          "missing": 46
+        }
+      },
+      "higher": {
+        "base": {
+          "n": 46,
+          "paired": 46,
+          "first": 6,
+          "early": 0,
+          "changed": 6,
+          "wrong": 0,
+          "hit": 6,
+          "hitPaired": 6,
+          "three": 6,
+          "missing": 40
+        },
+        "plus": {
+          "n": 46,
+          "paired": 46,
+          "first": 0,
+          "early": 0,
+          "changed": 0,
+          "wrong": 0,
+          "hit": 0,
+          "hitPaired": 0,
+          "three": 0,
+          "missing": 46
+        },
+        "confirm": {
+          "n": 46,
+          "paired": 46,
+          "first": 0,
+          "early": 0,
+          "changed": 0,
+          "wrong": 0,
+          "hit": 0,
+          "hitPaired": 0,
+          "three": 0,
+          "missing": 46
+        }
+      },
+      "almost": {
+        "base": {
+          "n": 46,
+          "paired": 46,
+          "first": 0,
+          "early": 0,
+          "changed": 10,
+          "wrong": 10,
+          "hit": 0,
+          "hitPaired": 0,
+          "three": 0,
+          "missing": 39
+        },
+        "plus": {
+          "n": 46,
+          "paired": 46,
+          "first": 0,
+          "early": 0,
+          "changed": 42,
+          "wrong": 42,
+          "hit": 0,
+          "hitPaired": 0,
+          "three": 0,
+          "missing": 3
+        },
+        "confirm": {
+          "n": 46,
+          "paired": 46,
+          "first": 0,
+          "early": 0,
+          "changed": 42,
+          "wrong": 42,
+          "hit": 0,
+          "hitPaired": 0,
+          "three": 0,
+          "missing": 3
+        }
+      },
+      "roundtrip": {
+        "base": {
+          "n": 46,
+          "paired": 46,
+          "first": 6,
+          "early": 0,
+          "changed": 8,
+          "wrong": 0,
+          "hit": 4,
+          "hitPaired": 4,
+          "three": 4,
+          "missing": 37
+        },
+        "plus": {
+          "n": 46,
+          "paired": 46,
+          "first": 32,
+          "early": 0,
+          "changed": 42,
+          "wrong": 0,
+          "hit": 30,
+          "hitPaired": 30,
+          "three": 30,
+          "missing": 11
+        },
+        "confirm": {
+          "n": 46,
+          "paired": 46,
+          "first": 32,
+          "early": 0,
+          "changed": 42,
+          "wrong": 0,
+          "hit": 30,
+          "hitPaired": 30,
+          "three": 30,
+          "missing": 11
+        }
+      }
+    },
+    "wangsimni": {
+      "lower": {
+        "base": {
+          "n": 48,
+          "paired": 48,
+          "first": 0,
+          "early": 0,
+          "changed": 0,
+          "wrong": 0,
+          "hit": 0,
+          "hitPaired": 0,
+          "three": 0,
+          "missing": 48
+        },
+        "plus": {
+          "n": 48,
+          "paired": 48,
+          "first": 0,
+          "early": 0,
+          "changed": 0,
+          "wrong": 0,
+          "hit": 0,
+          "hitPaired": 0,
+          "three": 0,
+          "missing": 48
+        },
+        "confirm": {
+          "n": 48,
+          "paired": 48,
+          "first": 0,
+          "early": 0,
+          "changed": 0,
+          "wrong": 0,
+          "hit": 0,
+          "hitPaired": 0,
+          "three": 0,
+          "missing": 48
+        }
+      },
+      "higher": {
+        "base": {
+          "n": 48,
+          "paired": 48,
+          "first": 4,
+          "early": 0,
+          "changed": 4,
+          "wrong": 0,
+          "hit": 4,
+          "hitPaired": 4,
+          "three": 4,
+          "missing": 44
+        },
+        "plus": {
+          "n": 48,
+          "paired": 48,
+          "first": 0,
+          "early": 0,
+          "changed": 0,
+          "wrong": 0,
+          "hit": 0,
+          "hitPaired": 0,
+          "three": 0,
+          "missing": 48
+        },
+        "confirm": {
+          "n": 48,
+          "paired": 48,
+          "first": 0,
+          "early": 0,
+          "changed": 0,
+          "wrong": 0,
+          "hit": 0,
+          "hitPaired": 0,
+          "three": 0,
+          "missing": 48
+        }
+      },
+      "almost": {
+        "base": {
+          "n": 48,
+          "paired": 48,
+          "first": 0,
+          "early": 0,
+          "changed": 6,
+          "wrong": 6,
+          "hit": 0,
+          "hitPaired": 0,
+          "three": 0,
+          "missing": 44
+        },
+        "plus": {
+          "n": 48,
+          "paired": 48,
+          "first": 0,
+          "early": 0,
+          "changed": 46,
+          "wrong": 46,
+          "hit": 0,
+          "hitPaired": 0,
+          "three": 0,
+          "missing": 0
+        },
+        "confirm": {
+          "n": 48,
+          "paired": 48,
+          "first": 0,
+          "early": 0,
+          "changed": 46,
+          "wrong": 46,
+          "hit": 0,
+          "hitPaired": 0,
+          "three": 0,
+          "missing": 0
+        }
+      },
+      "roundtrip": {
+        "base": {
+          "n": 48,
+          "paired": 48,
+          "first": 4,
+          "early": 0,
+          "changed": 4,
+          "wrong": 0,
+          "hit": 2,
+          "hitPaired": 2,
+          "three": 2,
+          "missing": 44
+        },
+        "plus": {
+          "n": 48,
+          "paired": 48,
+          "first": 38,
+          "early": 0,
+          "changed": 46,
+          "wrong": 0,
+          "hit": 36,
+          "hitPaired": 36,
+          "three": 36,
+          "missing": 10
+        },
+        "confirm": {
+          "n": 48,
+          "paired": 48,
+          "first": 38,
+          "early": 0,
+          "changed": 46,
+          "wrong": 0,
+          "hit": 36,
+          "hitPaired": 36,
+          "three": 36,
+          "missing": 10
+        }
+      }
+    },
+    "gangnam": {
+      "lower": {
+        "base": {
+          "n": 22,
+          "paired": 0,
+          "first": 0,
+          "early": 0,
+          "changed": 0,
+          "wrong": 0,
+          "hit": 0,
+          "hitPaired": 0,
+          "three": 0,
+          "missing": 22
+        },
+        "plus": {
+          "n": 22,
+          "paired": 0,
+          "first": 0,
+          "early": 0,
+          "changed": 0,
+          "wrong": 0,
+          "hit": 0,
+          "hitPaired": 0,
+          "three": 0,
+          "missing": 22
+        },
+        "confirm": {
+          "n": 22,
+          "paired": 0,
+          "first": 0,
+          "early": 0,
+          "changed": 0,
+          "wrong": 0,
+          "hit": 0,
+          "hitPaired": 0,
+          "three": 0,
+          "missing": 22
+        }
+      },
+      "higher": {
+        "base": {
+          "n": 22,
+          "paired": 0,
+          "first": 0,
+          "early": 0,
+          "changed": 0,
+          "wrong": 0,
+          "hit": 0,
+          "hitPaired": 0,
+          "three": 0,
+          "missing": 22
+        },
+        "plus": {
+          "n": 22,
+          "paired": 0,
+          "first": 0,
+          "early": 0,
+          "changed": 0,
+          "wrong": 0,
+          "hit": 0,
+          "hitPaired": 0,
+          "three": 0,
+          "missing": 22
+        },
+        "confirm": {
+          "n": 22,
+          "paired": 0,
+          "first": 0,
+          "early": 0,
+          "changed": 0,
+          "wrong": 0,
+          "hit": 0,
+          "hitPaired": 0,
+          "three": 0,
+          "missing": 22
+        }
+      },
+      "almost": {
+        "base": {
+          "n": 22,
+          "paired": 0,
+          "first": 0,
+          "early": 0,
+          "changed": 0,
+          "wrong": 0,
+          "hit": 0,
+          "hitPaired": 0,
+          "three": 0,
+          "missing": 21
+        },
+        "plus": {
+          "n": 22,
+          "paired": 0,
+          "first": 0,
+          "early": 0,
+          "changed": 0,
+          "wrong": 0,
+          "hit": 0,
+          "hitPaired": 0,
+          "three": 0,
+          "missing": 21
+        },
+        "confirm": {
+          "n": 22,
+          "paired": 0,
+          "first": 0,
+          "early": 0,
+          "changed": 0,
+          "wrong": 0,
+          "hit": 0,
+          "hitPaired": 0,
+          "three": 0,
+          "missing": 21
+        }
+      },
+      "roundtrip": {
+        "base": {
+          "n": 22,
+          "paired": 0,
+          "first": 0,
+          "early": 0,
+          "changed": 0,
+          "wrong": 0,
+          "hit": 0,
+          "hitPaired": 0,
+          "three": 0,
+          "missing": 21
+        },
+        "plus": {
+          "n": 22,
+          "paired": 0,
+          "first": 0,
+          "early": 0,
+          "changed": 0,
+          "wrong": 0,
+          "hit": 0,
+          "hitPaired": 0,
+          "three": 0,
+          "missing": 21
+        },
+        "confirm": {
+          "n": 22,
+          "paired": 0,
+          "first": 0,
+          "early": 0,
+          "changed": 0,
+          "wrong": 0,
+          "hit": 0,
+          "hitPaired": 0,
+          "three": 0,
+          "missing": 21
+        }
+      }
+    }
+  },
+  "total": {
+    "lower": {
+      "base": {
+        "n": 116,
+        "paired": 94,
+        "first": 0,
+        "early": 0,
+        "changed": 0,
+        "wrong": 0,
+        "hit": 0,
+        "hitPaired": 0,
+        "three": 0,
+        "missing": 116
+      },
+      "plus": {
+        "n": 116,
+        "paired": 94,
+        "first": 0,
+        "early": 0,
+        "changed": 0,
+        "wrong": 0,
+        "hit": 0,
+        "hitPaired": 0,
+        "three": 0,
+        "missing": 116
+      },
+      "confirm": {
+        "n": 116,
+        "paired": 94,
+        "first": 0,
+        "early": 0,
+        "changed": 0,
+        "wrong": 0,
+        "hit": 0,
+        "hitPaired": 0,
+        "three": 0,
+        "missing": 116
+      }
+    },
+    "higher": {
+      "base": {
+        "n": 116,
+        "paired": 94,
+        "first": 10,
+        "early": 0,
+        "changed": 10,
+        "wrong": 0,
+        "hit": 10,
+        "hitPaired": 10,
+        "three": 10,
+        "missing": 106
+      },
+      "plus": {
+        "n": 116,
+        "paired": 94,
+        "first": 0,
+        "early": 0,
+        "changed": 0,
+        "wrong": 0,
+        "hit": 0,
+        "hitPaired": 0,
+        "three": 0,
+        "missing": 116
+      },
+      "confirm": {
+        "n": 116,
+        "paired": 94,
+        "first": 0,
+        "early": 0,
+        "changed": 0,
+        "wrong": 0,
+        "hit": 0,
+        "hitPaired": 0,
+        "three": 0,
+        "missing": 116
+      }
+    },
+    "almost": {
+      "base": {
+        "n": 116,
+        "paired": 94,
+        "first": 0,
+        "early": 0,
+        "changed": 16,
+        "wrong": 16,
+        "hit": 0,
+        "hitPaired": 0,
+        "three": 0,
+        "missing": 104
+      },
+      "plus": {
+        "n": 116,
+        "paired": 94,
+        "first": 0,
+        "early": 0,
+        "changed": 88,
+        "wrong": 88,
+        "hit": 0,
+        "hitPaired": 0,
+        "three": 0,
+        "missing": 24
+      },
+      "confirm": {
+        "n": 116,
+        "paired": 94,
+        "first": 0,
+        "early": 0,
+        "changed": 88,
+        "wrong": 88,
+        "hit": 0,
+        "hitPaired": 0,
+        "three": 0,
+        "missing": 24
+      }
+    },
+    "roundtrip": {
+      "base": {
+        "n": 116,
+        "paired": 94,
+        "first": 10,
+        "early": 0,
+        "changed": 12,
+        "wrong": 0,
+        "hit": 6,
+        "hitPaired": 6,
+        "three": 6,
+        "missing": 102
+      },
+      "plus": {
+        "n": 116,
+        "paired": 94,
+        "first": 70,
+        "early": 0,
+        "changed": 88,
+        "wrong": 0,
+        "hit": 66,
+        "hitPaired": 66,
+        "three": 66,
+        "missing": 42
+      },
+      "confirm": {
+        "n": 116,
+        "paired": 94,
+        "first": 70,
+        "early": 0,
+        "changed": 88,
+        "wrong": 0,
+        "hit": 66,
+        "hitPaired": 66,
+        "three": 66,
+        "missing": 42
+      }
+    }
+  }
+}
