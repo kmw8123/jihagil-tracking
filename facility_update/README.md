@@ -58,6 +58,18 @@
 - 단일 시설 중간 회차의 최종 원래 층·5m 복구는 63→2,682/3,630건이다. 948건은 여전히 미확정이다. 평행 이동 1,467건과 접근 후 후퇴 1,836건의 잘못된 통과는 없었다. 단일 개찰 통과의 오판은 6→8/3,180건으로 증가했다.
 - [3차 3개 역](recovery-mobile.json) · [3차 102개 역](recovery-pc.json) · [4차 3개 역](history-mobile.json) · [4차 102개 역](history-pc.json). 각 파일에서 역별 요약과 시설·오차 조건별 집계를 제공한다. mobile은 3개 앱 보행 엔진의 구분 이름이며 실제 휴대폰 검증을 뜻하지 않는다.
 
+### 미확정 414건은 어디서 발생했나
+
+[4차 재현 후 사후 분해](posthoc.json)에서 첫 게이트를 제때 식별하지 못한 경우가 109건, 수평거리 조건 100건, 통행 검사 99건, 방향·속도·위치 적합도 69건, 압력 단절 19건, 경쟁 후보와 통행 조건 복합 7건, 높이 6건, 압력 불안정 3건, 후보 경쟁 2건이었다. 수평거리 조건 100건은 모두 승강기였다. 통행 검사 99건 중 95건은 거리를 18% 과대평가하고 방향이 약 21도 돌아간 합성 조건이었다. [판정 순서와 제한](POSTHOC.md)을 고정하고 1,225건의 이전 출력과 대조했다. 원인 분류에는 도착 시각 및 실제 시설 정보를 사후 사용했으며 어떤 경우에도 이 값을 위치 필터에 입력하지 않는다.
+
+### 승강기 탑승을 다시 해석한 5차 개발 시험
+
+[가설](CABIN.md)은 승강기에 타기 전의 작은 기압 변화가 접근 중 걸음을 객실 안 이동으로 섞는다는 것이다. [같은 1,225건 재생](cabin.json)으로 확인하니, 4차 수평 조건 탈락 100건 중 이 진단에서는 상승·하강 시작점 직전의 보행 표본을 잡을 수 있는 66건을 따로 셌다. 나머지 34건은 이 세부 분류 밖이다. 분류한 사례 중 40건은 모의 객실 보행량이 0인데도 기압 변화 시작점이 탑승 전이었다. 실제 기기의 객실 움직임을 뜻하지 않는다. 이 중 31건에서 정지 직전 기압을 함께 고려했을 때 두 시설과 최종 위치를 모두 맞혔다. 전체 회복과 중복되는 부분 집합이다.
+
+- 개찰구 다음 승강기 동시 성공은 325→375/585, 전체 연속 동시 성공은 653→703/1,225건이다. 새로 맞힌 50건과 기존 성공을 놓친 0건을 함께 집계했다. 잘못된 시설·순서·조기 확정은 8→8건이다.
+- 최종 동층 3m는 832/1,225, 동층 5m는 850/1,225, 미확정은 364건이다. 같은 입력의 단순 적분 기준 5m는 908건이다. 두 번째 통과 이후에는 총 23,600시점 중 13,278회 동층 5m에 들었다.
+- 모의 승강기에서는 보행이 거의 완전히 멈추는 조건이 유리하다. 서서 타는 에스컬레이터, 휴대폰을 흔드는 행동, 여러 유사 설비가 인접한 경우는 실제 센서로 따로 검증해야 한다. 5차는 연속 이동만 재생했으므로 단일 시설 4차 결과를 5차 성능으로 합치지 않는다.
+
 ## 재현 순서
 
 [연구용 평면도와 보행 자료](../heldout_sources/IPIN2017.md)를 사용한다. Jimenez Ruiz, Mendoza-Silva, Seco, Torres-Sospedra의 [IPIN 2017 Track 3 v1.0](https://doi.org/10.5281/zenodo.2823924)에 수기 판독과 통계 처리를 추가했다. 연구 루트에서 실행한다. 같은 위치에 앱 작업본이 있어야 지하길 지도 검사가 가능하다. 외부에는 원본·가중치·개별 궤적·설비 식별자·지도 좌표를 보내지 않는다. 수기 도면 표식 파일 ipin/pixels.json도 로컬 보관한다. 해당 파일과 이전 학습의 로컬 캐시가 없는 환경에서는 전체 IPIN 재생 대신 공개된 코드·요약 결과와 독립 단위검사를 확인할 수 있다.
@@ -67,8 +79,8 @@ $env:OPENBLAS_NUM_THREADS='1'
 $env:OMP_NUM_THREADS='1'
 $env:MKL_NUM_THREADS='1'
 $env:GOMAXPROCS='1'
-python -B -m unittest unseen_site.test_unseen facility_update.test_report
-node --single-threaded --test --test-concurrency=1 facility_update/maps/maps.test.mjs facility_update/chain_scenes.test.mjs facility_update/strict_probe.test.mjs facility_update/model.test.mjs
+python -B -m unittest unseen_site.test_unseen facility_update.test_report facility_update.test_posthoc
+node --single-threaded --test --test-concurrency=1 facility_update/maps/maps.test.mjs facility_update/chain_scenes.test.mjs facility_update/strict_probe.test.mjs facility_update/model.test.mjs facility_update/cabin.test.mjs
 ```
 
 [이전 학습 재현](../unseen_site/README.md) 및 [도면과 이전 결과 잠금](ipin/README.md)이 완료된 로컬 환경에서는 다음을 실행한다. 보고서를 새로 덮어쓰지 않고 기존 지문과 결과를 대조한다. 원본이 바뀌면 새 실험 폴더에서 지문을 다시 고정한다.
@@ -86,6 +98,8 @@ node --single-threaded facility_update/challenge_run.mjs
 node --single-threaded facility_update/challenge_run.mjs --pc
 node --single-threaded facility_update/history_run.mjs
 node --single-threaded facility_update/history_run.mjs --pc
+node --single-threaded facility_update/posthoc.mjs
+node --single-threaded facility_update/cabin_run.mjs
 ```
 
 ## 다음 검증의 우선순위
