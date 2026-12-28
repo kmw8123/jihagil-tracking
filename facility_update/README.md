@@ -4,6 +4,10 @@
 
 ## 후속 연구
 
+- **해외 개발 비교**에서 [도면 감점의 손실](factors/README.md)을 분리한 뒤 [보행 변위 보존과 GPS 오차 학습](motion_fix/README.md)을 적용했다. 등록 무선과 계단으로 보정한 이후 [걸은 거리에 따라 GPS 비중을 바꾼 후보](interactions/README.md)까지 적용하면 동층 5m가 146→215→239/607이다. 2017년 개발 자료를 보고 만든 개선이어서 독립 시험으로 다시 사용하지 않는다. 도면의 [계단 기호 진단](ink/README.md)과 [기호 수정 결과](core_fix/README.md)는 2019년 검증 기록에서만 확인했다.
+- **국내 앱의 3D 보행면**에서는 [신이문·광운대·청량리의 기존 실패](route_evidence/README.md), [층 표시와 계단참 판정](floor_labels/README.md), [여러 경로 후보 비교](floor_bank/README.md), [짧은 이동의 연속 처리](subcell/README.md)를 분리해 검증했다. 실제 지도에서 합성 보행을 재생한 결과다. [등록 무선 좌표 확보 상황](INFRA.md)은 해외 입력과 다르다.
+- [처음 후보가 사라지는 단계](beam_review/README.md)를 기록하고 [기압 이상을 한 번 보류](height_hold/README.md)했다. 같은 3개 동선의 추가 교란 48건에서 최종 통과는 11→18건이었다. 진행 중의 참조 위치 적중은 2,695→3,157/12,160이다.
+
 - 실제 앱 지도와 합성 보행으로 [개찰구 통과와 도착 지점 복구](consensus/README.md), [위치 표시의 지연](early/README.md)을 검증했다.
 - 해외 실측의 동일 607개 표식으로 [관측 누락](observability/README.md)과 [수평 위치 후보](support/README.md)를 분석했다. [도착 후 보정](settled/README.md)과 [방향·거리 보정](velocity/README.md)에서 동층 5m가 낮아져 기존 비교 모델을 유지했다. [가속도만 사용하는 실험](accel/README.md)은 층 이동 방향과 누적 층을 따로 측정했다.
 
