@@ -1,0 +1,3181 @@
+{
+  "source": {
+    "station.mjs": "f2553bb4d74164af026b3ed07bab30e39529d170a051ea620eebf5a69a41a7d8",
+    "speed.mjs": "322b7ae295a32044b9c742ea2b5690c67ce66b5d7c5b618cb77a0f0f24d2c3db",
+    "../../temporal_live/live.mjs": "5d890525e555825adfa1a9c67fe970b28da34265184240b4cd1636ba9cac9063",
+    "../../lift_causal/portable.mjs": "f420c84692aa7c92deba831a2b67bbe56fbcbf3fbd8e1eb394e19bd698570836",
+    "../../door_pressure/efficient.mjs": "065fd274d89ee51033382dd06d292bcfa70ee4a0348bc92c05cc5ec70d8dda1c",
+    "../../carry_pressure/portable.mjs": "e59d4632b270ab8dcab00f73d44365a5ccbee93272a0bdcb17e9a02b1f459469"
+  },
+  "models": {
+    "pace": "99ed91e242e73748b411be14fe5322c34571eef3f7c608a3793e5846467d48c0",
+    "walk": "80b31cdce45fc097b4d6c6c3a0e12564ab16d9e59381009b474128d57a983f58",
+    "slope": "df0e2015fc7754e3cd06e3a334a275c50259baf963169d52fb827bf95a9cfc4f",
+    "causal": "3377b4493c7e3dac4490949cbe66f64b0f1c219135a49a80ff8c25dcaa58dacb",
+    "pressure": "c683333ed50cc992c17b3c49863d3792d6e748df62e6705a0272f6671be83905"
+  },
+  "matrixSha256LF": "9ef3eeac4d65280a6bd519c58bf0966971c6cc0576807ff611cd4b17d8922e1f",
+  "synthetic": true,
+  "realDevice": false,
+  "fieldVerified": false,
+  "appMaps": true,
+  "stations": {
+    "ddp": {
+      "nominal": {
+        "stride": {
+          "trials": 46,
+          "hit": 42,
+          "three": 42,
+          "alarms": 42,
+          "recovered": 15,
+          "withAlerts": 17,
+          "addedHits": 29,
+          "shortened": 14,
+          "addedVsBothEnds": 14,
+          "pending": 2,
+          "stayed": 1,
+          "unsupported": 1
+        },
+        "slope": {
+          "trials": 46,
+          "pending": 45,
+          "withAlerts": 17,
+          "stayed": 1
+        },
+        "paired": {
+          "trials": 46,
+          "retained": 0,
+          "lost": 42,
+          "gained": 0,
+          "lostThree": 42,
+          "wrong": 0,
+          "early": 0,
+          "unconfirmedAlarm": 0,
+          "shorterTravel": 46,
+          "lostReasons": {
+            "pending": 42
+          },
+          "gainedFrom": {},
+          "passed": false
+        }
+      },
+      "slow": {
+        "stride": {
+          "trials": 46,
+          "hit": 42,
+          "three": 42,
+          "alarms": 42,
+          "recovered": 6,
+          "shortened": 42,
+          "withAlerts": 8,
+          "addedVsBothEnds": 42,
+          "addedHits": 42,
+          "pending": 2,
+          "stayed": 1,
+          "unsupported": 1
+        },
+        "slope": {
+          "trials": 46,
+          "hit": 22,
+          "three": 22,
+          "alarms": 22,
+          "recovered": 5,
+          "withAlerts": 8,
+          "pending": 22,
+          "stayed": 1,
+          "unsupported": 1
+        },
+        "paired": {
+          "trials": 46,
+          "retained": 22,
+          "lost": 20,
+          "gained": 0,
+          "lostThree": 20,
+          "wrong": 0,
+          "early": 0,
+          "unconfirmedAlarm": 0,
+          "shorterTravel": 46,
+          "lostReasons": {
+            "pending": 20
+          },
+          "gainedFrom": {},
+          "passed": false
+        }
+      },
+      "flat": {
+        "stride": {
+          "trials": 46,
+          "held": 46
+        },
+        "slope": {
+          "trials": 46,
+          "held": 46
+        },
+        "paired": {
+          "trials": 46,
+          "retained": 0,
+          "lost": 0,
+          "gained": 0,
+          "lostThree": 0,
+          "wrong": 0,
+          "early": 0,
+          "unconfirmedAlarm": 0,
+          "shorterTravel": 0,
+          "lostReasons": {},
+          "gainedFrom": {},
+          "passed": true
+        }
+      },
+      "opposite": {
+        "stride": {
+          "trials": 46,
+          "held": 46,
+          "withAlerts": 17
+        },
+        "slope": {
+          "trials": 46,
+          "held": 46,
+          "withAlerts": 17
+        },
+        "paired": {
+          "trials": 46,
+          "retained": 0,
+          "lost": 0,
+          "gained": 0,
+          "lostThree": 0,
+          "wrong": 0,
+          "early": 0,
+          "unconfirmedAlarm": 0,
+          "shorterTravel": 46,
+          "lostReasons": {},
+          "gainedFrom": {},
+          "passed": true
+        }
+      },
+      "standing": {
+        "stride": {
+          "trials": 46,
+          "held": 46,
+          "withAlerts": 2
+        },
+        "slope": {
+          "trials": 46,
+          "held": 46,
+          "withAlerts": 2
+        },
+        "paired": {
+          "trials": 46,
+          "retained": 0,
+          "lost": 0,
+          "gained": 0,
+          "lostThree": 0,
+          "wrong": 0,
+          "early": 0,
+          "unconfirmedAlarm": 0,
+          "shorterTravel": 0,
+          "lostReasons": {},
+          "gainedFrom": {},
+          "passed": true
+        }
+      },
+      "inclined": {
+        "stride": {
+          "trials": 46,
+          "hit": 25,
+          "three": 25,
+          "alarms": 25,
+          "recovered": 8,
+          "shortened": 25,
+          "withAlerts": 10,
+          "addedVsBothEnds": 25,
+          "addedHits": 25,
+          "unknown": 16,
+          "pending": 4,
+          "stayed": 1
+        },
+        "slope": {
+          "trials": 46,
+          "hit": 19,
+          "three": 19,
+          "alarms": 19,
+          "recovered": 4,
+          "withAlerts": 10,
+          "pending": 24,
+          "unknown": 1,
+          "stayed": 1,
+          "unsupported": 1
+        },
+        "paired": {
+          "trials": 46,
+          "retained": 17,
+          "lost": 8,
+          "gained": 2,
+          "lostThree": 8,
+          "wrong": 0,
+          "early": 0,
+          "unconfirmedAlarm": 0,
+          "shorterTravel": 46,
+          "lostReasons": {
+            "pending": 8
+          },
+          "gainedFrom": {
+            "pending": 1,
+            "unknown": 1
+          },
+          "passed": false
+        }
+      },
+      "half": {
+        "stride": {
+          "trials": 46,
+          "held": 46,
+          "withAlerts": 8
+        },
+        "slope": {
+          "trials": 46,
+          "held": 46,
+          "withAlerts": 8
+        },
+        "paired": {
+          "trials": 46,
+          "retained": 0,
+          "lost": 0,
+          "gained": 0,
+          "lostThree": 0,
+          "wrong": 0,
+          "early": 0,
+          "unconfirmedAlarm": 0,
+          "shorterTravel": 46,
+          "lostReasons": {},
+          "gainedFrom": {},
+          "passed": true
+        }
+      },
+      "fold": {
+        "stride": {
+          "trials": 46,
+          "held": 46,
+          "withAlerts": 10
+        },
+        "slope": {
+          "trials": 46,
+          "held": 46,
+          "withAlerts": 10
+        },
+        "paired": {
+          "trials": 46,
+          "retained": 0,
+          "lost": 0,
+          "gained": 0,
+          "lostThree": 0,
+          "wrong": 0,
+          "early": 0,
+          "unconfirmedAlarm": 0,
+          "shorterTravel": 46,
+          "lostReasons": {},
+          "gainedFrom": {},
+          "passed": true
+        }
+      },
+      "earlyPlateau": {
+        "stride": {
+          "trials": 46,
+          "held": 46,
+          "withAlerts": 44
+        },
+        "slope": {
+          "trials": 46,
+          "held": 46,
+          "withAlerts": 44
+        },
+        "paired": {
+          "trials": 46,
+          "retained": 0,
+          "lost": 0,
+          "gained": 0,
+          "lostThree": 0,
+          "wrong": 0,
+          "early": 0,
+          "unconfirmedAlarm": 0,
+          "shorterTravel": 46,
+          "lostReasons": {},
+          "gainedFrom": {},
+          "passed": true
+        }
+      }
+    },
+    "wangsimni": {
+      "nominal": {
+        "stride": {
+          "trials": 48,
+          "hit": 46,
+          "three": 46,
+          "alarms": 46,
+          "recovered": 20,
+          "withAlerts": 20,
+          "addedHits": 36,
+          "shortened": 20,
+          "addedVsBothEnds": 20,
+          "pending": 2
+        },
+        "slope": {
+          "trials": 48,
+          "pending": 48,
+          "withAlerts": 20
+        },
+        "paired": {
+          "trials": 48,
+          "retained": 0,
+          "lost": 46,
+          "gained": 0,
+          "lostThree": 46,
+          "wrong": 0,
+          "early": 0,
+          "unconfirmedAlarm": 0,
+          "shorterTravel": 48,
+          "lostReasons": {
+            "pending": 46
+          },
+          "gainedFrom": {},
+          "passed": false
+        }
+      },
+      "slow": {
+        "stride": {
+          "trials": 48,
+          "hit": 46,
+          "three": 46,
+          "alarms": 46,
+          "shortened": 46,
+          "addedVsBothEnds": 46,
+          "addedHits": 46,
+          "recovered": 3,
+          "withAlerts": 5,
+          "pending": 2
+        },
+        "slope": {
+          "trials": 48,
+          "pending": 28,
+          "hit": 20,
+          "three": 20,
+          "alarms": 20,
+          "recovered": 5,
+          "withAlerts": 5
+        },
+        "paired": {
+          "trials": 48,
+          "retained": 18,
+          "lost": 28,
+          "gained": 2,
+          "lostThree": 28,
+          "wrong": 0,
+          "early": 0,
+          "unconfirmedAlarm": 0,
+          "shorterTravel": 48,
+          "lostReasons": {
+            "pending": 28
+          },
+          "gainedFrom": {
+            "pending": 2
+          },
+          "passed": false
+        }
+      },
+      "flat": {
+        "stride": {
+          "trials": 48,
+          "held": 48
+        },
+        "slope": {
+          "trials": 48,
+          "held": 48
+        },
+        "paired": {
+          "trials": 48,
+          "retained": 0,
+          "lost": 0,
+          "gained": 0,
+          "lostThree": 0,
+          "wrong": 0,
+          "early": 0,
+          "unconfirmedAlarm": 0,
+          "shorterTravel": 0,
+          "lostReasons": {},
+          "gainedFrom": {},
+          "passed": true
+        }
+      },
+      "opposite": {
+        "stride": {
+          "trials": 48,
+          "held": 48,
+          "withAlerts": 20
+        },
+        "slope": {
+          "trials": 48,
+          "held": 48,
+          "withAlerts": 20
+        },
+        "paired": {
+          "trials": 48,
+          "retained": 0,
+          "lost": 0,
+          "gained": 0,
+          "lostThree": 0,
+          "wrong": 0,
+          "early": 0,
+          "unconfirmedAlarm": 0,
+          "shorterTravel": 48,
+          "lostReasons": {},
+          "gainedFrom": {},
+          "passed": true
+        }
+      },
+      "standing": {
+        "stride": {
+          "trials": 48,
+          "held": 48,
+          "withAlerts": 2
+        },
+        "slope": {
+          "trials": 48,
+          "held": 48,
+          "withAlerts": 2
+        },
+        "paired": {
+          "trials": 48,
+          "retained": 0,
+          "lost": 0,
+          "gained": 0,
+          "lostThree": 0,
+          "wrong": 0,
+          "early": 0,
+          "unconfirmedAlarm": 0,
+          "shorterTravel": 0,
+          "lostReasons": {},
+          "gainedFrom": {},
+          "passed": true
+        }
+      },
+      "inclined": {
+        "stride": {
+          "trials": 48,
+          "pending": 8,
+          "hit": 28,
+          "three": 28,
+          "alarms": 28,
+          "recovered": 7,
+          "shortened": 28,
+          "withAlerts": 9,
+          "addedVsBothEnds": 28,
+          "addedHits": 28,
+          "unknown": 12
+        },
+        "slope": {
+          "trials": 48,
+          "pending": 35,
+          "withAlerts": 9,
+          "hit": 11,
+          "three": 11,
+          "alarms": 11,
+          "recovered": 4,
+          "unknown": 2
+        },
+        "paired": {
+          "trials": 48,
+          "retained": 9,
+          "lost": 19,
+          "gained": 2,
+          "lostThree": 19,
+          "wrong": 0,
+          "early": 0,
+          "unconfirmedAlarm": 0,
+          "shorterTravel": 48,
+          "lostReasons": {
+            "pending": 19
+          },
+          "gainedFrom": {
+            "pending": 2
+          },
+          "passed": false
+        }
+      },
+      "half": {
+        "stride": {
+          "trials": 48,
+          "held": 48,
+          "withAlerts": 13
+        },
+        "slope": {
+          "trials": 48,
+          "held": 48,
+          "withAlerts": 13
+        },
+        "paired": {
+          "trials": 48,
+          "retained": 0,
+          "lost": 0,
+          "gained": 0,
+          "lostThree": 0,
+          "wrong": 0,
+          "early": 0,
+          "unconfirmedAlarm": 0,
+          "shorterTravel": 48,
+          "lostReasons": {},
+          "gainedFrom": {},
+          "passed": true
+        }
+      },
+      "fold": {
+        "stride": {
+          "trials": 48,
+          "held": 48,
+          "withAlerts": 17
+        },
+        "slope": {
+          "trials": 48,
+          "held": 48,
+          "withAlerts": 17
+        },
+        "paired": {
+          "trials": 48,
+          "retained": 0,
+          "lost": 0,
+          "gained": 0,
+          "lostThree": 0,
+          "wrong": 0,
+          "early": 0,
+          "unconfirmedAlarm": 0,
+          "shorterTravel": 48,
+          "lostReasons": {},
+          "gainedFrom": {},
+          "passed": true
+        }
+      },
+      "earlyPlateau": {
+        "stride": {
+          "trials": 48,
+          "held": 48,
+          "withAlerts": 45
+        },
+        "slope": {
+          "trials": 48,
+          "held": 48,
+          "withAlerts": 45
+        },
+        "paired": {
+          "trials": 48,
+          "retained": 0,
+          "lost": 0,
+          "gained": 0,
+          "lostThree": 0,
+          "wrong": 0,
+          "early": 0,
+          "unconfirmedAlarm": 0,
+          "shorterTravel": 48,
+          "lostReasons": {},
+          "gainedFrom": {},
+          "passed": true
+        }
+      }
+    },
+    "gangnam": {
+      "nominal": {
+        "stride": {
+          "trials": 22,
+          "unsupported": 12,
+          "pending": 7,
+          "withAlerts": 8,
+          "stayed": 1,
+          "unknown": 2
+        },
+        "slope": {
+          "trials": 22,
+          "pending": 21,
+          "withAlerts": 8,
+          "stayed": 1
+        },
+        "paired": {
+          "trials": 22,
+          "retained": 0,
+          "lost": 0,
+          "gained": 0,
+          "lostThree": 0,
+          "wrong": 0,
+          "early": 0,
+          "unconfirmedAlarm": 0,
+          "shorterTravel": 22,
+          "lostReasons": {},
+          "gainedFrom": {},
+          "passed": true
+        }
+      },
+      "slow": {
+        "stride": {
+          "trials": 22,
+          "unknown": 21,
+          "withAlerts": 2,
+          "blocked": 1
+        },
+        "slope": {
+          "trials": 22,
+          "unsupported": 16,
+          "withAlerts": 2,
+          "pending": 5,
+          "stayed": 1
+        },
+        "paired": {
+          "trials": 22,
+          "retained": 0,
+          "lost": 0,
+          "gained": 0,
+          "lostThree": 0,
+          "wrong": 0,
+          "early": 0,
+          "unconfirmedAlarm": 0,
+          "shorterTravel": 22,
+          "lostReasons": {},
+          "gainedFrom": {},
+          "passed": true
+        }
+      },
+      "flat": {
+        "stride": {
+          "trials": 22,
+          "held": 22
+        },
+        "slope": {
+          "trials": 22,
+          "held": 22
+        },
+        "paired": {
+          "trials": 22,
+          "retained": 0,
+          "lost": 0,
+          "gained": 0,
+          "lostThree": 0,
+          "wrong": 0,
+          "early": 0,
+          "unconfirmedAlarm": 0,
+          "shorterTravel": 0,
+          "lostReasons": {},
+          "gainedFrom": {},
+          "passed": true
+        }
+      },
+      "opposite": {
+        "stride": {
+          "trials": 22,
+          "held": 22,
+          "withAlerts": 8
+        },
+        "slope": {
+          "trials": 22,
+          "held": 22,
+          "withAlerts": 8
+        },
+        "paired": {
+          "trials": 22,
+          "retained": 0,
+          "lost": 0,
+          "gained": 0,
+          "lostThree": 0,
+          "wrong": 0,
+          "early": 0,
+          "unconfirmedAlarm": 0,
+          "shorterTravel": 22,
+          "lostReasons": {},
+          "gainedFrom": {},
+          "passed": true
+        }
+      },
+      "standing": {
+        "stride": {
+          "trials": 22,
+          "held": 22
+        },
+        "slope": {
+          "trials": 22,
+          "held": 22
+        },
+        "paired": {
+          "trials": 22,
+          "retained": 0,
+          "lost": 0,
+          "gained": 0,
+          "lostThree": 0,
+          "wrong": 0,
+          "early": 0,
+          "unconfirmedAlarm": 0,
+          "shorterTravel": 0,
+          "lostReasons": {},
+          "gainedFrom": {},
+          "passed": true
+        }
+      },
+      "inclined": {
+        "stride": {
+          "trials": 22,
+          "unknown": 21,
+          "withAlerts": 7,
+          "blocked": 1
+        },
+        "slope": {
+          "trials": 22,
+          "unsupported": 13,
+          "pending": 8,
+          "withAlerts": 7,
+          "stayed": 1
+        },
+        "paired": {
+          "trials": 22,
+          "retained": 0,
+          "lost": 0,
+          "gained": 0,
+          "lostThree": 0,
+          "wrong": 0,
+          "early": 0,
+          "unconfirmedAlarm": 0,
+          "shorterTravel": 22,
+          "lostReasons": {},
+          "gainedFrom": {},
+          "passed": true
+        }
+      },
+      "half": {
+        "stride": {
+          "trials": 22,
+          "held": 22,
+          "withAlerts": 8
+        },
+        "slope": {
+          "trials": 22,
+          "held": 22,
+          "withAlerts": 8
+        },
+        "paired": {
+          "trials": 22,
+          "retained": 0,
+          "lost": 0,
+          "gained": 0,
+          "lostThree": 0,
+          "wrong": 0,
+          "early": 0,
+          "unconfirmedAlarm": 0,
+          "shorterTravel": 22,
+          "lostReasons": {},
+          "gainedFrom": {},
+          "passed": true
+        }
+      },
+      "fold": {
+        "stride": {
+          "trials": 22,
+          "held": 22,
+          "withAlerts": 5
+        },
+        "slope": {
+          "trials": 22,
+          "held": 22,
+          "withAlerts": 5
+        },
+        "paired": {
+          "trials": 22,
+          "retained": 0,
+          "lost": 0,
+          "gained": 0,
+          "lostThree": 0,
+          "wrong": 0,
+          "early": 0,
+          "unconfirmedAlarm": 0,
+          "shorterTravel": 22,
+          "lostReasons": {},
+          "gainedFrom": {},
+          "passed": true
+        }
+      },
+      "earlyPlateau": {
+        "stride": {
+          "trials": 22,
+          "held": 22,
+          "withAlerts": 22
+        },
+        "slope": {
+          "trials": 22,
+          "held": 22,
+          "withAlerts": 22
+        },
+        "paired": {
+          "trials": 22,
+          "retained": 0,
+          "lost": 0,
+          "gained": 0,
+          "lostThree": 0,
+          "wrong": 0,
+          "early": 0,
+          "unconfirmedAlarm": 0,
+          "shorterTravel": 22,
+          "lostReasons": {},
+          "gainedFrom": {},
+          "passed": true
+        }
+      }
+    }
+  },
+  "total": {
+    "nominal": {
+      "stride": {
+        "trials": 116,
+        "hit": 88,
+        "three": 88,
+        "alarms": 88,
+        "recovered": 35,
+        "withAlerts": 45,
+        "addedHits": 65,
+        "shortened": 34,
+        "addedVsBothEnds": 34,
+        "pending": 11,
+        "stayed": 2,
+        "unsupported": 13,
+        "unknown": 2
+      },
+      "slope": {
+        "trials": 116,
+        "pending": 114,
+        "withAlerts": 45,
+        "stayed": 2
+      },
+      "paired": {
+        "trials": 116,
+        "retained": 0,
+        "lost": 88,
+        "gained": 0,
+        "lostThree": 88,
+        "wrong": 0,
+        "early": 0,
+        "unconfirmedAlarm": 0,
+        "shorterTravel": 116,
+        "lostReasons": {
+          "pending": 88
+        },
+        "gainedFrom": {},
+        "passed": false
+      }
+    },
+    "slow": {
+      "stride": {
+        "trials": 116,
+        "hit": 88,
+        "three": 88,
+        "alarms": 88,
+        "recovered": 9,
+        "shortened": 88,
+        "withAlerts": 15,
+        "addedVsBothEnds": 88,
+        "addedHits": 88,
+        "pending": 4,
+        "stayed": 1,
+        "unsupported": 1,
+        "unknown": 21,
+        "blocked": 1
+      },
+      "slope": {
+        "trials": 116,
+        "hit": 42,
+        "three": 42,
+        "alarms": 42,
+        "recovered": 10,
+        "withAlerts": 15,
+        "pending": 55,
+        "stayed": 2,
+        "unsupported": 17
+      },
+      "paired": {
+        "trials": 116,
+        "retained": 40,
+        "lost": 48,
+        "gained": 2,
+        "lostThree": 48,
+        "wrong": 0,
+        "early": 0,
+        "unconfirmedAlarm": 0,
+        "shorterTravel": 116,
+        "lostReasons": {
+          "pending": 48
+        },
+        "gainedFrom": {
+          "pending": 2
+        },
+        "passed": false
+      }
+    },
+    "flat": {
+      "stride": {
+        "trials": 116,
+        "held": 116
+      },
+      "slope": {
+        "trials": 116,
+        "held": 116
+      },
+      "paired": {
+        "trials": 116,
+        "retained": 0,
+        "lost": 0,
+        "gained": 0,
+        "lostThree": 0,
+        "wrong": 0,
+        "early": 0,
+        "unconfirmedAlarm": 0,
+        "shorterTravel": 0,
+        "lostReasons": {},
+        "gainedFrom": {},
+        "passed": true
+      }
+    },
+    "opposite": {
+      "stride": {
+        "trials": 116,
+        "held": 116,
+        "withAlerts": 45
+      },
+      "slope": {
+        "trials": 116,
+        "held": 116,
+        "withAlerts": 45
+      },
+      "paired": {
+        "trials": 116,
+        "retained": 0,
+        "lost": 0,
+        "gained": 0,
+        "lostThree": 0,
+        "wrong": 0,
+        "early": 0,
+        "unconfirmedAlarm": 0,
+        "shorterTravel": 116,
+        "lostReasons": {},
+        "gainedFrom": {},
+        "passed": true
+      }
+    },
+    "standing": {
+      "stride": {
+        "trials": 116,
+        "held": 116,
+        "withAlerts": 4
+      },
+      "slope": {
+        "trials": 116,
+        "held": 116,
+        "withAlerts": 4
+      },
+      "paired": {
+        "trials": 116,
+        "retained": 0,
+        "lost": 0,
+        "gained": 0,
+        "lostThree": 0,
+        "wrong": 0,
+        "early": 0,
+        "unconfirmedAlarm": 0,
+        "shorterTravel": 0,
+        "lostReasons": {},
+        "gainedFrom": {},
+        "passed": true
+      }
+    },
+    "inclined": {
+      "stride": {
+        "trials": 116,
+        "hit": 53,
+        "three": 53,
+        "alarms": 53,
+        "recovered": 15,
+        "shortened": 53,
+        "withAlerts": 26,
+        "addedVsBothEnds": 53,
+        "addedHits": 53,
+        "unknown": 49,
+        "pending": 12,
+        "stayed": 1,
+        "blocked": 1
+      },
+      "slope": {
+        "trials": 116,
+        "hit": 30,
+        "three": 30,
+        "alarms": 30,
+        "recovered": 8,
+        "withAlerts": 26,
+        "pending": 67,
+        "unknown": 3,
+        "stayed": 2,
+        "unsupported": 14
+      },
+      "paired": {
+        "trials": 116,
+        "retained": 26,
+        "lost": 27,
+        "gained": 4,
+        "lostThree": 27,
+        "wrong": 0,
+        "early": 0,
+        "unconfirmedAlarm": 0,
+        "shorterTravel": 116,
+        "lostReasons": {
+          "pending": 27
+        },
+        "gainedFrom": {
+          "pending": 3,
+          "unknown": 1
+        },
+        "passed": false
+      }
+    },
+    "half": {
+      "stride": {
+        "trials": 116,
+        "held": 116,
+        "withAlerts": 29
+      },
+      "slope": {
+        "trials": 116,
+        "held": 116,
+        "withAlerts": 29
+      },
+      "paired": {
+        "trials": 116,
+        "retained": 0,
+        "lost": 0,
+        "gained": 0,
+        "lostThree": 0,
+        "wrong": 0,
+        "early": 0,
+        "unconfirmedAlarm": 0,
+        "shorterTravel": 116,
+        "lostReasons": {},
+        "gainedFrom": {},
+        "passed": true
+      }
+    },
+    "fold": {
+      "stride": {
+        "trials": 116,
+        "held": 116,
+        "withAlerts": 32
+      },
+      "slope": {
+        "trials": 116,
+        "held": 116,
+        "withAlerts": 32
+      },
+      "paired": {
+        "trials": 116,
+        "retained": 0,
+        "lost": 0,
+        "gained": 0,
+        "lostThree": 0,
+        "wrong": 0,
+        "early": 0,
+        "unconfirmedAlarm": 0,
+        "shorterTravel": 116,
+        "lostReasons": {},
+        "gainedFrom": {},
+        "passed": true
+      }
+    },
+    "earlyPlateau": {
+      "stride": {
+        "trials": 116,
+        "held": 116,
+        "withAlerts": 111
+      },
+      "slope": {
+        "trials": 116,
+        "held": 116,
+        "withAlerts": 111
+      },
+      "paired": {
+        "trials": 116,
+        "retained": 0,
+        "lost": 0,
+        "gained": 0,
+        "lostThree": 0,
+        "wrong": 0,
+        "early": 0,
+        "unconfirmedAlarm": 0,
+        "shorterTravel": 116,
+        "lostReasons": {},
+        "gainedFrom": {},
+        "passed": true
+      }
+    }
+  },
+  "first": {
+    "ddp": {
+      "status": "hit",
+      "expectedMm": 10090,
+      "travelMm": 11022,
+      "alerts": 17,
+      "walkingTicks": 14,
+      "overlapTicks": 5,
+      "maxCoveredMm": 6520,
+      "firstCommit": 15500,
+      "heightMm": -7500
+    },
+    "wangsimni": {
+      "status": "hit",
+      "expectedMm": 19611,
+      "travelMm": 20692,
+      "alerts": 0,
+      "walkingTicks": 31,
+      "overlapTicks": 0,
+      "maxCoveredMm": 16041,
+      "firstCommit": 23000,
+      "heightMm": -7870
+    },
+    "gangnam": {
+      "status": "unsupported",
+      "expectedMm": 7071,
+      "travelMm": 7404,
+      "alerts": 0,
+      "walkingTicks": 9,
+      "overlapTicks": 0,
+      "maxCoveredMm": 3501,
+      "firstCommit": null,
+      "heightMm": 2825
+    }
+  },
+  "changed": [
+    {
+      "key": "ddp",
+      "index": 0,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 11022,
+      "candidateTravelMm": 7187
+    },
+    {
+      "key": "ddp",
+      "index": 1,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 9817,
+      "candidateTravelMm": 6492
+    },
+    {
+      "key": "ddp",
+      "index": 2,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 24320,
+      "candidateTravelMm": 14788
+    },
+    {
+      "key": "ddp",
+      "index": 2,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 27238,
+      "candidateTravelMm": 19708
+    },
+    {
+      "key": "ddp",
+      "index": 3,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 27946,
+      "candidateTravelMm": 16856
+    },
+    {
+      "key": "ddp",
+      "index": 3,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 32183,
+      "candidateTravelMm": 23193
+    },
+    {
+      "key": "ddp",
+      "index": 4,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 25528,
+      "candidateTravelMm": 15476
+    },
+    {
+      "key": "ddp",
+      "index": 4,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 29217,
+      "candidateTravelMm": 21102
+    },
+    {
+      "key": "ddp",
+      "index": 5,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 12234,
+      "candidateTravelMm": 7884
+    },
+    {
+      "key": "ddp",
+      "index": 5,
+      "profile": "inclined",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 14353,
+      "candidateTravelMm": 10579
+    },
+    {
+      "key": "ddp",
+      "index": 6,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 23108,
+      "candidateTravelMm": 14096
+    },
+    {
+      "key": "ddp",
+      "index": 6,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 26245,
+      "candidateTravelMm": 19008
+    },
+    {
+      "key": "ddp",
+      "index": 7,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 12234,
+      "candidateTravelMm": 7884
+    },
+    {
+      "key": "ddp",
+      "index": 7,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 14353,
+      "candidateTravelMm": 10617
+    },
+    {
+      "key": "ddp",
+      "index": 7,
+      "profile": "inclined",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 14353,
+      "candidateTravelMm": 10579
+    },
+    {
+      "key": "ddp",
+      "index": 8,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 23108,
+      "candidateTravelMm": 14096
+    },
+    {
+      "key": "ddp",
+      "index": 8,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 27238,
+      "candidateTravelMm": 19708
+    },
+    {
+      "key": "ddp",
+      "index": 9,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 15860,
+      "candidateTravelMm": 9951
+    },
+    {
+      "key": "ddp",
+      "index": 9,
+      "profile": "inclined",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 19319,
+      "candidateTravelMm": 14095
+    },
+    {
+      "key": "ddp",
+      "index": 10,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 15860,
+      "candidateTravelMm": 9951
+    },
+    {
+      "key": "ddp",
+      "index": 10,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 19319,
+      "candidateTravelMm": 14118
+    },
+    {
+      "key": "ddp",
+      "index": 10,
+      "profile": "inclined",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 19319,
+      "candidateTravelMm": 14095
+    },
+    {
+      "key": "ddp",
+      "index": 11,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 25528,
+      "candidateTravelMm": 15476
+    },
+    {
+      "key": "ddp",
+      "index": 11,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 30205,
+      "candidateTravelMm": 21799
+    },
+    {
+      "key": "ddp",
+      "index": 12,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 11022,
+      "candidateTravelMm": 7187
+    },
+    {
+      "key": "ddp",
+      "index": 13,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 9817,
+      "candidateTravelMm": 6492
+    },
+    {
+      "key": "ddp",
+      "index": 14,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 12234,
+      "candidateTravelMm": 7918
+    },
+    {
+      "key": "ddp",
+      "index": 15,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 11022,
+      "candidateTravelMm": 7221
+    },
+    {
+      "key": "ddp",
+      "index": 16,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 12234,
+      "candidateTravelMm": 7918
+    },
+    {
+      "key": "ddp",
+      "index": 17,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 11022,
+      "candidateTravelMm": 7221
+    },
+    {
+      "key": "ddp",
+      "index": 18,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 20692,
+      "candidateTravelMm": 12756
+    },
+    {
+      "key": "ddp",
+      "index": 18,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 24261,
+      "candidateTravelMm": 17663
+    },
+    {
+      "key": "ddp",
+      "index": 18,
+      "profile": "inclined",
+      "from": "pending",
+      "to": "hit",
+      "early": false,
+      "wrong": false,
+      "lostThree": false,
+      "baseTravelMm": 24261,
+      "candidateTravelMm": 19737
+    },
+    {
+      "key": "ddp",
+      "index": 19,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 12234,
+      "candidateTravelMm": 7918
+    },
+    {
+      "key": "ddp",
+      "index": 20,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 11022,
+      "candidateTravelMm": 7221
+    },
+    {
+      "key": "ddp",
+      "index": 21,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 12234,
+      "candidateTravelMm": 7918
+    },
+    {
+      "key": "ddp",
+      "index": 22,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 11022,
+      "candidateTravelMm": 7221
+    },
+    {
+      "key": "ddp",
+      "index": 23,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 25528,
+      "candidateTravelMm": 15530
+    },
+    {
+      "key": "ddp",
+      "index": 24,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 24320,
+      "candidateTravelMm": 14788
+    },
+    {
+      "key": "ddp",
+      "index": 24,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 27238,
+      "candidateTravelMm": 19708
+    },
+    {
+      "key": "ddp",
+      "index": 25,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 27946,
+      "candidateTravelMm": 16856
+    },
+    {
+      "key": "ddp",
+      "index": 25,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 32183,
+      "candidateTravelMm": 23193
+    },
+    {
+      "key": "ddp",
+      "index": 26,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 23108,
+      "candidateTravelMm": 14096
+    },
+    {
+      "key": "ddp",
+      "index": 26,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 26245,
+      "candidateTravelMm": 19008
+    },
+    {
+      "key": "ddp",
+      "index": 27,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 12234,
+      "candidateTravelMm": 7884
+    },
+    {
+      "key": "ddp",
+      "index": 27,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 14353,
+      "candidateTravelMm": 10617
+    },
+    {
+      "key": "ddp",
+      "index": 27,
+      "profile": "inclined",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 14353,
+      "candidateTravelMm": 10622
+    },
+    {
+      "key": "ddp",
+      "index": 28,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 23108,
+      "candidateTravelMm": 14096
+    },
+    {
+      "key": "ddp",
+      "index": 28,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 27238,
+      "candidateTravelMm": 19708
+    },
+    {
+      "key": "ddp",
+      "index": 30,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 8607,
+      "candidateTravelMm": 5833
+    },
+    {
+      "key": "ddp",
+      "index": 32,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 8607,
+      "candidateTravelMm": 5833
+    },
+    {
+      "key": "ddp",
+      "index": 33,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 20692,
+      "candidateTravelMm": 12756
+    },
+    {
+      "key": "ddp",
+      "index": 33,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 24261,
+      "candidateTravelMm": 17663
+    },
+    {
+      "key": "ddp",
+      "index": 33,
+      "profile": "inclined",
+      "from": "unknown",
+      "to": "hit",
+      "early": false,
+      "wrong": false,
+      "lostThree": false,
+      "baseTravelMm": 24261,
+      "candidateTravelMm": 19117
+    },
+    {
+      "key": "ddp",
+      "index": 34,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 25528,
+      "candidateTravelMm": 15530
+    },
+    {
+      "key": "ddp",
+      "index": 35,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 25528,
+      "candidateTravelMm": 15476
+    },
+    {
+      "key": "ddp",
+      "index": 35,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 29217,
+      "candidateTravelMm": 21102
+    },
+    {
+      "key": "ddp",
+      "index": 36,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 12234,
+      "candidateTravelMm": 7884
+    },
+    {
+      "key": "ddp",
+      "index": 36,
+      "profile": "inclined",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 14353,
+      "candidateTravelMm": 10622
+    },
+    {
+      "key": "ddp",
+      "index": 37,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 15860,
+      "candidateTravelMm": 9995
+    },
+    {
+      "key": "ddp",
+      "index": 37,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 18330,
+      "candidateTravelMm": 13479
+    },
+    {
+      "key": "ddp",
+      "index": 38,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 15860,
+      "candidateTravelMm": 9995
+    },
+    {
+      "key": "ddp",
+      "index": 38,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 18330,
+      "candidateTravelMm": 13479
+    },
+    {
+      "key": "ddp",
+      "index": 39,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 11022,
+      "candidateTravelMm": 7210
+    },
+    {
+      "key": "ddp",
+      "index": 40,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 11022,
+      "candidateTravelMm": 7210
+    },
+    {
+      "key": "ddp",
+      "index": 43,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 15860,
+      "candidateTravelMm": 9951
+    },
+    {
+      "key": "ddp",
+      "index": 43,
+      "profile": "inclined",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 19319,
+      "candidateTravelMm": 14124
+    },
+    {
+      "key": "ddp",
+      "index": 44,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 15860,
+      "candidateTravelMm": 9951
+    },
+    {
+      "key": "ddp",
+      "index": 44,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 19319,
+      "candidateTravelMm": 14118
+    },
+    {
+      "key": "ddp",
+      "index": 44,
+      "profile": "inclined",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 19319,
+      "candidateTravelMm": 14124
+    },
+    {
+      "key": "ddp",
+      "index": 45,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 25528,
+      "candidateTravelMm": 15476
+    },
+    {
+      "key": "ddp",
+      "index": 45,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 30205,
+      "candidateTravelMm": 21799
+    },
+    {
+      "key": "wangsimni",
+      "index": 0,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 20692,
+      "candidateTravelMm": 12711
+    },
+    {
+      "key": "wangsimni",
+      "index": 0,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 24261,
+      "candidateTravelMm": 17599
+    },
+    {
+      "key": "wangsimni",
+      "index": 1,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 13442,
+      "candidateTravelMm": 8572
+    },
+    {
+      "key": "wangsimni",
+      "index": 1,
+      "profile": "inclined",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 15344,
+      "candidateTravelMm": 11277
+    },
+    {
+      "key": "wangsimni",
+      "index": 2,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 7404,
+      "candidateTravelMm": 5080
+    },
+    {
+      "key": "wangsimni",
+      "index": 2,
+      "profile": "slow",
+      "from": "pending",
+      "to": "hit",
+      "early": false,
+      "wrong": false,
+      "lostThree": false,
+      "baseTravelMm": 8422,
+      "candidateTravelMm": 6419
+    },
+    {
+      "key": "wangsimni",
+      "index": 2,
+      "profile": "inclined",
+      "from": "pending",
+      "to": "hit",
+      "early": false,
+      "wrong": false,
+      "lostThree": false,
+      "baseTravelMm": 8422,
+      "candidateTravelMm": 6373
+    },
+    {
+      "key": "wangsimni",
+      "index": 3,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 14648,
+      "candidateTravelMm": 9263
+    },
+    {
+      "key": "wangsimni",
+      "index": 3,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 16339,
+      "candidateTravelMm": 12017
+    },
+    {
+      "key": "wangsimni",
+      "index": 3,
+      "profile": "inclined",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 16339,
+      "candidateTravelMm": 11983
+    },
+    {
+      "key": "wangsimni",
+      "index": 4,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 36407,
+      "candidateTravelMm": 21687
+    },
+    {
+      "key": "wangsimni",
+      "index": 4,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 42092,
+      "candidateTravelMm": 31845
+    },
+    {
+      "key": "wangsimni",
+      "index": 5,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 24320,
+      "candidateTravelMm": 14784
+    },
+    {
+      "key": "wangsimni",
+      "index": 5,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 28229,
+      "candidateTravelMm": 20400
+    },
+    {
+      "key": "wangsimni",
+      "index": 6,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 18277,
+      "candidateTravelMm": 11329
+    },
+    {
+      "key": "wangsimni",
+      "index": 6,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 20307,
+      "candidateTravelMm": 14811
+    },
+    {
+      "key": "wangsimni",
+      "index": 6,
+      "profile": "inclined",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 20307,
+      "candidateTravelMm": 14787
+    },
+    {
+      "key": "wangsimni",
+      "index": 7,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 23108,
+      "candidateTravelMm": 14092
+    },
+    {
+      "key": "wangsimni",
+      "index": 7,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 27238,
+      "candidateTravelMm": 19702
+    },
+    {
+      "key": "wangsimni",
+      "index": 8,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 15860,
+      "candidateTravelMm": 9951
+    },
+    {
+      "key": "wangsimni",
+      "index": 8,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 18330,
+      "candidateTravelMm": 13418
+    },
+    {
+      "key": "wangsimni",
+      "index": 8,
+      "profile": "inclined",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 18330,
+      "candidateTravelMm": 13389
+    },
+    {
+      "key": "wangsimni",
+      "index": 9,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 18277,
+      "candidateTravelMm": 11329
+    },
+    {
+      "key": "wangsimni",
+      "index": 9,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 20307,
+      "candidateTravelMm": 14811
+    },
+    {
+      "key": "wangsimni",
+      "index": 9,
+      "profile": "inclined",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 20307,
+      "candidateTravelMm": 14787
+    },
+    {
+      "key": "wangsimni",
+      "index": 10,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 20692,
+      "candidateTravelMm": 12711
+    },
+    {
+      "key": "wangsimni",
+      "index": 10,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 24261,
+      "candidateTravelMm": 17599
+    },
+    {
+      "key": "wangsimni",
+      "index": 11,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 13442,
+      "candidateTravelMm": 8572
+    },
+    {
+      "key": "wangsimni",
+      "index": 11,
+      "profile": "inclined",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 15344,
+      "candidateTravelMm": 11320
+    },
+    {
+      "key": "wangsimni",
+      "index": 12,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 7404,
+      "candidateTravelMm": 5080
+    },
+    {
+      "key": "wangsimni",
+      "index": 12,
+      "profile": "slow",
+      "from": "pending",
+      "to": "hit",
+      "early": false,
+      "wrong": false,
+      "lostThree": false,
+      "baseTravelMm": 8422,
+      "candidateTravelMm": 6419
+    },
+    {
+      "key": "wangsimni",
+      "index": 12,
+      "profile": "inclined",
+      "from": "pending",
+      "to": "hit",
+      "early": false,
+      "wrong": false,
+      "lostThree": false,
+      "baseTravelMm": 8422,
+      "candidateTravelMm": 6453
+    },
+    {
+      "key": "wangsimni",
+      "index": 13,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 14648,
+      "candidateTravelMm": 9263
+    },
+    {
+      "key": "wangsimni",
+      "index": 13,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 16339,
+      "candidateTravelMm": 12017
+    },
+    {
+      "key": "wangsimni",
+      "index": 14,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 36407,
+      "candidateTravelMm": 21687
+    },
+    {
+      "key": "wangsimni",
+      "index": 14,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 42092,
+      "candidateTravelMm": 31845
+    },
+    {
+      "key": "wangsimni",
+      "index": 15,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 24320,
+      "candidateTravelMm": 14784
+    },
+    {
+      "key": "wangsimni",
+      "index": 15,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 28229,
+      "candidateTravelMm": 20400
+    },
+    {
+      "key": "wangsimni",
+      "index": 16,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 18277,
+      "candidateTravelMm": 11329
+    },
+    {
+      "key": "wangsimni",
+      "index": 16,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 20307,
+      "candidateTravelMm": 14811
+    },
+    {
+      "key": "wangsimni",
+      "index": 17,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 23108,
+      "candidateTravelMm": 14092
+    },
+    {
+      "key": "wangsimni",
+      "index": 17,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 27238,
+      "candidateTravelMm": 19702
+    },
+    {
+      "key": "wangsimni",
+      "index": 18,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 15860,
+      "candidateTravelMm": 9951
+    },
+    {
+      "key": "wangsimni",
+      "index": 18,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 18330,
+      "candidateTravelMm": 13418
+    },
+    {
+      "key": "wangsimni",
+      "index": 18,
+      "profile": "inclined",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 18330,
+      "candidateTravelMm": 13424
+    },
+    {
+      "key": "wangsimni",
+      "index": 19,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 18277,
+      "candidateTravelMm": 11329
+    },
+    {
+      "key": "wangsimni",
+      "index": 19,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 20307,
+      "candidateTravelMm": 14811
+    },
+    {
+      "key": "wangsimni",
+      "index": 20,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 24320,
+      "candidateTravelMm": 14839
+    },
+    {
+      "key": "wangsimni",
+      "index": 21,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 24320,
+      "candidateTravelMm": 14839
+    },
+    {
+      "key": "wangsimni",
+      "index": 22,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 13442,
+      "candidateTravelMm": 8602
+    },
+    {
+      "key": "wangsimni",
+      "index": 22,
+      "profile": "inclined",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 16339,
+      "candidateTravelMm": 12072
+    },
+    {
+      "key": "wangsimni",
+      "index": 23,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 13442,
+      "candidateTravelMm": 8602
+    },
+    {
+      "key": "wangsimni",
+      "index": 24,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 14648,
+      "candidateTravelMm": 9293
+    },
+    {
+      "key": "wangsimni",
+      "index": 24,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 16339,
+      "candidateTravelMm": 12061
+    },
+    {
+      "key": "wangsimni",
+      "index": 24,
+      "profile": "inclined",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 16339,
+      "candidateTravelMm": 12072
+    },
+    {
+      "key": "wangsimni",
+      "index": 25,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 14648,
+      "candidateTravelMm": 9293
+    },
+    {
+      "key": "wangsimni",
+      "index": 25,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 16339,
+      "candidateTravelMm": 12061
+    },
+    {
+      "key": "wangsimni",
+      "index": 26,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 17065,
+      "candidateTravelMm": 10676
+    },
+    {
+      "key": "wangsimni",
+      "index": 26,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 19319,
+      "candidateTravelMm": 14164
+    },
+    {
+      "key": "wangsimni",
+      "index": 27,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 17065,
+      "candidateTravelMm": 10676
+    },
+    {
+      "key": "wangsimni",
+      "index": 27,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 19319,
+      "candidateTravelMm": 14164
+    },
+    {
+      "key": "wangsimni",
+      "index": 27,
+      "profile": "inclined",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 19319,
+      "candidateTravelMm": 14351
+    },
+    {
+      "key": "wangsimni",
+      "index": 28,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 14648,
+      "candidateTravelMm": 9293
+    },
+    {
+      "key": "wangsimni",
+      "index": 28,
+      "profile": "inclined",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 16339,
+      "candidateTravelMm": 12072
+    },
+    {
+      "key": "wangsimni",
+      "index": 29,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 14648,
+      "candidateTravelMm": 9293
+    },
+    {
+      "key": "wangsimni",
+      "index": 30,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 9817,
+      "candidateTravelMm": 6529
+    },
+    {
+      "key": "wangsimni",
+      "index": 31,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 9817,
+      "candidateTravelMm": 6529
+    },
+    {
+      "key": "wangsimni",
+      "index": 34,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 9817,
+      "candidateTravelMm": 6529
+    },
+    {
+      "key": "wangsimni",
+      "index": 35,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 9817,
+      "candidateTravelMm": 6529
+    },
+    {
+      "key": "wangsimni",
+      "index": 36,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 12234,
+      "candidateTravelMm": 7920
+    },
+    {
+      "key": "wangsimni",
+      "index": 36,
+      "profile": "inclined",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 13363,
+      "candidateTravelMm": 9965
+    },
+    {
+      "key": "wangsimni",
+      "index": 37,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 12234,
+      "candidateTravelMm": 7920
+    },
+    {
+      "key": "wangsimni",
+      "index": 37,
+      "profile": "inclined",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 13363,
+      "candidateTravelMm": 9969
+    },
+    {
+      "key": "wangsimni",
+      "index": 38,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 8607,
+      "candidateTravelMm": 5782
+    },
+    {
+      "key": "wangsimni",
+      "index": 39,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 8607,
+      "candidateTravelMm": 5782
+    },
+    {
+      "key": "wangsimni",
+      "index": 40,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 15860,
+      "candidateTravelMm": 9951
+    },
+    {
+      "key": "wangsimni",
+      "index": 40,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 17337,
+      "candidateTravelMm": 12719
+    },
+    {
+      "key": "wangsimni",
+      "index": 41,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 15860,
+      "candidateTravelMm": 9951
+    },
+    {
+      "key": "wangsimni",
+      "index": 41,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 17337,
+      "candidateTravelMm": 12719
+    },
+    {
+      "key": "wangsimni",
+      "index": 41,
+      "profile": "inclined",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 17337,
+      "candidateTravelMm": 12688
+    },
+    {
+      "key": "wangsimni",
+      "index": 42,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 17065,
+      "candidateTravelMm": 10634
+    },
+    {
+      "key": "wangsimni",
+      "index": 42,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 19319,
+      "candidateTravelMm": 14114
+    },
+    {
+      "key": "wangsimni",
+      "index": 42,
+      "profile": "inclined",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 19319,
+      "candidateTravelMm": 14120
+    },
+    {
+      "key": "wangsimni",
+      "index": 43,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 17065,
+      "candidateTravelMm": 10634
+    },
+    {
+      "key": "wangsimni",
+      "index": 43,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 19319,
+      "candidateTravelMm": 14114
+    },
+    {
+      "key": "wangsimni",
+      "index": 43,
+      "profile": "inclined",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 19319,
+      "candidateTravelMm": 14088
+    },
+    {
+      "key": "wangsimni",
+      "index": 44,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 15860,
+      "candidateTravelMm": 9951
+    },
+    {
+      "key": "wangsimni",
+      "index": 44,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 17337,
+      "candidateTravelMm": 12719
+    },
+    {
+      "key": "wangsimni",
+      "index": 45,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 15860,
+      "candidateTravelMm": 9951
+    },
+    {
+      "key": "wangsimni",
+      "index": 45,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 17337,
+      "candidateTravelMm": 12719
+    },
+    {
+      "key": "wangsimni",
+      "index": 45,
+      "profile": "inclined",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 17337,
+      "candidateTravelMm": 12688
+    },
+    {
+      "key": "wangsimni",
+      "index": 46,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 17065,
+      "candidateTravelMm": 10634
+    },
+    {
+      "key": "wangsimni",
+      "index": 46,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 19319,
+      "candidateTravelMm": 14114
+    },
+    {
+      "key": "wangsimni",
+      "index": 46,
+      "profile": "inclined",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 19319,
+      "candidateTravelMm": 14120
+    },
+    {
+      "key": "wangsimni",
+      "index": 47,
+      "profile": "nominal",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 17065,
+      "candidateTravelMm": 10634
+    },
+    {
+      "key": "wangsimni",
+      "index": 47,
+      "profile": "slow",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 19319,
+      "candidateTravelMm": 14114
+    },
+    {
+      "key": "wangsimni",
+      "index": 47,
+      "profile": "inclined",
+      "from": "hit",
+      "to": "pending",
+      "early": false,
+      "wrong": false,
+      "lostThree": true,
+      "baseTravelMm": 19319,
+      "candidateTravelMm": 14088
+    }
+  ],
+  "mapGatePassed": false
+}
