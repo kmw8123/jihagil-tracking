@@ -76,7 +76,7 @@ cp "$work/app.mobileprovision" "$legacy_profile"
 unset IOS_CERTIFICATE_BASE64 IOS_CERTIFICATE_PASSWORD IOS_PROFILE_BASE64 ASC_PRIVATE_KEY_BASE64
 xcodebuild -project Jihagil.xcodeproj -scheme Jihagil -configuration Release \
   -destination 'generic/platform=iOS' -archivePath "$work/Jihagil.xcarchive" \
-  PRODUCT_BUNDLE_IDENTIFIER="$IOS_BUNDLE_ID" DEVELOPMENT_TEAM="$IOS_TEAM_ID" \
+  PRODUCT_BUNDLE_IDENTIFIER="$IOS_BUNDLE_ID" DEVELOPMENT_TEAM="$IOS_TEAM_ID" TARGETED_DEVICE_FAMILY=1 \
   CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY="Apple Distribution" PROVISIONING_PROFILE_SPECIFIER="$profile_name" \
   CURRENT_PROJECT_VERSION="$GITHUB_RUN_NUMBER.$GITHUB_RUN_ATTEMPT" archive
 xcodebuild -exportArchive -archivePath "$work/Jihagil.xcarchive" \
@@ -85,7 +85,35 @@ cd "$work"
 shopt -s nullglob
 ipas=("$work/export/"*.ipa)
 if [[ ${#ipas[@]} -ne 1 ]]; then echo "Expected a single exported IPA" >&2; exit 1; fi
+python3 - "${ipas[0]}" <<'PY'
+import os, plistlib, re, sys, zipfile
+with zipfile.ZipFile(sys.argv[1]) as ipa:
+    infos = [n for n in ipa.namelist() if re.fullmatch(r'Payload/[^/]+\.app/Info\.plist', n)]
+    if len(infos) != 1:
+        raise SystemExit('Missing or ambiguous application bundle')
+    info = plistlib.loads(ipa.read(infos[0]))
+    if info['CFBundleIdentifier'] != os.environ['IOS_BUNDLE_ID'] or info.get('UIDeviceFamily') != [1]:
+        raise SystemExit('Unexpected app ID or device family in exported iPhone IPA')
+    print('Verified iPhone-only IPA', info['CFBundleShortVersionString'], info['CFBundleVersion'])
+PY
 export API_PRIVATE_KEYS_DIR="$work/private_keys"
 args=(--type ios --file "${ipas[0]}" --apiKey "$ASC_KEY_ID" --apiIssuer "$ASC_ISSUER_ID")
-xcrun altool --validate-app "${args[@]}"
-xcrun altool --upload-app "${args[@]}"
+# Some altool versions exit with status 0 even on a server-side 409.
+deliver() {
+  local action="$1" log="$work/$1.log"
+  if ! xcrun altool "--${action}-app" "${args[@]}" >"$log" 2>&1; then
+    cat "$log"
+    return 1
+  fi
+  cat "$log"
+  if grep -Eiq '(VERIFY|VALIDATION|UPLOAD) FAILED|ERROR:|STATE_ERROR|Failed to (validate|upload)|ITMS-[0-9]+: Invalid' "$log"; then
+    echo "::error::App Store Connect rejected the $action step" >&2
+    return 1
+  fi
+  if [[ "$action" == upload ]] && ! grep -Eiq 'upload(ed)? (succeeded|successful)|no errors uploading|delivery UUID|uploaded successfully' "$log"; then
+    echo "::error::No upload acknowledgement. Check App Store Connect before retrying." >&2
+    return 1
+  fi
+}
+deliver validate
+deliver upload
