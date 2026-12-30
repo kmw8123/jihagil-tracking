@@ -16,7 +16,7 @@ struct JihagilApp: App {
                 .onAppear {
                     #if DEBUG && targetEnvironment(simulator)
                     if ProcessInfo.processInfo.arguments.contains("-RecorderSmoke") {
-                        smokeTest()
+                        DispatchQueue.global(qos: .userInitiated).async { smokeTest() }
                     }
                     #endif
                 }
@@ -29,14 +29,22 @@ private func smokeTest() {
     // Only on the simulator, with an explicit CI launch argument. No hardware requested.
     do {
         let log = try WalkLog()
-        log.inertial("acc", WalkLog.now, 0, 0, 9.80665)
-        log.inertial("gyro", WalkLog.now, 0, 0, 0)
-        log.inertial("baro", WalkLog.now, 1013)
-        log.inertial("mag", WalkLog.now, 1, 2, 3)
-        log.fix(age: 0, lat: 0, lon: 0, accuracy: 10)
+        log.fix(measured: Date(), lat: 0, lon: 0, accuracy: 10)
         log.pose(WalkLog.now, reason: "initializing")
-        Thread.sleep(forTimeInterval: 0.01)
-        log.pose(WalkLog.now, values: [1, 2, 3, 0, 0, 0, 1])
+        for i in 1...610 {
+            let stamp = log.start + Double(i) * 0.01
+            let delay = stamp - WalkLog.now
+            if delay > 0 { Thread.sleep(forTimeInterval: delay) }
+            log.inertial("acc", stamp, 0, 9.80665 + 0.5 * sin(Double(i)/8), 0)
+            log.inertial("gyro", stamp, 0, 0, 0)
+            if i % 10 == 0 {
+                log.inertial("baro", stamp, 1013)
+                log.inertial("mag", stamp, 1, 2, 3)
+            }
+            if i % 4 == 0 {
+                log.pose(stamp, values: [1, 2, 3 - Float(i)/100, 0, 0, 0, 1])
+            }
+        }
         try log.saveProgress()
         try log.finish(.complete, reason: "simulation")
     } catch { fatalError("Simulated write failed") }

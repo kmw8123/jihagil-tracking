@@ -15,5 +15,4 @@ echo "DEVELOPER_DIR=$developer" >> "$GITHUB_ENV"
 xcodebuild -version
 export HOMEBREW_NO_AUTO_UPDATE=1
 command -v xcodegen >/dev/null || brew install xcodegen
-xcodegen --version
 bash prepare.sh

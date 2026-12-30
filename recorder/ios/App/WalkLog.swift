@@ -17,6 +17,9 @@ final class WalkLog {
     private struct Meta: Encodable {
         let schema = "jihagil.walk.v2"
         let platform = "ios"
+        #if targetEnvironment(simulator)
+        let synthetic = true
+        #endif
         let session_id: String
         let duration_ns: Int64
         let status: String
@@ -31,11 +34,14 @@ final class WalkLog {
     private var receipt: Int64 = 0
     private var closed = false
     private(set) var tracked = 0
-    private(set) var hasLocation = false
-    private(set) var pressure = false
+    private var lastLocation: Date?
     var elapsed: TimeInterval { max(0, Self.now - start) }
     var hasCore: Bool { last["acc"] != nil && last["gyro"] != nil }
     var usable: Bool { hasCore && tracked > 0 }
+    func recent(_ key: String, within limit: Double) -> Bool {
+        guard let stamp = last[key] else { return false }
+        return elapsed - Double(stamp) / 1e9 <= limit
+    }
 
     init() throws {
         let fm = FileManager.default
@@ -74,31 +80,43 @@ final class WalkLog {
     }
 
     func inertial(_ kind: String, _ stamp: Double, _ x: Double, _ y: Double? = nil, _ z: Double? = nil) {
-        guard x.isFinite, y?.isFinite != false, z?.isFinite != false else { return }
+        let at = Self.now
+        guard x.isFinite, y?.isFinite != false, z?.isFinite != false,
+              abs(x) <= 1e6, abs(y ?? 0) <= 1e6, abs(z ?? 0) <= 1e6 else { return }
+        if kind == "baro", !(x > 200 && x < 1200) { return }
         let pair: String
         if let y, let z { pair = "\(y),\(z)" } else { pair = "," }
-        append(.imu, key: kind, sampled: stamp, arrived: Self.now, line: "\(kind),\(x),\(pair)")
-        pressure = last["baro"] != nil
+        append(.imu, key: kind, sampled: stamp, arrived: at, line: "\(kind),\(x),\(pair)")
     }
 
-    func fix(age: Double, lat: Double, lon: Double, accuracy: Double) {
+    func fix(measured: Date, lat: Double, lon: Double, accuracy: Double) {
         let at = Self.now
+        // Pair Date and uptime at each callback, never reuse an offset from an earlier fix.
+        let age = Date().timeIntervalSince(measured)
         guard age >= 0, age.isFinite, accuracy >= 0, accuracy.isFinite,
-              lat.isFinite, lon.isFinite else { return }
+              abs(lat) <= 90, abs(lon) <= 180 else { return }
+        if let lastLocation, measured <= lastLocation { return }
+        let before = last["gps"]
         append(.location, key: "gps", sampled: at - age, arrived: at,
                line: "corelocation,\(lat),\(lon),\(accuracy)")
-        hasLocation = last["gps"] != nil
+        if last["gps"] != before { lastLocation = measured }
     }
 
     func pose(_ stamp: Double, values: [Float]? = nil, reason: String = "", stopped: Bool = false) {
+        let at = Self.now
         let before = last["pose"]
+        // Never fabricate an in-time tracking point from a late or mismatched frame clock.
+        guard stopped || (stamp <= at && at - stamp <= 0.4 && stamp >= start) else {
+            append(.pose, key: "pose", sampled: at, arrived: at, line: "paused,,,,,,,,frame_clock")
+            return
+        }
         if let values, values.count == 7, values.allSatisfy({ $0.isFinite }) {
             let coordinates = values.map { String($0) }.joined(separator: ",")
-            append(.pose, key: "pose", sampled: stamp, arrived: Self.now, line: "tracking,\(coordinates),")
+            append(.pose, key: "pose", sampled: stamp, arrived: at, line: "tracking,\(coordinates),")
             if last["pose"] != before { tracked += 1 }
         } else {
             let state = stopped ? "stopped" : "paused"
-            append(.pose, key: "pose", sampled: stamp, arrived: Self.now, line: state + String(repeating: ",", count: 8) + reason)
+            append(.pose, key: "pose", sampled: stamp, arrived: at, line: state + String(repeating: ",", count: 8) + reason)
         }
     }
 

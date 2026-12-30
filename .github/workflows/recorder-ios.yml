@@ -36,6 +36,11 @@ jobs:
             CODE_SIGNING_ALLOWED=NO build
       - name: Launch simulator and verify local synthetic CSVs
         run: bash smoke.sh
+      - name: Compile the physical iPhone target without a signing key
+        run: |
+          xcodebuild -project Jihagil.xcodeproj -scheme Jihagil -configuration Release \
+            -destination 'generic/platform=iOS' -derivedDataPath "$RUNNER_TEMP/device-build" \
+            CODE_SIGNING_ALLOWED=NO build
       - name: Package simulator application
         run: ditto -c -k --keepParent "$RUNNER_TEMP/sim-build/Build/Products/Debug-iphonesimulator/Jihagil.app" "$RUNNER_TEMP/Jihagil-Simulator.zip"
       - uses: actions/upload-artifact@v4
@@ -45,6 +50,7 @@ jobs:
           path: |
             ${{ runner.temp }}/Jihagil-Simulator.zip
             ${{ runner.temp }}/recorder-smoke.png
+            ${{ runner.temp }}/ios-synthetic.zip
 
   testflight:
     needs: simulator

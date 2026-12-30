@@ -1,6 +1,6 @@
 """Simulator-only fixture. Never reads a physical phone or writes to a repository."""
 from pathlib import Path
-import csv, json, sys, time
+import csv, json, sys, time, zipfile, os
 
 def check(directory):
     for _ in range(90):
@@ -12,6 +12,7 @@ def check(directory):
 
 def verify(folder,meta):
     assert meta['schema']=='jihagil.walk.v2' and meta['platform']=='ios'
+    assert meta['synthetic'] is True
     assert meta['session_id']==folder.name and meta['duration_ns']>0
     expected={'imu':'t_ns,recv_ns,kind,x,y,z','location':'t_ns,recv_ns,provider,lat,lon,accuracy_m',
               'pose':'t_ns,recv_ns,state,x,y,z,qx,qy,qz,qw,reason'}
@@ -23,13 +24,20 @@ def verify(folder,meta):
             assert len(row)==len(head)
             assert 0<=int(row[0])<=int(row[1])<=meta['duration_ns']
         if name=='imu':
-            assert [r[2] for r in rows]==['acc','gyro','baro','mag']
-            assert rows[2][4:]==['',''] and float(rows[2][3])==1013
+            assert {r[2] for r in rows}=={'acc','gyro','baro','mag'}
+            assert len(rows)>1200
+            assert all(r[4:]==['',''] and float(r[3])==1013 for r in rows if r[2]=='baro')
         elif name=='location':assert rows[0][2]=='corelocation'
         else:
-            assert [r[2] for r in rows]==['paused','tracking','stopped']
+            assert rows[0][2]=='paused' and rows[-1][2]=='stopped'
+            assert sum(r[2]=='tracking' for r in rows)>100
             assert not any(rows[0][3:10]+rows[2][3:10])
-            assert list(map(float,rows[1][3:10]))==[1,2,3,0,0,0,1]
+            pose=next(r for r in rows if r[2]=='tracking')
+            assert list(map(float,pose[3:5]+pose[6:10]))==[1,2,0,0,0,1]
+    if 'RUNNER_TEMP' in os.environ and meta.get('synthetic') is True:
+        with zipfile.ZipFile(Path(os.environ['RUNNER_TEMP'])/'ios-synthetic.zip','w',zipfile.ZIP_DEFLATED) as z:
+            for name in ('session.json','imu.csv','location.csv','pose.csv'):
+                z.write(folder/name,name)
     print('Simulator launch, automatic save, three CSV headers, timestamps and pose states OK')
 
 if __name__=='__main__':check(sys.argv[1])

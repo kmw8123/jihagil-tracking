@@ -131,7 +131,7 @@ final class Recorder: NSObject, ObservableObject, CLLocationManagerDelegate, ARS
 
     func locationManager(_ manager: CLLocationManager, didUpdateLocations locations: [CLLocation]) {
         for loc in locations where CLLocationCoordinate2DIsValid(loc.coordinate) {
-            session?.fix(age: -loc.timestamp.timeIntervalSinceNow, lat: loc.coordinate.latitude,
+            session?.fix(measured: loc.timestamp, lat: loc.coordinate.latitude,
                          lon: loc.coordinate.longitude, accuracy: loc.horizontalAccuracy)
         }
     }
@@ -184,8 +184,10 @@ final class Recorder: NSObject, ObservableObject, CLLocationManagerDelegate, ARS
             setTracking(false, "추적이 끊겼어요. 카메라를 확인해 주세요.")
             file.pose(WalkLog.now, reason: "frame_gap")
         }
-        let pos = canLocate ? (file.hasLocation ? "위치 수신" : "위치 대기") : "위치 권한 꺼짐"
-        note = [file.hasCore ? "움직임 수신" : "움직임 대기", pos, file.pressure ? "기압 수신" : "기압 대기"].joined(separator: " · ")
+        let pos = canLocate ? (file.recent("gps", within: 10) ? "위치 수신" : "위치 대기") : "위치 권한 꺼짐"
+        let imu = file.recent("acc", within: 1) && file.recent("gyro", within: 1)
+        let pressure = CMAltimeter.isRelativeAltitudeAvailable() ? (file.recent("baro", within: 5) ? "기압 수신" : "기압 대기") : "기압계 없음"
+        note = [imu ? "움직임 수신" : "움직임 대기", pos, pressure].joined(separator: " · ")
         do { try file.saveProgress() } catch { finish(.error, "storage_error") }
     }
 

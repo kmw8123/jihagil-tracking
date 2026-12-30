@@ -1,5 +1,6 @@
 // Build-time vector artwork. No external resources or fonts.
 import AppKit
+import ImageIO
 let here = URL(fileURLWithPath: "App/Assets.xcassets")
 let app = here.appendingPathComponent("AppIcon.appiconset")
 try FileManager.default.createDirectory(at: app, withIntermediateDirectories: true)
@@ -28,5 +29,6 @@ for point in [CGPoint(x: 257,y: 260),CGPoint(x: 762,y: 760)] {
     g.setFillColor(dark)
     g.fillEllipse(in: CGRect(x: point.x-41,y: point.y-41,width: 82,height: 82))
 }
-let icon = NSBitmapImageRep(cgImage: g.makeImage()!)
-try icon.representation(using: .png, properties: [:])!.write(to: app.appendingPathComponent("Icon.png"))
+let destination = CGImageDestinationCreateWithURL(app.appendingPathComponent("Icon.png") as CFURL, "public.png" as CFString, 1, nil)!
+CGImageDestinationAddImage(destination, g.makeImage()!, nil)
+precondition(CGImageDestinationFinalize(destination))
