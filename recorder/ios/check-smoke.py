@@ -31,7 +31,7 @@ def verify(folder,meta):
         else:
             assert rows[0][2]=='paused' and rows[-1][2]=='stopped'
             assert sum(r[2]=='tracking' for r in rows)>100
-            assert not any(rows[0][3:10]+rows[2][3:10])
+            assert all(not any(row[3:10]) for row in rows if row[2]!='tracking')
             pose=next(r for r in rows if r[2]=='tracking')
             assert list(map(float,pose[3:5]+pose[6:10]))==[1,2,0,0,0,1]
     if 'RUNNER_TEMP' in os.environ and meta.get('synthetic') is True:
