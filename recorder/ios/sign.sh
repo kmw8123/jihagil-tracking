@@ -12,9 +12,11 @@ work=$(mktemp -d "$RUNNER_TEMP/recorder-sign.XXXXXX")
 chain="$work/sign.keychain-db"
 pass=$(openssl rand -hex 24)
 profile=""
+legacy_profile=""
 cleanup() {
   security delete-keychain "$chain" >/dev/null 2>&1 || true
   if [[ -n "$profile" ]]; then rm -f "$profile"; fi
+  if [[ -n "$legacy_profile" ]]; then rm -f "$legacy_profile"; fi
   rm -rf "$work"
 }
 trap cleanup EXIT
@@ -36,7 +38,10 @@ root=pathlib.Path(sys.argv[1])
 team=os.environ['IOS_TEAM_ID']
 bundle=os.environ['IOS_BUNDLE_ID']
 data=plistlib.loads((root/'profile.plist').read_bytes())
-profile=str(uuid.UUID(data['UUID'])).upper()
+if str(uuid.UUID(data['UUID'])) != data['UUID'].lower():
+    raise SystemExit('Invalid profile UUID')
+if not data.get('Name') or '\n' in data['Name']:
+    raise SystemExit('Missing or invalid provisioning profile name')
 ent=data['Entitlements']
 if team not in data['TeamIdentifier'] or ent.get('com.apple.developer.team-identifier') != team:
     raise SystemExit('Profile team mismatch')
@@ -52,22 +57,27 @@ certs={hashlib.sha1(c).hexdigest().upper() for c in data['DeveloperCertificates'
 if len(identities & certs) != 1:
     raise SystemExit('Expected exactly one valid Apple Distribution identity matching this profile')
 opts=dict(method='app-store-connect',destination='export',signingStyle='manual',
-    teamID=team,signingCertificate=next(iter(identities & certs)),provisioningProfiles={bundle:profile},
+    teamID=team,signingCertificate=next(iter(identities & certs)),provisioningProfiles={bundle:data['Name']},
     testFlightInternalTestingOnly=True,manageAppVersionAndBuildNumber=False)
 (root/'options.plist').write_bytes(plistlib.dumps(opts))
-print(profile)
+print(data['UUID'])
 PY
 )
+profile_name=$(/usr/libexec/PlistBuddy -c 'Print :Name' "$work/profile.plist")
 dir="$HOME/Library/Developer/Xcode/UserData/Provisioning Profiles"
-mkdir -p "$dir"
+legacy_dir="$HOME/Library/MobileDevice/Provisioning Profiles"
+mkdir -p "$dir" "$legacy_dir"
 test ! -e "$dir/$uuid.mobileprovision"
+test ! -e "$legacy_dir/$uuid.mobileprovision"
 profile="$dir/$uuid.mobileprovision"
+legacy_profile="$legacy_dir/$uuid.mobileprovision"
 cp "$work/app.mobileprovision" "$profile"
+cp "$work/app.mobileprovision" "$legacy_profile"
 unset IOS_CERTIFICATE_BASE64 IOS_CERTIFICATE_PASSWORD IOS_PROFILE_BASE64 ASC_PRIVATE_KEY_BASE64
 xcodebuild -project Jihagil.xcodeproj -scheme Jihagil -configuration Release \
   -destination 'generic/platform=iOS' -archivePath "$work/Jihagil.xcarchive" \
   PRODUCT_BUNDLE_IDENTIFIER="$IOS_BUNDLE_ID" DEVELOPMENT_TEAM="$IOS_TEAM_ID" \
-  CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY="Apple Distribution" PROVISIONING_PROFILE_SPECIFIER="$uuid" \
+  CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY="Apple Distribution" PROVISIONING_PROFILE_SPECIFIER="$profile_name" \
   CURRENT_PROJECT_VERSION="$GITHUB_RUN_NUMBER.$GITHUB_RUN_ATTEMPT" archive
 xcodebuild -exportArchive -archivePath "$work/Jihagil.xcarchive" \
   -exportOptionsPlist "$work/options.plist" -exportPath "$work/export"
