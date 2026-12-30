@@ -44,7 +44,7 @@ open Jihagil.xcodeproj
 
 ## 선택적 TestFlight
 
-[Apple의 업로드 요구 사항](https://developer.apple.com/help/app-store-connect/manage-builds/upload-builds/)에 맞는 Apple Developer 팀과 App Store Connect의 앱 레코드, App Store 배포용 프로비저닝 프로파일과 인증서가 필요하다. GitHub 저장소의 testflight 환경이나 저장소 Secrets에 아래 이름을 등록한다. 비밀값 자체는 저장소, 대화, 문서, 빌드 로그에 쓰지 않는다.
+[Apple의 업로드 요구 사항](https://developer.apple.com/help/app-store-connect/manage-builds/upload-builds/)에 맞는 Apple Developer 팀과 App Store Connect의 앱 레코드, App Store 배포용 프로비저닝 프로파일과 인증서가 필요하다. GitHub의 testflight 환경에 기본 브랜치만 허용하고 환경 Secrets에 아래 이름을 등록한다. 비밀값 자체는 저장소, 대화, 문서, 빌드 로그에 쓰지 않는다.
 
 | 키 | 값 |
 |---|---|
@@ -57,4 +57,4 @@ open Jihagil.xcodeproj
 | ASC_ISSUER_ID | 해당 발급자 ID |
 | ASC_PRIVATE_KEY_BASE64 | 업로드 권한을 가진 위 키의 .p8 파일의 Base64 |
 
-기본 브랜치의 수동 실행에서만 testflight 옵션을 켠 경우, 시뮬레이터 검사 성공 후 [서명 스크립트](sign.sh)가 실행된다. 이전에 올린 빌드 번호보다 증가하도록 필요하면 프로젝트의 버전과 CI 실행 번호를 점검한다. 배포 인증서는 임시 키체인에 넣고 작업 종료 시 프로파일과 키체인을 정리한다. App Store Connect가 바이너리를 처리하면 TestFlight에서 테스터 그룹 지정 및 필요한 심사·약관 절차를 완료한다. 저장소 내 시험 기록을 Apple에 올리는 단계는 없다.
+저장소 소유자가 Actions → Jihagil iPhone recorder → Run workflow에서 기본 브랜치를 선택하고 내부 테스트 업로드를 켜야 한다. 시뮬레이터 검사가 성공하면 [서명 스크립트](sign.sh)가 팀, 앱 ID, 만료일, 배포 유형과 인증서 일치를 확인한다. 이전에 올린 빌드보다 번호가 높아야 한다. 프로파일과 임시 키체인은 작업 후 정리한다. 내부 테스트 전용으로 내보낸 단일 IPA를 검증하고 업로드한다. Apple의 처리가 끝나면 TestFlight의 내부 그룹에 빌드와 본인 계정을 추가하고 기기에서 초대를 수락한다. 저장소의 시험 기록은 업로드하지 않는다.

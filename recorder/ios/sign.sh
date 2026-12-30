@@ -25,23 +25,35 @@ printf '%s' "$ASC_PRIVATE_KEY_BASE64" | base64 -D > "$work/private_keys/AuthKey_
 security create-keychain -p "$pass" "$chain"
 security set-keychain-settings -lut 3600 "$chain"
 security unlock-keychain -p "$pass" "$chain"
-security import "$work/sign.p12" -P "$IOS_CERTIFICATE_PASSWORD" -A -t cert -f pkcs12 -k "$chain"
+security import "$work/sign.p12" -P "$IOS_CERTIFICATE_PASSWORD" -T /usr/bin/codesign -f pkcs12 -k "$chain"
 security set-key-partition-list -S apple-tool:,apple: -k "$pass" "$chain" >/dev/null
 security list-keychains -d user -s "$chain"
 security cms -D -i "$work/app.mobileprovision" > "$work/profile.plist"
+security find-identity -v -p codesigning "$chain" > "$work/identities.txt"
 uuid=$(python3 - "$work" <<'PY'
-import os,pathlib,plistlib,sys,uuid
+import datetime,hashlib,os,pathlib,plistlib,re,sys,uuid
 root=pathlib.Path(sys.argv[1])
 team=os.environ['IOS_TEAM_ID']
 bundle=os.environ['IOS_BUNDLE_ID']
 data=plistlib.loads((root/'profile.plist').read_bytes())
 profile=str(uuid.UUID(data['UUID'])).upper()
-assert team in data['TeamIdentifier']
-assert data['Entitlements']['application-identifier'].endswith('.'+bundle)
-assert not data.get('ProvisionedDevices') and not data['Entitlements'].get('get-task-allow',False)
+ent=data['Entitlements']
+if team not in data['TeamIdentifier'] or ent.get('com.apple.developer.team-identifier') != team:
+    raise SystemExit('Profile team mismatch')
+if ent['application-identifier'].split('.',1)[-1] != bundle:
+    raise SystemExit('Profile bundle mismatch')
+if data['ExpirationDate'].replace(tzinfo=datetime.timezone.utc) <= datetime.datetime.now(datetime.timezone.utc):
+    raise SystemExit('Provisioning profile expired')
+if (data.get('ProvisionedDevices') or data.get('ProvisionsAllDevices') or
+    ent.get('get-task-allow') or not ent.get('beta-reports-active')):
+    raise SystemExit('Expected an App Store Connect distribution profile')
+identities=set(re.findall(r'([A-F0-9]{40}) +"Apple Distribution:', (root/'identities.txt').read_text()))
+certs={hashlib.sha1(c).hexdigest().upper() for c in data['DeveloperCertificates']}
+if len(identities & certs) != 1:
+    raise SystemExit('Expected exactly one valid Apple Distribution identity matching this profile')
 opts=dict(method='app-store-connect',destination='export',signingStyle='manual',
-    teamID=team,signingCertificate='Apple Distribution',provisioningProfiles={bundle:profile},
-    manageAppVersionAndBuildNumber=False)
+    teamID=team,signingCertificate=next(iter(identities & certs)),provisioningProfiles={bundle:profile},
+    testFlightInternalTestingOnly=True,manageAppVersionAndBuildNumber=False)
 (root/'options.plist').write_bytes(plistlib.dumps(opts))
 print(profile)
 PY
@@ -60,5 +72,10 @@ xcodebuild -project Jihagil.xcodeproj -scheme Jihagil -configuration Release \
 xcodebuild -exportArchive -archivePath "$work/Jihagil.xcarchive" \
   -exportOptionsPlist "$work/options.plist" -exportPath "$work/export"
 cd "$work"
-API_PRIVATE_KEYS_DIR="$work/private_keys" xcrun altool --upload-app --type ios \
-  --file "$work/export/Jihagil.ipa" --apiKey "$ASC_KEY_ID" --apiIssuer "$ASC_ISSUER_ID"
+shopt -s nullglob
+ipas=("$work/export/"*.ipa)
+if [[ ${#ipas[@]} -ne 1 ]]; then echo "Expected a single exported IPA" >&2; exit 1; fi
+export API_PRIVATE_KEYS_DIR="$work/private_keys"
+args=(--type ios --file "${ipas[0]}" --apiKey "$ASC_KEY_ID" --apiIssuer "$ASC_ISSUER_ID")
+xcrun altool --validate-app "${args[@]}"
+xcrun altool --upload-app "${args[@]}"
