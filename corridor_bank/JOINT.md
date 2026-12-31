@@ -1,5 +1,0 @@
-# Joint replay on reused development records
-
-Primary exploratory model combined uses the local branch correction, the learned alternative only when it agrees with a second independent algorithm on the same signal, Wi-Fi slots with the anonymous BLE summary where available, and a gyro fallback with a short hold during magnetometer outages. In the fallback the original all-source orbit model remains active. The algorithms see correlated measurements. Compare the same procedure with no hold, no neural scorer and with nearby interpolation. Score every development marker after the initial fix. Keep floor decisions and output speed limits unchanged. The main objective counts correct level and up to 5 m horizontally. Report 3 m, post-change, p90 and paired changes separately.
-
-The earlier bank implementation (SHA256 80032e801dd32e85367eb28f2143ed7b0e14f35ffd9893241df893df53fca105) restarted an expired repeated packet after 4 s. Retain the last signature across expiry, verify synthetic repeats and require identical outputs on original data. Recompute validation and factor using the corrected implementation. No blind evaluation.

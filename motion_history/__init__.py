@@ -1,1 +1,0 @@
-"""Indoor validation only."""
