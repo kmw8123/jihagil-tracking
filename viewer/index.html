@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>지하길 · 보행 분석</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<header>
+  <div class="brand"><svg viewBox="0 0 34 34"><rect width="34" height="34" rx="10" fill="#087b69"/><path d="M9 24v-8a5 5 0 0 1 5-5h10m-4-4 4 4-4 4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="24" r="4" fill="#acf1cb"/></svg>지하길</div>
+  <h1>보행 분석</h1>
+  <div class="right"><span id="kind">모의 보행</span><button id="help" aria-label="사용법" data-icon="help">사용법</button></div>
+</header>
+<main>
+  <div id="pick">
+    <label>역<select id="station"><option value="gangnam">강남역</option><option value="ddp">동대문역사문화공원역</option><option value="wangsimni">왕십리역</option></select></label>
+    <label>경로<select id="route"></select></label>
+    <label>회차<select id="rep"></select></label>
+    <div class="switch"><button id="single" aria-pressed="true" data-icon="layers">겹쳐 보기</button><button id="double" aria-pressed="false" data-icon="split">나란히 보기</button></div>
+  </div>
+  <div id="body">
+    <section id="stage" aria-label="3차원 보행 지도">
+      <div id="map"><canvas id="view" aria-label="드래그로 시점 회전, 휠로 확대 및 축소"></canvas>
+        <div id="badges"><div id="badgeA"></div><div id="badgeB"></div></div>
+        <div id="line"></div>
+        <div id="tools"><button id="orbit" data-icon="cube" title="입체 · 수직 시점 전환" aria-label="시점 전환"></button><button id="frame" data-icon="frame" title="전체 경로 범위로 확대·축소" aria-label="경로 범위"></button><button id="follow" data-icon="target" aria-pressed="true" title="위치 따라가기" aria-label="위치 따라가기"></button><button id="plus" data-icon="plus" title="확대" aria-label="확대"></button><button id="minus" data-icon="minus" title="축소" aria-label="축소"></button></div>
+        <div id="scale"><span></span><i></i></div>
+        <div id="bubble"></div><div id="notice" role="status">지도를 준비하고 있어요</div>
+      </div>
+      <div id="legend">
+        <button data-key="truth" aria-pressed="true">보행 정답</button>
+        <button data-key="base" aria-pressed="true">기존 모델</button>
+        <button data-key="estimate" aria-pressed="true">비교 모델</button>
+        <button data-key="fixes" aria-pressed="true">위치 수신</button>
+        <button data-key="raw" aria-pressed="false">관성 추정</button>
+      </div>
+    </section>
+    <aside>
+      <div class="block">
+        <h2>현재 위치 오차<span id="status"></span></h2>
+        <div id="metrics"><div>전후<b id="along"></b></div><div>좌우<b id="lateral"></b></div></div>
+        <div class="row">수평 거리 차이<strong id="radial"></strong></div>
+        <div class="row">정답 층 / 추정 층<strong id="levels"></strong></div>
+        <div class="row">통로 일치<strong id="corridor"></strong></div>
+      </div>
+      <div class="block">
+        <h2>이 보행의 적중률</h2>
+        <div class="bar" data-key="base">기존 모델<strong id="rateA"></strong><div><i></i></div></div>
+        <div class="bar" data-key="estimate">비교 모델<strong id="rateB"></strong><div><i></i></div></div>
+        <small>같은 층·구역·통로에서 전후 3m 이내</small>
+      </div>
+      <div class="block events"><h2>시설 통과 지점</h2><div id="events"></div></div>
+    </aside>
+  </div>
+  <section id="bottom">
+    <div id="playbar">
+      <button data-icon="begin" id="reset" aria-label="처음부터" title="처음부터"></button>
+      <button data-icon="back" id="back" aria-label="0.5초 뒤로"></button>
+      <button data-icon="play" id="play" aria-label="재생"></button>
+      <button data-icon="next" id="next" aria-label="0.5초 앞으로"></button>
+      <div class="time"><b id="time"></b><span id="end"></span></div>
+      <select id="speed" aria-label="재생 속도"><option value=".5">0.5×</option><option selected value="1">1×</option><option value="2">2×</option><option value="5">5×</option><option value="10">10×</option></select>
+      <button data-icon="flag" id="miss">다음 오차</button>
+      <div id="sensor"><span id="value"></span><select aria-label="그래프 종류" id="signal">
+        <option value="along">전후 오차</option><option value="radial">수평 오차</option><option value="pressure">기압</option><option value="steps">걸음 수</option><option value="fixes">위치 수신 오차</option><option value="height">높이</option>
+      </select></div>
+    </div>
+    <div id="timeline"><canvas id="chart"></canvas><input type="range" aria-label="재생 시점" id="seek" min="0" max="1" value="0"></div>
+  </section>
+</main>
+<dialog id="about"><h2>보행 분석 사용법<button id="close" data-icon="close" aria-label="닫기"></button></h2>
+  <p>시작하면 첫 개찰구 통과 3초 전으로 이동합니다. 처음부터 보려면 Home 키를 누르세요. 경로와 회차를 바꾸면 다른 모의 보행을 재생할 수 있습니다.</p>
+  <p>보행면은 0.6m 표본을 바탕으로 그린 단면입니다. 가장자리와 시설 모형은 기호로 표시합니다. 동대문역사문화공원역과 왕십리역은 도식형 통로입니다. 지하철 길안내에는 사용하지 마세요.</p>
+  <p>지도는 정답 층을 중심으로 보여 줍니다. 다른 층의 궤적은 현재 층에 투영하고 배지에 추정 층을 표시합니다. 위치 수신은 모의 관측이고 최근 수신점을 주황색으로 표시합니다.</p>
+  <p>전후 오차가 양수이면 비교 모델이 정답보다 앞섰다는 뜻입니다. 층 미정 및 누락은 실패로 집계합니다. 화면의 전후·좌우 값은 비교 모델 기준입니다. 다음 오차를 누르면 다음 실패 구간으로 이동합니다.</p>
+  <p>드래그로 회전하고 휠로 확대·축소합니다. 우클릭 드래그로 지도를 옮깁니다. 그래프와 시설 목록에서 시점을 고를 수 있어요.</p>
+  <p><kbd>Space</kbd> 재생·일시정지　<kbd>←</kbd> <kbd>→</kbd> 0.5초씩 이동</p>
+  <small id="runID"></small>
+</dialog>
+<script type="module" src="/app.js"></script>
+</body></html>

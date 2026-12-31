@@ -1,4 +1,4 @@
-"""Cold-check a team checkout with only synthetic inputs in a temporary directory."""
+"""Cold-check a team checkout with release packs and generated examples."""
 import argparse
 import os
 from pathlib import Path
@@ -20,6 +20,7 @@ def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--native", action="store_true", help="Also build the original projection kernel (C++17)")
     args = cli.parse_args()
+    call("datasets.py", "verify")
     call("-m", "unittest", "discover", "-q")
     with tempfile.TemporaryDirectory() as tmp:
         p = Path(tmp)
@@ -36,7 +37,8 @@ def main():
         call("graph_walk.py","--site","ddp")
         if args.native:
             call("native/run_demo.py")
-    print("PASS. Generated inputs only, no field accuracy claim.")
+            call("-m","unittest","-q","map_engine.regression")
+    print("PASS. Release tests and synthetic demos. Run evaluate.py for the full benchmark.")
 
 
 if __name__ == "__main__":

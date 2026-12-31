@@ -1,0 +1,40 @@
+name: Research regression
+on:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      full:
+        description: Refitting and frame-by-frame comparison on all stations
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: research-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  regression:
+    runs-on: windows-2022
+    timeout-minutes: 45
+    env:
+      PYTHONUTF8: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python datasets.py verify
+      - run: python check.py --native
+      - run: python evaluate.py --suite stations --mode rescore --out runs/scored --jobs 2
+      - run: python evaluate.py --suite pilot --out runs/windows
+      - if: inputs.full
+        run: python train.py --out runs/fit --jobs 2
+      - if: inputs.full
+        run: python evaluate.py --out runs/full --trained runs/fit --jobs 2

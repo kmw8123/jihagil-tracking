@@ -2,7 +2,23 @@
 
 [변환기](../inertial/import_ipin.py)는 IPIN Track 3의 공개 ZIP 세 개에서 **공식 훈련 보행 183건**을 읽는다. 여러 기록이 같은 사용자나 경로에 대응할 수 있으므로 183명이 걸었다는 의미는 아니다. 국내 지하철 실측이나 독립 검증·시험 자료로 쓰지 않는다.
 
+## 제공된 학습 구간 사용하기
+
+~~~sh
+python -m pip install -r requirements-train.txt
+python train.py --suite imu --out runs/imu
+~~~
+
+위 방법은 [출처와 가공 조건](../benchmarks/field/README.md)에 적힌 세 연도의 자료를 가공한 [연도별 NPZ](../benchmarks/imu)를 사용한다. 상대 변위와 길이·방향 손실에 필요한 구간을 저장했으며 위치 원점이나 개인 정보는 포함하지 않는다. [복원 코드](../inertial/assemble.py)는 구간 순서대로 217열의 행렬과 경계·목표·훈련 정규화 통계를 복원한다. 원래 학습 파일의 배열 7개를 전부 비교했다.
+
 ## 출처와 파일 준비
+
+센서 전처리까지 바꾸려면 아래의 원본 파일이 필요하다. 자동으로 받고 해시까지 확인하려면 저장소 밖에 새 폴더를 지정한다. 네트워크를 쓰지 않는 변환기와 다운로드 명령은 분리되어 있다.
+
+~~~sh
+python datasets.py ipin --set imu --out ../ipin-zip
+~~~
+
 
 표의 DOI에서 각 연도의 ZIP을 받아 같은 비공개 폴더에 둔다. 파일명과 압축 상태는 그대로 유지한다. 세 자료 모두 Zenodo에 공개된 *Datasets and Supporting Materials for the IPIN Competition Track 3 (Smartphone-based, off-site)* 시리즈이며 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)이다. 결과를 공유할 때 사용한 버전의 DOI와 저자, 아래의 변환 사항을 함께 명시한다.
 

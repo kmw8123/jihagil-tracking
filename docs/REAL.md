@@ -11,10 +11,21 @@
 
 ## 실행하기
 
-Python 3.12에서 NumPy와 SciPy로 실행했다. 저장소 루트에서 아래 명령을 사용한다. 첫 실행은 가상의 다섯 건물을 만들고, 기존 가중치로 한 번 추론한 뒤 세 건물에서 재학습한다. 이어 별도 건물에서 검증하고 마지막 건물에서 채점한다. 각 명령의 새 출력 경로는 기존 파일과 겹치지 않게 지정한다.
+저장소 루트에서 다음 명령을 실행한다. [공개 실측 자료](../benchmarks/field/README.md)를 가공한 학습·검증·시험 파일이 들어 있어, 추론과 후보 선택·보폭 재학습에는 추가 다운로드가 필요 없다. [원본 IPIN ZIP에서 다시 만드는 절차와 결과 비교](FIELD_REPRO.md)도 제공한다. 출력 폴더는 새 경로를 지정한다.
 
 ```bash
-python -m pip install numpy scipy
+python -m pip install -r requirements.txt
+python -m real.benchmark --out runs/field
+python -m real.benchmark --out runs/field-refit --train
+```
+
+각 폴더의 `result.json`에서 `splits.test.overall.population.axis_hits`를 읽는다. 기존 모델과 재학습 모델은 모두 242/801을 기록했다. 새 가설을 비교할 때는 `--validation-only`를 붙인다.
+
+### 입력 형식을 가상 기록으로 먼저 익히려면
+
+선택적으로 가상의 다섯 건물을 만들고, 기존 가중치로 한 번 추론한 뒤 세 건물에서 재학습한다. 이어 별도 건물에서 검증하고 마지막 건물에서 채점한다.
+
+```bash
 python -m real.demo real_demo
 python -m real.workflow predict real_demo/test/fake4/walk.npz real_demo/example.npz
 python -m real.workflow train real_demo real_demo/model
@@ -24,7 +35,7 @@ python -m real.workflow score real_demo
 
 마지막 두 명령은 각각 재학습 가중치와 기존 가중치를 사용한다. 데모 결과는 설치와 입출력 확인에만 쓴다. [데모 생성기](../real/demo.py)에서 파일을 만드는 전체 예시를 확인할 수 있다.
 
-실측 데이터는 동기화 폴더와 Git 저장소 밖에 둔다. 아래에서 `DATA_ROOT`와 `MODEL_OUT`은 별도 로컬 경로로 바꾼다. 학습하면 검증 결과를 바로 출력한다. 검증 결과로 설정을 결정한 뒤 시험 분할을 연다. 같은 시험을 반복해 설정을 고른 자료는 개발용으로 분류한다.
+개인 실측 데이터는 동기화 폴더와 Git 저장소 밖에 둔다. 아래에서 `DATA_ROOT`와 `MODEL_OUT`은 별도 로컬 경로로 바꾼다. 학습하면 검증 결과를 바로 출력한다. 검증 결과로 설정을 결정한 뒤 시험 분할을 연다. 같은 시험을 반복해 설정을 고른 자료는 개발용으로 분류한다.
 
 ```bash
 python -m real.workflow train DATA_ROOT MODEL_OUT
@@ -34,7 +45,7 @@ python -m real.workflow predict INPUT.npz OUT.npz --model MODEL_OUT
 
 ## 학습용 데이터 만들기
 
-휴대폰 ZIP을 그대로 이 명령에 넣을 수 없다. 이 패키지의 입력 경계는 이전 관성 이동 및 신호 보정 추정기가 출력한 특징이다. 아래의 초기 궤적을 만드는 이전 연구 코드와 원자료는 최소 배포본에 포함하지 않았다. 2 Hz 거리만 있는 경우 절대 방향이나 위치를 만들어 넣지 않는다.
+[원본 변환기](../real/import_ipin.py)는 IPIN 형식만 읽는다. [센서 전처리](../real/odometry.py), [상대 위치 수용](../real/phone.py), [속력·지연·위치 보정](../real/upstream.py)이 아래의 특징을 생성한다. 개인 휴대폰 ZIP은 별도 형식이므로 그대로 이 변환기에 넣지 않는다. 2 Hz 거리만 있는 경우 절대 방향이나 위치를 만들어 넣지 않는다.
 
 1. 건물을 먼저 나눈다. 같은 건물의 모든 단말기, 보행자, 역방향 보행, 재처리본은 같은 분할에 둔다. 건물에 고정된 익명 ID를 사용한다. 파일 이름은 개인이나 촬영 일자와 무관한 일련번호로 둔다.
 2. 시작 시각을 0초, 수평 시작 위치를 원점으로 정한다. 미터 단위 동쪽 위치를 실수부, 북쪽을 허수부로 놓아 `east_m + 1j * north_m`로 표현한다. 시각별로 그때까지 수신한 관측만 사용한다. 표식 시각, 정답 위치, AR 궤적으로 입력을 고치면 안 된다.
@@ -49,6 +60,7 @@ python -m real.workflow predict INPUT.npz OUT.npz --model MODEL_OUT
 |---|---|---|
 | `t` | N | 0, 0.5, 1, … 초 |
 | `start_s`, `accel` | 스칼라, K×4 | 가속도 시간축의 시작 시각과 시간순 [시각 초, ax, ay, az]. 중력 포함 m/s². 별도 전달 시각이 있다면 관측을 실제로 쓸 수 있는 시각에 놓는다. |
+| `peaks` | N×3 | `start_s`, `accel` 대신 쓸 수 있는 반초별 발디딤 후보 수, 필터 신호 RMS, 유효 표본 비율. 둘 중 한 형태만 넣는다. |
 | `p`, `raw` | 각각 복소수 N | 관성 누적 위치. `raw`는 초기 추정, `p`는 이동량 보정 후 위치다. |
 | `stage6`, `stage7`, `forward`, `margin` | 각각 복소수 N | 원 관성과 수신 위치의 결합, 보정한 관성과 수신 위치의 결합, 진행 방향 보정 후보, 보수적 보정 후보 |
 | `index`, `z`, `acc` | 각각 M | 1 이상 N 미만의 증가하는 수신 시점 인덱스, 복소수 수평 위치, 보고 오차 m. 여기서 `acc`는 위치 정확도다. |

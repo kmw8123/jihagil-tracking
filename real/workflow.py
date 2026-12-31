@@ -15,16 +15,23 @@ def read(path):
 
 def sensor(path):
     data = read(path)
-    accel = data.pop("accel")
-    t0 = float(data.pop("start_s"))
+    if "peaks" in data:
+        peaks = data.pop("peaks")
+    else:
+        accel = data.pop("accel")
+        t0 = float(data.pop("start_s"))
+        peaks = model.peaks(accel, t0, len(data["t"]))
     if set(data) != set(model.TICK + model.FIX):
         raise ValueError("Invalid feature schema or labels present in inference input")
-    return data, model.peaks(accel, t0, len(data["t"]))
+    return data, peaks
 
 
 def labels(path, t):
     data = read(path.with_name(path.stem + ".labels.npz"))
-    when, y = data["time_s"], data["xy"]
+    return align_labels(data["time_s"], data["xy"], t)
+
+
+def align_labels(when, y, t):
     if (when.ndim != 1 or not len(when) or when.shape != y.shape
             or not np.isfinite(when).all() or not np.isfinite(y).all()
             or np.any(np.diff(when) <= 0) or when[0] <= 0):
@@ -59,19 +66,23 @@ def train_rows(train):
         yield site, a, peaks, ix, y
 
 
-def score(group, net, settings):
+def evaluate(group, net, settings, load_sensor=sensor, load_labels=labels):
     frozen = []
     for site, path in group:
-        a, peaks = sensor(path)
+        a, peaks = load_sensor(path)
         base = model.axis_rank(a, net)
         pred = model.population(a["p"], base, peaks, settings)
         frozen.append((site, path, a["t"], dict(base=base, population=pred)))
     # Only open targets after every walk is finished.
     results = {}
     for site, path, t, preds in frozen:
-        ix, y, late = labels(path, t)
+        ix, y, late = load_labels(path, t)
         results.setdefault(site, []).append(metrics.errors(ix, y, preds, late))
-    print(json.dumps(metrics.summarize(results), indent=2, allow_nan=False))
+    return metrics.summarize(results)
+
+
+def score(group, net, settings):
+    print(json.dumps(evaluate(group, net, settings), indent=2, allow_nan=False))
 
 
 def run():

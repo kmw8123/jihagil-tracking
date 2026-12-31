@@ -1,7 +1,7 @@
 """Portable inference of Stage 12's map gait and fix admission modules only.
 
 Input clock is 2 Hz. All complex positions are in the same local metric frame.
-The full private map tracker supplies the intermediate guide and landing resets.
+The map_engine package supplies the intermediate guide and landing resets.
 """
 
 from hashlib import sha256

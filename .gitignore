@@ -52,3 +52,29 @@ real_demo/
 !map_weights/intake/gangnam.npz
 !map_weights/intake/wangsimni.npz
 !field_pilot/model.json
+
+# Local builds and uploads
+*.apk
+*.ipa
+*.jks
+*.keystore
+*.cer
+*.pfx
+*.aab
+*.xcarchive/
+*.xcodeproj/
+# Frozen numerical benchmark inputs and released model parameters
+!benchmarks/field/manifest.json
+!benchmarks/field/*.npz
+!benchmarks/pilot/*.npz
+!benchmarks/stations/*-ratios.npz
+!benchmarks/stations/*/oracle.npz
+!benchmarks/stations/*/outline.json
+!benchmarks/stations/*/corridors.json
+!benchmarks/stations/*/map.json.gz
+!benchmarks/stations/*/walk.json.gz
+!benchmarks/stations/*/truth.json.gz
+!real/weights/*.npz
+!map_engine/weights/*.npz
+!map_engine/weights/*.json
+!benchmarks/imu/*.npz
