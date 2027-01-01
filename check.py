@@ -22,6 +22,12 @@ def main():
     args = cli.parse_args()
     call("datasets.py", "verify")
     call("-m", "unittest", "discover", "-q")
+    # experiments is a namespace package. Discovery does not descend into it.
+    call("-m", "unittest", "-q",
+         "experiments.domestic_match.test_odometry", "experiments.domestic_heading.test_heading",
+         "experiments.domestic_escalator.test_belt", "experiments.domestic_anchors.test_anchor",
+         "experiments.domestic_planar.test_planar", "experiments.domestic_match.test_filters",
+         "experiments.domestic_match.test_tracker")
     with tempfile.TemporaryDirectory() as tmp:
         p = Path(tmp)
         call("demo_data.py", p/"walks")
